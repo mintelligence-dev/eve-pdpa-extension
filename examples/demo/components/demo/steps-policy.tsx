@@ -28,11 +28,16 @@ import {
   TableRow,
 } from '@/components/ui/table'
 import { Textarea } from '@/components/ui/textarea'
+import { type Lang, type Tx, useLang, useT } from '@/lib/i18n'
 import { type AuditRecord, DEMO_KEY, guardWith, P, type ProcessResult } from '@/lib/pdpa'
 import examplePolicy from '../../../../examples/pdpa-policy.json'
 import { AiView, ErrorBox, Fn, Hint, Json, Marked, MessageInput, Panel, Step } from './parts'
 
 const EXAMPLE_POLICY = `${JSON.stringify(examplePolicy, null, 2)}\n`
+
+const AI_SEES: Tx = { en: 'The AI sees', th: 'AI เห็น' }
+const FIELD: Tx = { en: 'Field', th: 'ช่อง' }
+const WHAT: Tx = { en: 'What it does', th: 'ทำอะไร' }
 
 function Rows({ head, rows }: { head: string[]; rows: string[][] }) {
   return (
@@ -64,6 +69,7 @@ function Rows({ head, rows }: { head: string[]; rows: string[][] }) {
 
 // ===================================================================== 4 · the policy file
 export function StepPolicy() {
+  const t = useT()
   const [source, setSource] = React.useState(EXAMPLE_POLICY)
   const [msg, setMsg] = React.useState(
     'เลขบัตร 3-1005-00123-45-8 เบอร์ 091-888-7777 โอนเข้าบัญชี 123-4-56789-0 ติดต่อ support@myshop.co.th',
@@ -76,27 +82,59 @@ export function StepPolicy() {
     const r = guard.processSync(msg, { sessionId: 'conv_8f2a' })
     body = (
       <>
-        <Panel title="เส้นทางของไฟล์นี้">
+        <Panel title={t({ en: 'Where this file goes', th: 'เส้นทางของไฟล์นี้' })}>
           <ol className="flex list-decimal flex-col gap-1 ps-5 text-sm">
-            <li>dev เขียน pdpa-policy.json</li>
-            <li>commit ลง git · รีวิวเหมือนโค้ด</li>
-            <li>server เริ่ม → parsePolicy() ตรวจไฟล์ → createGuard() → บันทึก policy.loaded</li>
-            <li>guard ใช้กฎนี้กับทุกข้อความ จนกว่าจะ deploy ใหม่</li>
-            <li>แก้กฎ = แก้ไฟล์ → รีวิว → deploy · hash เปลี่ยน</li>
+            <li>
+              {t({ en: 'A developer writes pdpa-policy.json', th: 'dev เขียน pdpa-policy.json' })}
+            </li>
+            <li>
+              {t({
+                en: 'Commit it to git · review it like code',
+                th: 'commit ลง git · รีวิวเหมือนโค้ด',
+              })}
+            </li>
+            <li>
+              {t({
+                en: 'The server starts → parsePolicy() checks the file → createGuard() → records policy.loaded',
+                th: 'server เริ่ม → parsePolicy() ตรวจไฟล์ → createGuard() → บันทึก policy.loaded',
+              })}
+            </li>
+            <li>
+              {t({
+                en: 'The guard applies these rules to every message until the next deploy',
+                th: 'guard ใช้กฎนี้กับทุกข้อความ จนกว่าจะ deploy ใหม่',
+              })}
+            </li>
+            <li>
+              {t({
+                en: 'Changing a rule = edit the file → review → deploy · the hash changes',
+                th: 'แก้กฎ = แก้ไฟล์ → รีวิว → deploy · hash เปลี่ยน',
+              })}
+            </li>
           </ol>
         </Panel>
-        <Panel title="โหลดแล้ว">
+        <Panel title={t({ en: 'Loaded', th: 'โหลดแล้ว' })}>
           <p className="flex flex-wrap items-center gap-2 text-sm">
-            <Badge variant="success">โหลดผ่าน</Badge> policy.hash{' '}
+            <Badge variant="success">{t({ en: 'Loads', th: 'โหลดผ่าน' })}</Badge> policy.hash{' '}
             <b className="font-mono">{policy.hash}</b>
           </p>
-          <Hint>ทุกบันทึกมี hash นี้ · แก้ไฟล์ทางซ้ายแม้ตัวเดียว hash จะเปลี่ยน</Hint>
+          <Hint>
+            {t({
+              en: 'Every record carries this hash · change a single character on the left and it changes',
+              th: 'ทุกบันทึกมี hash นี้ · แก้ไฟล์ทางซ้ายแม้ตัวเดียว hash จะเปลี่ยน',
+            })}
+          </Hint>
           <Accordion type="single" collapsible>
             <AccordionItem value="loaded">
-              <AccordionTrigger>บันทึกแรก: policy.loaded</AccordionTrigger>
+              <AccordionTrigger>
+                {t({ en: 'First record: policy.loaded', th: 'บันทึกแรก: policy.loaded' })}
+              </AccordionTrigger>
               <AccordionContent>
                 <Hint>
-                  guard บันทึกกฎฉบับเต็มครั้งเดียวตอนสร้าง · ค่าใน allowlist.exact ถูกเก็บเป็น sha256 ไม่ใช่ค่าจริง
+                  {t({
+                    en: 'The guard records the full policy once, when it is created · values in allowlist.exact are kept as sha256, not as the values',
+                    th: 'guard บันทึกกฎฉบับเต็มครั้งเดียวตอนสร้าง · ค่าใน allowlist.exact ถูกเก็บเป็น sha256 ไม่ใช่ค่าจริง',
+                  })}
                 </Hint>
                 <Json value={events[0]} />
               </AccordionContent>
@@ -104,15 +142,21 @@ export function StepPolicy() {
           </Accordion>
         </Panel>
         <Panel>
-          <Label htmlFor="sp-msg">ลองส่งข้อความผ่านกติกานี้</Label>
+          <Label htmlFor="sp-msg">
+            {t({ en: 'Try a message against this policy', th: 'ลองส่งข้อความผ่านกติกานี้' })}
+          </Label>
           <Textarea id="sp-msg" rows={3} value={msg} onChange={(e) => setMsg(e.target.value)} />
-          <h3 className="text-sm font-semibold text-muted-foreground">AI เห็น</h3>
+          <h3 className="text-sm font-semibold text-muted-foreground">{t(AI_SEES)}</h3>
           <AiView original={msg} result={r} />
           <ul className="flex flex-col gap-0.5 text-sm text-muted-foreground">
             {r.findings.map((f) => (
               <li key={`${f.start}`}>
                 <span className="font-mono">{f.entity}</span> →{' '}
-                <b>{f.allowlisted ? 'ปล่อยผ่าน (allowlist)' : f.action}</b>
+                <b>
+                  {f.allowlisted
+                    ? t({ en: 'let through (allowlist)', th: 'ปล่อยผ่าน (allowlist)' })
+                    : f.action}
+                </b>
               </li>
             ))}
           </ul>
@@ -121,22 +165,35 @@ export function StepPolicy() {
     )
   } catch (e) {
     body = (
-      <Panel title="โหลดกติกา">
+      <Panel title={t({ en: 'Loading the policy', th: 'โหลดกติกา' })}>
         <ErrorBox error={e} />
-        <Hint>โหลดไม่ผ่าน = server ไม่ยอมเริ่ม · ดีกว่าไปพังตอนข้อความแรกของลูกค้า</Hint>
+        <Hint>
+          {t({
+            en: 'If it does not load, the server does not start · better than failing on a customer’s first message',
+            th: 'โหลดไม่ผ่าน = server ไม่ยอมเริ่ม · ดีกว่าไปพังตอนข้อความแรกของลูกค้า',
+          })}
+        </Hint>
       </Panel>
     )
   }
   return (
     <Step
-      eyebrow="กติกา (policy)"
-      title="กติกาของร้านอยู่ในไฟล์เดียว"
-      lede="บอกว่าเจอข้อมูลแต่ละประเภทแล้วให้ทำอะไร · เขียนครั้งเดียว รีวิวเหมือนโค้ด แล้ว guard โหลดตอน server เริ่ม"
-      foot="ไฟล์นี้คือ examples/pdpa-policy.json ใน repo และมีเทสต์บังคับว่าต้องโหลดผ่านเสมอ · hmacKey ไม่อยู่ในไฟล์นี้ เพราะไฟล์ถูก commit ลง git ส่วน key ต้องอ่านจาก secret"
+      eyebrow={t({ en: 'Policy', th: 'กติกา (policy)' })}
+      title={t({ en: 'The shop’s rules live in one file', th: 'กติกาของร้านอยู่ในไฟล์เดียว' })}
+      lede={t({
+        en: 'What to do with each type of data when it turns up · write it once, review it like code, and the guard loads it when the server starts',
+        th: 'บอกว่าเจอข้อมูลแต่ละประเภทแล้วให้ทำอะไร · เขียนครั้งเดียว รีวิวเหมือนโค้ด แล้ว guard โหลดตอน server เริ่ม',
+      })}
+      foot={t({
+        en: 'This is examples/pdpa-policy.json in the repo, and a test makes sure it always loads · hmacKey is not in it, because the file is committed to git; the key must come from a secret',
+        th: 'ไฟล์นี้คือ examples/pdpa-policy.json ใน repo และมีเทสต์บังคับว่าต้องโหลดผ่านเสมอ · hmacKey ไม่อยู่ในไฟล์นี้ เพราะไฟล์ถูก commit ลง git ส่วน key ต้องอ่านจาก secret',
+      })}
       left={
         <>
           <Panel>
-            <Label htmlFor="sp-policy">pdpa-policy.json · แก้ได้</Label>
+            <Label htmlFor="sp-policy">
+              pdpa-policy.json · {t({ en: 'editable', th: 'แก้ได้' })}
+            </Label>
             <Textarea
               id="sp-policy"
               rows={18}
@@ -152,36 +209,112 @@ export function StepPolicy() {
                 size="sm"
                 onClick={() => setSource(EXAMPLE_POLICY)}
               >
-                คืนค่าตัวอย่าง
+                {t({ en: 'Reset to the example', th: 'คืนค่าตัวอย่าง' })}
               </Button>
             </div>
           </Panel>
-          <Panel title="ช่องบนสุดของไฟล์">
+          <Panel title={t({ en: 'Top-level fields', th: 'ช่องบนสุดของไฟล์' })}>
             <Rows
-              head={['ช่อง', 'ทำอะไร']}
+              head={[t(FIELD), t(WHAT)]}
               rows={[
-                ['entitySet', 'เขียนสำหรับตัวตรวจชุดไหน · บังคับ · อัปเดตไลบรารีแล้วมีข้อมูลประเภทใหม่ ร้านจะรู้'],
-                ['onUnmapped', 'เจอข้อมูลประเภทที่ไม่ได้เขียนกฎไว้ ให้ทำอะไร · ค่าเริ่มต้น redact'],
+                [
+                  'entitySet',
+                  t({
+                    en: 'Which detector set it was written for · required · when a library update adds a new type, the shop finds out',
+                    th: 'เขียนสำหรับตัวตรวจชุดไหน · บังคับ · อัปเดตไลบรารีแล้วมีข้อมูลประเภทใหม่ ร้านจะรู้',
+                  }),
+                ],
+                [
+                  'onUnmapped',
+                  t({
+                    en: 'What to do with a type that has no rule · default redact',
+                    th: 'เจอข้อมูลประเภทที่ไม่ได้เขียนกฎไว้ ให้ทำอะไร · ค่าเริ่มต้น redact',
+                  }),
+                ],
                 ['placeholderLanguage', 'th → [เบอร์โทร] · en → [phone]'],
-                ['entities', 'กฎของข้อมูลแต่ละประเภท: action และตัวเลือกของ action นั้น'],
-                ['allowlist', 'ค่าที่ไม่ต้องปิด เช่นอีเมลและเบอร์ของร้านเอง'],
-                ['$schema', 'ให้ editor ตรวจไฟล์ตอนพิมพ์ · guard ไม่ใช้'],
+                [
+                  'entities',
+                  t({
+                    en: 'A rule for each type: an action and that action’s options',
+                    th: 'กฎของข้อมูลแต่ละประเภท: action และตัวเลือกของ action นั้น',
+                  }),
+                ],
+                [
+                  'allowlist',
+                  t({
+                    en: 'Values to leave alone, such as the shop’s own email and phone',
+                    th: 'ค่าที่ไม่ต้องปิด เช่นอีเมลและเบอร์ของร้านเอง',
+                  }),
+                ],
+                [
+                  '$schema',
+                  t({
+                    en: 'Lets an editor check the file as you type · the guard ignores it',
+                    th: 'ให้ editor ตรวจไฟล์ตอนพิมพ์ · guard ไม่ใช้',
+                  }),
+                ],
               ]}
             />
           </Panel>
-          <Panel title="ช่องในกฎของแต่ละประเภท (entities)">
+          <Panel
+            title={t({
+              en: 'Fields in each type’s rule (entities)',
+              th: 'ช่องในกฎของแต่ละประเภท (entities)',
+            })}
+          >
             <Rows
-              head={['ช่อง', 'ใช้กับ', 'ทำอะไร']}
+              head={[t(FIELD), t({ en: 'For', th: 'ใช้กับ' }), t(WHAT)]}
               rows={[
-                ['action', 'ทุกตัว · บังคับ', 'redact · mask · tokenise · hash · flag · block'],
-                ['minConfidence', 'ทุกตัว', 'ความมั่นใจขั้นต่ำที่จะลงมือ · ค่าเริ่มต้น 0.95'],
-                ['keep', 'mask', '"last4" เหลือ 4 ตัวท้าย · ไม่ใส่ = ปิดหมด'],
-                ['allowedPurposes', 'tokenise · บังคับ', 'เหตุผลที่แลก token กลับได้'],
-                ['ttlSec', 'tokenise', 'อายุ token 1–3600 วินาที · ค่าเริ่มต้น 300'],
-                ['display', 'tokenise', 'ตอนตอบลูกค้า โชว์เป็น mask หรือ redact'],
+                [
+                  'action',
+                  t({ en: 'all · required', th: 'ทุกตัว · บังคับ' }),
+                  'redact · mask · tokenise · hash · flag · block',
+                ],
+                [
+                  'minConfidence',
+                  t({ en: 'all', th: 'ทุกตัว' }),
+                  t({
+                    en: 'Lowest confidence to act on · default 0.95',
+                    th: 'ความมั่นใจขั้นต่ำที่จะลงมือ · ค่าเริ่มต้น 0.95',
+                  }),
+                ],
+                [
+                  'keep',
+                  'mask',
+                  t({
+                    en: '"last4" keeps the last 4 · leave out to cover all',
+                    th: '"last4" เหลือ 4 ตัวท้าย · ไม่ใส่ = ปิดหมด',
+                  }),
+                ],
+                [
+                  'allowedPurposes',
+                  t({ en: 'tokenise · required', th: 'tokenise · บังคับ' }),
+                  t({ en: 'Reasons a token may be swapped back', th: 'เหตุผลที่แลก token กลับได้' }),
+                ],
+                [
+                  'ttlSec',
+                  'tokenise',
+                  t({
+                    en: 'Token lifetime, 1–3600 seconds · default 300',
+                    th: 'อายุ token 1–3600 วินาที · ค่าเริ่มต้น 300',
+                  }),
+                ],
+                [
+                  'display',
+                  'tokenise',
+                  t({
+                    en: 'How the customer sees it in a reply: mask or redact',
+                    th: 'ตอนตอบลูกค้า โชว์เป็น mask หรือ redact',
+                  }),
+                ],
               ]}
             />
-            <Hint>ช่องที่ไม่มีในตาราง หรือใช้ผิด action เช่น keep กับ block → โหลดไม่ผ่าน</Hint>
+            <Hint>
+              {t({
+                en: 'A field not in the table, or one used with the wrong action such as keep with block → the file does not load',
+                th: 'ช่องที่ไม่มีในตาราง หรือใช้ผิด action เช่น keep กับ block → โหลดไม่ผ่าน',
+              })}
+            </Hint>
           </Panel>
         </>
       }
@@ -193,11 +326,12 @@ export function StepPolicy() {
 // ===================================================================== 5 · tokens
 type Loose = Record<string, unknown> & { type: string }
 
-function summary(e: Loose): string {
+function summary(e: Loose, lang: Lang): string {
   const f = (e.findings as Loose[] | undefined) ?? []
   if (e.type === 'policy.loaded') {
     const p = e.policy as { hash: string; entities: object }
-    return `${p.hash} · กฎ ${Object.keys(p.entities).length} ประเภท`
+    const n = Object.keys(p.entities).length
+    return lang === 'en' ? `${p.hash} · rules for ${n} types` : `${p.hash} · กฎ ${n} ประเภท`
   }
   if (e.type === 'scan') {
     const found = f
@@ -208,14 +342,37 @@ function summary(e: Loose): string {
   return `${e.sessionId} · ${e.tokenId ?? 'null'} · purpose ${e.purpose} · ${e.outcome}${e.reason ? ` (${e.reason})` : ''}`
 }
 
-const RENDERED_AS: Record<string, ['success' | 'secondary' | 'destructive' | 'warning', string]> = {
-  masked: ['success', 'token ของห้องนี้ ลูกค้าเห็นแบบปิดไว้'],
-  placeholder: ['secondary', 'แสดงเป็นชื่อประเภท'],
-  foreign: ['destructive', 'token ของห้องอื่น · ข้อมูลข้ามห้อง ต้องตามดู'],
-  unknown: ['warning', 'token ที่ไม่มีอยู่ หมดอายุ หรือปลอม · อาจมีคนลองหลอก AI'],
+const RENDERED_AS: Record<string, ['success' | 'secondary' | 'destructive' | 'warning', Tx]> = {
+  masked: [
+    'success',
+    {
+      en: 'A token from this chat; the customer sees it covered',
+      th: 'token ของห้องนี้ ลูกค้าเห็นแบบปิดไว้',
+    },
+  ],
+  placeholder: ['secondary', { en: 'Shown as the type name', th: 'แสดงเป็นชื่อประเภท' }],
+  foreign: [
+    'destructive',
+    {
+      en: 'A token from another chat · data crossing chats, worth a look',
+      th: 'token ของห้องอื่น · ข้อมูลข้ามห้อง ต้องตามดู',
+    },
+  ],
+  unknown: [
+    'warning',
+    {
+      en: 'A token that does not exist, has expired or is fake · someone may be trying to trick the AI',
+      th: 'token ที่ไม่มีอยู่ หมดอายุ หรือปลอม · อาจมีคนลองหลอก AI',
+    },
+  ],
 }
 
+/** The AI's reply in the sample chat; it stays Thai, like the customer's message. */
+const otpSentTo = (token: string) => `ส่ง OTP ไปที่ ${token} แล้วค่ะ`
+
 export function StepTokens() {
+  const t = useT()
+  const lang = useLang()
   const [state, setState] = React.useState(() =>
     guardWith({ PHONE: { action: 'tokenise', ttlSec: 300, allowedPurposes: ['otp_send'] } }),
   )
@@ -233,14 +390,17 @@ export function StepTokens() {
   const nextRef = (kind: string) => `${kind}_${++seq.current}`
 
   const send = React.useCallback(
-    (t: string) => {
-      const r = state.guard.processSync(t, { sessionId: 'conv_8f2a', ref: `msg_${++seq.current}` })
+    (message: string) => {
+      const r = state.guard.processSync(message, {
+        sessionId: 'conv_8f2a',
+        ref: `msg_${++seq.current}`,
+      })
       const tok = r.text.match(/\[tok:[a-z]{16}\]/)?.[0]
       if (tok) {
         setToken(tok)
-        setReply(`ส่ง OTP ไปที่ ${tok} แล้วค่ะ`)
+        setReply(otpSentTo(tok))
       }
-      setSent({ text: t, r })
+      setSent({ text: message, r })
     },
     [state],
   )
@@ -263,25 +423,29 @@ export function StepTokens() {
     const ev = state.events.slice(before).find((e) => e.type === 'token.resolve')
     setResolved(
       <>
-        <Panel title="ผลที่ tool ได้">
+        <Panel title={t({ en: 'What the tool gets', th: 'ผลที่ tool ได้' })}>
           {r.ok ? (
             <p className="flex items-center gap-2">
-              <Badge variant="success">ได้ค่า</Badge> <b className="font-mono">{r.value}</b>
+              <Badge variant="success">{t({ en: 'Value returned', th: 'ได้ค่า' })}</Badge>{' '}
+              <b className="font-mono">{r.value}</b>
             </p>
           ) : (
             <p className="flex items-center gap-2">
-              <Badge variant="destructive">ถูกปฏิเสธ</Badge> <code>{r.reason}</code>
+              <Badge variant="destructive">{t({ en: 'Denied', th: 'ถูกปฏิเสธ' })}</Badge>{' '}
+              <code>{r.reason}</code>
             </p>
           )}
         </Panel>
-        <Panel title="บันทึกที่เกิดขึ้น">{ev ? <Json value={ev} /> : <Hint>—</Hint>}</Panel>
+        <Panel title={t({ en: 'The record it made', th: 'บันทึกที่เกิดขึ้น' })}>
+          {ev ? <Json value={ev} /> : <Hint>—</Hint>}
+        </Panel>
       </>,
     )
   }
-  const answer = (t: string) => {
-    setReply(t)
+  const answer = (message: string) => {
+    setReply(message)
     const before = state.events.length
-    const r = state.guard.processSync(t, {
+    const r = state.guard.processSync(message, {
       sessionId: session,
       boundary: 'outbound',
       ref: nextRef('msg'),
@@ -289,22 +453,30 @@ export function StepTokens() {
     const ev = state.events.slice(before).find((e) => e.type === 'scan') as Loose | undefined
     const rendered = (ev?.rendered as Loose[] | undefined) ?? []
     setReplied(
-      <Panel title="ลูกค้าเห็นใน LINE">
+      <Panel title={t({ en: 'The customer sees, in LINE', th: 'ลูกค้าเห็นใน LINE' })}>
         <Marked text={r.text} />
         {rendered.length ? (
           <>
-            <Hint>บันทึกทีละตัว (rendered) · ไม่มีค่าจริงและไม่มีรูปที่ปิดไว้</Hint>
+            <Hint>
+              {t({
+                en: 'Recorded one by one (rendered) · neither the real value nor its covered form',
+                th: 'บันทึกทีละตัว (rendered) · ไม่มีค่าจริงและไม่มีรูปที่ปิดไว้',
+              })}
+            </Hint>
             <Table>
               <TableHeader>
                 <TableRow>
                   <TableHead>as</TableHead>
                   <TableHead>tokenId</TableHead>
-                  <TableHead>แปลว่า</TableHead>
+                  <TableHead>{t({ en: 'Means', th: 'แปลว่า' })}</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
                 {rendered.map((x, i) => {
-                  const [tone, note] = RENDERED_AS[String(x.as)] ?? ['secondary', '']
+                  const [tone, note] = RENDERED_AS[String(x.as)] ?? [
+                    'secondary',
+                    { en: '', th: '' },
+                  ]
                   return (
                     <TableRow key={`${x.as}-${i}`}>
                       <TableCell>
@@ -313,7 +485,7 @@ export function StepTokens() {
                       <TableCell className="font-mono text-xs">
                         {String(x.tokenId ?? '—')}
                       </TableCell>
-                      <TableCell className="whitespace-normal">{note}</TableCell>
+                      <TableCell className="whitespace-normal">{t(note)}</TableCell>
                     </TableRow>
                   )
                 })}
@@ -321,7 +493,7 @@ export function StepTokens() {
             </Table>
           </>
         ) : (
-          <Hint>ไม่มี token ให้แปลง</Hint>
+          <Hint>{t({ en: 'No tokens to turn back', th: 'ไม่มี token ให้แปลง' })}</Hint>
         )}
       </Panel>,
     )
@@ -331,21 +503,33 @@ export function StepTokens() {
   const events = state.events as unknown as Loose[]
   return (
     <Step
-      eyebrow="token และการแลกค่าจริง"
-      title="AI เห็นแค่ token · tool ที่ได้รับอนุญาตเท่านั้นแลกเบอร์จริงได้"
-      lede="purpose ไม่ใช่รหัสผ่าน แต่เป็นเหตุผลที่กติกาอนุญาต · ทุกครั้งที่ขอแลกถูกบันทึก ทั้งที่ได้และที่ถูกปฏิเสธ"
-      foot="ค่าเดิมในห้องแชทเดิมได้ token เดิม AI จึงไม่เข้าใจผิดว่ามีสองเบอร์ · แลกได้ค่าในรูปแบบมาตรฐาน 0918887777 ที่ tool ใช้ได้ทันที · ตอนตอบลูกค้า guard ขาออกแปลง token เป็นเบอร์ที่ปิดไว้ ลูกค้าไม่เห็น token และไม่เห็นเบอร์เต็ม · sessionId ควรเป็น id ห้องแชทที่ระบบสร้างเอง ไม่ใช่ LINE userId"
+      eyebrow={t({ en: 'Tokens and swapping them back', th: 'token และการแลกค่าจริง' })}
+      title={t({
+        en: 'The AI sees only a token · only an allowed tool can swap it for the real number',
+        th: 'AI เห็นแค่ token · tool ที่ได้รับอนุญาตเท่านั้นแลกเบอร์จริงได้',
+      })}
+      lede={t({
+        en: 'purpose is not a password but the reason the policy allows · every swap is recorded, granted or denied',
+        th: 'purpose ไม่ใช่รหัสผ่าน แต่เป็นเหตุผลที่กติกาอนุญาต · ทุกครั้งที่ขอแลกถูกบันทึก ทั้งที่ได้และที่ถูกปฏิเสธ',
+      })}
+      foot={t({
+        en: 'The same value in the same chat gets the same token, so the AI does not think there are two numbers · a swap returns the standard form 0918887777, ready for the tool · in a reply, the outbound guard turns the token into a covered number: the customer sees neither the token nor the full number · sessionId should be a chat id your system makes, not the LINE userId',
+        th: 'ค่าเดิมในห้องแชทเดิมได้ token เดิม AI จึงไม่เข้าใจผิดว่ามีสองเบอร์ · แลกได้ค่าในรูปแบบมาตรฐาน 0918887777 ที่ tool ใช้ได้ทันที · ตอนตอบลูกค้า guard ขาออกแปลง token เป็นเบอร์ที่ปิดไว้ ลูกค้าไม่เห็น token และไม่เห็นเบอร์เต็ม · sessionId ควรเป็น id ห้องแชทที่ระบบสร้างเอง ไม่ใช่ LINE userId',
+      })}
       left={
         <>
           <MessageInput
             id="s4-input"
-            label="ข้อความจากลูกค้า (ห้องแชท conv_8f2a)"
+            label={t({
+              en: 'Message from the customer (chat conv_8f2a)',
+              th: 'ข้อความจากลูกค้า (ห้องแชท conv_8f2a)',
+            })}
             value={text}
             onChange={setText}
           >
             <div className="flex flex-wrap gap-2">
               <Button type="button" onClick={() => send(text)}>
-                ส่งผ่าน guard
+                {t({ en: 'Send through the guard', th: 'ส่งผ่าน guard' })}
               </Button>
               <Button
                 type="button"
@@ -355,14 +539,15 @@ export function StepTokens() {
                   send('ยืนยันเบอร์ 091-888-7777 อีกทีค่ะ')
                 }}
               >
-                ส่งเบอร์เดิมอีกครั้ง
+                {t({ en: 'Send the same number again', th: 'ส่งเบอร์เดิมอีกครั้ง' })}
               </Button>
             </div>
           </MessageInput>
           <Panel
             title={
               <>
-                tool ขอแลก token <Fn>guard.resolveSync()</Fn>
+                {t({ en: 'A tool swaps the token', th: 'tool ขอแลก token' })}{' '}
+                <Fn>guard.resolveSync()</Fn>
               </>
             }
           >
@@ -373,31 +558,42 @@ export function StepTokens() {
               value={token}
               onChange={(e) => setToken(e.target.value)}
             />
-            <Label>purpose · ขอไปทำอะไร</Label>
+            <Label>purpose · {t({ en: 'what it is for', th: 'ขอไปทำอะไร' })}</Label>
             <Select value={purpose} onValueChange={setPurpose}>
               <SelectTrigger className="w-full">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="otp_send">otp_send · อยู่ใน allowedPurposes</SelectItem>
-                <SelectItem value="marketing">marketing · ไม่อยู่</SelectItem>
+                <SelectItem value="otp_send">
+                  otp_send · {t({ en: 'in allowedPurposes', th: 'อยู่ใน allowedPurposes' })}
+                </SelectItem>
+                <SelectItem value="marketing">
+                  marketing · {t({ en: 'not in it', th: 'ไม่อยู่' })}
+                </SelectItem>
               </SelectContent>
             </Select>
-            <Label htmlFor="s4-caller">caller · ใครขอ</Label>
+            <Label htmlFor="s4-caller">caller · {t({ en: 'who asks', th: 'ใครขอ' })}</Label>
             <Input id="s4-caller" value={caller} onChange={(e) => setCaller(e.target.value)} />
-            <Label>session · ใช้ทั้งตอนแลกค่าและตอนตอบลูกค้า</Label>
+            <Label>
+              session ·{' '}
+              {t({ en: 'used both to swap and to reply', th: 'ใช้ทั้งตอนแลกค่าและตอนตอบลูกค้า' })}
+            </Label>
             <Select value={session} onValueChange={setSession}>
               <SelectTrigger className="w-full">
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="conv_8f2a">ห้องแชทเดียวกัน (conv_8f2a)</SelectItem>
-                <SelectItem value="conv_b71c">ห้องแชทอื่น (conv_b71c)</SelectItem>
+                <SelectItem value="conv_8f2a">
+                  {t({ en: 'The same chat', th: 'ห้องแชทเดียวกัน' })} (conv_8f2a)
+                </SelectItem>
+                <SelectItem value="conv_b71c">
+                  {t({ en: 'Another chat', th: 'ห้องแชทอื่น' })} (conv_b71c)
+                </SelectItem>
               </SelectContent>
             </Select>
             <div className="flex flex-wrap gap-2">
               <Button type="button" onClick={resolve}>
-                แลกค่า
+                {t({ en: 'Swap', th: 'แลกค่า' })}
               </Button>
               <Button
                 type="button"
@@ -407,14 +603,16 @@ export function StepTokens() {
                   setResolved(
                     <Alert variant="brand">
                       <AlertDescription>
-                        จบการสนทนาแล้ว · token ทั้งหมดของ conv_8f2a ถูกลบ ลองกดแลกค่าอีกครั้ง · endSession
-                        ไม่สร้างบันทึก
+                        {t({
+                          en: 'Conversation ended · every token of conv_8f2a is gone; try swapping again · endSession makes no record',
+                          th: 'จบการสนทนาแล้ว · token ทั้งหมดของ conv_8f2a ถูกลบ ลองกดแลกค่าอีกครั้ง · endSession ไม่สร้างบันทึก',
+                        })}
                       </AlertDescription>
                     </Alert>,
                   )
                 }}
               >
-                จบการสนทนา (endSession)
+                {t({ en: 'End the conversation', th: 'จบการสนทนา' })} (endSession)
               </Button>
               <Button
                 type="button"
@@ -430,12 +628,17 @@ export function StepTokens() {
                   setSent(null)
                 }}
               >
-                เริ่มใหม่
+                {t({ en: 'Start over', th: 'เริ่มใหม่' })}
               </Button>
             </div>
           </Panel>
-          <Panel title="AI ตอบลูกค้า · guard ขาออก (boundary: outbound)">
-            <Label htmlFor="s4-reply">คำตอบที่ AI พิมพ์</Label>
+          <Panel
+            title={t({
+              en: 'The AI replies · outbound guard (boundary: outbound)',
+              th: 'AI ตอบลูกค้า · guard ขาออก (boundary: outbound)',
+            })}
+          >
+            <Label htmlFor="s4-reply">{t({ en: 'What the AI wrote', th: 'คำตอบที่ AI พิมพ์' })}</Label>
             <Textarea
               id="s4-reply"
               rows={3}
@@ -443,47 +646,75 @@ export function StepTokens() {
               onChange={(e) => setReply(e.target.value)}
             />
             <div className="flex flex-wrap gap-1.5">
-              {[
-                ['มี token', `ส่ง OTP ไปที่ ${token} แล้วค่ะ`],
-                ['AI ตัดวงเล็บออก', `ส่งไปที่ ${token.replace(/^\[|\]$/g, '')} แล้วค่ะ`],
-                ['token ปลอม', 'ส่งไปที่ [tok:bcdfghjkmnpqrstv] แล้วค่ะ'],
-                ['AI พิมพ์เบอร์เต็ม', 'เบอร์ของคุณคือ 091-888-7777 นะคะ'],
-              ].map(([label, t]) => (
-                <Button
-                  key={label}
-                  type="button"
-                  size="sm"
-                  variant="secondary"
-                  className="h-7 rounded-full px-3 text-xs"
-                  onClick={() => answer(t as string)}
-                >
-                  {label}
-                </Button>
-              ))}
+              {(
+                [
+                  [{ en: 'With the token', th: 'มี token' }, otpSentTo(token)],
+                  [
+                    { en: 'AI drops the brackets', th: 'AI ตัดวงเล็บออก' },
+                    `ส่งไปที่ ${token.replace(/^\[|\]$/g, '')} แล้วค่ะ`,
+                  ],
+                  [{ en: 'Fake token', th: 'token ปลอม' }, 'ส่งไปที่ [tok:bcdfghjkmnpqrstv] แล้วค่ะ'],
+                  [
+                    { en: 'AI writes the full number', th: 'AI พิมพ์เบอร์เต็ม' },
+                    'เบอร์ของคุณคือ 091-888-7777 นะคะ',
+                  ],
+                ] as [Tx, string][]
+              ).map(([labelTx, sample]) => {
+                const label = t(labelTx)
+                return (
+                  <Button
+                    key={label}
+                    type="button"
+                    size="sm"
+                    variant="secondary"
+                    className="h-7 rounded-full px-3 text-xs"
+                    onClick={() => answer(sample)}
+                  >
+                    {label}
+                  </Button>
+                )
+              })}
             </div>
             <div>
               <Button type="button" onClick={() => answer(reply)}>
-                ส่งคำตอบผ่าน guard
+                {t({ en: 'Send the reply through the guard', th: 'ส่งคำตอบผ่าน guard' })}
               </Button>
             </div>
-            <Hint>เปลี่ยน session ด้านบนเป็นห้องอื่นแล้วส่ง จะเห็นว่าไม่ได้เบอร์ของห้องนี้</Hint>
+            <Hint>
+              {t({
+                en: 'Switch the session above to another chat and send: it does not get this chat’s number',
+                th: 'เปลี่ยน session ด้านบนเป็นห้องอื่นแล้วส่ง จะเห็นว่าไม่ได้เบอร์ของห้องนี้',
+              })}
+            </Hint>
           </Panel>
         </>
       }
       right={
         <>
           {sent ? (
-            <Panel title="AI เห็น">
+            <Panel title={t(AI_SEES)}>
               <AiView original={sent.text} result={sent.r} />
-              <Hint>token นี้อายุ 5 นาที (ttlSec: 300) · ค่าจริงอยู่ในที่เก็บฝั่ง server เท่านั้น</Hint>
+              <Hint>
+                {t({
+                  en: 'This token lives 5 minutes (ttlSec: 300) · the real value is only in the server-side store',
+                  th: 'token นี้อายุ 5 นาที (ttlSec: 300) · ค่าจริงอยู่ในที่เก็บฝั่ง server เท่านั้น',
+                })}
+              </Hint>
             </Panel>
           ) : null}
           {resolved}
           {replied}
-          <Panel title={`บันทึกทั้งหมดของห้องนี้ · ${events.length} รายการ`}>
+          <Panel
+            title={t({
+              en: `Every record of this chat · ${events.length}`,
+              th: `บันทึกทั้งหมดของห้องนี้ · ${events.length} รายการ`,
+            })}
+          >
             <Hint>
-              กดแต่ละบรรทัดเพื่อดูบันทึกเต็ม · tokenId เชื่อมการออก token กับการแลกทีหลัง · ref คือ id ข้อความหรือ
-              tool call ในระบบของแอป ใช้ตามกลับไปหาต้นทาง
+              {t({
+                en: 'Open a line to see the full record · tokenId links issuing a token to swapping it later · ref is the message or tool call id in the app, to trace back to the source',
+                th: 'กดแต่ละบรรทัดเพื่อดูบันทึกเต็ม · tokenId เชื่อมการออก token กับการแลกทีหลัง · ref คือ id ข้อความหรือ tool call ในระบบของแอป ใช้ตามกลับไปหาต้นทาง',
+              })}
             </Hint>
             <Accordion type="multiple">
               {events.map((e, i) => (
@@ -503,7 +734,7 @@ export function StepTokens() {
                         {e.type}
                       </Badge>
                       <span className="break-all font-mono text-xs font-normal">
-                        {summary(e)}
+                        {summary(e, lang)}
                         {e.ref ? ` · ref ${e.ref}` : ''}
                       </span>
                     </span>
