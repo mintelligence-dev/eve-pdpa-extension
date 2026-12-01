@@ -135,7 +135,7 @@ const MINOR_CEILING = 85
 const QUALIFIED_CEILING = 60
 const REPORT_FROM = 50
 
-const BACK = 40
+const BACK = 50
 const AHEAD = 20
 const LINK_GAP = 12
 const OPEN_MAX = 12
