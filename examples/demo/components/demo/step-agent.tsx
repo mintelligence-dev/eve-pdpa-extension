@@ -139,6 +139,16 @@ export function StepAgent() {
     setTurns([])
   }
 
+  // An example starts a conversation of its own, so the agent answers it
+  // without what came before and the page shows only that example. Typing
+  // continues the current conversation.
+  const choose = (next: string) => {
+    if (next !== text && PRESETS.some((p) => p.text === next)) restart()
+    setText(next)
+  }
+
+  const [latest, ...earlier] = turns
+
   return (
     <Step
       eyebrow="eve agent · ของจริง"
@@ -150,7 +160,7 @@ export function StepAgent() {
           id="s11-input"
           label="ข้อความถึง agent"
           value={text}
-          onChange={setText}
+          onChange={choose}
           presets={PRESETS}
           rows={3}
         >
@@ -163,18 +173,33 @@ export function StepAgent() {
               <RotateCcw />
               เริ่มบทสนทนาใหม่
             </Button>
-            <Badge variant="secondary">{turns.length} ข้อความ</Badge>
+            <Badge variant="secondary">{turns.length} ข้อความในบทสนทนานี้</Badge>
           </div>
           <Hint>
-            ลองขอ OTP: โมเดลเห็นเบอร์เป็น token อย่างเดียว tool ส่ง OTP ได้เลขจริง และลูกค้าเห็นเบอร์ที่ปิดแล้ว
+            ลองขอ OTP: โมเดลเห็นเบอร์เป็น token อย่างเดียว tool ส่ง OTP ได้เลขจริง และลูกค้าเห็นเบอร์ที่ปิดแล้ว ·
+            กดตัวอย่างอื่นจะเริ่มบทสนทนาใหม่ ส่วนพิมพ์ต่อเองจะคุยต่อในบทสนทนาเดิม
           </Hint>
         </MessageInput>
       }
       right={
-        turns.length === 0 ? (
-          <Hint>ผลของแต่ละข้อความจะแสดงที่นี่ ข้อความล่าสุดอยู่บนสุด</Hint>
+        latest === undefined ? (
+          <Hint>ผลของข้อความจะแสดงที่นี่</Hint>
         ) : (
-          turns.map((turn, i) => <TurnView key={turns.length - i} turn={turn} />)
+          <>
+            <TurnView turn={latest} />
+            {earlier.length > 0 ? (
+              <details className="rounded-xl border bg-card px-5 py-3">
+                <summary className="cursor-pointer text-sm font-semibold text-muted-foreground">
+                  ข้อความก่อนหน้าในบทสนทนานี้ ({earlier.length})
+                </summary>
+                <div className="mt-3 flex flex-col gap-6">
+                  {earlier.map((turn, i) => (
+                    <TurnView key={earlier.length - i} turn={turn} />
+                  ))}
+                </div>
+              </details>
+            ) : null}
+          </>
         )
       }
     />
