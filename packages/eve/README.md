@@ -78,7 +78,7 @@ From an agent made with `eve init`: add the item, edit `agent/agent.ts`, set two
 
 <!-- pdpa-install -->
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.1/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
 # Then fill in the two keys eve add put in .env.local, one `openssl rand -hex 32` each:
 # PDPA_HMAC_KEY=...
 # PDPA_SESSION_KEY=...
@@ -117,7 +117,7 @@ npx eve-pdpa-check                # channels, model, hook, eve version
 npx eve-pdpa-check --production   # also both keys and a shared token store
 ```
 
-If jsDelivr is down, the same file is at `https://unpkg.com/@eve-pdpa-extension/eve@0.3.1/r/pdpa.json`.
+If jsDelivr is down, the same file is at `https://unpkg.com/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json`.
 
 ### Deploy on Vercel
 

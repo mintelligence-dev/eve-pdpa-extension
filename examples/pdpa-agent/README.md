@@ -51,7 +51,7 @@ Type something with a phone number or an ID card number and ask for an OTP. The 
 ```bash
 npx eve@1.5.0 init pdpa-agent --non-interactive --model anthropic/claude-haiku-5.5
 cd pdpa-agent
-npx eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.1/r/pdpa.json --overwrite
+npx eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
 ```
 
 Then four edits:

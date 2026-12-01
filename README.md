@@ -80,7 +80,7 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 Needs Node 24 or later and an eve agent on eve 1.5 or a later 1.x (`npx eve@latest init my-agent`). For eve 0.80.x, use `@eve-pdpa-extension/eve@0.2.0`.
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.1/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
 ```
 
 This writes a policy, wraps the channel and adds the session hook. Then wrap your model in `agent/agent.ts` and set two keys. The [eve README](packages/eve/README.md#install-in-3-steps) has the three steps; [`examples/pdpa-agent`](examples/pdpa-agent) is a finished agent made exactly this way.
