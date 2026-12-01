@@ -216,7 +216,7 @@ await guard.process('123-4-56789-0', { sessionId: 'conv_8f2a', context: 'รบ�
 
 ## ระบบที่รันหลาย process
 
-token เก็บในหน่วยความจำของ process เดียวเป็นค่าเริ่มต้น ถ้ารันหลาย process หรือหลาย pod ต้องใช้ที่เก็บร่วมกัน ตัวอย่างกับ Redis ([node-redis](https://github.com/redis/node-redis) v4):
+token เก็บในหน่วยความจำของ process เดียวเป็นค่าเริ่มต้น ถ้ารันหลาย process หรือหลาย pod ต้องใช้ที่เก็บร่วมกัน ตัวอย่างกับ Redis ([node-redis](https://github.com/redis/node-redis) v6):
 
 ```ts
 import { createGuard, type TokenStore } from '@eve-pdpa-extension/core'
