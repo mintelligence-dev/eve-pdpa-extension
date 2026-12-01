@@ -218,6 +218,25 @@ importers:
         specifier: 5.1.1
         version: 5.1.1(@types/node@24.10.1)(@vitest/coverage-v8@5.1.1)(vite@8.3.8(@types/node@24.10.1)(jiti@2.7.0)(yaml@2.9.1))
 
+  apps/agent:
+    dependencies:
+      '@eve-pdpa-extension/eve':
+        specifier: workspace:*
+        version: link:../../packages/eve
+      ai:
+        specifier: 7.0.185
+        version: 7.0.185(zod@4.6.7)
+      eve:
+        specifier: 1.5.0
+        version: 1.5.0(ai@7.0.185(zod@4.6.7))(chat@4.42.0(ai@7.0.185(zod@4.6.7))(supports-color@10.2.2)(zod@4.6.7))(next@16.4.6(@types/node@24.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@24.10.1)(jiti@2.7.0)(yaml@2.9.1))
+    devDependencies:
+      '@types/node':
+        specifier: 24.10.1
+        version: 24.10.1
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
   apps/demo:
     dependencies:
       '@eve-pdpa-extension/core':
@@ -3451,11 +3470,6 @@ packages:
     resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
     engines: {node: '>=6.0.0'}
 
-  srvx@1.0.6:
-    resolution: {integrity: sha512-QeTKgAhk8OSsfeq60bl3wuVs9PmBftzmk7owBInA/F1YQne+TRw0UcPymNpURldAmx8hfmM2PNNGH/zgo3GpLA==}
-    engines: {node: '>=20.16.0'}
-    hasBin: true
-
   srvx@1.0.8:
     resolution: {integrity: sha512-ngFS/J6St4PJfHRHGjr78xkPPtbyXtdMOLNE4x/XZunEK3OhV7aGUWMHf9WTUEy6wm1U0W4okkd82ZFFWRVQTw==}
     engines: {node: '>=20.16.0'}
@@ -5653,7 +5667,7 @@ snapshots:
   h3@2.0.8(crossws@0.4.17(srvx@1.0.8))(ocache@0.3.2):
     dependencies:
       rou3: 1.0.0
-      srvx: 1.0.6
+      srvx: 1.0.8
     optionalDependencies:
       crossws: 0.4.17(srvx@1.0.8)
       ocache: 0.3.2
@@ -6658,8 +6672,6 @@ snapshots:
       unicode-emoji-modifier-base: 1.0.0
 
   source-map-js@1.2.4: {}
-
-  srvx@1.0.6: {}
 
   srvx@1.0.8: {}
 
