@@ -12,6 +12,7 @@ import {
   type GuardOptions,
   type ProcessResult,
 } from '@eve-pdpa-extension/core'
+import type { Lang, Tx } from './i18n'
 
 export * as P from '@eve-pdpa-extension/core'
 
@@ -33,20 +34,21 @@ type Tone =
   | 'passport'
   | 'kept'
 
-export const ENTITY: Record<string, { label: string; tone: Tone }> = {
-  TH_NATIONAL_ID: { label: 'เลขบัตรประชาชน', tone: 'id' },
-  PHONE: { label: 'เบอร์โทร', tone: 'phone' },
-  EMAIL: { label: 'อีเมล', tone: 'email' },
-  BANK_ACCOUNT: { label: 'เลขบัญชี', tone: 'bank' },
-  CREDIT_CARD: { label: 'บัตรเครดิต', tone: 'card' },
-  LINE_USER_ID: { label: 'LINE ID', tone: 'line' },
-  LICENSE_PLATE: { label: 'ทะเบียนรถ', tone: 'plate' },
-  DATE_OF_BIRTH: { label: 'วันเกิด', tone: 'dob' },
-  PASSPORT: { label: 'พาสปอร์ต', tone: 'passport' },
+export const ENTITY: Record<string, { label: Tx; tone: Tone }> = {
+  TH_NATIONAL_ID: { label: { en: 'National ID', th: 'เลขบัตรประชาชน' }, tone: 'id' },
+  PHONE: { label: { en: 'Phone', th: 'เบอร์โทร' }, tone: 'phone' },
+  EMAIL: { label: { en: 'Email', th: 'อีเมล' }, tone: 'email' },
+  BANK_ACCOUNT: { label: { en: 'Bank account', th: 'เลขบัญชี' }, tone: 'bank' },
+  CREDIT_CARD: { label: { en: 'Credit card', th: 'บัตรเครดิต' }, tone: 'card' },
+  LINE_USER_ID: { label: { en: 'LINE ID', th: 'LINE ID' }, tone: 'line' },
+  LICENSE_PLATE: { label: { en: 'Licence plate', th: 'ทะเบียนรถ' }, tone: 'plate' },
+  DATE_OF_BIRTH: { label: { en: 'Date of birth', th: 'วันเกิด' }, tone: 'dob' },
+  PASSPORT: { label: { en: 'Passport', th: 'พาสปอร์ต' }, tone: 'passport' },
 }
 
 /** A type this page does not know yet still renders, under its own name. */
-export const ent = (entity: string) => ENTITY[entity] ?? { label: entity, tone: 'kept' as Tone }
+export const ent = (entity: string) =>
+  ENTITY[entity] ?? { label: { en: entity, th: entity }, tone: 'kept' as Tone }
 
 export type Rules = Partial<Record<EntityType, EntityRule>>
 
@@ -107,40 +109,93 @@ export function splitOutput(
  * Why a detector reported what it did. Mirrors the confidence constants in
  * packages/core/src/detectors/*.ts — each confidence value has one cause.
  */
-export function why(c: Candidate, value: string): string {
+export function why(c: Candidate, value: string, lang: Lang): string {
   const digits = value.replace(/\D/g, '')
   const acts = c.confidence >= DEFAULT_THRESHOLD
+  const say = (x: Tx) => x[lang]
   switch (c.detector) {
     case 'th-national-id':
       return acts
-        ? 'เลข 13 หลัก และหลักสุดท้ายคำนวณ mod-11 ได้ตรง'
-        : 'เลข 13 หลักเหมือนกัน แต่หลักสุดท้ายคำนวณ mod-11 ไม่ตรง จึงไม่ใช่เลขบัตรจริง'
+        ? say({
+            en: '13 digits, and the last one matches the mod-11 check',
+            th: 'เลข 13 หลัก และหลักสุดท้ายคำนวณ mod-11 ได้ตรง',
+          })
+        : say({
+            en: '13 digits as well, but the last one fails the mod-11 check, so it is not a real ID number',
+            th: 'เลข 13 หลักเหมือนกัน แต่หลักสุดท้ายคำนวณ mod-11 ไม่ตรง จึงไม่ใช่เลขบัตรจริง',
+          })
     case 'credit-card':
       return acts
-        ? 'ผ่านสูตร Luhn และเลขขึ้นต้นตรงกับผู้ออกบัตรที่รู้จัก เช่น 4 = Visa, 5 = Mastercard'
-        : 'ผ่านสูตร Luhn แต่เลขขึ้นต้นไม่ตรงกับผู้ออกบัตรรายไหนเลย อาจผ่านโดยบังเอิญ'
+        ? say({
+            en: 'Passes the Luhn check and starts like a known issuer, e.g. 4 = Visa, 5 = Mastercard',
+            th: 'ผ่านสูตร Luhn และเลขขึ้นต้นตรงกับผู้ออกบัตรที่รู้จัก เช่น 4 = Visa, 5 = Mastercard',
+          })
+        : say({
+            en: 'Passes the Luhn check, but starts like no known issuer; it may pass by chance',
+            th: 'ผ่านสูตร Luhn แต่เลขขึ้นต้นไม่ตรงกับผู้ออกบัตรรายไหนเลย อาจผ่านโดยบังเอิญ',
+          })
     case 'email':
-      return 'มีรูปแบบ ชื่อ@โดเมน.นามสกุล'
+      return say({ en: 'Shaped like name@domain.tld', th: 'มีรูปแบบ ชื่อ@โดเมน.นามสกุล' })
     case 'line-user-id':
-      return 'ขึ้นต้นด้วย U ตามด้วยอักษร 0–9 a–f 32 ตัว ซึ่งเป็นรูปแบบ userId ของ LINE'
+      return say({
+        en: 'U followed by 32 characters 0–9 a–f: the shape of a LINE userId',
+        th: 'ขึ้นต้นด้วย U ตามด้วยอักษร 0–9 a–f 32 ตัว ซึ่งเป็นรูปแบบ userId ของ LINE',
+      })
     case 'phone':
-      if (c.confidence >= 0.99) return 'รูปแบบเบอร์ไทย และมีคำอย่าง เบอร์ / โทร / มือถือ อยู่ใกล้ ๆ'
-      if (c.confidence >= 0.97) return 'รูปแบบเบอร์มือถือ: 0 ตามด้วย 6 / 8 / 9 รวม 10 หลัก'
-      return 'รูปแบบเบอร์บ้าน: 0 ตามด้วยรหัสพื้นที่ 2–7 รวม 9 หลัก'
+      if (c.confidence >= 0.99)
+        return say({
+          en: 'A Thai number, with a word such as เบอร์ (number) / โทร (call) / มือถือ (mobile) close by',
+          th: 'รูปแบบเบอร์ไทย และมีคำอย่าง เบอร์ / โทร / มือถือ อยู่ใกล้ ๆ',
+        })
+      if (c.confidence >= 0.97)
+        return say({
+          en: 'A mobile number: 0 then 6 / 8 / 9, 10 digits in all',
+          th: 'รูปแบบเบอร์มือถือ: 0 ตามด้วย 6 / 8 / 9 รวม 10 หลัก',
+        })
+      return say({
+        en: 'A landline: 0 then area code 2–7, 9 digits in all',
+        th: 'รูปแบบเบอร์บ้าน: 0 ตามด้วยรหัสพื้นที่ 2–7 รวม 9 หลัก',
+      })
     case 'bank-account':
       return /^0[689]\d{8}$/.test(digits)
-        ? 'หน้าตาเหมือนเบอร์มือถือ แต่มีคำว่า บัญชี อยู่ใกล้ ๆ ตัวตรวจเบอร์จึงถอยให้'
-        : 'เป็นชุดตัวเลขแบบเลขบัญชี และมีคำว่า บัญชี / โอน หรือชื่อธนาคารอยู่ใกล้ ๆ'
+        ? say({
+            en: 'Looks like a mobile number, but บัญชี (account) is close by, so the phone detector steps back',
+            th: 'หน้าตาเหมือนเบอร์มือถือ แต่มีคำว่า บัญชี อยู่ใกล้ ๆ ตัวตรวจเบอร์จึงถอยให้',
+          })
+        : say({
+            en: 'Digits grouped like an account number, with บัญชี (account) / โอน (transfer) or a bank name close by',
+            th: 'เป็นชุดตัวเลขแบบเลขบัญชี และมีคำว่า บัญชี / โอน หรือชื่อธนาคารอยู่ใกล้ ๆ',
+          })
     case 'license-plate':
       return acts
-        ? 'รูปแบบทะเบียนรถ (ตัวอักษร ตามด้วยตัวเลข) และมีคำว่า ทะเบียน หรือชื่อจังหวัดอยู่ใกล้ ๆ'
-        : 'รูปแบบเหมือนทะเบียนรถ แต่ไม่มีคำบอกใบ้ที่ชัดพอ'
+        ? say({
+            en: 'Shaped like a plate (letters, then digits), with ทะเบียน (plate) or a province name close by',
+            th: 'รูปแบบทะเบียนรถ (ตัวอักษร ตามด้วยตัวเลข) และมีคำว่า ทะเบียน หรือชื่อจังหวัดอยู่ใกล้ ๆ',
+          })
+        : say({
+            en: 'Shaped like a plate, but with no clear enough hint',
+            th: 'รูปแบบเหมือนทะเบียนรถ แต่ไม่มีคำบอกใบ้ที่ชัดพอ',
+          })
     case 'date-of-birth':
-      return acts ? 'เป็นวันที่จริง และมีคำว่า วันเกิด / เกิด / DOB ติดอยู่' : 'เป็นวันที่ แต่ไม่มีคำบอกว่าเป็นวันเกิด'
+      return acts
+        ? say({
+            en: 'A real date, next to วันเกิด / เกิด (born) / DOB',
+            th: 'เป็นวันที่จริง และมีคำว่า วันเกิด / เกิด / DOB ติดอยู่',
+          })
+        : say({
+            en: 'A date, but nothing says it is a birthday',
+            th: 'เป็นวันที่ แต่ไม่มีคำบอกว่าเป็นวันเกิด',
+          })
     case 'passport':
       return acts
-        ? 'รูปแบบเลขพาสปอร์ต และมีคำว่า พาสปอร์ต / หนังสือเดินทาง / passport อยู่ใกล้ ๆ'
-        : 'รูปแบบเหมือนพาสปอร์ตไทย (อักษร 2 ตัว + เลข 7 หลัก) แต่ไม่มีคำบอกใบ้'
+        ? say({
+            en: 'Shaped like a passport number, with พาสปอร์ต / หนังสือเดินทาง / passport close by',
+            th: 'รูปแบบเลขพาสปอร์ต และมีคำว่า พาสปอร์ต / หนังสือเดินทาง / passport อยู่ใกล้ ๆ',
+          })
+        : say({
+            en: 'Shaped like a Thai passport (2 letters + 7 digits), but with no hint',
+            th: 'รูปแบบเหมือนพาสปอร์ตไทย (อักษร 2 ตัว + เลข 7 หลัก) แต่ไม่มีคำบอกใบ้',
+          })
     default:
       return ''
   }

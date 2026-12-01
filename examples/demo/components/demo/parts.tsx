@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
+import { type Tx, useT } from '@/lib/i18n'
 import { type AuditFinding, ent, type ProcessResult, splitOutput } from '@/lib/pdpa'
 import { cn } from '@/lib/utils'
 
@@ -24,6 +25,7 @@ const INVISIBLE: Record<string, string> = {
 
 /** Text with invisible characters shown as small labels. */
 export function Visible({ text }: { text: string }) {
+  const t = useT()
   const out: React.ReactNode[] = []
   let buf = ''
   let k = 0
@@ -33,7 +35,11 @@ export function Visible({ text }: { text: string }) {
       if (buf) out.push(buf)
       buf = ''
       out.push(
-        <span key={k++} className="inv" title="อักขระที่มองไม่เห็น">
+        <span
+          key={k++}
+          className="inv"
+          title={t({ en: 'Invisible character', th: 'อักขระที่มองไม่เห็น' })}
+        >
           {name}
         </span>,
       )
@@ -66,13 +72,15 @@ export function Marked({ text, marks = [] }: { text: string; marks?: Mark[] }) {
 
 /** What the AI (or the customer) gets, each replacement marked by its data type. */
 export function AiView({ original, result }: { original: string; result: ProcessResult }) {
+  const t = useT()
   if (result.outcome === 'blocked') {
     return (
       <Alert variant="destructive">
         <OctagonX />
-        <AlertTitle>ไม่ส่งข้อความนี้ให้ AI</AlertTitle>
+        <AlertTitle>{t({ en: 'Not sent to the AI', th: 'ไม่ส่งข้อความนี้ให้ AI' })}</AlertTitle>
         <AlertDescription>
-          ได้ข้อความว่าง · blockedBy: {(result.blockedBy ?? []).join(', ')}
+          {t({ en: 'Empty text returned', th: 'ได้ข้อความว่าง' })} · blockedBy:{' '}
+          {(result.blockedBy ?? []).join(', ')}
         </AlertDescription>
       </Alert>
     )
@@ -86,7 +94,11 @@ export function AiView({ original, result }: { original: string; result: Process
         const f: AuditFinding = p.finding
         const meta = ent(f.entity)
         const untouched = p.rep === p.was
-        const tag = f.allowlisted ? 'ปล่อยผ่าน · allowlist' : untouched ? 'flag · ไม่ได้แก้' : meta.label
+        const tag = f.allowlisted
+          ? t({ en: 'let through · allowlist', th: 'ปล่อยผ่าน · allowlist' })
+          : untouched
+            ? t({ en: 'flag · unchanged', th: 'flag · ไม่ได้แก้' })
+            : t(meta.label)
         return (
           <mark key={i} className={cn('hl', untouched ? 'e-kept' : `e-${meta.tone}`)}>
             <Visible text={p.rep} />
@@ -147,7 +159,8 @@ export function Stage({
   )
 }
 
-export type Preset = { label: string; text: string; note?: string; whyNot?: string }
+/** A sample message. Its text stays in Thai: it is what the detectors read. */
+export type Preset = { label: Tx; text: string; note?: Tx; whyNot?: Tx }
 
 export function MessageInput({
   id,
@@ -166,6 +179,7 @@ export function MessageInput({
   rows?: number
   children?: React.ReactNode
 }) {
+  const t = useT()
   return (
     <Panel>
       <Label htmlFor={id}>{label}</Label>
@@ -181,15 +195,15 @@ export function MessageInput({
         <div className="flex flex-wrap gap-1.5">
           {presets.map((p) => (
             <Button
-              key={p.label}
+              key={p.text}
               type="button"
               size="sm"
               variant={p.text === value ? 'default' : 'secondary'}
-              title={p.note}
+              title={p.note ? t(p.note) : undefined}
               className="h-7 rounded-full px-3 text-xs"
               onClick={() => onChange(p.text)}
             >
-              {p.label}
+              {t(p.label)}
             </Button>
           ))}
         </div>
