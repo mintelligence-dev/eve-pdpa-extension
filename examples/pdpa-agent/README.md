@@ -49,9 +49,9 @@ Type something with a phone number or an ID card number and ask for an OTP. The 
 ## How it was made
 
 ```bash
-npx eve@0.80.1 init pdpa-agent --non-interactive --model anthropic/claude-haiku-5.5
+npx eve@1.5.0 init pdpa-agent --non-interactive --model anthropic/claude-haiku-5.5
 cd pdpa-agent
-npx eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json --overwrite
+npx eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.0/r/pdpa.json --overwrite
 ```
 
 Then four edits:
@@ -61,7 +61,7 @@ Then four edits:
 - `agent/instructions.md`: tells the model how to treat tokens and labels;
 - the policy: rules for the 0.2 types and the 0.2.0 schema.
 
-eve 0.80.x only: `@eve-pdpa-extension/eve` does not support eve 1.x yet.
+Needs eve 1.5 or a later 1.x, which `@eve-pdpa-extension/eve` 0.3.0 supports.
 
 ## Deploy to Vercel
 
