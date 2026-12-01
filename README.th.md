@@ -18,7 +18,7 @@
   </picture>
 </a>
 
-**[ลองใช้ในเบราว์เซอร์ →](https://eve-pdpa-extension.vercel.app)** ไลบรารีตัวจริงทำงานอยู่ในหน้าเว็บ ไม่ต้องติดตั้ง และข้อความที่พิมพ์ไม่ถูกส่งออกไปไหน
+**[ลองใช้ในเบราว์เซอร์ →](https://eve-pdpa-extension.vercel.app)** ไลบรารีตัวจริงทำงานอยู่ในหน้าเว็บ ไม่ต้องติดตั้ง และข้อความที่พิมพ์ไม่ถูกส่งออกไปไหน ส่วนขั้นสุดท้าย [คุยกับ agent](https://eve-pdpa-extension.vercel.app/#s11) คุยกับ eve agent ตัวจริงที่ห่อด้วยแพ็กเกจนี้ แล้วแสดงว่าโมเดล tool และลูกค้าแต่ละฝ่ายเห็นอะไร
 
 หรือ deploy eve agent ตัวอย่างขึ้น Vercel ของคุณเอง ปุ่มจะให้กรอก key 2 ตัว แล้วสร้าง Redis สำหรับเก็บ token ให้ ([ค่าแต่ละตัวทำอะไร](examples/pdpa-agent#deploy-to-vercel))
 
@@ -36,7 +36,7 @@
 | [`packages/middleware`](packages/middleware) | middleware สำหรับ Express, Hono และ Next.js: ปิดข้อมูลส่วนบุคคลใน body ของ request แชทก่อนถึง handler และตรวจคำตอบแบบ JSON ก่อนส่งออก | Node 18.18+, Deno, Bun, Cloudflare Workers | ยังไม่อยู่บน npm · จะมาใน 0.3 |
 | [`packages/mcp`](packages/mcp) | MCP server ที่มี `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor) หาและปิดข้อมูลส่วนบุคคลก่อนข้อความถูกส่งต่อ | Node 20+ | ยังไม่อยู่บน npm |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | eve agent ร้านค้าตัวอย่างที่ติดตั้งด้วย `eve add` รันได้จริง | เครื่องของคุณ หรือ Vercel | `npm run dev` · [deploy ของคุณเอง](examples/pdpa-agent#deploy-to-vercel) |
-| [`examples/demo`](examples/demo) | หน้า live demo สร้างด้วย Next.js และ [Mintel UI](https://mintel-ui.vercel.app) | เบราว์เซอร์ | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
+| [`examples/demo`](examples/demo) | หน้า live demo สร้างด้วย Next.js และ [Mintel UI](https://mintel-ui.vercel.app) พร้อม eve agent ที่ขั้นสุดท้ายคุยด้วย | เบราว์เซอร์ · agent อยู่บน Vercel | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
 
 ทุกตัวใช้โค้ดตรวจและปิดชุดเดียวกันใน `packages/core`
 
@@ -165,7 +165,7 @@ docs/                     data-licences.md: ที่มาและสัญญ
 | `corepack pnpm install` | ติดตั้ง dependency ของ repo |
 | `corepack pnpm exec playwright install chromium` | ครั้งเดียว · ใช้ใน smoke test ของ browser |
 | `corepack pnpm verify` | lint · build · typecheck · test · gates · size · smoke 5 runtime · ตัวอย่างใน README |
-| `corepack pnpm demo` | เปิดหน้า live demo ที่ http://localhost:3000 |
+| `corepack pnpm demo` | เปิดหน้า live demo ที่ http://localhost:3000 พร้อม agent (ตั้ง `AI_GATEWAY_API_KEY` ถ้าจะใช้ขั้นคุยกับ agent) |
 | `node tools/bench/generate.mjs --holdout` | สร้างชุด holdout (ชุดที่ไม่ได้ใช้ปรับตัวตรวจ) · ต้อง `pnpm build` ก่อน |
 | `node tools/bench/evaluate.mjs --holdout --context` | วัดความแม่นยำ · เขียนรายงานที่ `tools/bench/out/` |
 
