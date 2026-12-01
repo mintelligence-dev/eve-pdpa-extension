@@ -36,7 +36,7 @@ Or deploy the example eve agent to your own Vercel account. The button asks for 
 | [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet · coming in 0.3 |
 | [`packages/mcp`](packages/mcp) | An MCP server with `pdpa_scan` and `pdpa_redact`, so an AI agent (Claude Code, Claude Desktop, Cursor) can find and hide personal data before text leaves it | Node 20+ | Not on npm yet |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | A complete eve agent for a Thai shop, set up with `eve add` | Your machine, or Vercel | `npm run dev` · [deploy your own](examples/pdpa-agent#deploy-to-vercel) |
-| [`apps/demo`](apps/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app) | Your browser | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
+| [`examples/demo`](examples/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app) | Your browser | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
 
 All of them detect and mask with the same code in `packages/core`.
 
@@ -71,7 +71,7 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 | Blocked text does not leak | `block` always returns `text: ''`, so forgetting to check `outcome` still sends nothing. |
 | A broken token store fails closed | If tokens cannot be stored, the message is blocked rather than passed through. |
 | core cannot reach the network | No dependencies, no `node:` builtins, no network calls. Enforced by `pnpm gates` and a Deno smoke test run with no permissions. |
-| No real data in the repo | Every file under `fixtures/` must be listed in `fixtures/ATTESTATION.md` as synthetic. |
+| No real data in the repo | Every file under `tools/fixtures/` must be listed in `tools/fixtures/ATTESTATION.md` as synthetic. |
 
 ## Quick start
 
@@ -152,17 +152,21 @@ No versions are promised, and the order may change.
 ## Repository layout
 
 ```
-packages/core/       @eve-pdpa-extension/core   zero deps · every runtime · 150 KB size budget
-packages/cli/        @eve-pdpa-extension/cli    Node only
-packages/eve/        @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
-packages/http/       @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
-packages/middleware/ @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet (0.3)
-packages/mcp/        @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
-apps/demo/           the live demo · Next.js + Mintel UI · a static export, hosted on Vercel
-examples/            pdpa-policy.json, an example policy · pdpa-agent/, a runnable eve agent
-bench/               chat templates and the accuracy harness · generated data stays out of git
-internal/            4 consumer fixtures proving the exports map works
-scripts/             gates enforcing core's constraints · smoke tests on 5 runtimes
+packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 150 KB size budget
+packages/cli/             @eve-pdpa-extension/cli    Node only
+packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
+packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
+packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet (0.3)
+packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
+examples/demo/            the live demo · Next.js + Mintel UI · a static export, hosted on Vercel
+examples/demo-agent/      the eve agent the demo talks to, built from this repo · hosted on Vercel
+examples/pdpa-agent/      a runnable eve agent, installed from npm · Deploy to Vercel button
+examples/pdpa-policy.json an example policy
+tools/bench/              chat templates and the accuracy harness · generated data stays out of git
+tools/consumers/          4 consumer fixtures proving the exports map works
+tools/fixtures/           register of synthetic test fixtures (ATTESTATION.md), checked by a gate
+tools/scripts/            gates enforcing core's constraints · smoke tests on 5 runtimes
+docs/                     data-licences.md: where each dictionary comes from and its licence
 ```
 
 ## Development
@@ -175,8 +179,8 @@ Needs Node 22.19+ or 24.5+, and pnpm through corepack.
 | `corepack pnpm exec playwright install chromium` | Once · used by the browser smoke test |
 | `corepack pnpm verify` | lint · build · typecheck · test · gates · size · smoke on 5 runtimes · README examples |
 | `corepack pnpm demo` | Run the live demo at http://localhost:3000 |
-| `node bench/generate.mjs --holdout` | Generate the holdout set (never used to tune the detectors) · run `pnpm build` first |
-| `node bench/evaluate.mjs --holdout --context` | Measure accuracy · writes a report to `bench/out/` |
+| `node tools/bench/generate.mjs --holdout` | Generate the holdout set (never used to tune the detectors) · run `pnpm build` first |
+| `node tools/bench/evaluate.mjs --holdout --context` | Measure accuracy · writes a report to `tools/bench/out/` |
 
 TypeScript · pnpm workspaces · tsdown · Vitest · Biome · size-limit · Playwright · Next.js · smoke tests on Node, Deno, Bun, workerd and Chromium.
 

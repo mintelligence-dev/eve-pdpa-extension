@@ -8,7 +8,7 @@
       "!**/.size",
       "!**/node_modules",
       "!**/coverage",
-      "!bench/user/cli-checks/fixtures",
+      "!tools/bench/user/cli-checks/fixtures",
       "!packages/eve/registry/pdpa",
       "!**/*.md",
       "!**/*.yml",

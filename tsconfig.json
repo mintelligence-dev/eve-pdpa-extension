@@ -5,9 +5,9 @@
     { "path": "./packages/cli" },
     { "path": "./packages/http" },
     { "path": "./packages/eve" },
-    { "path": "./internal/consumer-node16" },
-    { "path": "./internal/consumer-bundler" },
-    { "path": "./internal/consumer-cjs" },
-    { "path": "./internal/consumer-eve" }
+    { "path": "./tools/consumers/consumer-node16" },
+    { "path": "./tools/consumers/consumer-bundler" },
+    { "path": "./tools/consumers/consumer-cjs" },
+    { "path": "./tools/consumers/consumer-eve" }
   ]
 }

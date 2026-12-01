@@ -3,8 +3,8 @@
   "framework": null,
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "pnpm --filter @eve-pdpa-extension/core build && pnpm --filter @eve-pdpa-extension/demo build",
-  "outputDirectory": "apps/demo/out",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- apps/demo packages/core examples/pdpa-policy.json package.json pnpm-lock.yaml vercel.json",
+  "outputDirectory": "examples/demo/out",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- examples/demo packages/core examples/pdpa-policy.json package.json pnpm-lock.yaml vercel.json",
   "headers": [
     {
       "source": "/(.*)",

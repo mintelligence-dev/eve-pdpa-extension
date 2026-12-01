@@ -1,4 +1,4 @@
-# Builds the live demo (apps/demo, Next.js + Mintel UI) on pull requests that touch it, so a
+# Builds the live demo (examples/demo, Next.js + Mintel UI) on pull requests that touch it, so a
 # broken page is caught before merge. The page is hosted on Vercel (project
 # eve-pdpa-extension in the mintelligence team, configured by vercel.json);
 # nothing is deployed from here.
@@ -7,7 +7,7 @@ name: demo
 on:
   pull_request:
     paths:
-      - 'apps/demo/**'
+      - 'examples/demo/**'
       - 'packages/core/**'
       - 'examples/pdpa-policy.json'
       - 'package.json'
@@ -34,6 +34,6 @@ jobs:
         with: { node-version: '24', cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @eve-pdpa-extension/core build
-      # The same build Vercel runs (vercel.json): a static export in apps/demo/out.
+      # The same build Vercel runs (vercel.json): a static export in examples/demo/out.
       - run: pnpm --filter @eve-pdpa-extension/demo build
         env: { NEXT_TELEMETRY_DISABLED: '1' }

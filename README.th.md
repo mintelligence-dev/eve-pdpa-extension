@@ -36,7 +36,7 @@
 | [`packages/middleware`](packages/middleware) | middleware สำหรับ Express, Hono และ Next.js: ปิดข้อมูลส่วนบุคคลใน body ของ request แชทก่อนถึง handler และตรวจคำตอบแบบ JSON ก่อนส่งออก | Node 18.18+, Deno, Bun, Cloudflare Workers | ยังไม่อยู่บน npm · จะมาใน 0.3 |
 | [`packages/mcp`](packages/mcp) | MCP server ที่มี `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor) หาและปิดข้อมูลส่วนบุคคลก่อนข้อความถูกส่งต่อ | Node 20+ | ยังไม่อยู่บน npm |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | eve agent ร้านค้าตัวอย่างที่ติดตั้งด้วย `eve add` รันได้จริง | เครื่องของคุณ หรือ Vercel | `npm run dev` · [deploy ของคุณเอง](examples/pdpa-agent#deploy-to-vercel) |
-| [`apps/demo`](apps/demo) | หน้า live demo สร้างด้วย Next.js และ [Mintel UI](https://mintel-ui.vercel.app) | เบราว์เซอร์ | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
+| [`examples/demo`](examples/demo) | หน้า live demo สร้างด้วย Next.js และ [Mintel UI](https://mintel-ui.vercel.app) | เบราว์เซอร์ | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
 
 ทุกตัวใช้โค้ดตรวจและปิดชุดเดียวกันใน `packages/core`
 
@@ -71,7 +71,7 @@ guard เป็นด่านที่คั่นระหว่างลู�
 | ข้อความที่ถูก block ไม่หลุด | `block` คืน `text: ''` เสมอ ถึงจะลืมเช็ค `outcome` ข้อความก็ไม่ถูกส่งต่อ |
 | ที่เก็บ token พัง ข้อความไม่หลุด | ถ้าเก็บ token ไม่ได้ ข้อความจะถูกบล็อกแทนการปล่อยผ่าน |
 | core ออกเน็ตไม่ได้ | ไม่มี dependency ไม่ใช้ `node:` builtin และไม่เรียก network บังคับด้วย `pnpm gates` และ smoke test บน Deno ที่ไม่ให้ permission ใดๆ |
-| ไม่มีข้อมูลจริงใน repo | ทุกไฟล์ใน `fixtures/` ต้องลงชื่อใน `fixtures/ATTESTATION.md` ว่าเป็นข้อมูลสังเคราะห์ |
+| ไม่มีข้อมูลจริงใน repo | ทุกไฟล์ใน `tools/fixtures/` ต้องลงชื่อใน `tools/fixtures/ATTESTATION.md` ว่าเป็นข้อมูลสังเคราะห์ |
 
 ## เริ่มใช้งาน
 
@@ -140,17 +140,21 @@ npx @eve-pdpa-extension/cli scan chats.csv
 ## โครงสร้าง repository
 
 ```
-packages/core/       @eve-pdpa-extension/core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 150 KB
-packages/cli/        @eve-pdpa-extension/cli    Node เท่านั้น
-packages/eve/        @eve-pdpa-extension/eve    ตัวห่อ eve: channel · tool · model · ขาออก · hook
-packages/http/       @eve-pdpa-extension/http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
-packages/middleware/ @eve-pdpa-extension/middleware   Express · Hono · Next.js · ยังไม่อยู่บน npm (0.3)
-packages/mcp/        @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · ยังไม่อยู่บน npm
-apps/demo/           หน้า live demo · Next.js + Mintel UI · static export บน Vercel
-examples/            pdpa-policy.json กติกาตัวอย่าง · pdpa-agent/ eve agent ที่รันได้
-bench/               ข้อความตัวอย่างและชุดวัดความแม่นยำ · ข้อมูลที่สร้างไม่อยู่ใน git
-internal/            โปรเจกต์ทดสอบการ import 4 แบบ
-scripts/             ตัวตรวจข้อบังคับของ core · smoke test บน 5 runtime
+packages/core/            @eve-pdpa-extension/core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 150 KB
+packages/cli/             @eve-pdpa-extension/cli    Node เท่านั้น
+packages/eve/             @eve-pdpa-extension/eve    ตัวห่อ eve: channel · tool · model · ขาออก · hook
+packages/http/            @eve-pdpa-extension/http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
+packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · ยังไม่อยู่บน npm (0.3)
+packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · ยังไม่อยู่บน npm
+examples/demo/            หน้า live demo · Next.js + Mintel UI · static export บน Vercel
+examples/demo-agent/      eve agent ที่เดโมคุยด้วย build จากซอร์สใน repo · อยู่บน Vercel
+examples/pdpa-agent/      eve agent ตัวอย่างที่ติดตั้งแพ็กเกจจาก npm · มีปุ่ม Deploy to Vercel
+examples/pdpa-policy.json ไฟล์ policy ตัวอย่าง
+tools/bench/              ข้อความตัวอย่างและชุดวัดความแม่นยำ · ข้อมูลที่สร้างไม่อยู่ใน git
+tools/consumers/          โปรเจกต์ทดสอบการ import 4 แบบ
+tools/fixtures/           ทะเบียนไฟล์ทดสอบที่เป็นข้อมูลสังเคราะห์ (ATTESTATION.md) มี gate ตรวจ
+tools/scripts/            ตัวตรวจข้อบังคับของ core · smoke test บน 5 runtime
+docs/                     data-licences.md: ที่มาและสัญญาอนุญาตของพจนานุกรมแต่ละชุด
 ```
 
 ## การพัฒนา
@@ -163,8 +167,8 @@ scripts/             ตัวตรวจข้อบังคับของ c
 | `corepack pnpm exec playwright install chromium` | ครั้งเดียว · ใช้ใน smoke test ของ browser |
 | `corepack pnpm verify` | lint · build · typecheck · test · gates · size · smoke 5 runtime · ตัวอย่างใน README |
 | `corepack pnpm demo` | เปิดหน้า live demo ที่ http://localhost:3000 |
-| `node bench/generate.mjs --holdout` | สร้างชุด holdout (ชุดที่ไม่ได้ใช้ปรับตัวตรวจ) · ต้อง `pnpm build` ก่อน |
-| `node bench/evaluate.mjs --holdout --context` | วัดความแม่นยำ · เขียนรายงานที่ `bench/out/` |
+| `node tools/bench/generate.mjs --holdout` | สร้างชุด holdout (ชุดที่ไม่ได้ใช้ปรับตัวตรวจ) · ต้อง `pnpm build` ก่อน |
+| `node tools/bench/evaluate.mjs --holdout --context` | วัดความแม่นยำ · เขียนรายงานที่ `tools/bench/out/` |
 
 ## ร่วมพัฒนา
 

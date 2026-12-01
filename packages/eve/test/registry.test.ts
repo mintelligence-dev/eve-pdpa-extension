@@ -98,7 +98,7 @@ function link(dir: string, name: string, target: string): void {
 }
 
 beforeAll(() => {
-  execFileSync(process.execPath, [join(ROOT, 'scripts', 'build-eve-registry.mjs')], {
+  execFileSync(process.execPath, [join(ROOT, 'tools', 'scripts', 'build-eve-registry.mjs')], {
     stdio: 'ignore',
   })
   project = mkdtempSync(join(tmpdir(), 'pdpa-registry-'))

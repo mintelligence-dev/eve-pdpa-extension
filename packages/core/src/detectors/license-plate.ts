@@ -28,7 +28,7 @@ const PLATE = /[1-9]?(?:[ก-ฮ]{1,3}|[ก-ฮ]\s[ก-ฮ])[\s\p{Cf}\-‐-―�
 /**
  * 76 of the 77 provinces, as a plate prints them, and the spellings a customer
  * types for Bangkok and Ayutthaya. Names of places, not a dictionary of people: there
- * is nothing here to license (data/LICENCES.md).
+ * is nothing here to license (docs/data-licences.md).
  *
  * "เลย" is left out. It is a province and also "at all" and "already", and a
  * customer who writes "กข 1234 เลยค่ะ" means the second. A Loei plate keeps its

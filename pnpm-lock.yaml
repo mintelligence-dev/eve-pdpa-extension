@@ -218,26 +218,7 @@ importers:
         specifier: 5.1.1
         version: 5.1.1(@types/node@24.10.1)(@vitest/coverage-v8@5.1.1)(vite@8.3.8(@types/node@24.10.1)(jiti@2.7.0)(yaml@2.9.1))
 
-  apps/agent:
-    dependencies:
-      '@eve-pdpa-extension/eve':
-        specifier: workspace:*
-        version: link:../../packages/eve
-      ai:
-        specifier: 7.0.185
-        version: 7.0.185(zod@4.6.7)
-      eve:
-        specifier: 1.5.0
-        version: 1.5.0(ai@7.0.185(zod@4.6.7))(chat@4.42.0(ai@7.0.185(zod@4.6.7))(supports-color@10.2.2)(zod@4.6.7))(next@16.4.6(@types/node@24.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@24.10.1)(jiti@2.7.0)(yaml@2.9.1))
-    devDependencies:
-      '@types/node':
-        specifier: 24.10.1
-        version: 24.10.1
-      typescript:
-        specifier: 7.0.2
-        version: 7.0.2
-
-  apps/demo:
+  examples/demo:
     dependencies:
       '@eve-pdpa-extension/core':
         specifier: workspace:*
@@ -301,54 +282,21 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
-  internal/consumer-bundler:
+  examples/demo-agent:
     dependencies:
-      '@eve-pdpa-extension/core':
-        specifier: workspace:*
-        version: link:../../packages/core
-    devDependencies:
-      typescript:
-        specifier: 7.0.2
-        version: 7.0.2
-
-  internal/consumer-cjs:
-    dependencies:
-      '@eve-pdpa-extension/core':
-        specifier: workspace:*
-        version: link:../../packages/core
-    devDependencies:
-      typescript:
-        specifier: 7.0.2
-        version: 7.0.2
-
-  internal/consumer-eve:
-    dependencies:
-      '@eve-pdpa-extension/core':
-        specifier: workspace:*
-        version: link:../../packages/core
       '@eve-pdpa-extension/eve':
         specifier: workspace:*
         version: link:../../packages/eve
-    devDependencies:
-      '@types/node':
-        specifier: 24.10.1
-        version: 24.10.1
       ai:
         specifier: 7.0.185
         version: 7.0.185(zod@4.6.7)
       eve:
         specifier: 1.5.0
         version: 1.5.0(ai@7.0.185(zod@4.6.7))(chat@4.42.0(ai@7.0.185(zod@4.6.7))(supports-color@10.2.2)(zod@4.6.7))(next@16.4.6(@types/node@24.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@24.10.1)(jiti@2.7.0)(yaml@2.9.1))
-      typescript:
-        specifier: 7.0.2
-        version: 7.0.2
-
-  internal/consumer-node16:
-    dependencies:
-      '@eve-pdpa-extension/core':
-        specifier: workspace:*
-        version: link:../../packages/core
     devDependencies:
+      '@types/node':
+        specifier: 24.10.1
+        version: 24.10.1
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -456,6 +404,58 @@ importers:
       typescript:
         specifier: 5.9.3
         version: 5.9.3
+
+  tools/consumers/consumer-bundler:
+    dependencies:
+      '@eve-pdpa-extension/core':
+        specifier: workspace:*
+        version: link:../../../packages/core
+    devDependencies:
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  tools/consumers/consumer-cjs:
+    dependencies:
+      '@eve-pdpa-extension/core':
+        specifier: workspace:*
+        version: link:../../../packages/core
+    devDependencies:
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  tools/consumers/consumer-eve:
+    dependencies:
+      '@eve-pdpa-extension/core':
+        specifier: workspace:*
+        version: link:../../../packages/core
+      '@eve-pdpa-extension/eve':
+        specifier: workspace:*
+        version: link:../../../packages/eve
+    devDependencies:
+      '@types/node':
+        specifier: 24.10.1
+        version: 24.10.1
+      ai:
+        specifier: 7.0.185
+        version: 7.0.185(zod@4.6.7)
+      eve:
+        specifier: 1.5.0
+        version: 1.5.0(ai@7.0.185(zod@4.6.7))(chat@4.42.0(ai@7.0.185(zod@4.6.7))(supports-color@10.2.2)(zod@4.6.7))(next@16.4.6(@types/node@24.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@24.10.1)(jiti@2.7.0)(yaml@2.9.1))
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  tools/consumers/consumer-node16:
+    dependencies:
+      '@eve-pdpa-extension/core':
+        specifier: workspace:*
+        version: link:../../../packages/core
+    devDependencies:
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
 
 packages:
 

@@ -15,7 +15,7 @@
 import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
 import * as mw from '../dist/index.js'
 
-// Synthetic only, as every fixture: see fixtures/ATTESTATION.md.
+// Synthetic only, as every fixture: see tools/fixtures/ATTESTATION.md.
 const PHONE = '0812345678'
 const CARD = '4111 1111 1111 1111'
 

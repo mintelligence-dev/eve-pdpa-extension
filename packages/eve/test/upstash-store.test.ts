@@ -1,5 +1,5 @@
 // The Upstash token store the eve package carries: the same bytes as
-// packages/http's (scripts/sync-eve-upstash.mjs copies them), the same
+// packages/http's (tools/scripts/sync-eve-upstash.mjs copies them), the same
 // behaviour, and what createPdpa does with it — its prefix, and a store that
 // is down.
 import { readFileSync } from 'node:fs'
@@ -48,7 +48,7 @@ afterEach(() => {
 
 describe('the copy', () => {
   for (const name of ['upstash-store.ts', 'errors.ts']) {
-    it(`${name} is byte for byte packages/http's — run scripts/sync-eve-upstash.mjs`, () => {
+    it(`${name} is byte for byte packages/http's — run tools/scripts/sync-eve-upstash.mjs`, () => {
       const source = readFileSync(new URL(`../../http/src/${name}`, import.meta.url))
       const copy = readFileSync(new URL(`../extension/lib/upstash/${name}`, import.meta.url))
       expect(copy.equals(source)).toBe(true)

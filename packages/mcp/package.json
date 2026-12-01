@@ -47,7 +47,7 @@
     "access": "public"
   },
   "scripts": {
-    "prepack": "node ../../scripts/copy-legal.mjs",
+    "prepack": "node ../../tools/scripts/copy-legal.mjs",
     "build": "tsdown",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
