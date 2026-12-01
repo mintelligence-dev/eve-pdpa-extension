@@ -14,3 +14,13 @@ allowBuilds:
   bun: true
   deno: true
   workerd: true
+
+# Patched versions for advisories in dev and test dependencies (Dependabot
+# cannot raise them: the parents pin exact versions). miniflare (workerd smoke
+# tests) pins sharp 0.35.2 and undici 7.28.0; @modelcontextprotocol/client
+# (packages/mcp tests) brings cross-spawn 7.0.6. None ships in a published
+# package. Drop an entry once its parent moves past it.
+overrides:
+  'cross-spawn@<7.1.0': '^7.1.0'
+  'sharp@<0.35.5': '^0.35.5'
+  'undici@>=7.0.0 <7.30.1': '^7.30.1'
