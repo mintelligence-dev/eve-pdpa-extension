@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
+  "buildCommand": "cd ../.. && pnpm --filter @eve-pdpa-extension/core build && pnpm --filter @eve-pdpa-extension/eve build && pnpm --filter @eve-pdpa-extension/demo build",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ../pdpa-policy.json ../../packages/core ../../packages/eve ../../package.json ../../pnpm-lock.yaml",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

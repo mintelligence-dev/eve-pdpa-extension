@@ -158,8 +158,7 @@ packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · too
 packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
 packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet (0.3)
 packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
-examples/demo/            the live demo · Next.js + Mintel UI · a static export, hosted on Vercel
-examples/demo-agent/      the eve agent the demo talks to, built from this repo · hosted on Vercel
+examples/demo/            the live demo · Next.js + Mintel UI · with an eve agent in agent/ · hosted on Vercel
 examples/pdpa-agent/      a runnable eve agent, installed from npm · Deploy to Vercel button
 examples/pdpa-policy.json an example policy
 tools/bench/              chat templates and the accuracy harness · generated data stays out of git

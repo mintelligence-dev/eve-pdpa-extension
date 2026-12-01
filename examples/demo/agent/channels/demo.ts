@@ -3,16 +3,11 @@ import { defineChannel, POST } from 'eve/channels'
 import { count, put, take } from '../lib/demo-store.js'
 import { pdpa } from '../lib/pdpa.js'
 
-// The live demo's chat. The page sends what the visitor typed and gets back
+// The live demo's chat, served on the demo's own domain. The page sends what the visitor typed and gets back
 // what each layer saw: the message as eve recorded it (the model reads the
 // same), the tool calls as the model wrote them, what the tool received, the
 // reply as the model wrote it, and the reply this channel posts, which
 // withPdpaGuard masks on the way out.
-
-const ORIGINS = (process.env.DEMO_ORIGINS ?? 'https://eve-pdpa-extension.vercel.app')
-  .split(',')
-  .map((o) => o.trim())
-  .filter(Boolean)
 
 const MAX_MESSAGE = 500
 const PER_IP_PER_HOUR = 30
@@ -28,7 +23,6 @@ const answer = (status: number, body: Record<string, unknown>) =>
   Response.json(body, { status, headers: { 'cache-control': 'no-store' } })
 
 const channel = defineChannel({
-  cors: { origin: ORIGINS, methods: ['POST'], allowHeaders: ['content-type'] },
   events: {
     // The reply this channel would post. withPdpaGuard hands this handler a
     // copy with every token in its display form, so it is kept for the page.

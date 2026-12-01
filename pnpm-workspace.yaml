@@ -2,7 +2,6 @@ packages:
   - 'packages/*'
   - 'tools/consumers/*'
   - 'examples/demo'
-  - 'examples/demo-agent'
 
 # Refuse dependency versions published less than 24h ago.
 # Cheap supply-chain quarantine for a library sold on supply-chain hygiene.

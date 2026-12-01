@@ -7,9 +7,9 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Fn, Hint, Json, MessageInput, Stage, Step } from './parts'
 
-// The one step that leaves the browser: it talks to the eve agent in
-// examples/demo-agent, deployed on its own. Its URL is baked in at build time.
-const AGENT_URL = process.env.NEXT_PUBLIC_AGENT_URL ?? ''
+// The one step that leaves the browser: it talks to the eve agent in ./agent,
+// which this app serves at /eve/v1/* on the same domain.
+const CHAT_URL = '/eve/v1/demo/chat'
 
 interface Turn {
   readonly sent: string
@@ -114,10 +114,10 @@ export function StepAgent() {
 
   const send = async () => {
     const message = text.trim()
-    if (!message || busy || !AGENT_URL) return
+    if (!message || busy) return
     setBusy(true)
     try {
-      const res = await fetch(`${AGENT_URL}/eve/v1/demo/chat`, {
+      const res = await fetch(CHAT_URL, {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ conversationId: conversation.current, message }),
@@ -155,7 +155,7 @@ export function StepAgent() {
           rows={3}
         >
           <div className="flex flex-wrap items-center gap-2">
-            <Button type="button" onClick={send} disabled={busy || !AGENT_URL || !text.trim()}>
+            <Button type="button" onClick={send} disabled={busy || !text.trim()}>
               <Send />
               {busy ? 'กำลังส่ง…' : 'ส่ง'}
             </Button>
@@ -165,13 +165,9 @@ export function StepAgent() {
             </Button>
             <Badge variant="secondary">{turns.length} ข้อความ</Badge>
           </div>
-          {AGENT_URL ? (
-            <Hint>
-              ลองขอ OTP: โมเดลเห็นเบอร์เป็น token อย่างเดียว tool ส่ง OTP ได้เลขจริง และลูกค้าเห็นเบอร์ที่ปิดแล้ว
-            </Hint>
-          ) : (
-            <Hint>demo นี้ยังไม่ได้ตั้ง NEXT_PUBLIC_AGENT_URL จึงยังคุยกับ agent ไม่ได้</Hint>
-          )}
+          <Hint>
+            ลองขอ OTP: โมเดลเห็นเบอร์เป็น token อย่างเดียว tool ส่ง OTP ได้เลขจริง และลูกค้าเห็นเบอร์ที่ปิดแล้ว
+          </Hint>
         </MessageInput>
       }
       right={

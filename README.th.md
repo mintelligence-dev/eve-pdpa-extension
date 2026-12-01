@@ -146,8 +146,7 @@ packages/eve/             @eve-pdpa-extension/eve    ตัวห่อ eve: cha
 packages/http/            @eve-pdpa-extension/http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
 packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · ยังไม่อยู่บน npm (0.3)
 packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · ยังไม่อยู่บน npm
-examples/demo/            หน้า live demo · Next.js + Mintel UI · static export บน Vercel
-examples/demo-agent/      eve agent ที่เดโมคุยด้วย build จากซอร์สใน repo · อยู่บน Vercel
+examples/demo/            หน้า live demo · Next.js + Mintel UI · มี eve agent ใน agent/ · อยู่บน Vercel
 examples/pdpa-agent/      eve agent ตัวอย่างที่ติดตั้งแพ็กเกจจาก npm · มีปุ่ม Deploy to Vercel
 examples/pdpa-policy.json ไฟล์ policy ตัวอย่าง
 tools/bench/              ข้อความตัวอย่างและชุดวัดความแม่นยำ · ข้อมูลที่สร้างไม่อยู่ใน git
