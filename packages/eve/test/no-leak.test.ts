@@ -113,8 +113,8 @@ describe('no original value or secret leaves the package', () => {
                 const { message } = (await request.json()) as { message: string }
                 await a.from('C1').respond(
                   [
-                    { requestId: 'r1', text: message },
-                    { requestId: 'r2', optionId: 'cancel', text: message },
+                    { interactionId: 'r1', text: message },
+                    { interactionId: 'r2', optionId: 'deny', text: message },
                   ] as never,
                   { auth: null, context: [message] },
                 )
@@ -132,7 +132,7 @@ describe('no original value or secret leaves the package', () => {
         onBlock,
         allowRawTokensInOutput: true,
       })
-      const hook = pdpaHook({ guard, sessionKey: SESSION_KEY }).events?.['message.received'] as (
+      const hook = pdpaHook({ guard, sessionKey: SESSION_KEY }).events?.['delivery.consumed'] as (
         e: unknown,
         c: unknown,
       ) => Promise<void>
@@ -159,7 +159,7 @@ describe('no original value or secret leaves the package', () => {
         await keep(seen, async () => {
           const res: Response = await (http.routes[1]?.handler as never as Function)(
             post(
-              { inputResponses: [{ requestId: 'r1', text: message }], clientContext: message },
+              { answers: [{ interactionId: 'r1', text: message }], clientContext: message },
               '/eve/v1/session/wrun_1',
             ),
             { ...fakeArgs().args, params: { sessionId: 'wrun_1' } },
@@ -168,7 +168,10 @@ describe('no original value or secret leaves the package', () => {
         })
         await keep(seen, () =>
           hook(
-            { type: 'message.received', data: { message, sequence: 1, turnId: 't' } },
+            {
+              type: 'delivery.consumed',
+              data: { deliveryId: 'd', turnId: 't', parts: [{ kind: 'text', text: message }] },
+            },
             { cancel: () => {}, channel: {}, session: { id: 'wrun_1' } },
           ),
         )
@@ -256,15 +259,17 @@ describe('no original value or secret leaves the package', () => {
       seen.push(prompts)
       // What a channel posts: the reply, a question with choices, a tool label.
       const posted: unknown[] = []
-      const post = (data: unknown) => void posted.push(data)
+      const post = (event: { data: unknown }) => void posted.push(event.data)
       const outbound = withPdpaGuard(
         {
           routes: [],
           adapter: {
-            'message.completed': post,
-            'input.requested': post,
-            'input.resolved': post,
-            'actions.requested': post,
+            'content.completed': post,
+            'interaction.opened': post,
+            'interaction.settled': post,
+            'call.requested': post,
+            'call.progress': post,
+            'turn.settled': post,
           },
         },
         { ...opts, channelName: 'slack' },
@@ -273,28 +278,47 @@ describe('no original value or secret leaves the package', () => {
       const call = (type: string, data: object) =>
         keep(seen, () =>
           (outbound.adapter as Record<string, Function>)[type]?.(
-            { sequence: 1, stepIndex: 0, turnId: 't', ...data },
+            { type, data, scope: { turnId: 't' } },
             at,
           ),
         )
-      await call('message.completed', { message: `${text} / ${message}`, finishReason: 'stop' })
-      await call('input.requested', {
-        requests: [
-          {
-            requestId: 'r',
-            kind: 'question',
-            prompt: message,
-            options: [{ id: 'a', label: message, description: message }],
-            action: { callId: 'c', kind: 'tool-call', toolName: 't', input: { note: message } },
-          },
-        ],
+      await call('content.completed', {
+        partId: 'p',
+        kind: 'text',
+        phase: 'reply',
+        value: `${text} / ${message}`,
       })
-      await call('input.resolved', {
-        resolutions: [
-          { requestId: 'r', outcome: 'answered', response: { requestId: 'r', text: message } },
-        ],
+      await call('interaction.opened', {
+        interactionId: 'r',
+        subject: { callId: 'c' },
+        request: {
+          kind: 'question',
+          prompt: message,
+          options: [{ id: 'a', label: message, description: message }],
+        },
+        origin: {
+          sessionId: 'wrun_9',
+          interactionId: 'r',
+          call: { callId: 'c', name: 't', input: { note: message } },
+        },
       })
-      await call('actions.requested', { actions: [], presentation: { c: { label: message } } })
+      await call('interaction.settled', {
+        interactionId: 'r',
+        outcome: 'accepted',
+        response: { text: message },
+      })
+      await call('call.requested', {
+        callId: 'c',
+        owner: { turnId: 't' },
+        capability: { kind: 'tool', name: 't', label: message },
+        input: { note: message },
+      })
+      await call('call.progress', { callId: 'c', output: null, label: message })
+      await call('turn.settled', {
+        turnId: 't',
+        outcome: 'failed',
+        error: { code: 'x', message, hint: message },
+      })
       seen.push(posted)
     }
 

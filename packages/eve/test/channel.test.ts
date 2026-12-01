@@ -25,7 +25,7 @@ const CARD = '4111 1111 1111 1111'
 /** A channel shaped like eve's built-ins: one route that hands the body to from().send(). */
 function fakeChannel() {
   const adapter = { kind: 'fake' }
-  const events = { 'message.completed': vi.fn() }
+  const events = { 'content.completed': vi.fn() }
   const route = {
     transport: 'http' as const,
     method: 'POST' as const,
@@ -151,7 +151,7 @@ describe('withPdpaGuard — the other operations', () => {
 
   it('passes a respond() of ids only, and the other operations, through untouched', async () => {
     const { args, respond, cancel } = fakeArgs()
-    const responses = [{ requestId: 'req_1', optionId: 'approve' }]
+    const responses = [{ interactionId: 'req_1', optionId: 'approve' }]
     const { opts } = options()
     await handlerOf(
       withPdpaGuard(
@@ -170,9 +170,9 @@ describe('withPdpaGuard — the other operations', () => {
     const { args, respond } = fakeArgs()
     const { t, opts } = options()
     const responses = [
-      { requestId: 'req_1', optionId: 'approve' },
-      { requestId: 'req_2', text: `โทรกลับที่ ${PHONE}` },
-      { requestId: 'req_3', optionId: 'cancel', text: `ส่งไปที่ ${EMAIL} แทน` },
+      { interactionId: 'req_1', optionId: 'approve' },
+      { interactionId: 'req_2', text: `โทรกลับที่ ${PHONE}` },
+      { interactionId: 'req_3', optionId: 'deny', text: `ส่งไปที่ ${EMAIL} แทน` },
     ]
     const before = structuredClone(responses)
     await handlerOf(
@@ -186,9 +186,9 @@ describe('withPdpaGuard — the other operations', () => {
     expect(respond.mock.calls).toEqual([
       [
         [
-          { requestId: 'req_1', optionId: 'approve' },
-          { requestId: 'req_2', text: 'โทรกลับที่ xxx-xxx-7777' },
-          { requestId: 'req_3', optionId: 'cancel', text: 'ส่งไปที่ [อีเมล] แทน' },
+          { interactionId: 'req_1', optionId: 'approve' },
+          { interactionId: 'req_2', text: 'โทรกลับที่ xxx-xxx-7777' },
+          { interactionId: 'req_3', optionId: 'deny', text: 'ส่งไปที่ [อีเมล] แทน' },
         ],
         { auth: null, context: ['เลขบัตร [เลขบัตรประชาชน]'] },
       ],
@@ -201,6 +201,76 @@ describe('withPdpaGuard — the other operations', () => {
     expectNoLeak([respond.mock.calls, t.audit], [ID, PHONE, EMAIL])
   })
 
+  it('masks the history and answerText a send carries (eve 1.x)', async () => {
+    const { args, calls } = fakeArgs()
+    const { opts } = options()
+    await handlerOf(
+      withPdpaGuard(
+        channelUsing((a, m) =>
+          a.from('C1').send(m, {
+            auth: null,
+            context: [`อีเมล ${EMAIL}`],
+            history: [
+              { id: 'h1', role: 'user', text: `เบอร์ผม ${PHONE}` },
+              { role: 'assistant', text: 'รับทราบค่ะ' },
+            ],
+            answerText: `ใช้ ${PHONE}`,
+          } as never),
+        ),
+        opts,
+      ),
+    )(post({ message: `บัตร ${dashed(ID)}` }), args)
+    expect(calls).toEqual([
+      {
+        via: 'from',
+        message: 'บัตร [เลขบัตรประชาชน]',
+        options: {
+          auth: null,
+          context: ['อีเมล [อีเมล]'],
+          history: [
+            { id: 'h1', role: 'user', text: 'เบอร์ผม xxx-xxx-7777' },
+            { role: 'assistant', text: 'รับทราบค่ะ' },
+          ],
+          answerText: 'ใช้ xxx-xxx-7777',
+        },
+      },
+    ])
+  })
+
+  it('masks the history and title of create() (eve 1.x), and stops a blocked one', async () => {
+    const { args, create } = fakeArgs()
+    const onBlock = vi.fn()
+    const { opts } = options({ onBlock })
+    await handlerOf(
+      withPdpaGuard(
+        channelUsing((a) =>
+          a.from('C1').create({
+            auth: null,
+            title: `คุณ ${EMAIL}`,
+            history: [{ role: 'user', text: `โทร ${PHONE}` }],
+          } as never),
+        ),
+        opts,
+      ),
+    )(post({ message: 'x' }), args)
+    expect(create.mock.calls).toEqual([
+      [{ auth: null, title: 'คุณ [อีเมล]', history: [{ role: 'user', text: 'โทร xxx-xxx-7777' }] }],
+    ])
+    const blocked = handlerOf(
+      withPdpaGuard(
+        channelUsing((a) =>
+          a
+            .from('C1')
+            .create({ auth: null, history: [{ role: 'user', text: `บัตร ${CARD}` }] } as never),
+        ),
+        opts,
+      ),
+    )(post({ message: 'x' }), args)
+    await expect(blocked).rejects.toBeInstanceOf(PdpaBlockedError)
+    expect(create).toHaveBeenCalledOnce()
+    expect(onBlock).toHaveBeenCalledOnce()
+  })
+
   it('stops a blocked answer: respond() never called, onBlock once, PdpaBlockedError', async () => {
     const { args, respond } = fakeArgs()
     const onBlock = vi.fn()
@@ -210,7 +280,7 @@ describe('withPdpaGuard — the other operations', () => {
         channelUsing((a) =>
           a
             .attachSession('wrun_1')
-            .respond([{ requestId: 'req_1', optionId: 'cancel', text: `ใช้บัตร ${CARD}` }], {
+            .respond([{ interactionId: 'req_1', optionId: 'deny', text: `ใช้บัตร ${CARD}` }], {
               auth: null,
             }),
         ),
@@ -385,7 +455,7 @@ describe('withPdpaGuard — eve HTTP message routes', () => {
     })
   })
 
-  it('masks the free text of inputResponses on a follow-up, and refuses a blocked one', async () => {
+  it('masks the free text of answers on a follow-up, and refuses a blocked one', async () => {
     const { channel, seen } = eveLike()
     const { args } = fakeArgs()
     args.params = { sessionId: 'wrun_T7' }
@@ -395,9 +465,9 @@ describe('withPdpaGuard — eve HTTP message routes', () => {
     await follow(
       post(
         {
-          inputResponses: [
-            { requestId: 'req_1', optionId: 'approve' },
-            { requestId: 'req_2', text: `เบอร์ ${PHONE}` },
+          answers: [
+            { interactionId: 'req_1', optionId: 'approve' },
+            { interactionId: 'req_2', text: `เบอร์ ${PHONE}` },
           ],
           clientContext: EMAIL,
         },
@@ -406,9 +476,9 @@ describe('withPdpaGuard — eve HTTP message routes', () => {
       args,
     )
     expect(seen[0]?.body).toEqual({
-      inputResponses: [
-        { requestId: 'req_1', optionId: 'approve' },
-        { requestId: 'req_2', text: 'เบอร์ xxx-xxx-7777' },
+      answers: [
+        { interactionId: 'req_1', optionId: 'approve' },
+        { interactionId: 'req_2', text: 'เบอร์ xxx-xxx-7777' },
       ],
       clientContext: '[อีเมล]',
     })
@@ -418,7 +488,7 @@ describe('withPdpaGuard — eve HTTP message routes', () => {
 
     const res = await follow(
       post(
-        { inputResponses: [{ requestId: 'req_3', text: `บัตร ${CARD}` }] },
+        { answers: [{ interactionId: 'req_3', text: `บัตร ${CARD}` }] },
         '/eve/v1/session/wrun_T7',
       ),
       args,
@@ -436,7 +506,7 @@ describe('withPdpaGuard — eve HTTP message routes', () => {
     const { args } = fakeArgs()
     args.params = { sessionId: 'wrun_T7' }
     const { t, opts } = options({ channelName: undefined })
-    const ids = { inputResponses: [{ requestId: 'req_1', optionId: 'approve' }] }
+    const ids = { answers: [{ interactionId: 'req_1', optionId: 'approve' }] }
     await handlerOf(withPdpaGuard(channel, opts), 1)(post(ids, '/eve/v1/session/wrun_T7'), args)
     expect(seen[0]?.body).toEqual(ids)
     expect(t.audit.filter((e) => e.type === 'scan')).toEqual([])

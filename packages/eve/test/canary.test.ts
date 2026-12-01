@@ -2,7 +2,7 @@
 // moving masking into the extension.
 //
 // A fixture agent registers a hook that tries to rewrite the user's message on
-// message.received. The model must still receive the original. That is why
+// delivery.consumed. The model must still receive the original. That is why
 // this package masks in the channel and only blocks and audits in hooks.
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'

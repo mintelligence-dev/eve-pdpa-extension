@@ -17,7 +17,7 @@ Checks an eve agent for @eve-pdpa-extension/eve:
   channels  every agent/channels/*.ts is wrapped (pdpa.channel or withPdpaGuard)
   model     agent/agent.ts wraps its model (pdpa.model or guardModel)
   hook      a file in agent/hooks/ default-exports pdpa.hook or pdpaHook(...)
-  eve       the installed eve is 0.80.x
+  eve       the installed eve is 1.5 or a later 1.x
   keys      with --production: PDPA_HMAC_KEY and PDPA_SESSION_KEY are set
   store     with --production: UPSTASH_REDIS_REST_* or KV_REST_API_* is set
 
@@ -27,7 +27,8 @@ Options:
   -h, --help    show this
 `
 
-const SUPPORTED_EVE = /^0\.80\.\d+$/
+// eve 1.5 and later 1.x: the adapter check refuses a channel with an event this package does not know.
+const SUPPORTED_EVE = /^1\.([5-9]|\d{2,})\.\d+$/
 
 function parseArgs(argv) {
   const out = { production: false, cwd: process.cwd(), help: false }
@@ -152,7 +153,7 @@ function run(opts) {
     else
       fail(
         'eve',
-        `eve ${version} is installed; @eve-pdpa-extension/eve supports eve 0.80.x — another eve can post replies this package does not mask`,
+        `eve ${version} is installed; @eve-pdpa-extension/eve supports eve 1.5 and later 1.x — another eve can post replies this package does not mask`,
       )
   }
 

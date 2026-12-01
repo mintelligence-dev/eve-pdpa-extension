@@ -33,16 +33,17 @@ const CARD = '4111 1111 1111 1111'
 type Posted = Record<string, unknown>[]
 
 /**
- * A channel that posts like eve's built-ins: one handler per event type on its
- * adapter. A plain object: handlers built by defineChannel need eve's runtime
- * (outbound-eve.test.ts runs those).
+ * A channel that posts like eve's built-ins: one handler per session event
+ * type on its adapter, called with the event and a context. A plain object:
+ * handlers built by defineChannel need eve's runtime (outbound-eve.test.ts
+ * runs those).
  */
 function channelThatPosts() {
   const posted: Record<string, Posted> = {}
   const record =
     (type: string) =>
-    (data: Record<string, unknown>): void => {
-      ;(posted[type] ??= []).push(data)
+    (event: { data: Record<string, unknown> }): void => {
+      ;(posted[type] ??= []).push(event.data)
     }
   const channel = {
     routes: [
@@ -58,25 +59,34 @@ function channelThatPosts() {
     ],
     adapter: {
       kind: 'fake',
-      'message.completed': record('message.completed'),
-      'input.requested': record('input.requested'),
-      'input.resolved': record('input.resolved'),
-      'actions.requested': record('actions.requested'),
-      'action.result': record('action.result'),
-      'reasoning.completed': record('reasoning.completed'),
-      'turn.failed': record('turn.failed'),
+      'content.completed': record('content.completed'),
+      'content.delta': record('content.delta'),
+      'interaction.opened': record('interaction.opened'),
+      'call.requested': record('call.requested'),
+      'call.progress': record('call.progress'),
+      'turn.settled': record('turn.settled'),
+      'session.ended': record('session.ended'),
+      'turn.started': record('turn.started'),
     },
   }
   return { channel, posted }
 }
 
-/** The wrapped channel's handler for one event type, called as eve calls it. */
+/** The wrapped channel's handler for one event type, called as eve 1.5 calls it. */
 function handler(channel: { adapter?: object }, type: string) {
   const fn = (channel.adapter as Record<string, unknown> | undefined)?.[type]
   if (typeof fn !== 'function') throw new Error(`no handler for ${type}`)
   return (data: Record<string, unknown>) =>
-    fn({ sequence: 1, stepIndex: 0, turnId: 't', ...data }, ctx) as Promise<void>
+    fn({ type, data, scope: { turnId: 't' } }, ctx) as Promise<void>
 }
+
+/** A reply as `content.completed` carries it. */
+const reply = (value: string | undefined, phase: 'reply' | 'narration' = 'reply') => ({
+  partId: 'p1',
+  kind: 'text',
+  phase,
+  ...(value === undefined ? {} : { value }),
+})
 
 const fresh = (extra: Record<string, unknown> = {}) => {
   slots.clear()
@@ -117,8 +127,11 @@ describe('tokenise end to end: a channel in, a tool, the same channel out', () =
     expect(token).not.toBe('')
 
     // 2. eve records it and runs the agent's hook in the session.
-    await (pdpaHook(opts).events?.['message.received'] as Function)(
-      { type: 'message.received', data: { message: recorded, sequence: 1, turnId: 't' } },
+    await (pdpaHook(opts).events?.['delivery.consumed'] as Function)(
+      {
+        type: 'delivery.consumed',
+        data: { deliveryId: 'd', turnId: 't', parts: [{ kind: 'text', text: recorded }] },
+      },
       {
         cancel: vi.fn(),
         channel: { kind: 'http', continuationToken: 'slack:C1:1800.1' },
@@ -148,15 +161,9 @@ describe('tokenise end to end: a channel in, a tool, the same channel out', () =
     expect(seenByTool).toEqual(['0918887777'])
 
     // 4. The model answers with the token; the channel posts the masked display.
-    await handler(
-      slack,
-      'message.completed',
-    )({
-      message: `ส่ง OTP ไปที่ ${token} แล้วค่ะ`,
-      finishReason: 'stop',
-    })
-    expect(posted['message.completed']).toEqual([
-      expect.objectContaining({ message: 'ส่ง OTP ไปที่ xxx-xxx-๗๗๗๗ แล้วค่ะ' }),
+    await handler(slack, 'content.completed')(reply(`ส่ง OTP ไปที่ ${token} แล้วค่ะ`))
+    expect(posted['content.completed']).toEqual([
+      expect.objectContaining({ value: 'ส่ง OTP ไปที่ xxx-xxx-๗๗๗๗ แล้วค่ะ' }),
     ])
 
     expectNoLeak([recorded, result, posted, audit], [PHONE, SESSION_KEY])
@@ -170,164 +177,157 @@ describe('withPdpaGuard — the reply', () => {
   it('turns a token from another chat into the placeholder', async () => {
     const t = fresh()
     const token = await tokenIn(t.guard, 'slack:C2:1800.2')
-    await handler(
-      t.wrapped,
-      'message.completed',
-    )({
-      message: `เบอร์คือ ${token}`,
-      finishReason: 'stop',
-    })
-    expect(t.posted['message.completed']).toEqual([
-      expect.objectContaining({ message: 'เบอร์คือ [ข้อมูลที่ปิดไว้]' }),
+    await handler(t.wrapped, 'content.completed')(reply(`เบอร์คือ ${token}`))
+    expect(t.posted['content.completed']).toEqual([
+      expect.objectContaining({ value: 'เบอร์คือ [ข้อมูลที่ปิดไว้]' }),
     ])
   })
 
   it('rewrites the narration before a tool call too, and replaces a blocked reply', async () => {
     const t = fresh()
-    await handler(
-      t.wrapped,
-      'message.completed',
-    )({
-      message: `โทรหา ${PHONE} ก่อน`,
-      finishReason: 'tool-calls',
-    })
-    await handler(
-      t.wrapped,
-      'message.completed',
-    )({
-      message: `บัตร ${CARD}`,
-      finishReason: 'stop',
-    })
-    const [narration, blocked] = t.posted['message.completed'] ?? []
+    await handler(t.wrapped, 'content.completed')(reply(`โทรหา ${PHONE} ก่อน`, 'narration'))
+    await handler(t.wrapped, 'content.completed')(reply(`บัตร ${CARD}`))
+    const [narration, blocked] = t.posted['content.completed'] ?? []
     expectNoLeak([narration, blocked], [PHONE, CARD])
-    expect(blocked).toMatchObject({ message: expect.stringContaining('ส่งในแชตไม่ได้') })
+    expect(blocked).toMatchObject({ value: expect.stringContaining('ส่งในแชตไม่ได้') })
   })
 
-  it('leaves an event with no message as it is, and keeps the rest of the event', async () => {
+  it('leaves an event with no text as it is, and keeps the rest of the event', async () => {
     const t = fresh()
-    await handler(t.wrapped, 'message.completed')({ finishReason: 'stop' })
-    expect(t.posted['message.completed']).toEqual([
-      { sequence: 1, stepIndex: 0, turnId: 't', finishReason: 'stop' },
-    ])
+    await handler(t.wrapped, 'content.completed')(reply(undefined))
+    expect(t.posted['content.completed']).toEqual([reply(undefined)])
     expect(t.audit.filter((e) => e.type === 'scan')).toEqual([])
   })
 
   it('masks under the session id the channel issued its tokens with', async () => {
     const t = fresh()
     const token = await tokenIn(t.guard, 'session:wrun_S1')
+    await handler(t.wrapped, 'content.completed')(reply(`เบอร์ ${token}`))
+    expect(t.posted['content.completed']).toEqual([
+      expect.objectContaining({ value: expect.stringContaining('xxx-xxx-7777') }),
+    ])
+  })
+
+  it('masks finished reasoning and its fallback text', async () => {
+    const t = fresh()
     await handler(
       t.wrapped,
-      'message.completed',
-    )({ message: `เบอร์ ${token}`, finishReason: 'stop' })
-    expect(t.posted['message.completed']).toEqual([
-      expect.objectContaining({ message: expect.stringContaining('xxx-xxx-7777') }),
-    ])
+      'content.completed',
+    )({
+      partId: 'p2',
+      kind: 'reasoning',
+      phase: 'reply',
+      value: `ลูกค้าให้ ${PHONE} มา`,
+      fallbackText: `โทร ${PHONE}`,
+    })
+    expectNoLeak(t.posted, [PHONE])
+  })
+
+  it('drops streamed fragments: the reply is posted whole when it completes', () => {
+    const t = fresh()
+    expect((t.wrapped.adapter as Record<string, unknown>)['content.delta']).toBeUndefined()
   })
 })
 
-describe('withPdpaGuard — questions, approvals and tool labels', () => {
-  it('masks the prompt, the choices and the input of the call an approval gates', async () => {
+describe('withPdpaGuard — questions, approvals, tool labels and errors', () => {
+  it('masks what an approval asks, its choices and the input of the call it gates, not a sign-in link', async () => {
     const t = fresh()
     const token = await tokenIn(t.guard, 'session:wrun_S1')
     await handler(
       t.wrapped,
-      'input.requested',
+      'interaction.opened',
     )({
-      requests: [
-        {
-          requestId: 'req_1',
-          kind: 'tool-approval',
-          prompt: `ส่ง OTP ไปที่ ${token}?`,
-          options: [
-            { id: 'approve', label: 'อนุมัติ' },
-            { id: 'other', label: `ส่งไป ${token}`, description: `ใช้ ${token}` },
-          ],
-          action: {
-            callId: 'c1',
-            kind: 'tool-call',
-            toolName: 'otp_send',
-            input: { phone: token, nested: [{ to: token }] },
-          },
-        },
-      ],
+      interactionId: 'int_1',
+      subject: { callId: 'c1' },
+      request: {
+        kind: 'approval',
+        prompt: `ส่ง OTP ไปที่ ${token}?`,
+        options: [
+          { id: 'approve', label: 'อนุมัติ' },
+          { id: 'other', label: `ส่งไป ${token}`, description: `ใช้ ${token}` },
+        ],
+        link: { url: 'https://example.com/sign-in?code=0918887777' },
+      },
+      origin: {
+        sessionId: 'wrun_S1',
+        interactionId: 'int_1',
+        call: { callId: 'c1', name: 'otp_send', input: { phone: token, nested: [{ to: token }] } },
+      },
     })
-    const [event] = t.posted['input.requested'] ?? []
-    const [request] = (event?.requests ?? []) as Record<string, any>[]
-    expect(request?.prompt).toBe('ส่ง OTP ไปที่ xxx-xxx-7777?')
-    expect(request?.options[0]).toEqual({ id: 'approve', label: 'อนุมัติ' })
-    expect(request?.options[1]).toEqual({
+    const [event] = t.posted['interaction.opened'] ?? []
+    const request = event?.request as Record<string, any>
+    expect(request.prompt).toBe('ส่ง OTP ไปที่ xxx-xxx-7777?')
+    expect(request.options[0]).toEqual({ id: 'approve', label: 'อนุมัติ' })
+    expect(request.options[1]).toEqual({
       id: 'other',
       label: 'ส่งไป xxx-xxx-7777',
       description: 'ใช้ xxx-xxx-7777',
     })
-    expect(request?.action.input).toEqual({
+    expect((event?.origin as Record<string, any>).call.input).toEqual({
       phone: 'xxx-xxx-7777',
       nested: [{ to: 'xxx-xxx-7777' }],
     })
-    expect(request?.requestId).toBe('req_1')
-    expectNoLeak(event, [token])
+    expect(event?.interactionId).toBe('int_1')
+    expect(request.link).toEqual({ url: 'https://example.com/sign-in?code=0918887777' })
+    expectNoLeak({ ...event, request: { ...request, link: null } }, [token])
   })
 
-  it('masks the label a tool shows while it runs, and a typed answer shown back', async () => {
+  it("masks a tool's label and input when it is called, and its label while it runs", async () => {
     const t = fresh()
     const token = await tokenIn(t.guard, 'session:wrun_S1')
     await handler(
       t.wrapped,
-      'actions.requested',
+      'call.requested',
     )({
-      actions: [],
-      presentation: { c1: { label: `ส่ง OTP ไป ${token}` }, c2: {} },
+      callId: 'c1',
+      owner: { turnId: 't' },
+      capability: { kind: 'tool', name: 'otp_send', label: `ส่ง OTP ไป ${token}` },
+      input: { phone: token },
     })
     await handler(
       t.wrapped,
-      'action.result',
+      'call.progress',
     )({
-      result: { callId: 'c1' },
-      presentation: { c1: { label: `ส่งแล้ว ${token}` } },
+      callId: 'c1',
+      output: null,
+      label: `กำลังส่งไป ${token}`,
     })
-    await handler(
-      t.wrapped,
-      'input.resolved',
-    )({
-      resolutions: [
-        {
-          requestId: 'r',
-          kind: 'question',
-          outcome: 'answered',
-          response: { requestId: 'r', text: token },
-        },
-        {
-          requestId: 's',
-          kind: 'tool-approval',
-          outcome: 'approved',
-          response: { requestId: 's', optionId: 'approve' },
-        },
-      ],
+    expect(t.posted['call.requested']?.[0]).toMatchObject({
+      capability: { kind: 'tool', name: 'otp_send', label: 'ส่ง OTP ไป xxx-xxx-7777' },
+      input: { phone: 'xxx-xxx-7777' },
     })
-    expect(t.posted['actions.requested']?.[0]?.presentation).toEqual({
-      c1: { label: 'ส่ง OTP ไป xxx-xxx-7777' },
-      c2: {},
-    })
-    expect(t.posted['action.result']?.[0]?.presentation).toEqual({
-      c1: { label: 'ส่งแล้ว xxx-xxx-7777' },
-    })
-    expect(t.posted['input.resolved']?.[0]?.resolutions).toEqual([
-      expect.objectContaining({ response: { requestId: 'r', text: 'xxx-xxx-7777' } }),
-      expect.objectContaining({ response: { requestId: 's', optionId: 'approve' } }),
-    ])
+    expect(t.posted['call.progress']?.[0]).toMatchObject({ label: 'กำลังส่งไป xxx-xxx-7777' })
     expectNoLeak(t.posted, [token])
   })
 
-  it('masks a finished reasoning block', async () => {
+  it('masks the text of an error a turn or a session ends with', async () => {
     const t = fresh()
-    await handler(t.wrapped, 'reasoning.completed')({ reasoning: `ลูกค้าให้ ${PHONE} มา` })
+    await handler(
+      t.wrapped,
+      'turn.settled',
+    )({
+      turnId: 't',
+      outcome: 'failed',
+      reply: [`โทร ${PHONE}`],
+      error: { code: 'tool_failed', message: `ส่งไป ${PHONE} ไม่ได้`, hint: `ลอง ${PHONE}` },
+    })
+    await handler(
+      t.wrapped,
+      'session.ended',
+    )({
+      outcome: 'failed',
+      error: { code: 'x', message: `ค้างที่ ${PHONE}` },
+    })
+    expect(t.posted['turn.settled']?.[0]).toMatchObject({ outcome: 'failed', turnId: 't' })
+    expect(t.posted['session.ended']?.[0]).toMatchObject({ outcome: 'failed' })
     expectNoLeak(t.posted, [PHONE])
   })
 })
 
 describe("withPdpaGuard — eve's built-in channels", () => {
   // The handlers are built by eve and need its runtime to run: outbound-eve.test.ts
-  // runs one. Here: each channel has the handlers that carry text, and they are replaced.
+  // runs one. Here: each channel's reply handler is replaced, its streamed
+  // fragments dropped, and its other handlers kept.
   it.each([
     ['slack', () => slackChannel()],
     ['telegram', () => telegramChannel()],
@@ -335,19 +335,22 @@ describe("withPdpaGuard — eve's built-in channels", () => {
     ['discord', () => discordChannel()],
     ['github', () => githubChannel()],
     ['linear', () => linearChannel()],
-  ])('%s: its reply and its questions are masked before it posts them', (name, build) => {
+  ])('%s: its reply is masked before it posts it', (name, build) => {
     const channel = build() as { adapter: Record<string, unknown>; routes: never[] }
     const wrapped = withPdpaGuard(channel as never, {
       guard: makeGuard(TOKENISE).guard,
       sessionKey: SESSION_KEY,
       channelName: name,
     }) as unknown as { adapter: Record<string, unknown> }
-    for (const type of ['message.completed', 'input.requested']) {
-      expect(typeof channel.adapter[type]).toBe('function')
-      expect(wrapped.adapter[type]).not.toBe(channel.adapter[type])
-    }
-    expect(wrapped.adapter['turn.failed']).toBe(channel.adapter['turn.failed'])
-    expect(Object.keys(wrapped.adapter).sort()).toEqual(Object.keys(channel.adapter).sort())
+    expect(typeof channel.adapter['content.completed']).toBe('function')
+    expect(wrapped.adapter['content.completed']).not.toBe(channel.adapter['content.completed'])
+    expect(wrapped.adapter['turn.started']).toBe(channel.adapter['turn.started'])
+    expect(wrapped.adapter['content.delta']).toBeUndefined()
+    expect(Object.keys(wrapped.adapter).sort()).toEqual(
+      Object.keys(channel.adapter)
+        .filter((k) => k !== 'content.delta')
+        .sort(),
+    )
   })
 })
 
@@ -361,15 +364,19 @@ describe('withPdpaGuard — what it leaves alone', () => {
     })
     const before = channel.adapter as Record<string, unknown>
     const after = wrapped.adapter as Record<string, unknown>
-    expect(after['turn.failed']).toBe(before['turn.failed'])
-    expect(after['message.completed']).not.toBe(before['message.completed'])
+    expect(after['turn.started']).toBe(before['turn.started'])
+    expect(after['content.completed']).not.toBe(before['content.completed'])
     expect(after.kind).toBe('fake')
-    expect(after['reasoning.appended']).toBeUndefined()
-    expect(Object.keys(after).sort()).toEqual(Object.keys(before).sort())
+    expect(after['response.settled']).toBeUndefined()
+    expect(Object.keys(after).sort()).toEqual(
+      Object.keys(before)
+        .filter((k) => k !== 'content.delta')
+        .sort(),
+    )
   })
 
   it('hands back the adapter itself when nothing in it posts text', () => {
-    const channel = { routes: [], adapter: { kind: 'fake', 'turn.failed': () => {} } }
+    const channel = { routes: [], adapter: { kind: 'fake', 'turn.started': () => {} } }
     const wrapped = withPdpaGuard(channel, {
       guard: makeGuard(TOKENISE).guard,
       sessionKey: SESSION_KEY,
@@ -403,9 +410,9 @@ describe('withPdpaGuard — what it leaves alone', () => {
       sessionKey: SESSION_KEY,
       channelName: 'slack',
     })
-    await expect(
-      handler(wrapped, 'message.completed')({ message: `เบอร์ ${PHONE}`, finishReason: 'stop' }),
-    ).rejects.toThrow('token store is down')
-    expect(posted['message.completed']).toBeUndefined()
+    await expect(handler(wrapped, 'content.completed')(reply(`เบอร์ ${PHONE}`))).rejects.toThrow(
+      'token store is down',
+    )
+    expect(posted['content.completed']).toBeUndefined()
   })
 })

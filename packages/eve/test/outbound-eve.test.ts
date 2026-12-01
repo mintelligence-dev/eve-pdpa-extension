@@ -1,4 +1,4 @@
-// The outbound side under eve's real runtime (0.80.1, mock model). withPdpaGuard
+// The outbound side under eve's real runtime (1.5, mock model). withPdpaGuard
 // masks what a channel posts by wrapping the handlers on its `adapter`, which
 // eve does not document: if a release of eve changes that, this test fails.
 //
@@ -65,10 +65,10 @@ describe.skipIf(skip !== null)('outbound under the real runtime', () => {
   it('posts the masked display of a token the model repeats', async () => {
     const sessionId = await say(`โทรหา ${PHONE} ค่ะ`)
     const [reply] = await until('the posted reply', () => {
-      const all = posted('message.completed')
+      const all = posted('content.completed').filter((e) => e.data.phase === 'reply')
       return all.length > 0 && all
     })
-    expect(reply.data.message).toBe('ส่ง OTP ไปที่ xxx-xxx-7777 แล้วค่ะ')
+    expect(reply.data.value).toBe('ส่ง OTP ไปที่ xxx-xxx-7777 แล้วค่ะ')
     expect(JSON.stringify(reply)).not.toMatch(TOKEN)
     expectNoLeak(reply, [PHONE])
     // What eve kept is what the model wrote: the token. Only the post is masked.
@@ -77,15 +77,16 @@ describe.skipIf(skip !== null)('outbound under the real runtime', () => {
     expectNoLeak(kept, [PHONE])
   }, 60_000)
 
-  it('posts an approval request with its tool input masked', async () => {
+  it('posts an approval request with no personal data in it', async () => {
     await say(`ขอ OTP ที่เบอร์ ${PHONE}`)
     const [asked] = await until('the posted approval request', () => {
-      const all = posted('input.requested')
+      const all = posted('interaction.opened')
       return all.length > 0 && all
     })
-    const [request] = asked.data.requests
-    expect(request.kind).toBe('tool-approval')
-    expect(request.action.input).toEqual({ phone: 'xxx-xxx-7777' })
+    // eve 1.5 names the tool in the prompt; the call's input stays in the
+    // session record, which holds the token, not the number.
+    expect(asked.data.request.kind).toBe('approval')
+    expect(asked.data.request.prompt).toBe('Approve Otp send?')
     expect(JSON.stringify(asked)).not.toMatch(TOKEN)
     expectNoLeak(asked, [PHONE])
   }, 60_000)

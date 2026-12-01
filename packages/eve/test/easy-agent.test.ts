@@ -115,10 +115,12 @@ describe.skipIf(skip !== null)('an agent set up with createPdpa only', () => {
   it('OTP: the reply posts xxx-xxx-7777, the tool gets the number (I-CP-1)', async () => {
     const { body } = await say(`ขอ OTP ที่เบอร์ ${PHONE} ค่ะ`)
     const [reply] = await until('the posted reply', () => {
-      const all = lines(files.outbound).filter((e) => e.type === 'message.completed')
+      const all = lines(files.outbound).filter(
+        (e) => e.type === 'content.completed' && e.data?.phase === 'reply',
+      )
       return all.length > 0 && all
     })
-    expect(reply.data.message).toBe('ส่ง OTP ไปที่ xxx-xxx-7777 แล้วค่ะ')
+    expect(reply.data.value).toBe('ส่ง OTP ไปที่ xxx-xxx-7777 แล้วค่ะ')
     expect(JSON.stringify(reply)).not.toMatch(TOKEN)
     expect(lines(files.tool)).toEqual([{ phone: '0918887777' }])
     await until('the resolve audit line', () =>
@@ -159,7 +161,7 @@ describe.skipIf(skip !== null)('an agent set up with createPdpa only', () => {
     })
     expect(JSON.stringify(seen)).toContain('[เลขบัตรประชาชน]')
     await until('the posted reply', () =>
-      lines(files.outbound).some((e) => e.data?.message === 'รับทราบค่ะ'),
+      lines(files.outbound).some((e) => e.data?.value === 'รับทราบค่ะ'),
     )
     expectNoLeak(
       [lines(files.prompt), lines(files.outbound), audit(), kept(), eve?.log()],
