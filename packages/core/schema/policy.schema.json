@@ -68,6 +68,10 @@
           "$ref": "#/$defs/rule",
           "description": "A person's name, found when the sentence introduces it: a title (นาย, นาง, นางสาว, น.ส., ดร., Mr.), คุณ, an intro (ผมชื่อ, my name is), a label (ชื่อ, ชื่อ-นามสกุล, name:), or as the answer to a question that asked for one. A name with none of these is not found; no list of names ships with core."
         },
+        "HEALTH": {
+          "$ref": "#/$defs/rule",
+          "description": "Health data, sensitive under PDPA section 26: a sentence that says a particular person has a condition (ผมเป็นเบาหวาน, แม่เป็นมะเร็ง, my husband is on dialysis), a blood group, or the value of a health field in JSON or a form (diagnosis, allergy, โรคประจำตัว). Read only when the guard is given its word list (dictionaries: [HEALTH_LEXICON] from @eve-pdpa-extension/core/data); without one it is not read, and the policy.loaded audit event leaves it out of engine.entitiesSupported. A denied or supposed condition (ไม่ได้เป็น…, ถ้าเป็น…), everyday illness, sick leave and allergies are reported under the default threshold. Never matched against the allowlist."
+        },
         "LICENSE_PLATE": {
           "$ref": "#/$defs/rule",
           "description": "Thai vehicle plate, e.g. กข 1234 or 1กข 2345. Found when a cue word such as ทะเบียน stands beside it; a bare letters-and-digits run is not claimed."

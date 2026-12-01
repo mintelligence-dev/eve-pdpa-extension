@@ -11,6 +11,8 @@ export {
   phoneDetector,
   thaiNationalIdDetector,
 } from './detectors/index.js'
+export type { Qualifier, SensitiveLexicon } from './detectors/sensitive.js'
+export { createSensitiveDetector } from './detectors/sensitive.js'
 export type { Engine, EngineResult } from './engine.js'
 export { createEngine } from './engine.js'
 export type { PdpaErrorCode } from './errors.js'

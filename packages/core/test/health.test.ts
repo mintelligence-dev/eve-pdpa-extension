@@ -1,0 +1,257 @@
+import { describe, expect, it } from 'vitest'
+import { HEALTH_LEXICON } from '../src/data/health.js'
+import { createSensitiveDetector } from '../src/detectors/sensitive.js'
+import { createGuard } from '../src/guard.js'
+import { normalise } from '../src/normalise.js'
+import { definePolicy } from '../src/policy.js'
+import type {
+  AuditRecord,
+  Candidate,
+  DetectContext,
+  GuardOptions,
+  PolicyInput,
+} from '../src/types.js'
+
+const detector = createSensitiveDetector(HEALTH_LEXICON)
+const CTX: DetectContext = { sessionId: 'test', boundary: 'inbound' }
+
+function detect(text: string, previous?: string): Candidate[] {
+  return detector.detect(normalise(text), {
+    ...CTX,
+    previous: previous?.toLowerCase(),
+  }) as Candidate[]
+}
+
+/** Every candidate as `span:confidence`, with `/n` negated or `/h` hypothetical. */
+function read(text: string, previous?: string): string[] {
+  const n = normalise(text).text
+  return detect(text, previous).map(
+    (c) =>
+      `${n.slice(c.start, c.end)}:${c.confidence}${c.qualifier === undefined ? '' : `/${c.qualifier[0]}`}`,
+  )
+}
+
+type Case = readonly [text: string, expected: readonly string[], previous?: string]
+
+function table(cases: readonly Case[]): void {
+  for (const [text, expected, previous] of cases) {
+    it(previous === undefined ? text : `${text} (after: ${previous})`, () => {
+      expect(read(text, previous)).toEqual(expected)
+    })
+  }
+}
+
+describe('someone has it: hidden at the default 0.95', () => {
+  table([
+    ['ผมเป็นเบาหวานครับ', ['เบาหวาน:1']],
+    ['เป็นเบาหวานค่ะ', ['เบาหวาน:1']],
+    ['เบาหวานค่ะ', ['เบาหวาน:1'], 'มีโรคประจำตัวไหมคะ'],
+    ['แม่ผมเป็นมะเร็งระยะ 2', ['มะเร็ง:1']],
+    ['แม่มะเร็งระยะ 2', ['มะเร็ง:1']],
+    ['สามีผมความดันสูง', ['ความดันสูง:1']],
+    ['ผมเป็นเบาหวาน กินทุเรียนได้ไหม', ['เบาหวาน:1']],
+    ['ลูกค้าเป็นเบาหวาน', ['เบาหวาน:1']],
+    ['พ่อผมเป็นเบาหวาน ขอรายละเอียดประกันหน่อย', ['เบาหวาน:1']],
+    ['ผมไปคลินิกเบาหวานทุกเดือน', ['เบาหวาน:1']],
+    ['เคยเป็นวัณโรคครับ', ['วัณโรค:1']],
+    ['ผมเลือดกรุ๊ป O', ['O:1']],
+    ['ผมเป็นเบาหวาน ปกติกินยาทุกวัน', ['เบาหวาน:1']],
+    ['ผมกินยาเบาหวานอยู่ครับ', ['เบาหวาน:1']],
+    ['ผมเพิ่งรู้ว่าเป็นเบาหวาน', ['เบาหวาน:1']],
+    ['แม่รักษามะเร็งอยู่', ['มะเร็ง:1']],
+    ['ผมตรวจเจอเบาหวาน', ['เบาหวาน:1']],
+    ['หมอบอกว่าเป็นซึมเศร้า', ['ซึมเศร้า:1']],
+    ['คุณสมชายเป็นเบาหวาน', ['เบาหวาน:1']],
+    ['ลูกสาวเป็นหอบหืด', ['หอบหืด:1']],
+    ['แม่ไม่มีเงินรักษามะเร็ง', ['มะเร็ง:0.75']],
+    ['ผมเป็น DM ครับ', ['DM:1']],
+    ['ฉันติดเชื้อ HIV', ['ติดเชื้อ HIV:1']],
+  ])
+})
+
+describe('a list shares what was said of it', () => {
+  table([
+    ['ผมเป็นเบาหวานและความดันสูงครับ', ['เบาหวาน:1', 'ความดันสูง:1']],
+    ['แม่เป็นเบาหวาน, ความดัน, ไขมันสูง', ['เบาหวาน:1', 'ความดัน:1', 'ไขมันสูง:1']],
+    ['ผมไม่ได้เป็นเบาหวานและความดัน', ['เบาหวาน:0.6/n', 'ความดัน:0.6/n']],
+    ['ผมไม่ได้เป็นเบาหวาน แต่เป็นความดัน', ['เบาหวาน:0.6/n', 'ความดัน:1']],
+  ])
+})
+
+describe('denied or supposed: reported and labelled, never hidden at 0.95', () => {
+  table([
+    ['ผมไม่ได้เป็นเบาหวาน', ['เบาหวาน:0.6/n']],
+    ['ผมไม่เป็นเบาหวาน', ['เบาหวาน:0.6/n']],
+    ['ไม่มีโรคประจำตัวค่ะ', ['โรคประจำตัว:0.6/n']],
+    ['ตรวจเบาหวานแล้วไม่เจอครับ', []],
+    ['ผลตรวจ HIV ผลเป็นลบ', []],
+    ['ถ้าเป็นเบาหวานกินทุเรียนได้ไหม', ['เบาหวาน:0.6/h']],
+    ['ถ้าลูกเป็นเบาหวานต้องทำไงคะ', ['เบาหวาน:0.6/h']],
+    ['หากคุณเป็นเบาหวาน ควรตรวจตาทุกปี', ['เบาหวาน:0.6/h']],
+    ['กลัวเป็นมะเร็งค่ะ', ['มะเร็ง:0.6/h']],
+    ['โรคประจำตัวไม่มีค่ะ', ['โรคประจำตัว:0.6/n']],
+    ['เบาหวานไม่หายสักที', ['เบาหวาน:0.5']],
+  ])
+})
+
+describe('asked, not told', () => {
+  table([
+    // A word that says "has it" opens the sentence: the writer's own, unless it asks.
+    ['ฟอกไตสัปดาห์ละ 3 ครั้งค่ะ', ['ฟอกไต:1']],
+    ['กำลังทำคีโมอยู่ค่ะ ผมร่วงหมดเลย อยากได้วิก', ['คีโม:1']],
+    ['ตั้งครรภ์ 3 เดือนค่ะ ขอเลื่อนคลาสได้ไหม', ['ตั้งครรภ์:1']],
+    ['ฟอกไตที่ไหนดีคะ', ['ฟอกไต:0.75']],
+    ['คีโมมีผลข้างเคียงอะไรบ้าง', ['คีโม:0.75']],
+    ['ฉีดอินซูลินราคาเท่าไหร่', ['ฉีดอินซูลิน:0.75']],
+    ['ตั้งครรภ์ห้ามกินอะไรบ้าง', ['ตั้งครรภ์:0.75']],
+    ['น้ำตาลขึ้นต้องทำยังไง', ['น้ำตาลขึ้น:0.75']],
+    ['คีโมครั้งแรกต้องเตรียมตัวยังไงคะ', ['คีโม:0.75']],
+    ['คุณเป็นเบาหวานไหมคะ', ['เบาหวาน:0.5']],
+    ['คุณเป็นเบาหวาน ไหมคะ', ['เบาหวาน:0.5']],
+    ['มีใครเป็นเบาหวานไหม', []],
+  ])
+})
+
+describe('everyday illness and signs: reported, under 0.95 (Q3)', () => {
+  table([
+    ['ผมเป็นไข้หวัด', ['ไข้หวัด:0.85']],
+    ['แม่แอดมิทอยู่', ['แอดมิท:0.85']],
+    ['ผมลาป่วยครับ', ['ลาป่วย:0.85']],
+    ['ผมแพ้กุ้ง', ['แพ้กุ้ง:0.85']],
+    ['ผมเป็นโรคคาวาซากิครับ', ['คาวาซากิ:0.85']],
+  ])
+})
+
+describe('not about someone: not reported', () => {
+  table([
+    ['คลินิกเบาหวานเปิดกี่โมง', []],
+    ['สนใจประกันมะเร็งค่ะ', []],
+    ['คนที่เป็นเบาหวานควรกินอะไร', []],
+    ['ลูกค้าที่เป็นเบาหวานรับส่วนลด', []],
+    ['เรารับรักษาเบาหวานครับ', []],
+    ['ข่าวผู้ป่วยโควิดวันนี้ 500 ราย', []],
+    ['แมวผมเป็นเบาหวาน', []],
+    ['คอมผมติดเชื้อไวรัส', []],
+    ['ผมเป็นโรคอะไรครับ', []],
+    ['ผมเป็นโรคขี้เกียจ', []],
+    ['ผมเป็นโรคนี้มานานแล้วครับ', []],
+    ['ยอดไตรมาสนี้', []],
+    ['DM มาได้เลยครับ', []],
+    ['ยานี้มีคุณภาพ เป็นที่ยอมรับ ควบคุมเบาหวาน', ['เบาหวาน:0.5']],
+    ['วันนี้ท้องฟ้าแจ่มใส', []],
+    ['หวัดดีครับ', []],
+    ['หมายถึงอะไรครับ', []],
+    ['ยาเบาหวานราคาเท่าไหร่', []],
+  ])
+})
+
+describe('fields and forms', () => {
+  table([
+    ['{"name":"x","diagnosis":"Type 2 diabetes"}', ['Type 2 diabetes:1']],
+    ['{"underlying_disease":"ไม่มี"}', ['ไม่มี:0.6/n']],
+    ['{"order_history":"3 items"}', []],
+    ['โรคประจำตัว: เบาหวาน', ['เบาหวาน:1']],
+    ['O ค่ะ', ['O:1'], 'กรุ๊ปเลือดอะไรคะ'],
+  ])
+})
+
+describe('round 2: has, because, reports, forms', () => {
+  table([
+    ['ลูกชายอยู่อนุบาลค่ะ มีโรคหัวใจตั้งแต่กำเนิด', ['โรคหัวใจ:1']],
+    ['ส่งอาหารให้ยาย ท่านมีเบาหวาน', ['เบาหวาน:1']],
+    ['ขอพักงาน เพราะซึมเศร้าหนักช่วงนี้ครับ', ['ซึมเศร้า:1']],
+    ['สามีเสียชีวิตด้วยโรคหัวใจเมื่อปีที่แล้วค่ะ', ['โรคหัวใจ:1']],
+    ['ไรเดอร์รหัส R-4821 ตรวจพบมะเร็งปอด', ['มะเร็ง:1']],
+    ['🥺 เป็นไบโพลาร์ 💊 วันนี้ไม่ไหว', ['ไบโพลาร์:1']],
+    ['สวัสดีทุกคน เพิ่งรู้ว่าตัวเองมีไบโพลาร์', ['ไบโพลาร์:1']],
+    ['my sister is bipolar ค่ะ', ['bipolar:1']],
+    ['หนูมีโรคลูปัส ทำได้ไหมคะ', ['ลูปัส:1']],
+    ['ประกันสังคมครอบคลุมค่าฟอกไตตามเงื่อนไข', ['ฟอกไต:0.75']],
+    ['ต้องฉีดอินซูลินให้แมววันละสองเข็ม', []],
+    ['ask whether the customer is currently pregnant', ['pregnant:0.6/h']],
+    ['ท่านใดมีเบาหวาน', []],
+    ['patient_id=88; medical_history=hypertension; city=Bangkok', ['hypertension:1']],
+    ['name=Somchai&diagnosis=HIV&token=abc', ['HIV:1']],
+    ['<patient><dx>Asthma</dx></patient>', ['Asthma:1']],
+    ['idx=5', []],
+    ['แพ้อาหาร: ถั่วลิสง', ['ถั่วลิสง:0.85', 'แพ้อาหาร:0.85']],
+  ])
+})
+
+describe('linear time', () => {
+  it('100,000 characters full of terms', () => {
+    const text = 'ผมเป็นเบาหวานและความดันสูง '.repeat(4000).slice(0, 100_000)
+    const t = performance.now()
+    detect(text)
+    expect(performance.now() - t).toBeLessThan(4_000)
+  })
+
+  it('one term repeated with no space', () => {
+    const t = performance.now()
+    detect('เบาหวาน'.repeat(15_000))
+    detect('ผมเป็น'.repeat(16_000))
+    expect(performance.now() - t).toBeLessThan(4_000)
+  })
+})
+
+describe('in a guard', () => {
+  const KEY = 'k'.repeat(32)
+  const make = (entities: PolicyInput['entities'], extra: Partial<GuardOptions> = {}) => {
+    const events: AuditRecord[] = []
+    const guard = createGuard({
+      policy: definePolicy({ entitySet: '0.1', entities, allowlist: { exact: ['เบาหวาน'] } }),
+      hmacKey: KEY,
+      dictionaries: [HEALTH_LEXICON],
+      onAudit: (e) => events.push(e),
+      ...extra,
+    })
+    return { guard, events }
+  }
+
+  it('is read only when its word list is passed', () => {
+    const guard = createGuard({
+      policy: definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' }),
+      onAudit: () => {},
+    })
+    expect(guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text).toBe(
+      'ผมเป็นเบาหวานครับ',
+    )
+  })
+
+  it('a policy that names it with no word list reads nothing, and the audit says so', () => {
+    const events: AuditRecord[] = []
+    const guard = createGuard({
+      policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
+      onAudit: (e) => events.push(e),
+    })
+    expect(guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text).toBe(
+      'ผมเป็นเบาหวานครับ',
+    )
+    const loaded = events.find((e) => e.type === 'policy.loaded')
+    expect(loaded?.type === 'policy.loaded' && loaded.engine.entitiesSupported).not.toContain(
+      'HEALTH',
+    )
+  })
+
+  it('redacts, and the allowlist never lets it through', () => {
+    const { guard } = make({ HEALTH: { action: 'redact' } })
+    expect(guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text).toBe(
+      'ผมเป็น[ข้อมูลสุขภาพ]ครับ',
+    )
+  })
+
+  it('hashes every name of one condition alike', () => {
+    const { guard } = make({ HEALTH: { action: 'hash' } })
+    const a = guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text
+    const b = guard.processSync('ผมเป็น diabetes ครับ', { boundary: 'inbound' }).text
+    expect(a.slice(6, -4)).toBe(b.slice(7, -5))
+  })
+
+  it('writes no condition into the audit event', () => {
+    const { guard, events } = make({ HEALTH: { action: 'flag' } })
+    guard.processSync('แม่ผมเป็นมะเร็งค่ะ {"diagnosis":"asthma"}', { boundary: 'inbound' })
+    const log = JSON.stringify(events)
+    expect(log).toContain('"HEALTH"')
+    for (const word of ['มะเร็ง', 'asthma']) expect(log).not.toContain(word)
+  })
+})

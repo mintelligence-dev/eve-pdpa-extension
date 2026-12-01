@@ -58,6 +58,11 @@ export function canonicalValue(entity: EntityType, folded: string): string {
       // One name however it was spaced. Case is folded: Somchai and SOMCHAI are one person.
       return folded.replace(/\s+/g, ' ').trim().toLowerCase()
 
+    // Section 26. The detector gives a condition's group name where it knows
+    // one; this is the fallback, for a value read from a form field.
+    case 'HEALTH':
+      return folded.replace(/\s+/g, ' ').trim().toLowerCase()
+
     // Address.
     case 'ADDRESS':
       // Spacing and commas are how it was typed, not what it says.
