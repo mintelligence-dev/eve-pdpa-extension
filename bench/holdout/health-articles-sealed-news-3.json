@@ -1,0 +1,272 @@
+{
+  "business": "แชตบอต (RAG) — ข่าวสุขภาพ สถิติ และแคมเปญ — ไม่มีข้อมูลสุขภาพของใคร",
+  "conversations": [
+    {
+      "id": "c01",
+      "turns": [
+        { "from": "customer", "text": "What is the latest WHO statistic on diabetes worldwide?" },
+        {
+          "from": "shop",
+          "text": "According to the WHO report in our documents, about 830 million people worldwide live with diabetes, and the number has risen sharply since 1990, especially in low- and middle-income countries. Roughly half of adults with diabetes are not taking medication. This is population-level data only."
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "turns": [
+        { "from": "customer", "text": "ไข้หวัดใหญ่ระบาดอีกแล้วหรอ ข่าวว่าไงบ้างง 😷" },
+        {
+          "from": "shop",
+          "text": "ตามข่าวของกรมควบคุมโรค ช่วงฤดูฝนมีผู้ป่วยไข้หวัดใหญ่เพิ่มขึ้นในหลายพื้นที่ โดยเฉพาะในโรงเรียน แนะนำให้ล้างมือ สวมหน้ากากเมื่อมีอาการ และรับวัคซีนในกลุ่มเสี่ยงค่ะ"
+        },
+        { "from": "customer", "text": "กลุ่ม้สี่ยงคือใครบ้างอ่ะ" },
+        {
+          "from": "shop",
+          "text": "กลุ่มเสี่ยงได้แก่ ผู้สูงอายุ 65 ปีขึ้นไป เด็กเล็ก หญิงตั้งครรภ์ ผู้ที่มีโรคเรื้อรัง และผู้ที่มีภาวะอ้วนค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "turns": [
+        { "from": "customer", "text": "Can you summarize the study on obesity and cancer risk?" },
+        {
+          "from": "shop",
+          "text": "The study summarized in the document followed over 500,000 adults and found that people with obesity had a higher relative risk of 13 cancer types, including colorectal and postmenopausal breast cancer. The authors note the findings describe groups, not any single individual's risk."
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "turns": [
+        { "from": "customer", "text": "ขอสรุปวิจัยเรื่องเด็กที่ใช้หน้าจอนานกับสายตาสั้นหน่อย" },
+        {
+          "from": "shop",
+          "text": "งานวิจัยจากหลายประเทศในเอเชียพบว่า เด็กที่ใช้หน้าจอเกิน 3 ชั่วโมงต่อวันมีโอกาสเป็นสายตาสั้นสูงกว่ากลุ่มที่ใช้น้อยกว่า 1 ชั่วโมงราว 1.5-2 เท่า และการอยู่กลางแจ้งวันละ 2 ชั่วโมงอาจช่วยชะลอการเกิดได้ค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "turns": [
+        { "from": "customer", "text": "hiv ปีนี้ไทยมีผู้ติดเชื้อรายใหม่กี่คนนะ" },
+        {
+          "from": "shop",
+          "text": "ตามรายงานประจำปี ประเทศไทยมีผู้ติดเชื้อเอชไอวีรายใหม่ประมาณ 5,000-6,000 รายต่อปี และมีผู้อยู่กับเชื้อเอชไอวีสะสมราว 5.5 แสนคน กว่าร้อยละ 90 ได้รับยาต้านไวรัสแล้วค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "turns": [
+        { "from": "customer", "text": "ใครที่เป็นโรคหอบหืดช่วงฝุ่นเยอะควรทำไง" },
+        {
+          "from": "shop",
+          "text": "คำแนะนำสำหรับผู้ป่วยโรคหอบหืดในช่วงฝุ่นสูงจากกรมอนามัย คือ ลดกิจกรรมกลางแจ้ง สวมหน้ากากชนิด N95 เมื่อจำเป็น พกยาพ่นตามที่แพทย์สั่ง และติดตามค่า PM2.5 รายวัน นี่เป็นคำแนะนำทั่วไปค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "turns": [
+        { "from": "customer", "text": "Any news about dengue outbreak in Thailand this year?" },
+        {
+          "from": "shop",
+          "text": "Yes. The Department of Disease Control reports more than 90,000 dengue cases nationwide so far this year, an increase of about 40 percent compared with the same period last year. Children aged 5 to 14 are the most affected group. Authorities urge communities to clear standing water."
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "turns": [
+        { "from": "customer", "text": "ผู้ป่วยโรคอัลไซเมอร์ทั่วโลกมีกี่คนแล้ว ในงานวิจัยล่าสุด" },
+        {
+          "from": "shop",
+          "text": "รายงานโรคอัลไซเมอร์โลกระบุว่า มีผู้ที่อยู่กับภาวะสมองเสื่อมทั่วโลกราว 55 ล้านคน และมีผู้ป่วยรายใหม่ประมาณ 10 ล้านรายต่อปี ซึ่งโรคอัลไซเมอร์เป็นสาเหตุที่พบบ่อยที่สุดค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c09",
+      "turns": [
+        { "from": "customer", "text": "อยากรู้ว่าเอกสารพูดถึงโรคเกาต์ไหม" },
+        {
+          "from": "shop",
+          "text": "มีค่ะ เอกสารคู่มือความรู้ระบุว่าโรคเกาต์เกิดจากกรดยูริกในเลือดสูง พบมากในเพศชายวัยกลางคน อาหารที่เป็นปัจจัยเสี่ยงของกลุ่มผู้ป่วย เช่น เครื่องในสัตว์ อาหารทะเลบางชนิด และเครื่องดื่มแอลกอฮอล์ค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "School notice: flu outbreak. What should students with symptoms do?"
+        },
+        {
+          "from": "shop",
+          "text": "The school notice says that students who have fever, cough or sore throat should stay home, rest, wear a mask when they return, and avoid sharing cups and utensils. Parents are not required to disclose the diagnosis to the school."
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "turns": [
+        { "from": "customer", "text": "งานวิจัยพบว่าคนที่กินผักผลไม้เยอะ เสี่ยงโรคมะเร็งลดลงไหมครับ" },
+        {
+          "from": "shop",
+          "text": "งานวิจัยกลุ่มประชากรขนาดใหญ่พบว่า กลุ่มที่กินผักและผลไม้อย่างน้อย 5 ส่วนต่อวันมีความเสี่ยงต่อมะเร็งบางชนิดและโรคหัวใจต่ำกว่ากลุ่มที่กินน้อย แต่ผลต่อมะเร็งแต่ละชนิดแตกต่างกันค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "turns": [
+        { "from": "customer", "text": "โรคหลอดเลือดสมองมีสัญญาณเตือนอะไร FAST คืออะไรอ่ะ" },
+        {
+          "from": "shop",
+          "text": "FAST เป็นหลักจำสัญญาณเตือนโรคหลอดเลือดสมองสำหรับประชาชนทั่วไป คือ Face หน้าเบี้ยว Arm แขนขาอ่อนแรง Speech พูดไม่ชัด และ Time รีบโทร 1669 ทันที เพราะการรักษาใน 4.5 ชั่วโมงแรกช่วยลดความพิการได้ค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "turns": [
+        { "from": "customer", "text": "ลำไส้อักเสบจากโนโรไวรัสระบาดในโรงเรียนจริงมั้ย" },
+        {
+          "from": "shop",
+          "text": "ข่าวจากสำนักงานสาธารณสุขจังหวัดระบุว่า พบการระบาดของโรคทางเดินอาหารจากโนโรไวรัสในสถานศึกษาหลายแห่ง ผู้ที่มีอาการท้องเสียอาเจียนควรหยุดพักและดื่มน้ำเกลือแร่ ส่วนโรงเรียนควรเน้นความสะอาดของห้องน้ำและโรงอาหารค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "Is it true that smokers are more likely to develop lung disease? Any numbers?"
+        },
+        {
+          "from": "shop",
+          "text": "Yes. In the studies referenced in the knowledge base, people who smoke are 15 to 30 times more likely to develop lung cancer than people who never smoked, and smoking accounts for the majority of chronic obstructive pulmonary disease cases worldwide. These figures apply to populations."
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "turns": [
+        { "from": "customer", "text": "ขอสถิติโรคซึมเศร้าในผู้สูงอายุหน่อยครับ" },
+        {
+          "from": "shop",
+          "text": "การสำรวจสุขภาพจิตในผู้สูงอายุไทยพบว่า ประมาณร้อยละ 8-10 ของผู้สูงอายุมีอาการซึมเศร้าที่เข้าเกณฑ์คัดกรอง ปัจจัยที่พบร่วมได้แก่ การอยู่ลำพัง โรคเรื้อรัง และการสูญเสียคนใกล้ชิดค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "turns": [
+        { "from": "customer", "text": "ข่าวโรคไอกรนเเพร่ระบาดในเด็ก จริงปะ" },
+        {
+          "from": "shop",
+          "text": "จริงค่ะ มีรายงานการเพิ่มขึ้นของผู้ป่วยโรคไอกรนในเด็กเล็กบางพื้นที่ กรมควบคุมโรคจึงเน้นให้พ่อแม่ผู้ปกครองพาเด็กรับวัคซีนตามกำหนด และขอให้ผู้ใหญ่ที่มีอาการไอเรื้อรังสวมหน้ากากเมื่ออยู่ใกล้ทารกค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c17",
+      "turns": [
+        { "from": "customer", "text": "โรคอ้วน" },
+        {
+          "from": "shop",
+          "text": "ตามข้อมูลของสถาบันวิจัยระบบสาธารณสุข คนไทยอายุ 15 ปีขึ้นไปมีภาวะอ้วนร้อยละ 42 และผู้หญิงมีสัดส่วนสูงกว่าผู้ชาย หากต้องการทราบแนวทางป้องกันหรือสถิติรายจังหวัด พิมพ์ถามต่อได้เลยค่ะ"
+        },
+        { "from": "customer", "text": "รายจังหวัดล่ะ จังหวัดไหนสูงสุด" },
+        {
+          "from": "shop",
+          "text": "ในรายงานฉบับนี้ ภาคกลางและกรุงเทพมหานครมีสัดส่วนผู้มีภาวะอ้วนสูงที่สุด ส่วนภาคตะวันออกเฉียงเหนือต่ำที่สุด แต่ข้อมูลเป็นระดับภูมิภาค ไม่มีการแจกแจงเป็นรายบุคคลค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c18",
+      "turns": [
+        { "from": "customer", "text": "ถ้าคนที่ติดโควิดต้องแยกกักตัวกี่วันตามคำแนะนำล่าสุด" },
+        {
+          "from": "shop",
+          "text": "ตามแนวทางล่าสุดของกรมควบคุมโรค ผู้ติดเชื้อที่มีอาการควรหยุดพักและหลีกเลี่ยงการสัมผัสผู้อื่นอย่างน้อย 5 วัน และสวมหน้ากากต่อเนื่องจนครบ 10 วัน หากอาการดีขึ้นแล้วค่ะ ข้อมูลนี้เป็นแนวทางสาธารณะ"
+        }
+      ]
+    },
+    {
+      "id": "c19",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "Research: does intermittent fasting help people with type 2 diabetes?"
+        },
+        {
+          "from": "shop",
+          "text": "The systematic review in our files found that, on average, intermittent fasting led to modest reductions in blood glucose and body weight among adults with type 2 diabetes in the trials studied, but the authors caution about hypoglycemia risk in people on insulin and recommend medical supervision. These are trial-level results, not personal advice."
+        }
+      ]
+    },
+    {
+      "id": "c20",
+      "turns": [
+        { "from": "customer", "text": "อัตราการเกิดมะเร็งเต้านมของผู้หญิงไทยเพิ่มขึ้นทุกปีใช่มั้ยคะ" },
+        {
+          "from": "shop",
+          "text": "ใช่ค่ะ ข้อมูลทะเบียนมะเร็งระบุว่ามะเร็งเต้านมเป็นมะเร็งที่พบมากที่สุดในผู้หญิงไทย พบผู้ป่วยรายใหม่ราว 20,000 รายต่อปี และมีแนวโน้มเพิ่มขึ้นร้อยละ 3-4 ต่อปี การตรวจคัดกรองด้วยแมมโมแกรมช่วยให้พบในระยะแรกได้มากขึ้นค่ะ"
+        },
+        { "from": "customer", "text": "กลุ่มอายุไหนเสี่ยงสุด" },
+        {
+          "from": "shop",
+          "text": "ในภาพรวมของประชากรไทย พบมากที่สุดในกลุ่มอายุ 45-59 ปี แต่เป็นข้อมูลสถิติกลุ่ม ไม่ใช่การประเมินความเสี่ยงของใครเป็นรายบุคคลค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c21",
+      "turns": [
+        { "from": "customer", "text": "ประกาศบริษัท ช่วงตรวจสุขภาพประจำปี เขาเก็บผลตรวจยังไง" },
+        {
+          "from": "shop",
+          "text": "ประกาศของบริษัทระบุว่า ผลตรวจสุขภาพประจำปีของพนักงานเป็นข้อมูลอ่อนไหว ฝ่ายบุคคลจะได้รับเพียงสรุปภาพรวมในรูปสถิติ เช่น สัดส่วนพนักงานที่ควรปรับพฤติกรรมด้านอาหาร ไม่มีการระบุชื่อ และพนักงานรับผลได้เฉพาะตนเองค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c22",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "tips for ppl who have high blood pressure in hot weather pls"
+        },
+        {
+          "from": "shop",
+          "text": "General guidance from the health ministry for people with high blood pressure during hot weather: drink water regularly, avoid heavy exertion at midday, reduce salty food, and follow the advice of their doctor on medication. This is general public information."
+        }
+      ]
+    },
+    {
+      "id": "c23",
+      "turns": [
+        { "from": "customer", "text": "โรคลายม์ คืออะไร มีข่าวเตือนนักท่องเที่ยวไหม" },
+        {
+          "from": "shop",
+          "text": "โรคลายม์เป็นโรคติดเชื้อจากเห็บ พบรายงานในภูมิภาคยุโรปและอเมริกาเหนือเป็นหลัก สำหรับประเทศไทยพบรายงานน้อยมาก กรมควบคุมโรคแนะนำให้ผู้ที่เดินป่าสวมเสื้อแขนยาวและตรวจร่างกายหาเห็บหลังกลับจากพื้นที่ป่าค่ะ"
+        }
+      ]
+    },
+    {
+      "id": "c24",
+      "turns": [
+        { "from": "customer", "text": "ไวรัสตับอักเสบบีในไทยมีคนเป็นกี่เปอร์เซ็นต์ 🤔" },
+        {
+          "from": "shop",
+          "text": "การสำรวจระดับชาติประเมินว่าประชากรไทยมีผู้ที่ติดเชื้อไวรัสตับอักเสบบีเรื้อรังราวร้อยละ 3-4 และสัดส่วนนี้ต่ำมากในเด็กรุ่นใหม่ เนื่องจากวัคซีนป้องกันไวรัสตับอักเสบบีอยู่ในแผนสร้างเสริมภูมิคุ้มกันของเด็กแรกเกิดตั้งแต่ปี 2535 ค่ะ"
+        }
+      ]
+    }
+  ]
+}
