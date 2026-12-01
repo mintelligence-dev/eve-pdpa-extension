@@ -24,6 +24,7 @@ import {
   type PolicyInput,
   type TokenStore,
 } from '@eve-pdpa-extension/core'
+import { HEALTH_LEXICON } from '@eve-pdpa-extension/core/data'
 import type { LanguageModel } from 'ai'
 import type { ToolDefinition } from 'eve/tools'
 import { type GuardableChannel, withPdpaGuard } from './channel.js'
@@ -213,6 +214,9 @@ export function createPdpa(options: CreatePdpaOptions): Pdpa {
     hmacKey: hmac.value,
     tokenStore,
     onAudit: options.onAudit ?? auditToStdout,
+    // Health data (PDPA section 26) is read too: an agent runs on a server,
+    // where the word list's size costs nothing.
+    dictionaries: [HEALTH_LEXICON],
   })
   const sessionKey = session.value
   const purposes = new Set(

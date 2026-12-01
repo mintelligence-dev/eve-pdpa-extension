@@ -16,6 +16,7 @@ const NAMES_TH: Readonly<Record<EntityType, string>> = {
   PROMPTPAY: 'พร้อมเพย์',
   ADDRESS: 'ที่อยู่',
   PERSON_NAME: 'ชื่อ-นามสกุล',
+  HEALTH: 'ข้อมูลสุขภาพ',
 }
 
 const NAMES_EN: Readonly<Record<EntityType, string>> = {
@@ -31,6 +32,7 @@ const NAMES_EN: Readonly<Record<EntityType, string>> = {
   PROMPTPAY: 'a PromptPay ID',
   ADDRESS: 'an address',
   PERSON_NAME: "a person's name",
+  HEALTH: 'health information',
 }
 
 export type Language = 'th' | 'en'
