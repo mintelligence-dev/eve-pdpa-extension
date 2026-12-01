@@ -61,7 +61,7 @@ Then four edits:
 - `agent/instructions.md`: tells the model how to treat tokens and labels;
 - the policy: rules for the 0.2 types and the 0.2.0 schema.
 
-Needs eve 1.5 or a later 1.x, which `@eve-pdpa-extension/eve` 0.3.0 supports.
+Needs eve 1.5 or a later 1.x, which `@eve-pdpa-extension/eve` 0.3.0 and later support.
 
 ## Deploy to Vercel
 
