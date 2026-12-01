@@ -33,7 +33,7 @@ Or deploy the example eve agent to your own Vercel account. The button asks for 
 | [`packages/core`](packages/core) | The library your app calls on every message: detection, the six actions, tokens, audit. Zero dependencies | Node 18.18+, Deno, Bun, Cloudflare Workers, browsers | `npm install @eve-pdpa-extension/core` |
 | [`packages/cli`](packages/cli) | Scans old chat exports (JSONL, CSV, LINE OA) and checks a policy file, without writing code | Node 18.18+ | `npx @eve-pdpa-extension/cli scan chats.csv` |
 | [`packages/eve`](packages/eve) | An adapter for [eve](https://eve.dev) agents: wraps every channel, the model, the tools and the session | Node 24+, eve 1.5+ | `eve add` (see [Quick start](#quick-start)) |
-| [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet · coming in 0.3 |
+| [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet |
 | [`packages/mcp`](packages/mcp) | An MCP server with `pdpa_scan` and `pdpa_redact`, so an AI agent (Claude Code, Claude Desktop, Cursor) can find and hide personal data before text leaves it | Node 20+ | Not on npm yet |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | A complete eve agent for a Thai shop, set up with `eve add` | Your machine, or Vercel | `npm run dev` · [deploy your own](examples/pdpa-agent#deploy-to-vercel) |
 | [`examples/demo`](examples/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app), with the eve agent its last step talks to | Your browser · the agent on Vercel | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
@@ -136,18 +136,26 @@ No versions are promised, and the order may change.
 - **Policy files from disk** (`@eve-pdpa-extension/policy`): YAML and full validation. Node only, so it stays out of the zero-dependency core.
 - **Name detection with an NER model** (`@eve-pdpa-extension/ner`), kept out of core because a model is hundreds of MB. No model is chosen yet; every candidate's licence has to be checked first.
 
-### Release 0.3 status (sensitive data and more runtimes)
+### Release 0.3
 
-0.3 is not released. This table says what is started, what can start, and what cannot, from what has been measured.
+core and cli 0.3.0 bring:
+
+| Item | Where | Notes |
+|---|---|---|
+| PromptPay IDs, postal addresses, person names | core · `PROMPTPAY` `ADDRESS` `PERSON_NAME` | Names and addresses are found when something points to them; see Known limits above |
+| HTML report | cli · `eve-pdpa scan --html` | No real values, nothing loaded from outside, everything from the file escaped |
+| Browser mode | core · `createBrowserGuard` | Only `redact` `mask` `flag` `block` · a policy using `hash` or `tokenise` is refused at construction, since anyone can read a key or token in the browser · **Cannot:** stop a user who means to get around it, so the server always needs its own guard |
+| Streaming protection | core · `createStreamGuard` · `protectStream` | The tail of the stream is held back until the detectors see their context, and streamed output equals whole-message output at every split (seeded test) · **Cannot:** be free of latency, or recall text sent before a `block` fired |
+
+Planned, not in 0.3:
 
 | Item | Status | Notes |
 |---|---|---|
-| HTML report | **Started** · `eve-pdpa scan --html` | No real values, nothing loaded from outside, everything from the file escaped |
-| Browser mode | **Started** · `createBrowserGuard` | Only `redact` `mask` `flag` `block` · a policy using `hash` or `tokenise` is refused at construction, since anyone can read a key or token in the browser · **Cannot:** stop a user who means to get around it, so the server always needs its own guard |
-| Streaming protection | **Started** · `createStreamGuard` · `protectStream` | The tail of the stream is held back until the detectors see their context, and streamed output equals whole-message output at every split (seeded test) · **Cannot:** be free of latency, or recall text sent before a `block` fired · **Not done:** wiring into the eve adapter |
-| Sensitive data (section 26) | Some types only · scope needs team sign-off first | Health, religion, union membership, criminal record, disability, when tied to a person in the sentence · default `flag` · **Cannot with rules:** political opinion, sexual behaviour, ethnicity, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
+| Streaming in the eve adapter | Not started | `createStreamGuard` is not wired into `@eve-pdpa-extension/eve` yet |
+| Sensitive data (section 26) | Scope needs team sign-off first | Health, religion, union membership, criminal record, disability, when tied to a person in the sentence · default `flag` · **Cannot with rules:** political opinion, sexual behaviour, ethnicity, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
 | Negation awareness | **Blocked** | Needs the sensitive types first, and legal must decide whether "ผมไม่ได้เป็นเบาหวาน" must be protected |
 | Thai NER (optional) | **Blocked** | The base model's licence must be confirmed and a run on real LINE OA chats must show it is worth it · measured today it masks about 40% of names in synthetic chats · not in `core`, not in the browser |
+| middleware and mcp on npm | Not released | Both are in this repository and tested |
 
 ## Repository layout
 
@@ -156,7 +164,7 @@ packages/core/            @eve-pdpa-extension/core   zero deps · every runtime 
 packages/cli/             @eve-pdpa-extension/cli    Node only
 packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
 packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
-packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet (0.3)
+packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet
 packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
 examples/demo/            the live demo · Next.js + Mintel UI · with an eve agent in agent/ · hosted on Vercel
 examples/pdpa-agent/      a runnable eve agent, installed from npm · Deploy to Vercel button
