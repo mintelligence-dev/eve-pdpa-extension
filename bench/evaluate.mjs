@@ -9,6 +9,7 @@
 //   FN  a value not found, or not found in full — partial counts as missed
 // Overreach (found more than the value) is a TP, reported on its own.
 import { readFileSync, writeFileSync } from 'node:fs'
+import { HEALTH_LEXICON } from '../packages/core/dist/data/index.js'
 import * as core from '../packages/core/dist/index.js'
 
 const here = (p) => new URL(p, import.meta.url)
@@ -24,6 +25,7 @@ const MEASURED = [
   'LICENSE_PLATE',
   'DATE_OF_BIRTH',
   'PASSPORT',
+  'HEALTH',
 ]
 const THRESHOLD = 0.95
 
@@ -34,7 +36,22 @@ const policy = core.definePolicy({
     MEASURED.map((e) => [e, { action: 'redact', minConfidence: THRESHOLD }]),
   ),
 })
-const guard = core.createGuard({ policy, onAudit: () => {} })
+const guard = core.createGuard({ policy, dictionaries: [HEALTH_LEXICON], onAudit: () => {} })
+
+/**
+ * HEALTH slots carry a row (generate.mjs). plain, terse and form are health
+ * data and scored. negated and hypothetical wait on Q1 — whether "I don't have
+ * X" is health data — so they are left out of the main table and shown both
+ * ways below. decoy-* rows name a condition and are not about anyone: a find
+ * there is an FP.
+ */
+const OPEN_ROWS = new Set(['negated', 'hypothetical'])
+const isOpen = (s) => s.entity === 'HEALTH' && OPEN_ROWS.has(s.row)
+const isGold = (s) =>
+  MEASURED.includes(s.entity) &&
+  !(s.entity === 'HEALTH' && (isOpen(s) || s.row.startsWith('decoy')))
+/** Articles in the RAG set talk about conditions and hold no one's health data. */
+const ARTICLES = 'health-articles'
 
 const HOLDOUT = process.argv.includes('--holdout')
 // --context passes each message's preceding message from the other side, as an
@@ -62,6 +79,14 @@ const decoys = {}
 const decoyExamples = []
 const fpExamples = Object.fromEntries(MEASURED.map((e) => [e, []]))
 const fnExamples = Object.fromEntries(MEASURED.map((e) => [e, []]))
+/** HEALTH values by row: how many were found (any overlap counts, as in edge.mjs). */
+const healthRows = {}
+/**
+ * Messages with no HEALTH value, by template turn. Rounds repeat a turn with
+ * other values around the same words, so a turn counts once: flagged if any
+ * round flags it.
+ */
+const quiet = new Map()
 
 const covers = (p, g) => p.start <= g.start && p.end >= g.end
 const overlaps = (p, g) => p.start < g.end && g.start < p.end
@@ -76,7 +101,8 @@ for (const row of rows) {
       ...(WITH_CONTEXT && row.prevOther ? { context: row.prevOther } : {}),
     })
     .findings.map((f) => ({ entity: f.entity, start: f.start, end: f.end }))
-  const gold = row.spans.filter((s) => MEASURED.includes(s.entity))
+  const gold = row.spans.filter(isGold)
+  const open = row.spans.filter(isOpen)
   bySet[row.set] ??= blank()
 
   for (const g of gold) {
@@ -93,7 +119,9 @@ for (const row of rows) {
     for (const b of buckets) bump(b, 'gold')
 
     const same = found.filter((p) => p.entity === g.entity && overlaps(p, g))
-    const hit = same.find((p) => covers(p, g))
+    // Where a condition's name ends is a judgement call (มะเร็ง or มะเร็งเต้านม):
+    // for HEALTH any overlap counts, as in edge.mjs.
+    const hit = same.find((p) => covers(p, g)) ?? (g.entity === 'HEALTH' ? same[0] : undefined)
     if (hit) {
       for (const b of buckets) bump(b, 'tp')
       if (hit.start < g.start || hit.end > g.end) bump(byEntity[g.entity], 'overreach')
@@ -125,9 +153,27 @@ for (const row of rows) {
     }
   }
 
+  for (const h of row.spans.filter((s) => s.entity === 'HEALTH')) {
+    healthRows[h.row] ??= { count: 0, found: 0 }
+    healthRows[h.row].count++
+    if (found.some((p) => p.entity === 'HEALTH' && overlaps(p, h))) healthRows[h.row].found++
+  }
+
+  const healthSpans = row.spans.filter((s) => s.entity === 'HEALTH' && !s.row.startsWith('decoy'))
+  if (healthSpans.length === 0) {
+    const turn = row.id.replace(/\/r\d+\//, '/')
+    const flagged = found.some((p) => p.entity === 'HEALTH')
+    const prior = quiet.get(turn)
+    quiet.set(turn, {
+      articles: row.set === ARTICLES,
+      flagged: flagged || (prior?.flagged ?? false),
+    })
+  }
+
   for (const p of found) {
     if (!MEASURED.includes(p.entity)) continue
     if (gold.some((g) => g.entity === p.entity && overlaps(p, g))) continue
+    if (p.entity === 'HEALTH' && open.some((g) => overlaps(p, g))) continue
     bump(byEntity[p.entity], 'fp')
     bump(byBoundary[row.boundary], 'fp')
     bump(bySet[row.set], 'fp')
@@ -150,6 +196,46 @@ const total = Object.values(byEntity).reduce((a, b) => {
   return a
 }, blank())
 
+/** One-sided upper confidence limit for k successes in n, by bisection on the binomial CDF. */
+function upperBound(k, n, alpha = 0.05) {
+  if (n === 0) return 1
+  const cdf = (p) => {
+    let term = (1 - p) ** n
+    let sum = term
+    for (let i = 1; i <= k; i++) {
+      term *= ((n - i + 1) / i) * (p / (1 - p))
+      sum += term
+    }
+    return sum
+  }
+  let lo = k / n
+  let hi = 1
+  for (let i = 0; i < 60; i++) {
+    const mid = (lo + hi) / 2
+    if (cdf(mid) > alpha) lo = mid
+    else hi = mid
+  }
+  return hi
+}
+const per1000 = (x) => (1000 * x).toFixed(1)
+const quietRows = [
+  ['chat templates', (q) => !q.articles],
+  ['health articles (RAG)', (q) => q.articles],
+  ['all', () => true],
+]
+  .map(([name, keep]) => {
+    const qs = [...quiet.values()].filter(keep)
+    const k = qs.filter((q) => q.flagged).length
+    return {
+      name,
+      n: qs.length,
+      k,
+      rate: per1000(k / qs.length),
+      upper: per1000(upperBound(k, qs.length)),
+    }
+  })
+  .filter((r) => r.n > 0)
+
 const L = []
 L.push(
   HOLDOUT
@@ -162,7 +248,7 @@ L.push(
 )
 L.push('')
 L.push(
-  `engine ${core.VERSION} · policy ${policy.hash} · threshold ${THRESHOLD} · detectors ${core.BUILTIN_DETECTORS.map((d) => d.id).join(', ')}`,
+  `engine ${core.VERSION} · policy ${policy.hash} · threshold ${THRESHOLD} · detectors ${core.BUILTIN_DETECTORS.map((d) => d.id).join(', ')} · dictionary ${HEALTH_LEXICON.id} ${HEALTH_LEXICON.version}`,
 )
 L.push(
   `${rows.length} messages (${rows.filter((r) => r.boundary === 'inbound').length} inbound, ${rows.filter((r) => r.boundary === 'outbound').length} outbound) · ${total.gold} values of the measured entities`,
@@ -228,6 +314,32 @@ for (const [k, b] of Object.entries(decoys).sort())
   )
 for (const x of decoyExamples) L.push(`- ${x.replace(/\n/g, ' ')}`)
 L.push('')
+L.push('## HEALTH by row')
+L.push('')
+L.push(
+  'Any overlap with the marked words counts as found. `negated` and `hypothetical` are not in the table above: whether they are health data waits on Q1, so both readings are given. `decoy-*` rows name a condition that is about no one (a clinic, a product, a talk); every find there is an FP above.',
+)
+L.push('')
+L.push('| row | values | found | if health: recall | if not health: false flags |')
+L.push('|---|---:|---:|---:|---:|')
+for (const [k, b] of Object.entries(healthRows).sort()) {
+  const undecided = OPEN_ROWS.has(k)
+  const decoy = k.startsWith('decoy')
+  L.push(
+    `| ${k} | ${b.count} | ${b.found} | ${decoy ? '—' : pct(b.found, b.count)} | ${undecided || decoy ? b.found : '—'} |`,
+  )
+}
+L.push('')
+L.push('## HEALTH false flags per 1,000 messages')
+L.push('')
+L.push(
+  'Messages that hold no health value, each template turn counted once however many rounds ran. A message is flagged when any HEALTH finding is made in it. The bound is the one-sided 95% upper limit (Clopper–Pearson); with 0 flagged it is about 3 / N.',
+)
+L.push('')
+L.push('| messages | N | flagged | per 1,000 | 95% upper bound per 1,000 |')
+L.push('|---|---:|---:|---:|---:|')
+for (const r of quietRows) L.push(`| ${r.name} | ${r.n} | ${r.k} | ${r.rate} | ${r.upper} |`)
+L.push('')
 L.push('## Recall when the message is only the value')
 L.push('')
 L.push(
@@ -269,6 +381,10 @@ for (const e of MEASURED) {
     `${e.padEnd(17)} ${String(b.gold).padStart(6)}  ${precision(b).padStart(9)}  ${recall(b).padStart(6)}   ${String(b.partial).padStart(7)}  ${String(b.crossType).padStart(10)}`,
   )
 }
+for (const r of quietRows)
+  console.log(
+    `HEALTH false flags, ${r.name}: ${r.k} of ${r.n} messages · ${r.rate} per 1,000 (95% upper ${r.upper})`,
+  )
 console.log(`value-only replies: ${valueOnly.gold} · recall ${recall(valueOnly)}`)
 const group = (name) =>
   Object.values(byStyle)
