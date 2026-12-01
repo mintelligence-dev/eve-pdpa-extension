@@ -27,7 +27,7 @@ export type {
 export { createPdpa } from './create-pdpa.js'
 export type { PdpaConfigErrorCode } from './errors.js'
 export { PdpaBlockedError, PdpaConfigError } from './errors.js'
-export type { PdpaHookOptions, UnmaskedInfo } from './hook.js'
+export type { PdpaHookEvent, PdpaHookOptions, UnmaskedInfo } from './hook.js'
 export { pdpaHook } from './hook.js'
 export type { GuardModelOptions } from './model.js'
 export { guardModel } from './model.js'

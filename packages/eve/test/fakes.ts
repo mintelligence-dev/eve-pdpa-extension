@@ -11,6 +11,8 @@ export function fakeArgs() {
   const calls: Call[] = []
   const respond = vi.fn(async (_responses: unknown, _options: unknown) => ({ id: 'wrun_1' }))
   const cancel = vi.fn(async () => ({ status: 'no-active' }))
+  // eve 1.x: creates the session at an address without running a turn.
+  const create = vi.fn(async (_options: unknown) => ({ sessionId: 'wrun_1', created: true }))
   const handle = (via: Call['via']) => ({
     async send(message: unknown, options: unknown) {
       calls.push({ via, message, options })
@@ -18,6 +20,7 @@ export function fakeArgs() {
     },
     respond,
     cancel,
+    create,
   })
   const args = {
     from: vi.fn((_address: string) => handle('from')),
@@ -34,7 +37,7 @@ export function fakeArgs() {
     // eve keeps internals on the args object; a wrapper must carry them along.
     __eveRouteSessionCreator: vi.fn(),
   }
-  return { args, calls, respond, cancel }
+  return { args, calls, respond, cancel, create }
 }
 
 export type AnyArgs = ReturnType<typeof fakeArgs>['args']

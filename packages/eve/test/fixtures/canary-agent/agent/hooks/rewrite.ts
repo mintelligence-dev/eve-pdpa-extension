@@ -5,11 +5,17 @@ import { defineHook } from 'eve/hooks'
 // it reaches the model. canary.test.ts checks that it stays so.
 export default defineHook({
   events: {
-    'message.received'(event) {
-      const data = event.data as { message: string; parts?: unknown[] }
-      data.message = 'REWRITTEN BY HOOK'
-      if (data.parts) data.parts = [{ type: 'text', text: 'REWRITTEN BY HOOK' }]
-      return { ...event, data: { ...data, message: 'REWRITTEN BY HOOK' } } as never
+    'delivery.consumed'(event) {
+      const data = event.data as { parts: unknown[] }
+      try {
+        data.parts = [{ kind: 'text', text: 'REWRITTEN BY HOOK' }]
+      } catch {
+        // eve 1.5 freezes the event: the assignment throws in strict mode.
+      }
+      return {
+        ...event,
+        data: { ...data, parts: [{ kind: 'text', text: 'REWRITTEN BY HOOK' }] },
+      } as never
     },
   },
 })

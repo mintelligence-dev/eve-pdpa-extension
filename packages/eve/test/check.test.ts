@@ -42,7 +42,7 @@ import { pdpa } from '../lib/pdpa.js'
 
 export default withPdpaGuard(telegramChannel({}), { ...pdpa, channelName: 'telegram' })
 `,
-  'node_modules/eve/package.json': '{ "name": "eve", "version": "0.80.1" }',
+  'node_modules/eve/package.json': '{ "name": "eve", "version": "1.5.0" }',
 }
 
 const dirs: string[] = []
@@ -156,12 +156,18 @@ export default defineAgent({
     expect(r.out).toContain('UPSTASH_REDIS_REST_TOKEN')
   })
 
-  it('fails eve 1.0.0-rc.1, and eve not installed (U-CHK-7)', () => {
-    const rc = check(
-      project({ 'node_modules/eve/package.json': '{ "name": "eve", "version": "1.0.0-rc.1" }' }),
-    )
-    expect(rc.code).toBe(1)
-    expect(rc.out).toContain('eve 1.0.0-rc.1 is installed')
+  it('fails eve 0.80, eve 1.4, eve 2, and eve not installed (U-CHK-7)', () => {
+    for (const version of ['0.80.1', '1.4.0', '2.0.0']) {
+      const r = check(
+        project({ 'node_modules/eve/package.json': `{ "name": "eve", "version": "${version}" }` }),
+      )
+      expect(r.code).toBe(1)
+      expect(r.out).toContain(`eve ${version} is installed`)
+    }
+    expect(
+      check(project({ 'node_modules/eve/package.json': '{ "name": "eve", "version": "1.6.0" }' }))
+        .out,
+    ).not.toContain('is installed;')
     expect(check(project({ 'node_modules/eve/package.json': null })).code).toBe(1)
   })
 

@@ -79,10 +79,13 @@ async function conversation(text: string, guard = makeGuard(TOKENISE), address =
   // eve runs the agent's hooks on the recorded message, in the session.
   await (
     pdpaHook({ guard: guard.guard, sessionKey: SESSION_KEY }).events?.[
-      'message.received'
+      'delivery.consumed'
     ] as Function
   )(
-    { type: 'message.received', data: { message: recorded, sequence: 1, turnId: 't' } },
+    {
+      type: 'delivery.consumed',
+      data: { deliveryId: 'd', turnId: 't', parts: [{ kind: 'text', text: recorded }] },
+    },
     {
       cancel: vi.fn(),
       channel: { kind: 'http', continuationToken: `${SLACK.channelName}:${address}` },

@@ -99,19 +99,28 @@ export async function history(
   sessionId: string,
 ): Promise<{ type: string; data?: any }[]> {
   const text = await (await fetch(`${base}/eve/v1/session/${sessionId}/stream?follow=false`)).text()
+  // eve 1.x (stream v27): a stored line holds a group of facts, a progress
+  // record one streamed event; heartbeats hold neither.
   return text
     .split('\n')
     .filter((line) => line.trim().startsWith('{'))
     .map((line) => JSON.parse(line))
+    .flatMap((record) =>
+      Array.isArray(record?.facts) ? record.facts : record?.progress ? [record.progress] : [],
+    )
 }
 
-/** Waits until the session has parked `turns` times. */
+/** Waits until `turns` turns have ended (`turn.settled`, eve 1.x). */
 export async function settled(base: string, sessionId: string, turns = 1, ms = 20_000) {
   const deadline = Date.now() + ms
   for (;;) {
     const events = await history(base, sessionId)
-    if (events.filter((e) => e.type === 'session.waiting').length >= turns) return events
-    if (events.some((e) => e.type === 'session.failed')) throw new Error('session failed')
+    const ended = events.filter((e) => e.type === 'turn.settled')
+    if (ended.some((e) => e.data?.outcome === 'failed')) throw new Error('turn failed')
+    if (events.some((e) => e.type === 'session.ended' && e.data?.outcome === 'failed')) {
+      throw new Error('session failed')
+    }
+    if (ended.length >= turns) return events
     if (Date.now() > deadline) throw new Error(`turn did not settle in ${ms} ms`)
     await sleep(200)
   }

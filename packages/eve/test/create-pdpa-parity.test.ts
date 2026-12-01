@@ -110,8 +110,8 @@ describe.each([
           },
         ],
         adapter: {
-          'message.completed': (data: unknown) => {
-            posted.push(data)
+          'content.completed': (event: { data: unknown }) => {
+            posted.push(event.data)
           },
         },
       },
@@ -132,8 +132,11 @@ describe.each([
     expect(calls).toHaveLength(1)
 
     // The hook stores the session's pdpa id, as eve runs it on the recorded message.
-    await w.hook.events['message.received'](
-      { type: 'message.received', data: { message: recorded, sequence: 1, turnId: 't' } },
+    await w.hook.events['delivery.consumed'](
+      {
+        type: 'delivery.consumed',
+        data: { deliveryId: 'd', turnId: 't', parts: [{ kind: 'text', text: recorded }] },
+      },
       {
         cancel: vi.fn(),
         channel: { kind: 'http', continuationToken: `slack:${ADDRESS}` },
@@ -174,8 +177,11 @@ describe.each([
     expectNoLeak(prompts, [PHONE])
 
     // Out: a reply holding the token posts its display form.
-    await channel.adapter['message.completed'](
-      { message: `ส่งไปที่ ${token} แล้ว` },
+    await channel.adapter['content.completed'](
+      {
+        type: 'content.completed',
+        data: { partId: 'p', kind: 'text', phase: 'reply', value: `ส่งไปที่ ${token} แล้ว` },
+      },
       {
         session: { id: 'wrun_C1' },
       },
