@@ -1,7 +1,7 @@
 /**
  * 76 of the 77 provinces, and the spellings a customer types for Bangkok and
  * Ayutthaya. Names of places, not a dictionary of people: there is nothing here
- * to license (data/LICENCES.md). Read by the address detector, and by the plate
+ * to license (docs/data-licences.md). Read by the address detector, and by the plate
  * detector when it is merged.
  *
  * "เลย" is left out. It is a province and also "at all" and "already", and a

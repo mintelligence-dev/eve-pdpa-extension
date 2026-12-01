@@ -58,8 +58,8 @@
     "node": ">=24"
   },
   "scripts": {
-    "prepack": "node ../../scripts/copy-legal.mjs",
-    "build": "eve extension build && node ../../scripts/build-eve-registry.mjs",
+    "prepack": "node ../../tools/scripts/copy-legal.mjs",
+    "build": "eve extension build && node ../../tools/scripts/build-eve-registry.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run --root ../.. packages/eve/test",
     "check:pack": "publint --strict && attw --pack --profile esm-only"

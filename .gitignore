@@ -17,15 +17,15 @@ coverage/
 # only: packages/http/docs is what callers build against, and is tracked.
 /docs/
 
-# Generated benchmark data and report (bench/generate.mjs, bench/evaluate.mjs)
-bench/out/
+# Generated benchmark data and report (tools/bench/generate.mjs, tools/bench/evaluate.mjs)
+tools/bench/out/
 
-# The eve package's registry, built from packages/eve/registry by scripts/build-eve-registry.mjs
+# The eve package's registry, built from packages/eve/registry by tools/scripts/build-eve-registry.mjs
 packages/eve/r/
 # Copies of packages/eve/test/fixtures/easy-agent that easy-agent.test.ts runs and removes
 packages/eve/test/fixtures/.tmp-*/
 
-# Copied from the root by scripts/copy-legal.mjs on pack
+# Copied from the root by tools/scripts/copy-legal.mjs on pack
 packages/*/LICENSE
 
 # Claude Code agents, hooks and skills for this machine (edge-loop, user-bench) — kept local
@@ -34,7 +34,7 @@ packages/*/LICENSE
 # Vercel project link
 .vercel/
 
-# Next.js (apps/demo)
+# Next.js (examples/demo)
 .next/
 next-env.d.ts
-apps/demo/out/
+examples/demo/out/

@@ -6,7 +6,7 @@ import { squeezing } from './squeeze.js'
  * A person's name, found from what stands in front of it.
  *
  * No list of Thai names ships with core: one would have to be licensed for
- * commercial use (data/LICENCES.md), would be out of date the day it was
+ * commercial use (docs/data-licences.md), would be out of date the day it was
  * built, and could never hold every surname. So no name is recognised by being
  * a name. A name is claimed when the sentence introduces it:
  *
