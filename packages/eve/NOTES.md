@@ -1,4 +1,8 @@
-# eve API notes — verified against eve 0.80.1
+# eve API notes
+
+The first two parts were verified against eve 0.80.1; the last, *Run 3*, against eve 1.5.0, and it overrides them where they differ.
+
+## Run 1 — eve 0.80.1
 
 Read from the installed package (`node_modules/eve/docs/` and the `.d.ts`/`.js`
 under `node_modules/eve/dist/src/`) on 19 October 2026. eve is beta; re-check
@@ -110,3 +114,57 @@ The template still registers the hook as **`agent/hooks/pdpa.ts` with `pdpaHook(
 ## Hooks cannot mask (spec 2.8)
 
 `test/canary.test.ts` runs `test/fixtures/canary-agent`, whose hook mutates `event.data`, replaces its parts and returns a changed copy on `message.received`. eve 0.80.1's mock model still receives the original message. If that test fails, eve has started letting hooks change input.
+
+
+---
+
+# Run 3 — eve 1.5.0 (1 December 2026)
+
+Read from the installed package (`node_modules/eve/docs/guides/upgrade/*`, `dist/src/public/channels/*`, `dist/src/channel/surface.js`, `dist/src/protocol/session-events/families/*.d.ts`) and from the channel values themselves. Re-check before moving the peer range.
+
+## What changed for this package
+
+| Area | eve 0.80.1 | eve 1.5.0 |
+|---|---|---|
+| Session events | stream v26: `message.received`, `message.completed`, `input.requested`, `actions.requested`, `session.completed`/`failed` | stream v27: `delivery.consumed`, `content.completed` (check `kind` and `phase`), `interaction.opened`, `call.requested`, `session.ended` (check `outcome`) |
+| Handler signature on a channel's `adapter` | `(data, ctx)` | `(event, ctx)`: payload in `event.data`, plus `event.scope`; `ctx` has `session`, `channel`, `view`, `position`, `waitUntil` |
+| Answers | `{ requestId, optionId?, text? }`, HTTP field `inputResponses` | `{ interactionId, optionId?, text? }`, HTTP field `answers`; denial option id `deny` |
+| Send options with text | `context`, `title` | also `history` (`{ id?, role, text }[]`) and, on channel sends, `answerText` |
+| `ChannelSource` | `send`, `respond` | also `create({ auth, history?, title? })`: a session without a turn |
+| `send()` returns | the `Session` | a `Delivery` (`sessionId`, `deliveryId`) |
+| HTTP create fields | — | `message`, `clientContext`, `outputSchema`, `operationId`, `callback`, `protocolVersion`, `capabilities`, `stubs`, `forwardedPrincipal`; unknown fields are refused with 400 |
+| HTTP follow-up fields | — | `inbox`, `message`, `answers`, `clientContext`, `outputSchema`, `turnPolicy`, `callback`, `forwardedPrincipal`, `idempotencyKey` |
+| Stream on `GET …/stream` | one event per line | `{ at, facts: [...] }` per stored line, `{ progress: {...} }` per streamed record, `{ $eve: "heartbeat" }` |
+| Hooks rewriting input | not possible | still not possible: `canary.test.ts` passes on 1.5.0 |
+
+## Where the built-in channels post from
+
+The adapter still has one handler per event, plus `deliver` (inbound) and `committed` (once per stored line).
+
+- **Telegram, Teams, Discord, GitHub (and Twilio)** use `surfaceEvents` (`dist/src/channel/surface.js`):
+  - `content.completed` posts `replyTextOf(event.data)`.
+  - `turn.settled` and `session.ended` post a failure notice from `event.data`.
+  - `call.requested` only shows typing.
+  - `interaction.opened`, `interaction.settled` and `committed` build cards from `sessionTables(ctx.view)`.
+- **Slack:**
+  - `content.delta`: a text delta only counts characters; a reasoning delta is posted.
+  - `content.completed`: the reply, narration as a status, and reasoning.
+  - `call.requested` and `call.progress`: status labels from `event.data` (`callLabel` reads `capability.label`).
+  - Interaction, response and task cards, `model.settled` and `call.settled` read the view.
+- **Linear:** interactions and `committed` read the view.
+- **Chat SDK bridge:**
+  - With `streaming`, `content.delta` posts and edits text.
+  - Without any delta, `content.completed` posts the reply whole.
+  - Prompts come through `committed`, from the view.
+- **An approval's `interaction.opened` event** carries `request` (`kind`, `prompt` such as "Approve Otp send?", options, `display`, `allowFreeform`) and `subject: { callId }`. The call's input is not in the event: a card that shows it reads it from the record.
+
+## Decisions
+
+- **Mask the event, not the view.**
+  - A masked `SessionView` could be forged through the snapshot registry (`globalThis[Symbol.for("eve.session-view-registry.v1")]`).
+  - But a table this package missed, or one a later eve adds, would leak with no error, so it is not done.
+  - The record holds only what the inbound, tool and model guards let through, so record-built cards can show a token but no value.
+  - Hence the rule: a tokenising policy plus record-built handlers needs `allowRawTokensInOutput`.
+- **Drop `content.delta`.** No channel loses its reply: Slack posts on `content.completed`, and the Chat SDK bridge posts the whole reply when no stream was started.
+- **The adapter check is an allowlist** of rewritten, dropped and record-only handler keys. Non-handler keys are `kind`, `state`, `fetchFile`, `uploadPolicy`, `instrumentation`, `createAdapterContext` and `deliver`.
+- **eve 1.5 has a documented `deliver(payload, channel)` hook** that sees every send and respond, and could replace the route-argument wrapping. Not adopted in 0.3.0: the route wrapping is proven by the existing tests, and moving inbound masking is a separate change.

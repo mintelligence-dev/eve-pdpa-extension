@@ -32,7 +32,7 @@ Or deploy the example eve agent to your own Vercel account. The button asks for 
 |---|---|---|---|
 | [`packages/core`](packages/core) | The library your app calls on every message: detection, the six actions, tokens, audit. Zero dependencies | Node 18.18+, Deno, Bun, Cloudflare Workers, browsers | `npm install @eve-pdpa-extension/core` |
 | [`packages/cli`](packages/cli) | Scans old chat exports (JSONL, CSV, LINE OA) and checks a policy file, without writing code | Node 18.18+ | `npx @eve-pdpa-extension/cli scan chats.csv` |
-| [`packages/eve`](packages/eve) | An adapter for [eve](https://eve.dev) agents: wraps every channel, the model, the tools and the session | Node 24+, eve 0.80.x | `eve add` (see [Quick start](#quick-start)) |
+| [`packages/eve`](packages/eve) | An adapter for [eve](https://eve.dev) agents: wraps every channel, the model, the tools and the session | Node 24+, eve 1.5+ | `eve add` (see [Quick start](#quick-start)) |
 | [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet · coming in 0.3 |
 | [`packages/mcp`](packages/mcp) | An MCP server with `pdpa_scan` and `pdpa_redact`, so an AI agent (Claude Code, Claude Desktop, Cursor) can find and hide personal data before text leaves it | Node 20+ | Not on npm yet |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | A complete eve agent for a Thai shop, set up with `eve add` | Your machine, or Vercel | `npm run dev` · [deploy your own](examples/pdpa-agent#deploy-to-vercel) |
@@ -77,10 +77,10 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 
 ### Protect an eve agent
 
-Needs Node 24 or later and an eve 0.80.x agent (`npx eve@0.80.1 init my-agent`).
+Needs Node 24 or later and an eve agent on eve 1.5 or a later 1.x (`npx eve@latest init my-agent`). For eve 0.80.x, use `@eve-pdpa-extension/eve@0.2.0`.
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.0/r/pdpa.json --overwrite
 ```
 
 This writes a policy, wraps the channel and adds the session hook. Then wrap your model in `agent/agent.ts` and set two keys. The [eve README](packages/eve/README.md#install-in-3-steps) has the three steps; [`examples/pdpa-agent`](examples/pdpa-agent) is a finished agent made exactly this way.
@@ -123,7 +123,7 @@ It reports what personal data the file holds, per type and line, and never print
 
 - Names and addresses are found only when something points to them: a name needs a title (นาย, นางสาว, a rank, Mr, Dr …), an introduction ("ผมชื่อ", "my name is"), a form label, or to be the answer to a question that asked for one · an address must hold three kinds of part (house number, soi, tambon, amphoe, province, postcode), or two with a word such as "ที่อยู่" or "address" · a bare name in the middle of a sentence, a nickname, and a place named with no labels are not found (that needs NER).
 - Bank accounts, phone numbers without a leading 0, license plates, dates of birth and passport numbers need a cue word such as "เลขบัญชี" or "วันเกิด", or the other side's question passed as `context`.
-- eve: only **eve 0.80.x** is supported; eve 1.x, which `npm install eve` gives today, is not yet. eve's HTTP channel is not masked on the way out.
+- eve: eve 1.5 and later 1.x are supported (eve 0.80.x with 0.2.0). eve's HTTP channel is not masked on the way out, and under a tokenising policy the approval and question cards eve builds from the session record show a token as it is.
 - Accuracy figures come from synthetic data, so they are an upper bound, not what you will see in production.
 
 The full lists are under Known limitations in the [core](packages/core/README.md#known-limitations) and [eve](packages/eve/README.md#known-limitations) READMEs.
@@ -132,7 +132,6 @@ The full lists are under Known limitations in the [core](packages/core/README.md
 
 No versions are promised, and the order may change.
 
-- **eve 1.x.**
 - **Masking eve's HTTP channel on the way out.**
 - **Policy files from disk** (`@eve-pdpa-extension/policy`): YAML and full validation. Node only, so it stays out of the zero-dependency core.
 - **Name detection with an NER model** (`@eve-pdpa-extension/ner`), kept out of core because a model is hundreds of MB. No model is chosen yet; every candidate's licence has to be checked first.

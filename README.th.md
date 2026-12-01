@@ -32,7 +32,7 @@
 |---|---|---|---|
 | [`packages/core`](packages/core) | ไลบรารีที่แอปเรียกกับทุกข้อความ: ตรวจหา ปิด 6 แบบ token และบันทึก ไม่มี dependency | Node 18.18+, Deno, Bun, Cloudflare Workers, browser | `npm install @eve-pdpa-extension/core` |
 | [`packages/cli`](packages/cli) | ตรวจไฟล์แชทเก่า (JSONL, CSV, LINE OA) และตรวจไฟล์กติกา โดยไม่ต้องเขียนโค้ด | Node 18.18+ | `npx @eve-pdpa-extension/cli scan chats.csv` |
-| [`packages/eve`](packages/eve) | ตัวห่อ agent ที่สร้างด้วย [eve](https://eve.dev): ห่อทุก channel, โมเดล, tool และ session | Node 24+, eve 0.80.x | `eve add` (ดู[เริ่มใช้งาน](#เริ่มใช้งาน)) |
+| [`packages/eve`](packages/eve) | ตัวห่อ agent ที่สร้างด้วย [eve](https://eve.dev): ห่อทุก channel, โมเดล, tool และ session | Node 24+, eve 1.5+ | `eve add` (ดู[เริ่มใช้งาน](#เริ่มใช้งาน)) |
 | [`packages/middleware`](packages/middleware) | middleware สำหรับ Express, Hono และ Next.js: ปิดข้อมูลส่วนบุคคลใน body ของ request แชทก่อนถึง handler และตรวจคำตอบแบบ JSON ก่อนส่งออก | Node 18.18+, Deno, Bun, Cloudflare Workers | ยังไม่อยู่บน npm · จะมาใน 0.3 |
 | [`packages/mcp`](packages/mcp) | MCP server ที่มี `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor) หาและปิดข้อมูลส่วนบุคคลก่อนข้อความถูกส่งต่อ | Node 20+ | ยังไม่อยู่บน npm |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | eve agent ร้านค้าตัวอย่างที่ติดตั้งด้วย `eve add` รันได้จริง | เครื่องของคุณ หรือ Vercel | `npm run dev` · [deploy ของคุณเอง](examples/pdpa-agent#deploy-to-vercel) |
@@ -77,10 +77,10 @@ guard เป็นด่านที่คั่นระหว่างลู�
 
 ### ห่อ agent ที่สร้างด้วย eve
 
-ต้องใช้ Node 24 ขึ้นไป และ agent บน eve 0.80.x (`npx eve@0.80.1 init my-agent`)
+ต้องใช้ Node 24 ขึ้นไป และ agent บน eve 1.5 หรือ 1.x ที่ใหม่กว่า (`npx eve@latest init my-agent`) ถ้ายังใช้ eve 0.80.x ให้ใช้ `@eve-pdpa-extension/eve@0.2.0`
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.0/r/pdpa.json --overwrite
 ```
 
 คำสั่งนี้เขียนไฟล์กติกา ห่อ channel และเพิ่ม hook ให้ จากนั้นห่อโมเดลใน `agent/agent.ts` และตั้ง key 2 ตัว ขั้นตอนครบอยู่ใน [README ของ eve](packages/eve/README.th.md#ติดตั้งใน-3-ขั้น) และ [`examples/pdpa-agent`](examples/pdpa-agent) คือ agent ที่ทำตามขั้นตอนนี้จนเสร็จ
@@ -123,7 +123,7 @@ npx @eve-pdpa-extension/cli scan chats.csv
 
 - ยังไม่ตรวจชื่อคนและที่อยู่ ดู[แผนงาน](#แผนงาน)
 - เลขบัญชี เบอร์ที่ไม่มี 0 นำหน้า ทะเบียนรถ วันเกิด และเลขพาสปอร์ต ต้องมีคำบอกใบ้ เช่น "เลขบัญชี" "วันเกิด" หรือส่งคำถามของอีกฝ่ายมาเป็น `context`
-- eve: รองรับเฉพาะ **eve 0.80.x** ยังไม่รองรับ eve 1.x ที่ `npm install eve` ให้มาตอนนี้ และ HTTP channel ของ eve ยังไม่ถูกปิดตอนขาออก
+- eve: รองรับ eve 1.5 และ 1.x ที่ใหม่กว่า (eve 0.80.x ใช้ 0.2.0) HTTP channel ของ eve ยังไม่ถูกปิดตอนขาออก และเมื่อใช้ policy ที่ tokenise การ์ดอนุมัติและการ์ดคำถามที่ eve สร้างจากประวัติ session จะแสดง token ตามที่เป็น
 - ตัวเลขความแม่นยำวัดจากข้อมูลสังเคราะห์ จึงเป็นค่าสูงสุดที่ทำได้ ไม่ใช่ค่าที่จะเจอจริง
 
 รายการเต็มอยู่ในหัวข้อข้อจำกัดของ [core](packages/core/README.th.md#ข้อจำกัดที่รู้อยู่) และ [eve](packages/eve/README.th.md#ข้อจำกัดที่ควรรู้)
@@ -133,7 +133,6 @@ npx @eve-pdpa-extension/cli scan chats.csv
 ยังไม่มีกำหนดเวอร์ชัน ลำดับอาจเปลี่ยนได้
 
 - **ชื่อคน ที่อยู่ และพร้อมเพย์** มีโค้ดอยู่บน branch `feat/promptpay` แล้ว รอรีวิว
-- **eve 1.x**
 - **ปิดข้อมูลขาออกของ HTTP channel** ใน eve
 - **โหลดกติกาจากไฟล์** (`@eve-pdpa-extension/policy`) อ่าน YAML และตรวจเต็มรูปแบบ ใช้ได้เฉพาะ Node จึงแยกจาก core ที่ไม่มี dependency
 - **ตรวจชื่อด้วยโมเดล NER** (`@eve-pdpa-extension/ner`) แยกจาก core เพราะโมเดลใหญ่หลายร้อย MB ยังไม่ได้เลือกโมเดล ต้องตรวจ license ก่อน

@@ -1,5 +1,18 @@
 # @eve-pdpa-extension/eve
 
+## 0.3.0
+
+Built on core 0.2.0. **For eve 1.5 and later 1.x.** eve 0.80.x stays on 0.2.0.
+
+- **Breaking:** the `eve` peer dependency is `>=1.5.0 <2.0.0`, and `eve-pdpa-check` passes eve 1.5 and later 1.x instead of 0.80.x. Every masking path moved to eve 1.x's session events (stream v27).
+- **Inbound:** besides the message, `context` and `title`, a send's `history` and `answerText` are masked, and so are the `history` and `title` of `from(address).create()`. Answers are `{ interactionId, optionId?, text? }` and eve's HTTP follow-up takes them as `answers`; their free text is masked as before.
+- **pdpaHook** handles `delivery.consumed` (it reads the recorded parts, and any history the delivery brought) and `session.ended`. Its type is `HookDefinition<PdpaHookEvent>`; `PdpaHookEvent` is exported.
+- **Outbound:** `content.completed` (the reply, narration and finished reasoning), `call.requested` and `call.progress` (tool labels and input), `interaction.opened` (prompt, title, choices and the gated call's input; a sign-in link is left as it is), `interaction.settled` (a typed answer shown back), and `turn.settled` and `session.ended` (error message and hint) are masked before the channel posts them.
+- **Outbound:** streamed fragments (`content.delta`) are dropped, because a value split across two fragments cannot be found in either. Slack no longer shows "Writing a reply…" or live reasoning, and a Chat SDK channel with `streaming: true` posts the reply once, when it completes.
+- **The adapter check is an allowlist.** Every handler on a channel's adapter must be one this package masks, drops, or knows to post only from the session record. Any other event, such as one a later eve adds, throws `ERR_PDPA_EVE_ADAPTER` when the channel is wrapped.
+- **Cards built from the session record.** eve 1.x builds approval, question and task cards from the session record (`ctx.view`), which holds tokens, not their display form. Under a policy that tokenises, wrapping a channel with such handlers throws `ERR_PDPA_EVE_ADAPTER` unless `allowRawTokensInOutput: true`. A policy that only masks is not affected.
+- `eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.0/r/pdpa.json --overwrite` installs this version.
+
 ## 0.2.0
 
 Built on core 0.2.0.
