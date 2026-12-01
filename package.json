@@ -20,7 +20,7 @@
     "gate:pack": "pnpm --filter @eve-pdpa-extension/core exec publint --strict && pnpm --filter @eve-pdpa-extension/core exec attw --pack --profile node16",
     "gate:tarballs": "node tools/scripts/assert-tarballs.mjs",
     "gate:attestation": "node tools/scripts/assert-attestation.mjs",
-    "demo": "pnpm --filter @eve-pdpa-extension/core build && pnpm --filter @eve-pdpa-extension/demo dev",
+    "demo": "pnpm --filter @eve-pdpa-extension/core build && pnpm --filter @eve-pdpa-extension/eve build && pnpm --filter @eve-pdpa-extension/demo dev",
     "smoke": "node tools/scripts/smoke-runtimes.mjs",
     "smoke:node": "node packages/core/smoke/run.mjs",
     "smoke:cli": "node packages/cli/smoke/run.mjs",

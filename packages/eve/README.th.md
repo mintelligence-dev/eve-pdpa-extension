@@ -7,6 +7,8 @@
 [![Node](https://img.shields.io/badge/Node-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![eve](https://img.shields.io/badge/eve-1.5-black)](https://eve.dev)
 
+**[ลองใช้ →](https://eve-pdpa-extension.vercel.app/#s11)** eve agent ตัวจริงที่ห่อด้วยแพ็กเกจนี้ ลองพิมพ์เบอร์โทรแล้วดู token ที่โมเดลอ่าน เลขจริงที่ tool ได้ และคำตอบที่ปิดแล้วที่ลูกค้าเห็น
+
 ```text
 ลูกค้าพิมพ์          ขอ OTP ที่เบอร์ 091-888-7777
 eve บันทึก / โมเดลอ่าน  ขอ OTP ที่เบอร์ [tok:pmkjhrpmbrqfnbqc]

@@ -16,7 +16,7 @@ From the repository root:
 
 ```bash
 corepack pnpm install
-corepack pnpm demo          # builds core, then next dev on http://localhost:3000
+corepack pnpm demo          # builds core and the eve package, then next dev on http://localhost:3000
 ```
 
 Build it as Vercel does ([`vercel.json`](vercel.json)): `pnpm --filter @eve-pdpa-extension/core build && pnpm --filter @eve-pdpa-extension/eve build && pnpm --filter @eve-pdpa-extension/demo build`. To run the production build with the agent, also run `npx eve build` in this folder, then `npx next start`.

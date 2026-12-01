@@ -18,7 +18,7 @@ Detect and protect Thai personal data before it reaches an AI model, an AI agent
   </picture>
 </a>
 
-**[Try it in your browser →](https://eve-pdpa-extension.vercel.app)** The real library runs in the page. Nothing to install, and nothing you type leaves your browser.
+**[Try it in your browser →](https://eve-pdpa-extension.vercel.app)** The real library runs in the page: nothing to install, and nothing you type leaves your browser. The last step, [คุยกับ agent](https://eve-pdpa-extension.vercel.app/#s11), talks to a real eve agent wrapped with this package, and shows what the model, the tool and the customer each saw.
 
 Or deploy the example eve agent to your own Vercel account. The button asks for two keys and creates the Redis token store ([what each setting does](examples/pdpa-agent#deploy-to-vercel)):
 
@@ -36,7 +36,7 @@ Or deploy the example eve agent to your own Vercel account. The button asks for 
 | [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet · coming in 0.3 |
 | [`packages/mcp`](packages/mcp) | An MCP server with `pdpa_scan` and `pdpa_redact`, so an AI agent (Claude Code, Claude Desktop, Cursor) can find and hide personal data before text leaves it | Node 20+ | Not on npm yet |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | A complete eve agent for a Thai shop, set up with `eve add` | Your machine, or Vercel | `npm run dev` · [deploy your own](examples/pdpa-agent#deploy-to-vercel) |
-| [`examples/demo`](examples/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app) | Your browser | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
+| [`examples/demo`](examples/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app), with the eve agent its last step talks to | Your browser · the agent on Vercel | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
 
 All of them detect and mask with the same code in `packages/core`.
 
@@ -177,7 +177,7 @@ Needs Node 22.19+ or 24.5+, and pnpm through corepack.
 | `corepack pnpm install` | Install the repo's dependencies |
 | `corepack pnpm exec playwright install chromium` | Once · used by the browser smoke test |
 | `corepack pnpm verify` | lint · build · typecheck · test · gates · size · smoke on 5 runtimes · README examples |
-| `corepack pnpm demo` | Run the live demo at http://localhost:3000 |
+| `corepack pnpm demo` | Run the live demo at http://localhost:3000, with its agent (set `AI_GATEWAY_API_KEY` for the agent step) |
 | `node tools/bench/generate.mjs --holdout` | Generate the holdout set (never used to tune the detectors) · run `pnpm build` first |
 | `node tools/bench/evaluate.mjs --holdout --context` | Measure accuracy · writes a report to `tools/bench/out/` |
 

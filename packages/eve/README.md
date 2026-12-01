@@ -7,6 +7,8 @@
 [![Node](https://img.shields.io/badge/Node-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![eve](https://img.shields.io/badge/eve-1.5-black)](https://eve.dev)
 
+**[Try it →](https://eve-pdpa-extension.vercel.app/#s11)** a live eve agent wrapped with this package: type a phone number and see the token the model reads, the real number the tool gets, and the masked reply the customer sees.
+
 ```text
 Customer writes          ขอ OTP ที่เบอร์ 091-888-7777
 eve records / model reads ขอ OTP ที่เบอร์ [tok:pmkjhrpmbrqfnbqc]
