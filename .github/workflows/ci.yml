@@ -295,3 +295,33 @@ jobs:
       # What npm would get: publint --strict on the packed tarball, and attw
       # on its types. ESM only, as eve is — CJS and node10 are not checked.
       - run: pnpm --filter @eve-pdpa-extension/eve check:pack
+
+  # The one check branch protection requires. It passes only when every job
+  # it needs passed, every matrix entry included, so a new Node version in a
+  # matrix is covered with no change to the repository settings. A new job
+  # goes in the list below. `always()` makes it run, and fail, when a job it
+  # needs failed or was cancelled; without it the job would be skipped, and a
+  # skipped required check does not block a merge.
+  ci-ok:
+    if: always()
+    needs:
+      - build
+      - quality
+      - constraints
+      - smoke-node-core
+      - smoke-node-cli
+      - smoke-node-http
+      - smoke-node-middleware
+      - smoke-node-mcp
+      - smoke-deno
+      - smoke-bun
+      - smoke-workerd
+      - smoke-browser
+      - eve
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          echo "$NEEDS" | jq -e 'all(.[]; .result == "success")' > /dev/null
