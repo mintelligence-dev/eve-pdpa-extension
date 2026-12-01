@@ -163,3 +163,51 @@ describe('cost', () => {
     expect(spans('@@somchai@example.com')).toEqual([])
   })
 })
+
+// Found 1 Dec: the right side of an address was checked against atext, so a
+// question mark, an exclamation mark, a possessive or Markdown after the TLD
+// made the whole address fail the check and pass through unmasked.
+describe('punctuation and Markdown around an address', () => {
+  it('finds an address right before a question or exclamation mark', () => {
+    expect(spans('Can you send it to somchai@example.com?')).toEqual(['somchai@example.com'])
+    expect(spans('ส่งที่ somchai@example.com?')).toEqual(['somchai@example.com'])
+    expect(spans('Sent to somchai@example.com!')).toEqual(['somchai@example.com'])
+    expect(spans('somchai@example.com?!')).toEqual(['somchai@example.com'])
+  })
+
+  it('finds an address with a possessive after it', () => {
+    expect(spans("somchai@example.com's inbox")).toEqual(['somchai@example.com'])
+  })
+
+  it('finds an address before other symbols that cannot extend a domain', () => {
+    for (const after of ['#', '=', '+', '&', '%', '~', '*', '$']) {
+      expect(spans(`somchai@example.com${after}x`), after).toEqual(['somchai@example.com'])
+    }
+    expect(spans('https://x.com/u?email=a@b.com&lang=th')).toEqual(['u?email=a@b.com'])
+  })
+
+  it('finds an address wrapped in Markdown or quotes, without the marks', () => {
+    expect(spans('ส่งไปที่ **somchai@example.com** แล้วค่ะ')).toEqual(['somchai@example.com'])
+    expect(spans('**somchai@example.com**ค่ะ')).toEqual(['somchai@example.com'])
+    expect(spans('_somchai@example.com_')).toEqual(['somchai@example.com'])
+    expect(spans('`somchai@example.com`')).toEqual(['somchai@example.com'])
+    expect(spans('~~somchai@example.com~~')).toEqual(['somchai@example.com'])
+    expect(spans("'somchai@example.com'")).toEqual(['somchai@example.com'])
+    expect(spans('**_somchai@example.com_**')).toEqual(['somchai@example.com'])
+    expect(spans('**somchai@example.com**.')).toEqual(['somchai@example.com'])
+  })
+
+  it('keeps a leading mark that has no closing twin, since a mailbox can start with it', () => {
+    expect(spans('_somchai@example.com')).toEqual(['_somchai@example.com'])
+    expect(spans("o'brien@example.com")).toEqual(["o'brien@example.com"])
+  })
+
+  it('still leaves a run that carries on as an identifier alone', () => {
+    expect(detect('a@example.com_x')).toEqual([])
+    expect(detect('**a@example.com1**')).toEqual([])
+  })
+
+  it('finds nothing when the marks are all there is before the @', () => {
+    expect(detect('**@example.com**')).toEqual([])
+  })
+})
