@@ -4,7 +4,7 @@ middleware สำหรับ Express, Hono และ Next.js ที่ปิด
 
 [English](./README.md)
 
-> ยังไม่ได้ปล่อยบน npm · จะมาใน 0.3
+> ยังไม่ได้ปล่อยบน npm
 
 ## ทำอะไรได้
 

@@ -4,7 +4,7 @@ Express, Hono and Next.js middleware that hides Thai personal data in a chat req
 
 [ภาษาไทย](./README.th.md)
 
-> Not published yet. Coming in 0.3.
+> Not published on npm yet.
 
 ## What it does
 

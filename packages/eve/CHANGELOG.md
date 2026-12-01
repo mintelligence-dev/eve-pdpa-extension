@@ -1,5 +1,14 @@
 # @eve-pdpa-extension/eve
 
+## 0.4.0
+
+Built on core 0.3.0. No source in this package changed: it now depends on `@eve-pdpa-extension/core` `^0.3.0` instead of `^0.2.0`. This is a minor release, not a patch, because what an agent sees changes.
+
+- **Breaking:** three new entity types, `PROMPTPAY`, `ADDRESS` and `PERSON_NAME`. A policy that does not name them, such as the one `eve add` writes, redacts them through `onUnmapped`, so names and postal addresses in a message are now hidden where 0.3.0 let them through: `ผมชื่อนายสมชาย ใจดี` reaches the model as `ผมชื่อ[ชื่อ]`. Name them in the policy to choose another action. The policy's `entitySet` is recorded in audit events and does not select detectors.
+- **Fixed:** an email address followed by a question or exclamation mark, a possessive, or Markdown (`somchai@example.com?`, `somchai@example.com's`, `**somchai@example.com**`) was passed through unmasked. The bold case is the one a model writes in a reply.
+- **Fixed:** a long run of digits and separators no longer takes seconds to scan.
+- `eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite` installs this version. eve 0.3.0 stays on core 0.2.x.
+
 ## 0.3.0
 
 Built on core 0.2.0. **For eve 1.5 and later 1.x.** eve 0.80.x stays on 0.2.0.

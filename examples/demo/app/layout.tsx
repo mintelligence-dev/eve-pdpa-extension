@@ -49,7 +49,7 @@ const THEME_SCRIPT = `(function () {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="th"
+      lang="en"
       suppressHydrationWarning
       className={`${manrope.variable} ${rubik.variable} ${plexThai.variable} ${jetbrains.variable}`}
     >
