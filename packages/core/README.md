@@ -197,6 +197,7 @@ const { text } = guard.processSync('แม่ผมเป็นเบาหว�
   - `mask` and tokenise with `display: 'mask'` show the last four characters of the word (`xxxหวาน`), which can give the condition away · use `redact`, or `display: 'redact'`
   - `hash` and token reuse read every name of one condition as one value ("DM", "น้ำตาลขึ้น" and "เบาหวาน" hash alike), so anyone holding `hmacKey` can hash the few hundred words on the list and read every hash back
   - the allowlist never applies to `HEALTH`: an entry has no type, and one allowed word would let every customer with that condition through
+- **Replies going out are read more strictly:** a treatment opening an outbound sentence ("ฉายแสงใช้เวลา 5 สัปดาห์") is not taken as the writer's own, so it stays at 0.75 unless a person is named ("คุณแม่ฟอกไตรอบหน้า…")
 - **Without the word list, `HEALTH` is not read even if the policy names it** · the `policy.loaded` audit event lists what is read in `engine.entitiesSupported`, so check it there
 - `start` and `end` in findings and audit events give the word's length, and the list is short · keep audit logs that hold `HEALTH` findings as private as the messages
 - Works with `createBrowserGuard` and `createStreamGuard` the same way
@@ -367,6 +368,7 @@ All are `PdpaError`; check `error.code` · error messages never contain real val
 - **Phone numbers inside parcel tracking numbers are caught too**, e.g. `TH0812345678` · this is deliberate: if letters before the digits stopped detection, anyone could hide a real number by typing `x0918887777`
 - **Credit cards from an unknown issuer** get confidence 0.6, below the default 0.95 · to protect them too, set `minConfidence: 0.6` · a run written after a key that names a time (`ts:`, `timestamp=`, `message_ts:`) scores 0.2 and is never taken for a card, so a Slack timestamp that happens to pass Luhn does not block a message
 - **Numbers inside links are not read as cards or national ids** · a post or product id in `https://…`, `www.…` or `host.com/…` passes the check digit one time in ten, so it scores 0.2 and is not hidden · the value of a query key that names a card or an id (`?card=`, `?citizen_id=`, `?thai_id=`) is still read as usual · a 13-digit number named as a post, product, barcode, order or parcel is not read as an id either, unless an id cue such as "เลขบัตร" is nearer
+- **Health articles and bot answers are sometimes flagged:** text that explains conditions and names no one (a RAG bot's answers, drug leaflets, hospital and insurance pages) got a `HEALTH` finding at 0.95 in about 5–7 messages per 1,000 in our tests; ordinary chat got none in about 2,100 · for a bot that answers from health documents, run outbound messages through a second guard whose policy gives `HEALTH` the action `flag`, and decide what to hide from the finding
 - **Health data is read from a word list and the words around it**, not understood · a bare name ("สมชายเป็นเบาหวาน", no title), a misspelling, a very indirect sentence ("ช่วงนี้ไม่ค่อยสบาย"), a request with no subject ("ขอเบิกค่าฟอกไต"), tables and CSV are missed · see [Accuracy](#accuracy)
 - **Confidence values and cues were set by reasoning**, not yet tuned on real customer data
 
@@ -395,7 +397,7 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 
 | Type | Values | Precision | Recall |
 |---|---|---|---|
-| Health data | 211 | 96.4% | 75.8% |
+| Health data | 211 | 96.4% | 75.4% |
 
 - **About one in four is missed** at the default threshold, mostly sentences that tie the condition to a person in a way the rules do not read · it is below the 85% target, so do not rely on it alone for health data
 

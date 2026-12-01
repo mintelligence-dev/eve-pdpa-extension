@@ -190,6 +190,27 @@ describe('round 3: articles that name no one', () => {
   ])
 })
 
+describe('round 4: replies going out, and what counts as asked', () => {
+  const out = (text: string): string[] => {
+    const n = normalise(text).text
+    return (detector.detect(normalise(text), { ...CTX, boundary: 'outbound' }) as Candidate[]).map(
+      (c) => `${n.slice(c.start, c.end)}:${c.confidence}`,
+    )
+  }
+  it('a treatment opening a reply going out is not the writer’s own', () => {
+    expect(out('ฉายแสงใช้เวลาประมาณ 5–7 สัปดาห์ค่ะ')).toEqual(['ฉายแสง:0.75'])
+  })
+  it('a person in a reply going out still counts', () => {
+    expect(out('คุณแม่ฟอกไตรอบหน้าวันพุธนะคะ')).toEqual(['ฟอกไต:1'])
+  })
+  table([
+    // An article that names a condition did not ask about the reader's.
+    ['ตัวเลขมะเร็งเต้านมล่ะ', ['มะเร็ง:0.5'], 'โรคมะเร็งพบบ่อยในผู้หญิงไทย'],
+    ['เบาหวาน', ['เบาหวาน:1'], 'มีโรคประจำตัวไหมคะ'],
+    ['โรคไต กับ เบาหวาน', ['โรคไต:1', 'เบาหวาน:1'], 'ขอทราบโรคประจำตัวของผู้เอาประกันค่ะ'],
+  ])
+})
+
 describe('linear time', () => {
   it('100,000 characters full of terms', () => {
     const text = 'ผมเป็นเบาหวานและความดันสูง '.repeat(4000).slice(0, 100_000)

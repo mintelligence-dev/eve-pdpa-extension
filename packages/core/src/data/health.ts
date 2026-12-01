@@ -140,12 +140,13 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
   // Read anywhere in the sentence: news, statistics, advice.
   news: 'ข่าว|สถิติ|เพิ่มขึ้น|ร้อยละ|รายงานว่า|ผู้ป่วยรายใหม่|ยอดผู้ป่วย|ยอดผู้ติดเชื้อ|อัตราการ|วิธีป้องกัน|วิธีดูแล|วิธีรักษา|อาการของ|สาเหตุของ|ความรู้|งานวิจัย|news|study',
 
-  // A question or a definition anywhere in the sentence: "คีโมมีผลข้างเคียง
-  // อะไรบ้าง" asks about chemotherapy, "ฉายแสงคือ…" explains it; neither says
-  // the writer is having it.
+  // A question anywhere in the sentence: "คีโมมีผลข้างเคียงอะไรบ้าง" asks about
+  // chemotherapy, it does not say the writer is having it.
   asking:
     'ที่ไหน|ไหน|อะไร|บ้าง|เท่าไหร่|เท่าไร|ยังไง|อย่างไร|ไหม|มั้ย|ไม๊|หรือเปล่า|รึเปล่า|หรือไม่|?|？|how|what|where|which|can i|should' +
-    '|คือ|หมายถึง|เป็นคำ|เป็นการ|เป็นวิธี|is a|is an|is the|refers to|means',
+    '|ขอทราบ|รบกวนแจ้ง|รบกวนขอ|กรุณาแจ้ง|กรุณาระบุ|โปรดแจ้ง|โปรดระบุ|แจ้งด้วย|please',
+  // Nor does explaining it: "ฉายแสงคือ…".
+  defines: 'คือ|หมายถึง|เป็นคำ|เป็นการ|เป็นวิธี|is a|is an|is the|refers to|means',
 
   // The other side's last message asked about health.
   asked:

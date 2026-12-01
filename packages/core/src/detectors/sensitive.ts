@@ -66,6 +66,8 @@ export interface SensitiveLexicon {
   readonly news: string
   /** Question words read anywhere in the sentence after a term. */
   readonly asking: string
+  /** Words that define or explain, read like `asking`: "ฉายแสงคือ…". */
+  readonly defines?: string
   readonly asked: string
   readonly keys: string
   readonly minorKeys: string
@@ -161,6 +163,7 @@ interface Compiled {
   readonly openStops: Node<number>
   readonly news: readonly string[]
   readonly asking: readonly string[]
+  readonly defines: readonly string[]
   readonly asked: readonly string[]
   readonly keys: readonly string[]
   readonly minorKeys: readonly string[]
@@ -282,6 +285,7 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     openStops,
     news: split(lexicon.news),
     asking: split(lexicon.asking),
+    defines: split(lexicon.defines ?? ''),
     asked: split(lexicon.asked),
     keys: split(lexicon.keys),
     minorKeys: split(lexicon.minorKeys),
@@ -639,6 +643,8 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       const asked =
         ctx.previous !== undefined &&
         L.asked.some((w) => ctx.previous?.includes(w)) &&
+        // An article that names a condition did not ask about the reader's.
+        L.asking.some((w) => ctx.previous?.includes(w)) &&
         isAnswer(text, ctx.previous)
 
       // A field named for health holds health, whatever its value.
@@ -765,7 +771,10 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       }
 
       for (const r of raws) {
-        readBack(L.cuesBack, text, r.anchor, r.e, r.forced, r.forced && asksAfter(L, text, r.end))
+        // A reply going out (a bot's answer, an article) explains a treatment;
+        // only the person writing in says "ฟอกไตสัปดาห์ละ 3 ครั้งค่ะ" of themselves.
+        const forAnyone = r.forced && (ctx.boundary === 'outbound' || asksAfter(L, text, r.end))
+        readBack(L.cuesBack, text, r.anchor, r.e, r.forced, forAnyone)
         readAhead(L.cues, text, r.end, r.e)
         if (r.forced) r.e.state = true
       }
@@ -962,7 +971,7 @@ function asksAfter(L: Compiled, text: string, end: number): boolean {
   const polite = /(ครับ|ค่ะ|ค่า|คับ|จ้า|จ้ะ|ฮะ)\s/.exec(rest)
   if (polite !== null) rest = rest.slice(0, polite.index)
   rest = rest.toLowerCase()
-  return L.asking.some((w) => rest.includes(w))
+  return [...L.asking, ...L.defines].some((w) => rest.includes(w))
 }
 
 /** News, statistics or advice in the same sentence: "ผู้ป่วยโควิด 500 ราย". */
