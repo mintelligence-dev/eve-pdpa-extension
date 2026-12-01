@@ -2,6 +2,7 @@
 
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import * as React from 'react'
+import { StepAgent } from '@/components/demo/step-agent'
 import { StepAllowlist, StepAudit, StepHash } from '@/components/demo/steps-audit'
 import { StepActions, StepDetect, StepOverview } from '@/components/demo/steps-detect'
 import { StepPolicy, StepTokens } from '@/components/demo/steps-policy'
@@ -22,12 +23,13 @@ const STEPS = [
   { label: 'บันทึก', Step: StepAudit },
   { label: 'ในเบราว์เซอร์', Step: StepBrowser },
   { label: 'สตรีม', Step: StepStream },
+  { label: 'คุยกับ agent', Step: StepAgent },
 ]
 
 export default function Page() {
   const [current, setCurrent] = React.useState(0)
 
-  // #s1 … #s10, as the old page used, so links into a step keep working.
+  // #s1 … #s11, as the old page used, so links into a step keep working.
   React.useEffect(() => {
     const fromHash = () => {
       const m = /^#s(\d+)$/.exec(window.location.hash)
@@ -67,6 +69,7 @@ export default function Page() {
           </b>
           <span className="text-sm text-muted-foreground">
             ใช้ @eve-pdpa-extension/core v{P.VERSION} ตัวจริง ทำงานในเบราว์เซอร์นี้ · ข้อความไม่ถูกส่งออกไปไหน
+            ยกเว้นขั้น “คุยกับ agent”
           </span>
         </div>
         <nav aria-label="ขั้นตอนของ demo" className="order-3 -mb-1 w-full overflow-x-auto pb-1">
