@@ -50,7 +50,7 @@ const isOpen = (s) => s.entity === 'HEALTH' && OPEN_ROWS.has(s.row)
 const isGold = (s) =>
   MEASURED.includes(s.entity) &&
   !(s.entity === 'HEALTH' && (isOpen(s) || s.row.startsWith('decoy')))
-/** Articles in the RAG set talk about conditions and hold no one's health data. */
+/** Sets named health-articles*: articles that talk about conditions and hold no one's health data. */
 const ARTICLES = 'health-articles'
 
 const HOLDOUT = process.argv.includes('--holdout')
@@ -165,7 +165,7 @@ for (const row of rows) {
     const flagged = found.some((p) => p.entity === 'HEALTH')
     const prior = quiet.get(turn)
     quiet.set(turn, {
-      articles: row.set === ARTICLES,
+      articles: row.set.startsWith(ARTICLES),
       flagged: flagged || (prior?.flagged ?? false),
     })
   }
