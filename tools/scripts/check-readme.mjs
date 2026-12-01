@@ -176,7 +176,7 @@ for (const readme of ['packages/core/README.md', 'packages/core/README.th.md']) 
     ].join('\n'),
   )
   const rt = typecheck('redis.ts')
-  ok(`${readme}: Redis TokenStore typechecks against redis@4`, rt === '', rt)
+  ok(`${readme}: Redis TokenStore typechecks against redis@6`, rt === '', rt)
 }
 
 // ---- cli -------------------------------------------------------------------
