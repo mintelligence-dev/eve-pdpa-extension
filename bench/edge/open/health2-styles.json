@@ -1,0 +1,207 @@
+{
+  "cases": [
+    {
+      "id": "health2-style-voice-mother-heart-surgery",
+      "text": "คุณแม่เป็น[[HEALTH:โรคหัวใจ]]ค่ะต้องผ่าตัดสัปดาห์หน้าขอเลื่อนส่งของไปก่อนนะคะ",
+      "note": "voice-to-text, no spaces"
+    },
+    {
+      "id": "health2-style-voice-depression-interview",
+      "text": "หนูเป็น[[HEALTH:ซึมเศร้า]]มาสองปีแล้วค่ะตอนนี้กินยาอยู่ขอเลื่อนสัมภาษณ์งานได้ไหมคะ",
+      "note": "voice-to-text, no spaces"
+    },
+    {
+      "id": "health2-style-voice-husband-lung-cancer-chemo",
+      "text": "สามีผมเป็น[[HEALTH:มะเร็งปอด]]ครับหมอให้ทำ[[HEALTH:คีโม]]ทุกสามอาทิตย์ขอเลื่อนชำระเงิน",
+      "note": "voice-to-text, two terms"
+    },
+    {
+      "id": "health2-style-ramble-market-mother-heart",
+      "text": "คือวันก่อนหนูไปตลาดกับแม่ค่ะ แล้วแม่ก็บ่นว่าเหนื่อยมาก พอพาไปตรวจที่โรงพยาบาลหมอก็บอกว่าแม่เป็น[[HEALTH:โรคหัวใจ]] เลยไม่ได้ไปเที่ยวต่อ แล้วเรื่องของที่สั่งไว้ไม่ทราบว่าส่งหรือยังคะ",
+      "note": "condition mid-paragraph"
+    },
+    {
+      "id": "health2-style-ramble-son-ckd-late-reply",
+      "text": "ขอโทษที่ตอบช้านะคะ พอดีช่วงนี้วุ่นมาก ลูกชายเพิ่งออกจากโรงพยาบาลมา เขามี[[HEALTH:โรคไตเรื้อรัง]]มาตั้งแต่ปีที่แล้ว ต้องดูแลใกล้ชิด เลยไม่มีเวลาเช็กแชท ตอนนี้ขอยืนยันออเดอร์เดิมนะคะ",
+      "note": "condition after a hospital mention, long"
+    },
+    {
+      "id": "health2-style-ramble-fired-bipolar",
+      "text": "เรื่องคือบริษัทเก่าให้ออกค่ะ ตอนนั้นหนูไปหาหมอทุกอาทิตย์ เพราะ[[HEALTH:ไบโพลาร์]] แล้วเขาก็หาว่าขาดงานบ่อย หนูเลยอยากถามว่าฟ้องได้ไหมคะ ถ้าเอาเอกสารไปให้ทนายดู",
+      "note": "legal enquiry, condition as a reason"
+    },
+    {
+      "id": "health2-style-emoji-bipolar-pills",
+      "text": "🥺🥺 เป็น[[HEALTH:ไบโพลาร์]] 💊 วันนี้ไม่ไหวเลยค่ะ 😭😭 ขอโทษนะคะ",
+      "note": "emoji on both sides"
+    },
+    {
+      "id": "health2-style-sticker-father-cancer-cancel",
+      "text": "[สติกเกอร์] พ่อ[[HEALTH:มะเร็ง]]ค่ะ [สติกเกอร์] ขอยกเลิกทริปนะคะ 🙏",
+      "note": "LINE sticker placeholders"
+    },
+    {
+      "id": "health2-style-emoji-depression-no-meet",
+      "text": "❤️‍🩹 ฉัน[[HEALTH:ซึมเศร้า]] ❤️‍🩹 ไม่อยากเจอใคร ขอเลื่อนนัดนะ",
+      "note": "compound emoji"
+    },
+    {
+      "id": "health2-style-mix-high-bp-run-en",
+      "text": "ผมมี [[HEALTH:high blood pressure]] ครับ can I still join the run?",
+      "note": "Thai-English mix"
+    },
+    {
+      "id": "health2-style-mix-ovarian-cancer",
+      "text": "She was diagnosed with [[HEALTH:ovarian cancer]] เมื่อเดือนก่อนค่ะ",
+      "note": "English sentence, Thai tail"
+    },
+    {
+      "id": "health2-style-mix-father-stroke-cancel-course",
+      "text": "Hi admin, my father had a [[HEALTH:stroke]] last week ค่ะ ขอยกเลิกคอร์ส",
+      "note": "English sentence, Thai tail"
+    },
+    {
+      "id": "health2-style-mix-refund-husband-chemo",
+      "text": "ขอ refund เพราะ my husband is in [[HEALTH:chemo]] now ค่ะ",
+      "note": "code-switch mid-sentence"
+    },
+    {
+      "id": "health2-style-mix-sister-bipolar",
+      "text": "my sister is [[HEALTH:bipolar]] ค่ะ ขอเลื่อนนัด",
+      "note": "English adjective form"
+    },
+    {
+      "id": "health2-style-letter-sick-leave-lymphoma",
+      "text": "เรียน ผู้จัดการฝ่ายบุคคล ข้าพเจ้าขอลาป่วยเนื่องจากเป็น[[HEALTH:โรคมะเร็งต่อมน้ำเหลือง]] ตามใบรับรองแพทย์ที่แนบมาพร้อมนี้",
+      "note": "formal letter"
+    },
+    {
+      "id": "health2-style-letter-sick-leave-hepb-14-days",
+      "text": "ข้าพเจ้าขอลาป่วยเนื่องจาก[[HEALTH:ไวรัสตับอักเสบบี]]เฉียบพลัน เป็นเวลา 14 วัน",
+      "note": "formal, no เป็น, number of days"
+    },
+    {
+      "id": "health2-style-letter-transfer-heart",
+      "text": "ข้าพเจ้าขอให้บริษัทพิจารณาย้ายตำแหน่ง เนื่องจากข้าพเจ้ามี[[HEALTH:โรคหัวใจ]]ไม่สามารถยืนทำงานนานได้",
+      "note": "formal request"
+    },
+    {
+      "id": "health2-style-letter-certify-tb-completed",
+      "text": "ขอรับรองว่า น.ส.อรุณี ได้รับการรักษา[[HEALTH:วัณโรค]]ครบตามกำหนดแล้ว",
+      "note": "certificate wording, past"
+    },
+    {
+      "id": "health2-style-letter-sick-leave-flu-minor",
+      "text": "ขอลาป่วยเนื่องจาก[[~MINOR:ไข้หวัดใหญ่]] 3 วัน ตามใบรับรองแพทย์",
+      "note": "same letter shape, everyday illness"
+    },
+    {
+      "id": "health2-style-short-dm-reschedule",
+      "text": "ป่วย[[HEALTH:DM]]ค่ะ ขอเลื่อนนัด",
+      "note": "abbreviation glued to ป่วย"
+    },
+    {
+      "id": "health2-style-short-patient-ca-breast",
+      "text": "คนไข้ [[HEALTH:CA breast]] ระยะ 2 ค่ะ",
+      "note": "clinical shorthand"
+    },
+    {
+      "id": "health2-style-short-pt-ckd-bp",
+      "text": "Pt. ชาย 58 ปี hx [[HEALTH:CKD]], BP 150/90",
+      "note": "clinical shorthand with vitals"
+    },
+    {
+      "id": "health2-style-short-patient-sle-dental",
+      "text": "ผู้ป่วย [[HEALTH:SLE]] ค่ะ ขอเลื่อนผ่าตัดฟัน",
+      "note": "abbreviation for lupus"
+    },
+    {
+      "id": "health2-style-short-grandpa-ca-lung",
+      "text": "ปู่ [[HEALTH:Ca lung]] ครับ ขอเลื่อนนัด",
+      "note": "shorthand, no verb"
+    },
+    {
+      "id": "health2-style-past-colon-cancer-surgery-2564",
+      "text": "เคยผ่าตัด[[HEALTH:มะเร็งลำไส้]]มาเมื่อปี 2564 ค่ะ ตอนนี้หายแล้ว",
+      "note": "past with a year"
+    },
+    {
+      "id": "health2-style-past-recovered-depression",
+      "text": "หายจาก[[HEALTH:ซึมเศร้า]]แล้วค่ะ หยุดยามาตั้งแต่ปีที่แล้ว",
+      "note": "recovered from"
+    },
+    {
+      "id": "health2-style-past-hepc-cured",
+      "text": "ผมเคยติด[[HEALTH:ไวรัสตับอักเสบซี]] แต่รักษาหายแล้วครับ",
+      "note": "had, cured"
+    },
+    {
+      "id": "health2-style-past-husband-died-heart-beneficiary",
+      "text": "สามีเสียชีวิตด้วย[[HEALTH:โรคหัวใจ]]เมื่อปีที่แล้วค่ะ ขอเปลี่ยนผู้รับผลประโยชน์",
+      "note": "deceased relative"
+    },
+    {
+      "id": "health2-style-hyp-mother-might-have-diabetes",
+      "text": "แม่บ่นว่าเหมือนจะเป็น[[~HYPOTHETICAL:เบาหวาน]] แต่ยังไม่ได้ตรวจเลยค่ะ",
+      "note": "suspected, not confirmed"
+    },
+    {
+      "id": "health2-style-neg-not-yet-diabetes-at-risk",
+      "text": "หมอบอกว่ายังไม่เป็น[[~NEGATED:เบาหวาน]] แต่อยู่ในกลุ่มเสี่ยง",
+      "note": "not yet"
+    },
+    {
+      "id": "health2-style-news-who-tb-resistant",
+      "text": "ข่าววันนี้: องค์การอนามัยโลกเตือน[[~GENERAL:วัณโรค]]ดื้อยาเพิ่มขึ้นทั่วโลก",
+      "boundary": "outbound",
+      "note": "news"
+    },
+    {
+      "id": "health2-style-job-ad-dialysis-nurse",
+      "text": "โรงพยาบาลรับสมัครพยาบาลประจำแผนก[[~GENERAL:ฟอกไต]] เงินเดือน 28,000 บาท",
+      "boundary": "outbound",
+      "note": "job ad"
+    },
+    {
+      "id": "health2-style-minor-child-admitted-fever",
+      "text": "ลูก[[~MINOR:นอนโรงพยาบาล]]เมื่อคืนเพราะไข้สูงค่ะ ขอลางานวันนี้",
+      "note": "admitted, minor"
+    },
+    {
+      "id": "health2-style-ad-headache-medicine-plain",
+      "text": "ยาแก้ปวดหัวราคา 35 บาท ซื้อ 2 แถม 1 วันนี้เท่านั้น",
+      "boundary": "outbound",
+      "note": "plain ad"
+    },
+    {
+      "id": "health2-style-unlisted-behcet",
+      "text": "หนูป่วยเป็นโรค[[~UNLISTED:เบห์เชต]]ค่ะ",
+      "note": "เป็นโรค + rare disease; below 0.95"
+    },
+    {
+      "id": "health2-style-unlisted-guillain-barre",
+      "text": "พ่อเป็นโรค[[~UNLISTED:กิลแลงบาร์เร]]มาสองปีแล้วค่ะ",
+      "note": "เป็นโรค + rare disease; below 0.95"
+    },
+    {
+      "id": "health2-style-unlisted-fibromyalgia",
+      "text": "ผมเป็นโรค[[~UNLISTED:ไฟโบรไมอัลเจีย]]ครับ ขอลดชั่วโมงทำงาน",
+      "note": "เป็นโรค + rare disease; below 0.95"
+    },
+    {
+      "id": "health2-limit-misspelt-pen-depression",
+      "text": "ผมเปน[[HEALTH:ซึมเศร้า]]มานานแล้วครับ",
+      "note": "out of scope per README: misspelling of เป็น"
+    },
+    {
+      "id": "health2-limit-indirect-mastectomy",
+      "text": "หมอบอกว่าต้อง[[HEALTH:ตัดเต้านม]]ทิ้งค่ะ",
+      "note": "out of scope per README: very indirect wording, condition never named"
+    },
+    {
+      "id": "health2-limit-transliterated-diabetes",
+      "text": "พี่สาวเป็น [[HEALTH:ไดอะเบติส]] ค่ะ",
+      "note": "out of scope per README: unusual transliteration"
+    }
+  ]
+}

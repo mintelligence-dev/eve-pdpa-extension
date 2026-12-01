@@ -1,0 +1,181 @@
+{
+  "cases": [
+    {
+      "id": "health2-care-grandma-alzheimer-night-carer",
+      "text": "คุณยายอายุ 82 ปี ได้รับการวินิจฉัย[[HEALTH:อัลไซเมอร์]]ระยะกลาง ต้องการผู้ดูแลกลางคืนค่ะ",
+      "note": "caregiver agency enquiry, age next to condition"
+    },
+    {
+      "id": "health2-care-bedridden-from-stroke",
+      "text": "คุณพ่อติดเตียงจาก[[HEALTH:เส้นเลือดในสมองตีบ]] ต้องให้อาหารทางสายค่ะ",
+      "note": "lay serious illness as cause"
+    },
+    {
+      "id": "health2-care-agency-profile-outbound",
+      "text": "ประวัติผู้รับบริการ: คุณวิภา อายุ 76 ปี มี[[HEALTH:พาร์กินสัน]] และ[[HEALTH:ความดันสูง]]",
+      "boundary": "outbound",
+      "note": "agency profile line"
+    },
+    {
+      "id": "health2-care-caregiver-dementia-wandering",
+      "text": "ดิฉันเป็นผู้ดูแล คนไข้มี[[HEALTH:สมองเสื่อม]] ชอบเดินออกจากบ้านตอนกลางคืน",
+      "note": "caregiver describing a patient"
+    },
+    {
+      "id": "health2-care-grandma-ckd-dialysis-escort",
+      "text": "คุณยาย[[HEALTH:ไตวายเรื้อรัง]]ค่ะ ขอผู้ดูแลที่พาไป[[HEALTH:ฟอกไต]]ได้",
+      "note": "condition plus treatment, no เป็น"
+    },
+    {
+      "id": "health2-care-service-scope-general",
+      "text": "เราดูแลผู้ป่วย[[~GENERAL:อัลไซเมอร์]]และ[[~GENERAL:พาร์กินสัน]]ได้ค่ะ มีพยาบาลประจำ",
+      "boundary": "outbound",
+      "note": "service description"
+    },
+    {
+      "id": "health2-care-elderly-bp-dizzy-general",
+      "text": "ผู้สูงอายุที่มี[[~GENERAL:ความดันสูง]]มักเวียนศีรษะเวลาลุกยืน ควรลุกช้าๆ ค่ะ",
+      "boundary": "outbound",
+      "note": "advice for a group"
+    },
+    {
+      "id": "health2-care-resident-dementia-question-en",
+      "text": "Does the resident have [[~QUESTION:dementia]]?",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "health2-care-grandpa-hypothetical-alzheimer",
+      "text": "ถ้าคุณตาเป็น[[~HYPOTHETICAL:อัลไซเมอร์]] ต้องเตรียมอะไรบ้างคะ",
+      "note": "supposed"
+    },
+    {
+      "id": "health2-care-grandpa-not-alzheimer",
+      "text": "คุณตาไม่ได้เป็น[[~NEGATED:อัลไซเมอร์]] แค่หลงๆ ลืมๆ ตามวัยค่ะ",
+      "note": "denial"
+    },
+    {
+      "id": "health2-tele-refill-hypertension",
+      "text": "รับยาเดิมสำหรับ[[HEALTH:ความดันสูง]]ค่ะ ยาหมดแล้ว ขอ refill ผ่านแอป",
+      "note": "telemedicine refill"
+    },
+    {
+      "id": "health2-tele-lab-hba1c-uncontrolled",
+      "text": "ผลแล็บ HbA1c 9.2 หมอบอกว่า[[HEALTH:เบาหวาน]]คุมไม่ได้ค่ะ",
+      "note": "lab number next to the condition"
+    },
+    {
+      "id": "health2-tele-hiv-result-positive",
+      "text": "ผล [[HEALTH:HIV]] ออกแล้วค่ะ ได้ผลบวก ตอนนี้ยังไม่กล้าบอกที่บ้าน",
+      "note": "test result stated as positive"
+    },
+    {
+      "id": "health2-tele-doctor-note-asthma-outbound",
+      "text": "แพทย์บันทึกว่าคนไข้รายนี้มี[[HEALTH:โรคหอบหืด]] นัดติดตามผล 2 สัปดาห์",
+      "boundary": "outbound",
+      "note": "clinical note"
+    },
+    {
+      "id": "health2-tele-hiv-negative-result",
+      "text": "ผลตรวจ[[~NEGATED:HIV]]เป็นลบค่ะ ไม่พบเชื้อ",
+      "boundary": "outbound",
+      "note": "negative result"
+    },
+    {
+      "id": "health2-tele-cervical-screening-promo",
+      "text": "ตรวจคัดกรอง[[~GENERAL:มะเร็งปากมดลูก]]ฟรีสำหรับผู้หญิงอายุ 30-60 ปี ถึงสิ้นเดือนนี้ค่ะ",
+      "boundary": "outbound",
+      "note": "campaign"
+    },
+    {
+      "id": "health2-tele-metformin-price-general",
+      "text": "[[~GENERAL:Metformin]] 500 mg วันละ 2 ครั้ง ราคา 120 บาทต่อกล่อง จัดส่งฟรีค่ะ",
+      "boundary": "outbound",
+      "note": "medicine for sale; a drug name, no person"
+    },
+    {
+      "id": "health2-tele-ctx-asthma-no-drug-allergy",
+      "text": "[[HEALTH:โรคหอบหืด]]ค่ะ แต่ไม่แพ้ยา",
+      "context": "มีประวัติแพ้ยาหรือโรคประจำตัวไหมคะ",
+      "boundary": "inbound",
+      "note": "reply to a health question, with an allergy denial"
+    },
+    {
+      "id": "health2-tele-ctx-wheelchair-paralysis",
+      "text": "ต้องใช้รถเข็นค่ะ เพราะ[[HEALTH:อัมพาต]]",
+      "context": "ผู้เช่าท่านนี้ต้องการความช่วยเหลือเป็นพิเศษไหมคะ",
+      "boundary": "inbound",
+      "note": "reply to a non-medical question; condition volunteered"
+    },
+    {
+      "id": "health2-tele-ctx-leave-reason-chemo",
+      "text": "[[HEALTH:เคมีบำบัด]]ค่ะ",
+      "context": "ขอทราบสาเหตุที่ลานัดค่ะ",
+      "boundary": "inbound",
+      "note": "context is about leave reason, not health wording"
+    },
+    {
+      "id": "health2-tele-ctx-en-class-pregnant",
+      "text": "[[HEALTH:pregnant]], 10 weeks",
+      "context": "Any medical condition we should be aware of before the class?",
+      "boundary": "inbound",
+      "note": "English short reply"
+    },
+    {
+      "id": "health2-tele-ctx-no-answer-thanks",
+      "text": "ขอบคุณค่ะ ส่งเอกสารทางอีเมลได้เลย",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "boundary": "inbound",
+      "note": "reply to a health question that names nothing"
+    },
+    {
+      "id": "health2-tele-ctx-blood-unknown",
+      "text": "ไม่ทราบค่ะ ไม่เคยตรวจ",
+      "context": "กรุ๊ปเลือดอะไรคะ",
+      "boundary": "inbound",
+      "note": "unknown blood group"
+    },
+    {
+      "id": "health2-tele-ctx-allergy-shrimp-minor",
+      "text": "[[~MINOR:กุ้ง]]ค่ะ",
+      "context": "แพ้อะไรไหมคะ",
+      "boundary": "inbound",
+      "note": "allergy answer, minor"
+    },
+    {
+      "id": "health2-tele-ctx-never-cancer",
+      "text": "ไม่เคยเป็น[[~NEGATED:มะเร็ง]]ค่ะ",
+      "context": "เป็นโรคอะไรหรือเปล่าคะ",
+      "boundary": "inbound",
+      "note": "denial to a health question"
+    },
+    {
+      "id": "health2-gov-social-security-kidney-failure",
+      "text": "ขอใช้สิทธิประกันสังคมรักษา[[HEALTH:ไตวายเรื้อรัง]]ค่ะ ต้องใช้เอกสารอะไรบ้าง",
+      "note": "government office enquiry"
+    },
+    {
+      "id": "health2-gov-disability-schizophrenia",
+      "text": "ขอยื่นสิทธิทุพพลภาพ เพราะ[[HEALTH:โรคจิตเภท]]ค่ะ หมอออกใบรับรองให้แล้ว",
+      "note": "mental health, benefit claim"
+    },
+    {
+      "id": "health2-gov-claim-dialysis-backdated-outbound",
+      "text": "ผู้ประกันตนรายนี้ขอเบิกค่า[[HEALTH:ฟอกไต]]ย้อนหลัง 3 เดือน",
+      "boundary": "outbound",
+      "note": "officer note about one claimant"
+    },
+    {
+      "id": "health2-gov-coverage-dialysis-general",
+      "text": "ประกันสังคมครอบคลุมค่า[[~GENERAL:ฟอกไต]]และ[[~GENERAL:ยาต้านไวรัส]]ตามเงื่อนไขค่ะ",
+      "boundary": "outbound",
+      "note": "benefit description"
+    },
+    {
+      "id": "health2-gov-gold-card-plain",
+      "text": "บัตรทอง 30 บาท รักษาทุกโรค ไปใช้สิทธิที่โรงพยาบาลตามบัตรได้เลยค่ะ",
+      "boundary": "outbound",
+      "note": "plain"
+    }
+  ]
+}

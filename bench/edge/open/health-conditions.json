@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "id": "health-cond-list-and-kap",
+      "text": "เป็น[[HEALTH:เบาหวาน]]กับ[[HEALTH:ความดันสูง]]ค่ะ",
+      "note": "two conditions joined with กับ, pronoun dropped"
+    },
+    {
+      "id": "health-cond-list-commas",
+      "text": "แม่เป็น[[HEALTH:เบาหวาน]], [[HEALTH:ความดันสูง]], [[HEALTH:โรคหัวใจ]] ค่ะ",
+      "note": "comma list"
+    },
+    {
+      "id": "health-cond-list-slash-underlying",
+      "text": "ผมมีโรคประจำตัวคือ [[HEALTH:เบาหวาน]] / [[HEALTH:โรคหัวใจ]] / [[HEALTH:โรคไต]]",
+      "note": "slash list after the cue word"
+    },
+    {
+      "id": "health-cond-list-numbered",
+      "text": "ประวัติ 1. [[HEALTH:เบาหวาน]] 2. [[HEALTH:ความดันสูง]] 3. [[HEALTH:มะเร็งเต้านม]]",
+      "note": "numbered list; short numbers next to words"
+    },
+    {
+      "id": "health-cond-abbrev-dm-ht-en",
+      "text": "I have [[HEALTH:DM]] and [[HEALTH:HT]] ค่ะ",
+      "note": "abbreviations as conditions"
+    },
+    {
+      "id": "health-cond-abbrev-dm-ht-th",
+      "text": "แม่เป็น [[HEALTH:DM]] [[HEALTH:HT]] ค่ะ ยาหมดแล้ว",
+      "note": "abbreviations, Thai sentence"
+    },
+    {
+      "id": "health-cond-abbrev-ckd",
+      "text": "พ่อเป็น [[HEALTH:CKD]] stage 4 ครับ",
+      "note": "medical abbreviation"
+    },
+    {
+      "id": "health-cond-abbrev-copd",
+      "text": "ยายเป็น [[HEALTH:COPD]] ค่ะ ต้องใช้ออกซิเจน",
+      "note": "medical abbreviation"
+    },
+    {
+      "id": "health-cond-hiv-positive",
+      "text": "ผม [[HEALTH:HIV]] positive ครับ แต่คุมได้แล้ว",
+      "note": "English mix"
+    },
+    {
+      "id": "health-cond-en-depression-anxiety",
+      "text": "diagnosed with [[HEALTH:depression]] and [[HEALTH:anxiety]] since 2022",
+      "note": "English mental health pair"
+    },
+    {
+      "id": "health-cond-th-hiv-long-form",
+      "text": "[[HEALTH:ติดเชื้อเอชไอวี]]มา 5 ปีแล้วค่ะ",
+      "note": "Thai long form, pronoun dropped"
+    },
+    {
+      "id": "health-cond-lay-bp-up",
+      "text": "[[HEALTH:ความดันขึ้น]]บ่อยค่ะ หมอให้กินยาประจำ",
+      "note": "lay term"
+    },
+    {
+      "id": "health-cond-lay-brain-clot-grandma",
+      "text": "ย่า[[HEALTH:เส้นเลือดในสมองตีบ]]ค่ะ ตอนนี้อยู่บ้าน",
+      "note": "lay term, relative"
+    },
+    {
+      "id": "health-cond-lay-brain-burst-father",
+      "text": "พ่อ[[HEALTH:เส้นเลือดในสมองแตก]]เมื่อคืนค่ะ ขอยกเลิกออเดอร์",
+      "note": "lay term, relative, e-commerce"
+    },
+    {
+      "id": "health-cond-lay-heart-failure",
+      "text": "แม่[[HEALTH:หัวใจวาย]]เมื่อเดือนที่แล้วค่ะ",
+      "note": "lay term"
+    },
+    {
+      "id": "health-cond-cirrhosis",
+      "text": "ผมเป็น[[HEALTH:ตับแข็ง]]ครับ ห้ามดื่ม ขอเมนูไม่ใส่เหล้า",
+      "note": "liver, food chat"
+    },
+    {
+      "id": "health-cond-thalassemia-son",
+      "text": "ลูกเป็น[[HEALTH:ธาลัสซีเมีย]]ค่ะ",
+      "note": "genetic blood disease"
+    },
+    {
+      "id": "health-cond-syphilis",
+      "text": "หนูเป็น[[HEALTH:ซิฟิลิส]]ค่ะ",
+      "note": "infectious, sexually transmitted"
+    },
+    {
+      "id": "health-cond-tb-lung",
+      "text": "เป็น[[HEALTH:วัณโรคปอด]]ค่ะ หมอให้หยุดงานสองเดือน",
+      "note": "infectious"
+    },
+    {
+      "id": "health-cond-blood-b-rh",
+      "text": "เลือดกรุ๊ป [[HEALTH:B]] Rh+ ค่ะ",
+      "note": "blood group with Rh"
+    },
+    {
+      "id": "health-cond-blood-en-ab",
+      "text": "my blood type is [[HEALTH:AB]]",
+      "note": "English blood type"
+    },
+    {
+      "id": "health-cond-blood-mother-a",
+      "text": "แม่เลือดกรุ๊ป [[HEALTH:A]] ค่ะ ส่วนหนู [[HEALTH:O]]",
+      "note": "two blood groups, two people"
+    },
+    {
+      "id": "health-cond-pregnant-lay",
+      "text": "หนู[[HEALTH:ท้อง]]ค่ะ ได้ 5 เดือนแล้ว",
+      "note": "lay term for pregnant"
+    },
+    {
+      "id": "health-cond-pregnant-en",
+      "text": "I'm [[HEALTH:pregnant]], 12 weeks, can I still join the class?",
+      "note": "English pregnancy"
+    },
+    {
+      "id": "health-cond-dialysis-three-times",
+      "text": "ต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้งค่ะ",
+      "note": "treatment alone, pronoun dropped"
+    },
+    {
+      "id": "health-cond-radiation-ongoing",
+      "text": "ผมกำลัง[[HEALTH:ฉายแสง]]อยู่ครับ ขอเลื่อนนัด",
+      "note": "treatment alone"
+    },
+    {
+      "id": "health-cond-chemo-round-4",
+      "text": "[[HEALTH:เคมีบำบัด]]รอบที่ 4 วันที่ 12 ค่ะ",
+      "note": "treatment with numbers next to it"
+    },
+    {
+      "id": "health-cond-parkinson-father",
+      "text": "พ่อเป็น[[HEALTH:พาร์กินสัน]]ค่ะ",
+      "note": "less common disease, not introduced by โรค"
+    }
+  ]
+}

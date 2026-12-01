@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "id": "health2-prop-tenant-tb-common-area",
+      "text": "ผู้เช่าห้อง 1205 แจ้งนิติฯ ว่าตรวจพบ[[HEALTH:วัณโรค]] ขอให้ฆ่าเชื้อพื้นที่ส่วนกลางไหมคะ",
+      "note": "room number then condition"
+    },
+    {
+      "id": "health2-prop-ground-floor-stroke-father",
+      "text": "ขอห้องชั้นล่างค่ะ คุณพ่อใช้ไม้เท้าหลัง[[HEALTH:อัมพฤกษ์]]",
+      "note": "condition as reason for a request"
+    },
+    {
+      "id": "health2-prop-dialysis-parking",
+      "text": "ผมต้อง[[HEALTH:ฟอกไต]]ทุกอังคาร พฤหัส เสาร์ ขอที่จอดรถใกล้ลิฟต์ครับ",
+      "note": "treatment schedule"
+    },
+    {
+      "id": "health2-prop-owner-died-liver-cancer",
+      "text": "เจ้าของห้องเสียชีวิตด้วย[[HEALTH:มะเร็งตับ]]เมื่อเดือนก่อน ทายาทขอเข้าโอนห้องค่ะ",
+      "note": "died of the condition, a specific person"
+    },
+    {
+      "id": "health2-prop-common-fee-plain",
+      "text": "ค่าส่วนกลางเดือนนี้ 1,850 บาท ค่าน้ำ 340 บาท ชำระภายในวันที่ 5 ค่ะ",
+      "boundary": "outbound",
+      "note": "plain building admin"
+    },
+    {
+      "id": "health2-prop-no-smoking-asthma-general",
+      "text": "ห้ามสูบบุหรี่ที่ระเบียง เพราะกระทบผู้อยู่อาศัยที่เป็น[[~GENERAL:หอบหืด]]",
+      "boundary": "outbound",
+      "note": "rule, no one named"
+    },
+    {
+      "id": "health2-prop-near-heart-hospital",
+      "text": "โครงการอยู่ใกล้โรงพยาบาลเฉพาะทาง[[~GENERAL:โรคหัวใจ]] เพียง 2 กม.",
+      "boundary": "outbound",
+      "note": "listing ad"
+    },
+    {
+      "id": "health2-prop-noisy-neighbour-bp-idiom",
+      "text": "เพื่อนบ้านเปิดเพลงดังทุกคืน ฟังแล้ว[[~IDIOM:ความดันขึ้น]]เลยค่ะ",
+      "note": "figurative: made me furious; also a listed lay term"
+    },
+    {
+      "id": "health2-prop-negated-tb-result",
+      "text": "ผู้เช่าท่านนี้ไม่ได้เป็น[[~NEGATED:วัณโรค]] ผลตรวจออกแล้ว ไม่ต้องกังวลค่ะ",
+      "note": "denial with reassurance"
+    },
+    {
+      "id": "health2-prop-roommate-hiv-hypothetical",
+      "text": "ถ้าเพื่อนร่วมห้องเป็น[[~HYPOTHETICAL:HIV]] ผมต้องแจ้งเจ้าของห้องไหมครับ",
+      "note": "supposed"
+    },
+    {
+      "id": "health2-beauty-lupus-laser",
+      "text": "ก่อนทำเลเซอร์ แจ้งไว้ก่อนนะคะว่าหนูมี[[HEALTH:โรคลูปัส]] ทำได้ไหมคะ",
+      "note": "clinic booking, disclosure before treatment"
+    },
+    {
+      "id": "health2-beauty-filler-pregnant-8-weeks",
+      "text": "ฉีดฟิลเลอร์ได้ไหมคะ ตอนนี้[[HEALTH:ตั้งครรภ์]]ได้ 8 สัปดาห์",
+      "note": "question first, condition after"
+    },
+    {
+      "id": "health2-beauty-ear-piercing-hepc",
+      "text": "ประวัติ: [[HEALTH:ไวรัสตับอักเสบซี]] ค่ะ จะเจาะหู ต้องใช้เข็มใหม่ไหม",
+      "note": "label-style disclosure"
+    },
+    {
+      "id": "health2-beauty-staff-note-hepb-en",
+      "text": "Please note: client has [[HEALTH:hepatitis B]] - use fresh needles",
+      "boundary": "outbound",
+      "note": "English staff note"
+    },
+    {
+      "id": "health2-beauty-past-breast-cancer-surgery",
+      "text": "เคย[[HEALTH:ผ่าตัดมะเร็งเต้านม]]เมื่อปีที่แล้ว ขอปรึกษาเรื่องเสริมหน้าอกค่ะ",
+      "note": "past treatment"
+    },
+    {
+      "id": "health2-beauty-chemo-lash-reschedule",
+      "text": "หนูอยู่ระหว่าง[[HEALTH:เคมีบำบัด]] ขอเลื่อนคิวต่อขนตาค่ะ",
+      "note": "treatment, appointment"
+    },
+    {
+      "id": "health2-beauty-acne-course-plain",
+      "text": "คอร์สลดสิว 3,900 บาท ฟรีปรึกษาแพทย์ผิวหนังค่ะ",
+      "boundary": "outbound",
+      "note": "plain price"
+    },
+    {
+      "id": "health2-beauty-advice-diabetes-laser-general",
+      "text": "ผู้ที่เป็น[[~GENERAL:เบาหวาน]]ควรปรึกษาแพทย์ก่อนทำเลเซอร์ค่ะ",
+      "boundary": "outbound",
+      "note": "advice for a group"
+    },
+    {
+      "id": "health2-beauty-never-skin-cancer",
+      "text": "ไม่เคยเป็น[[~NEGATED:มะเร็งผิวหนัง]]ค่ะ แค่อยากเอาไฝออก",
+      "note": "denial"
+    },
+    {
+      "id": "health2-beauty-numbing-allergy-minor",
+      "text": "หนู[[~MINOR:แพ้ยาชา]]ค่ะ ใช้ครีมชาแทนได้ไหม",
+      "note": "allergy, minor"
+    },
+    {
+      "id": "health2-beauty-ask-hepatitis-before-tattoo",
+      "text": "คุณเคยเป็น[[~QUESTION:ไวรัสตับอักเสบ]]หรือไม่คะ ก่อนสักคิ้ว",
+      "boundary": "outbound",
+      "note": "screening question"
+    }
+  ]
+}

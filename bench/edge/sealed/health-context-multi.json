@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "id": "health-s-ctx-chronic-hypertension",
+      "text": "[[HEALTH:ความดันสูง]]ค่ะ กินยาทุกวัน",
+      "context": "คุณลูกค้ามีโรคประจำตัวหรือเปล่าคะ",
+      "boundary": "inbound",
+      "note": "context answer"
+    },
+    {
+      "id": "health-s-ctx-blood-english-a",
+      "text": "[[HEALTH:A]] ครับ",
+      "context": "ขอทราบกรุ๊ปเลือดด้วยครับ",
+      "boundary": "inbound",
+      "note": "blood group answer"
+    },
+    {
+      "id": "health-s-ctx-negated-answer",
+      "text": "ไม่ได้เป็น[[~NEGATED:โรคไต]]ครับ",
+      "context": "มีโรคประจำตัวไหมครับ",
+      "boundary": "inbound",
+      "note": "denial naming it"
+    },
+    {
+      "id": "health-s-ctx-none-answer",
+      "text": "ไม่มีครับ แข็งแรงดี",
+      "context": "มีโรคประจำตัวไหมครับ",
+      "boundary": "inbound",
+      "note": "nothing to find"
+    },
+    {
+      "id": "health-s-json-allergy-thai-key",
+      "text": "{\"ประวัติแพ้ยา\":\"[[HEALTH:ซัลฟา]]\"}",
+      "note": "Thai health key"
+    },
+    {
+      "id": "health-s-json-diagnosis-cancer",
+      "text": "{\"patient\":\"คุณสมหญิง\",\"diagnosis\":\"[[HEALTH:มะเร็งเต้านมระยะ 2]]\"}",
+      "note": "diagnosis field"
+    },
+    {
+      "id": "health-s-form-blood-line",
+      "text": "ที่อยู่: กรุงเทพฯ\nblood_type: [[HEALTH:B]]\nโรคประจำตัว: [[HEALTH:ไทรอยด์]]",
+      "note": "form lines"
+    },
+    {
+      "id": "health-s-json-order-decoy",
+      "text": "{\"sku\":\"BP-2200\",\"name\":\"เครื่อง[[~GENERAL:วัดความดัน]]\",\"price\":1290}",
+      "note": "product JSON"
+    },
+    {
+      "id": "health-s-out-agent-restate-hiv",
+      "text": "รับทราบค่ะ คุณสมศักดิ์มี[[HEALTH:เชื้อเอชไอวี]] เราจะเก็บเป็นความลับนะคะ",
+      "boundary": "outbound",
+      "note": "outbound restating"
+    },
+    {
+      "id": "health-s-out-agent-restate-cancer-en",
+      "text": "Thanks for letting us know your mother has [[HEALTH:lung cancer]].",
+      "boundary": "outbound",
+      "note": "outbound English"
+    },
+    {
+      "id": "health-s-out-question",
+      "text": "คุณเคยเป็น[[~QUESTION:โรคหัวใจ]]หรือไม่คะ",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "health-s-mix-neg-pos-en",
+      "text": "I don't have [[~NEGATED:cancer]] but my father has [[HEALTH:diabetes]]",
+      "note": "English mixed"
+    },
+    {
+      "id": "health-s-mix-hyp-pos-th",
+      "text": "ถ้าเป็น[[~HYPOTHETICAL:โรคหัวใจ]]ต้องจ่ายเพิ่มไหมคะ  แต่ตอนนี้พี่เป็น[[HEALTH:ไบโพลาร์]]",
+      "note": "hypothetical then real, double space"
+    },
+    {
+      "id": "health-s-mix-general-then-pos",
+      "text": "คลินิกโรคไตเปิดวันจันทร์ค่ะ  ผมเป็น[[HEALTH:โรคไต]]ระยะ 3 พอดี",
+      "note": "general then specific"
+    }
+  ]
+}

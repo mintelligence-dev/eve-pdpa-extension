@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "id": "health2-school-heart-kindergarten",
+      "text": "ลูกชายอยู่อนุบาล 2 ค่ะ มี[[HEALTH:โรคหัวใจ]]ตั้งแต่กำเนิด รบกวนครูช่วยดูตอนวิ่งเล่นด้วยนะคะ",
+      "note": "parent to kindergarten teacher, มี + condition"
+    },
+    {
+      "id": "health2-school-epilepsy-teacher-notice",
+      "text": "ขอแจ้งคุณครูประจำชั้นว่าน้องพีทมี[[HEALTH:โรคลมชัก]] หากชักให้โทรหาแม่ทันทีนะคะ",
+      "note": "named child, instruction follows"
+    },
+    {
+      "id": "health2-school-thalassemia-leave",
+      "text": "ลูกสาวต้องรับเลือดทุกเดือนเพราะ[[HEALTH:ธาลัสซีเมีย]] ขอลาเรียนวันที่ไปโรงพยาบาลค่ะ",
+      "note": "condition after เพราะ"
+    },
+    {
+      "id": "health2-school-student-depression-extension",
+      "text": "หนูกำลังรักษา[[HEALTH:ซึมเศร้า]]อยู่ค่ะอาจารย์ ขอเลื่อนส่งรายงานไปอาทิตย์หน้านะคะ",
+      "note": "student to teacher, รักษา + condition"
+    },
+    {
+      "id": "health2-school-teacher-outbound-autism",
+      "text": "ครูแจ้งว่านักเรียนชั้น ป.3/2 คนนี้มี[[HEALTH:ออทิสติก]] ควรจัดที่นั่งหน้าห้อง",
+      "boundary": "outbound",
+      "note": "school staff note, class number next to the sentence"
+    },
+    {
+      "id": "health2-school-health-book-blood-group",
+      "text": "สมุดสุขภาพเด็กชายภูมิ กรุ๊ปเลือด [[HEALTH:B]] น้ำหนัก 18 กก.",
+      "note": "blood group inside a record line with a weight"
+    },
+    {
+      "id": "health2-school-admission-form-asthma",
+      "text": "แบบฟอร์มรับสมัคร\nชื่อเด็ก: ด.ญ.ใบบัว\nโรคประจำตัว: [[HEALTH:หอบหืด]]\nผู้ปกครอง: ติดต่อทางไลน์",
+      "note": "form with field label"
+    },
+    {
+      "id": "health2-school-general-notice-parents",
+      "text": "ขอให้ผู้ปกครองแจ้งทางโรงเรียนหากนักเรียนเป็น[[~GENERAL:หอบหืด]]หรือ[[~GENERAL:โรคหัวใจ]] เพื่อจัดกิจกรรมให้เหมาะสม",
+      "boundary": "outbound",
+      "note": "conditional notice to all parents, no specific child"
+    },
+    {
+      "id": "health2-school-negated-sports-day",
+      "text": "ลูกไม่มี[[~NEGATED:โรคหัวใจ]]ค่ะ เข้าร่วมกีฬาสีได้ปกติ",
+      "note": "denial"
+    },
+    {
+      "id": "health2-school-teacher-question-heart",
+      "text": "คุณครูเห็นน้องหอบง่าย ลูกเป็น[[~QUESTION:โรคหัวใจ]]หรือเปล่าคะ",
+      "boundary": "outbound",
+      "note": "teacher asks parent"
+    },
+    {
+      "id": "health2-school-closure-flu-news",
+      "text": "โรงเรียนปิด 3 วันเพราะมี[[~GENERAL:ไข้หวัดใหญ่]]ระบาดในหลายห้องเรียน",
+      "boundary": "outbound",
+      "note": "outbreak notice, no individual"
+    },
+    {
+      "id": "health2-school-homework-idiom",
+      "text": "การบ้านเยอะจน[[~IDIOM:หัวใจจะวาย]]แล้วค่ะ",
+      "note": "idiom about heart failing"
+    },
+    {
+      "id": "health2-school-hypothetical-bipolar-psych",
+      "text": "ถ้าลูกเป็น[[~HYPOTHETICAL:ไบโพลาร์]]ตามที่หมอสงสัย โรงเรียนมีนักจิตวิทยาไหมคะ",
+      "note": "suspected only"
+    },
+    {
+      "id": "health2-school-tuition-plain",
+      "text": "ค่าเทอมภาคเรียนที่ 2 จำนวน 18,500 บาท ชำระภายในสิ้นเดือนนี้ค่ะ",
+      "boundary": "outbound",
+      "note": "plain school admin"
+    }
+  ]
+}

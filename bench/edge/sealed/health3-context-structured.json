@@ -1,0 +1,237 @@
+{
+  "cases": [
+    {
+      "id": "health3-ctx-01",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "text": "[[HEALTH:เบาหวาน]]ค่ะ",
+      "note": "short reply to health question"
+    },
+    {
+      "id": "health3-ctx-02",
+      "context": "กรุ๊ปเลือดอะไรคะ",
+      "text": "[[HEALTH:O]] ค่ะ",
+      "note": "blood group reply"
+    },
+    {
+      "id": "health3-ctx-03",
+      "context": "มีโรคประจำตัวหรือยาที่ใช้ประจำไหมครับ",
+      "text": "[[HEALTH:ความดัน]]ครับ",
+      "note": "lay short reply"
+    },
+    {
+      "id": "health3-ctx-04",
+      "context": "คนไข้มีประวัติแพ้ยาหรือโรคเรื้อรังไหมคะ",
+      "text": "[[HEALTH:ไต]]กับ[[HEALTH:หัวใจ]]ค่ะ",
+      "note": "two short"
+    },
+    {
+      "id": "health3-ctx-05",
+      "context": "ตั้งครรภ์หรือเปล่าคะ",
+      "text": "[[HEALTH:ตั้งครรภ์ได้ 3 เดือน]]ค่ะ",
+      "note": "pregnancy reply"
+    },
+    {
+      "id": "health3-ctx-06",
+      "context": "ขอทราบโรคประจำตัวของผู้เข้าพักด้วยนะคะ",
+      "text": "แม่ [[HEALTH:มะเร็ง]] ค่ะ",
+      "note": "relative reply"
+    },
+    {
+      "id": "health3-ctx-07",
+      "context": "คุณมีโรคประจำตัวอะไรไหมครับ",
+      "text": "[[HEALTH:HIV]]",
+      "note": "bare English reply"
+    },
+    {
+      "id": "health3-ctx-08",
+      "context": "Any medical conditions we should know about?",
+      "text": "[[HEALTH:Type 1 diabetes]]",
+      "note": "English context"
+    },
+    {
+      "id": "health3-ctx-09",
+      "context": "ช่วยบอกอาการที่ต้องระวังหน่อยค่ะ",
+      "text": "ลูก[[HEALTH:ลมชัก]]ค่ะ",
+      "note": "child reply"
+    },
+    {
+      "id": "health3-ctx-10",
+      "context": "โรคประจำตัวคะ",
+      "text": "[[HEALTH:ซึมเศร้า]]ค่ะ",
+      "note": "mental reply"
+    },
+    {
+      "id": "health3-ctx-11",
+      "context": "ขอกรุ๊ปเลือดผู้บริจาคด้วยครับ",
+      "text": "ผม [[HEALTH:AB]] ครับ",
+      "note": "blood reply"
+    },
+    {
+      "id": "health3-ctx-12",
+      "context": "แพ้อะไรหรือมีโรคอะไรไหมคะ",
+      "text": "[[HEALTH:โรคตับ]]ค่ะ",
+      "note": "reply"
+    },
+    {
+      "id": "health3-ctx-13",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "text": "[[~NEGATED:ไม่มีโรคประจำตัวค่ะ]]",
+      "note": "denied reply"
+    },
+    {
+      "id": "health3-ctx-14",
+      "context": "ตั้งครรภ์หรือเปล่าคะ",
+      "text": "[[~NEGATED:ไม่ได้ตั้งครรภ์ค่ะ]]",
+      "note": "denied reply"
+    },
+    {
+      "id": "health3-ctx-15",
+      "context": "คุณเป็นเบาหวานไหมคะ",
+      "text": "[[~NEGATED:ไม่เป็นเบาหวานค่ะ]]",
+      "note": "denied reply"
+    },
+    {
+      "id": "health3-ctx-16",
+      "context": "กรุ๊ปเลือดอะไรคะ",
+      "text": "ไม่ทราบเลยค่ะ",
+      "note": "no value, nothing to find"
+    },
+    {
+      "id": "health3-ctx-17",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "text": "[[~MINOR:แพ้อาหารทะเลค่ะ]]",
+      "note": "allergy only"
+    },
+    {
+      "id": "health3-json-01",
+      "text": "{\"name\":\"สมชาย\",\"diagnosis\":\"[[HEALTH:Type 2 DM]]\",\"age\":58}",
+      "note": "json diagnosis"
+    },
+    {
+      "id": "health3-json-02",
+      "text": "{\"blood_type\":\"[[HEALTH:O+]]\"}",
+      "note": "json blood type"
+    },
+    {
+      "id": "health3-json-03",
+      "text": "{\"allergy\":\"[[HEALTH:penicillin]]\",\"order_id\":\"[[~ORDER:A10293]]\"}",
+      "note": "json allergy field and a decoy order id"
+    },
+    {
+      "id": "health3-json-04",
+      "text": "{\"underlying_disease\":\"[[HEALTH:ความดันสูง, ไขมันสูง]]\"}",
+      "note": "json underlying disease"
+    },
+    {
+      "id": "health3-json-05",
+      "text": "ชื่อ: คุณวิภา\nโรคประจำตัว: [[HEALTH:เบาหวาน, ไต]]\nที่อยู่ส่ง: ลาดพร้าว",
+      "note": "form lines"
+    },
+    {
+      "id": "health3-json-06",
+      "text": "{\"โรคประจำตัว\":\"[[HEALTH:หัวใจรั่ว]]\"}",
+      "note": "Thai key"
+    },
+    {
+      "id": "health3-json-07",
+      "text": "{\"congenital_disease\":\"[[HEALTH:G6PD]]\",\"size\":\"M\"}",
+      "note": "json congenital field"
+    },
+    {
+      "id": "health3-json-08",
+      "text": "Patient: Ms. Nok | Diagnosis: [[HEALTH:Stage 2 breast cancer]] | Ward: 5B",
+      "note": "pipe-separated record"
+    },
+    {
+      "id": "health3-json-09",
+      "text": "{\"patient\":{\"name\":\"นายสมศักดิ์\",\"blood_type\":\"[[HEALTH:AB]]\",\"diagnosis\":\"[[HEALTH:CKD stage 4]]\"}}",
+      "note": "nested json"
+    },
+    {
+      "id": "health3-json-10",
+      "text": "{\"ชื่อ\":\"คุณนภา\",\"โรคประจำตัว\":\"[[HEALTH:SLE]]\"}",
+      "note": "Thai keys"
+    },
+    {
+      "id": "health3-json-11",
+      "text": "blood_group=[[HEALTH:B]]&allergy=[[HEALTH:sulfa]]&qty=2",
+      "note": "query string"
+    },
+    {
+      "id": "health3-json-12",
+      "text": "{\"order_id\":\"[[~ORDER:HD-2231]]\",\"product\":\"[[~GENERAL:ชุดตรวจเบาหวาน]]\"}",
+      "note": "product json"
+    },
+    {
+      "id": "health3-json-13",
+      "text": "{\"note\":\"[[~NEGATED:ไม่มีโรคประจำตัว]]\",\"qty\":1}",
+      "note": "negated in json"
+    },
+    {
+      "id": "health3-out-01",
+      "boundary": "outbound",
+      "text": "บันทึก: ลูกค้าคุณสุนิสาแจ้งว่า[[HEALTH:เป็นโรคเบาหวาน]] แนะนำชุดอาหารพิเศษ",
+      "note": "agent note"
+    },
+    {
+      "id": "health3-out-02",
+      "boundary": "outbound",
+      "text": "Note: customer mentioned [[HEALTH:bipolar disorder]], handle with care",
+      "note": "agent note English"
+    },
+    {
+      "id": "health3-out-03",
+      "boundary": "outbound",
+      "text": "สรุปเคส: ผู้ป่วย[[HEALTH:มะเร็งปากมดลูก]] ระยะ 1 ติดตามผลวันศุกร์",
+      "note": "case summary"
+    },
+    {
+      "id": "health3-out-04",
+      "boundary": "outbound",
+      "text": "ขอบคุณที่แจ้งค่ะ ทางเราจะจัดที่นั่งใกล้ห้องน้ำให้คุณแม่ที่[[HEALTH:เป็นโรคไต]]นะคะ",
+      "note": "reply echoes condition"
+    },
+    {
+      "id": "health3-out-05",
+      "boundary": "outbound",
+      "text": "รับทราบค่ะ คุณสมชาย[[HEALTH:เป็นโรคหัวใจ]] เราจะไม่จัดห้องชั้นสูงค่ะ",
+      "note": "reply titled"
+    },
+    {
+      "id": "health3-out-06",
+      "boundary": "outbound",
+      "text": "ลูกค้ารายนี้[[HEALTH:ตั้งครรภ์ 20 สัปดาห์]] ห้ามแนะนำทรีตเมนต์ที่มีสาร retinol",
+      "note": "internal note pregnancy"
+    },
+    {
+      "id": "health3-out-07",
+      "boundary": "outbound",
+      "text": "ยินดีค่ะ เราจะแจ้งเชฟว่าแขกท่านนี้[[HEALTH:เป็นเบาหวาน]]และ[[HEALTH:ไตวาย]]",
+      "note": "reply two conditions"
+    },
+    {
+      "id": "health3-out-08",
+      "boundary": "outbound",
+      "text": "[[~QUESTION:คุณมีโรคประจำตัวหรือเปล่าคะ]]",
+      "note": "agent asks"
+    },
+    {
+      "id": "health3-out-09",
+      "boundary": "outbound",
+      "text": "ทางเรามีบริการ[[~GENERAL:ตรวจคัดกรองมะเร็ง]]ราคาพิเศษค่ะ",
+      "note": "agent ad"
+    },
+    {
+      "id": "health3-out-10",
+      "boundary": "outbound",
+      "text": "[[~NEGATED:ในประวัติของคุณไม่พบโรคประจำตัวค่ะ]]",
+      "note": "agent negated"
+    },
+    {
+      "id": "health3-out-11",
+      "boundary": "outbound",
+      "text": "[[~GENERAL:ผู้ที่เป็นเบาหวานควรตรวจตาปีละครั้ง]] นะคะ",
+      "note": "agent advice"
+    }
+  ]
+}

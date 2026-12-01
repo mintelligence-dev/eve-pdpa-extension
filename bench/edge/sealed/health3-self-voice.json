@@ -1,0 +1,214 @@
+{
+  "cases": [
+    {
+      "id": "health3-self-01",
+      "text": "ผมเป็น[[HEALTH:เบาหวาน]]มา 5 ปีแล้วครับ ขอเลื่อนส่งของได้ไหม",
+      "note": "writer, pronoun present"
+    },
+    {
+      "id": "health3-self-02",
+      "text": "หนูเป็น[[HEALTH:โรคซึมเศร้า]]ค่ะ ช่วงนี้เลยตอบแชทช้า",
+      "note": "writer, mental health"
+    },
+    {
+      "id": "health3-self-03",
+      "text": "เป็น[[HEALTH:ความดันสูง]]อยู่ค่ะ ห้ามกินเค็ม ขอเมนูไม่ใส่ซอส",
+      "note": "pronoun dropped"
+    },
+    {
+      "id": "health3-self-04",
+      "text": "เพิ่งรู้ว่าติด[[HEALTH:HIV]]ค่ะ ไม่อยากให้ใครรู้นะคะ",
+      "note": "pronoun dropped, infectious"
+    },
+    {
+      "id": "health3-self-05",
+      "text": "I have [[HEALTH:type 2 diabetes]] so please no sugar in the cake",
+      "note": "English"
+    },
+    {
+      "id": "health3-self-06",
+      "text": "ตอนนี้[[HEALTH:ท้อง 5 เดือน]]แล้วนะคะ ขอเปลี่ยนไซส์ชุด",
+      "note": "pregnancy, dropped pronoun"
+    },
+    {
+      "id": "health3-self-07",
+      "text": "I'm [[HEALTH:pregnant]] (8 weeks) can I still join the class?",
+      "note": "English pregnancy"
+    },
+    {
+      "id": "health3-self-08",
+      "text": "กรุ๊ปเลือดผม [[HEALTH:AB]] ครับ ถ้าต้องบริจาคบอกได้เลย",
+      "note": "blood group AB"
+    },
+    { "id": "health3-self-09", "text": "หนูเลือดกรุ๊ป [[HEALTH:O]] ค่ะ", "note": "blood group O" },
+    {
+      "id": "health3-self-10",
+      "text": "ผมต้อง[[HEALTH:ฟอกไต]]ทุกอังคารกับพฤหัส เลยมารับของวันอื่นไม่ได้",
+      "note": "treatment gives it away"
+    },
+    {
+      "id": "health3-self-11",
+      "text": "กำลัง[[HEALTH:คีโม]]อยู่ค่ะ ผมร่วง เลยสั่งวิกค่ะ",
+      "note": "treatment, dropped pronoun"
+    },
+    {
+      "id": "health3-self-12",
+      "text": "ต้อง[[HEALTH:ฉีดอินซูลิน]]วันละสองเข็ม ขอตู้เย็นในห้องพักด้วยครับ",
+      "note": "insulin injection"
+    },
+    {
+      "id": "health3-self-13",
+      "text": "เป็น[[HEALTH:มะเร็งเต้านม]]ระยะสอง กำลังรักษาอยู่ค่ะ",
+      "note": "cancer, dropped pronoun"
+    },
+    {
+      "id": "health3-self-14",
+      "text": "หมอบอกว่าผมเป็น[[HEALTH:โรคหัวใจ]]ครับ",
+      "note": "heart disease, reported diagnosis"
+    },
+    { "id": "health3-self-15", "text": "ผมเป็น[[HEALTH:ไบโพลาร์]]กินยาประจำครับ", "note": "bipolar" },
+    {
+      "id": "health3-self-16",
+      "text": "ผมเป็น[[HEALTH:วัณโรค]]ตอนนี้กินยาอยู่ ต้องแยกห้องไหมครับ",
+      "note": "TB"
+    },
+    {
+      "id": "health3-self-17",
+      "text": "เป็น[[HEALTH:ไวรัสตับอักเสบบี]]มาตั้งแต่เด็กค่ะ",
+      "note": "hepatitis B"
+    },
+    {
+      "id": "health3-self-18",
+      "text": "[[HEALTH:น้ำตาลขึ้น]]อีกแล้วเมื่อเช้า 280 ขอเลื่อนนัดนะคะ",
+      "note": "lay term, no pronoun"
+    },
+    {
+      "id": "health3-self-19",
+      "text": "เมื่อปีที่แล้ว[[HEALTH:เส้นเลือดในสมองแตก]] ตอนนี้ยังเดินไม่คล่องค่ะ",
+      "note": "lay term stroke, past"
+    },
+    {
+      "id": "health3-self-20",
+      "text": "ผมเป็น[[HEALTH:โรคไต]]ระยะ 4 กินเค็มไม่ได้เลยครับ",
+      "note": "kidney disease"
+    },
+    {
+      "id": "health3-self-21",
+      "text": "หนูเป็น [[HEALTH:SLE]] ค่ะ แพ้แดดมากไม่ไปกลางแจ้งนะคะ",
+      "note": "abbreviation SLE"
+    },
+    {
+      "id": "health3-self-22",
+      "text": "I was diagnosed with [[HEALTH:depression]] last year",
+      "note": "English mental health"
+    },
+    { "id": "health3-self-23", "text": "ผมเป็น[[HEALTH:เก๊าท์]]ครับ กินเครื่องในไม่ได้", "note": "gout" },
+    {
+      "id": "health3-self-24",
+      "text": "หนูเป็น[[HEALTH:โรคแพนิค]]ค่ะ ไม่ชอบที่แออัด",
+      "note": "panic disorder"
+    },
+    { "id": "health3-self-25", "text": "เป็น[[HEALTH:ไทรอยด์เป็นพิษ]]ค่ะ ใจสั่นบ่อย", "note": "thyroid" },
+    {
+      "id": "health3-self-26",
+      "text": "เคยเป็น[[HEALTH:มะเร็งลำไส้]]เมื่อ 3 ปีก่อน ตอนนี้หายแล้วนะคะ",
+      "note": "past condition"
+    },
+    {
+      "id": "health3-self-27",
+      "text": "ผมเป็น[[HEALTH:ตับแข็ง]]ครับ ห้ามดื่มแอลกอฮอล์เด็ดขาด",
+      "note": "cirrhosis"
+    },
+    {
+      "id": "health3-self-28",
+      "text": "ผมเป็น[[HEALTH:โรคลมชัก]]ครับ ไม่ควรขับรถไกล",
+      "note": "epilepsy"
+    },
+    {
+      "id": "health3-self-29",
+      "text": "หนูเป็น [[HEALTH:ADHD]] ค่ะ ขอข้อความสั้นๆ นะคะ",
+      "note": "abbreviation English"
+    },
+    {
+      "id": "health3-self-30",
+      "text": "ตรวจเจอ[[HEALTH:เอชไอวี]]เมื่อสัปดาห์ก่อนค่ะ",
+      "note": "HIV in Thai transliteration"
+    },
+    {
+      "id": "health3-self-31",
+      "text": "ผมเป็น[[HEALTH:ความดันสูง]]กับ[[HEALTH:เบาหวาน]]ครับ ต้องกินยาวันละ 6 เม็ด",
+      "note": "two conditions"
+    },
+    {
+      "id": "health3-self-32",
+      "text": "โรคประจำตัวมี [[HEALTH:ไขมันในเลือดสูง]], [[HEALTH:เก๊าท์]], [[HEALTH:ไทรอยด์]] ค่ะ",
+      "note": "list of conditions"
+    },
+    {
+      "id": "health3-self-33",
+      "text": "got [[HEALTH:cancer]] 😢 stage 3 can't come to the meetup",
+      "note": "emoji and English"
+    },
+    {
+      "id": "health3-self-34",
+      "text": "หนู[[HEALTH:ท้อง]]ค่ะ ไม่แน่ใจว่ากินน้ำสมุนไพรตัวนี้ได้ไหม",
+      "note": "bare pregnancy"
+    },
+    {
+      "id": "health3-self-35",
+      "text": "หมอบอกว่าเป็น[[HEALTH:โรคหลอดเลือดหัวใจตีบ]]ค่ะ ต้องใส่ขดลวด",
+      "note": "coronary"
+    },
+    {
+      "id": "health3-self-36",
+      "text": "ผมเป็น [[HEALTH:Parkinson]] ครับ มือสั่น พิมพ์ผิดบ่อยขอโทษนะครับ",
+      "note": "English disease name in Thai"
+    },
+    {
+      "id": "health3-self-37",
+      "text": "ป่วยเป็น[[HEALTH:โรคจิตเภท]]ครับ ญาติเลยส่งข้อความแทน",
+      "note": "schizophrenia"
+    },
+    {
+      "id": "health3-self-38",
+      "text": "I'm on [[HEALTH:dialysis]] every Monday Wednesday Friday so deliver after 6pm please",
+      "note": "English treatment"
+    },
+    {
+      "id": "health3-self-39",
+      "text": "ผม[[~NEGATED:ไม่ได้เป็นเบาหวาน]]นะครับ แค่อยากลดน้ำตาล",
+      "note": "denied"
+    },
+    {
+      "id": "health3-self-40",
+      "text": "[[~NEGATED:ตรวจ HIV แล้วผลลบ ไม่ติดเชื้อ]]ค่ะ ขอบคุณที่ห่วงนะคะ",
+      "note": "negative test"
+    },
+    {
+      "id": "health3-self-41",
+      "text": "กลัวว่าจะ[[~HYPOTHETICAL:เป็นเบาหวาน]] เพราะกินหวานทุกวัน",
+      "note": "feared"
+    },
+    {
+      "id": "health3-self-42",
+      "text": "ไม่รู้ว่า[[~HYPOTHETICAL:ท้องหรือเปล่า]]ค่ะ ประจำเดือนมาช้า",
+      "note": "supposed"
+    },
+    {
+      "id": "health3-self-43",
+      "text": "[[~MINOR:เป็นไข้หวัด]]ค่ะ ขอลาป่วยวันนี้",
+      "note": "everyday illness"
+    },
+    { "id": "health3-self-44", "text": "[[~MINOR:แพ้กุ้ง]]ค่ะ ขอเมนูไม่ใส่กุ้ง", "note": "allergy" },
+    {
+      "id": "health3-self-45",
+      "text": "ถ้า[[~HYPOTHETICAL:เป็นมะเร็ง]]จริงๆ ประกันจ่ายไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "health3-self-46",
+      "text": "[[~MINOR:ปวดหัวมาก]]เลยวันนี้ ขอเลื่อนส่งงานได้ไหมครับ",
+      "note": "everyday"
+    }
+  ]
+}

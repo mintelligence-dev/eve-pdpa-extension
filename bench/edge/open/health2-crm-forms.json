@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "id": "health2-crm-ticket-summary-heart-delay",
+      "text": "Ticket #A-3381 สรุป: ลูกค้าแจ้งว่ามี[[HEALTH:โรคหัวใจ]] ขอเลื่อนส่งของ ปิดเคสแล้ว",
+      "boundary": "outbound",
+      "note": "ticket summary with an id"
+    },
+    {
+      "id": "health2-crm-note-schizophrenia-en",
+      "text": "CRM note: customer diagnosed [[HEALTH:schizophrenia]], handle with care",
+      "boundary": "outbound",
+      "note": "English agent note"
+    },
+    {
+      "id": "health2-crm-call-log-depression-tone",
+      "text": "บันทึกการโทร 14:32 - ผู้โทรมี[[HEALTH:ซึมเศร้า]] ควรโทรกลับด้วยน้ำเสียงนุ่มนวล",
+      "boundary": "outbound",
+      "note": "call log with a time"
+    },
+    {
+      "id": "health2-crm-summary-wife-cancer-goodwill-en",
+      "text": "Summary: customer's wife has [[HEALTH:cancer]]; refund approved as goodwill.",
+      "boundary": "outbound",
+      "note": "English summary, relative"
+    },
+    {
+      "id": "health2-crm-approval-pending-mother-kidney-failure",
+      "text": "รออนุมัติ: คุณนภา (แม่เป็น[[HEALTH:ไตวาย]])",
+      "boundary": "outbound",
+      "note": "condition inside brackets"
+    },
+    {
+      "id": "health2-crm-incident-report-employee-epilepsy",
+      "text": "รายงานเหตุการณ์: พนักงานขายนายสมศักดิ์ล้มขณะปฏิบัติงาน ทราบภายหลังว่ามี[[HEALTH:โรคลมชัก]]",
+      "boundary": "outbound",
+      "note": "third-person report"
+    },
+    {
+      "id": "health2-crm-letter-to-customer-kidney",
+      "text": "เรียนคุณสมหญิง ตามที่ท่านแจ้งว่าเป็น[[HEALTH:โรคไต]] เราจัดทีมดูแลพิเศษให้แล้วค่ะ",
+      "boundary": "outbound",
+      "note": "formal outbound reply"
+    },
+    {
+      "id": "health2-crm-monthly-report-pregnant-shift",
+      "text": "รายงานประจำเดือน: พนักงานหญิง 1 รายแจ้ง[[HEALTH:ตั้งครรภ์]] ปรับกะทำงานแล้ว",
+      "boundary": "outbound",
+      "note": "HR report, one unnamed person"
+    },
+    {
+      "id": "health2-crm-handover-dialysis-tuesday-en",
+      "text": "Agent handover: caller said he is on [[HEALTH:dialysis]] every Tuesday; avoid booking then.",
+      "boundary": "outbound",
+      "note": "English handover"
+    },
+    {
+      "id": "health2-crm-escalate-hiv-positive-en",
+      "text": "Chat summary: user stated they are [[HEALTH:HIV-positive]]; escalate to privacy team",
+      "boundary": "outbound",
+      "note": "English, compound term"
+    },
+    {
+      "id": "health2-crm-ticket-brochure-plain",
+      "text": "Ticket #A-3382 สรุป: ลูกค้าถามเรื่องประกันโรคร้ายแรง ส่งโบรชัวร์แล้ว",
+      "boundary": "outbound",
+      "note": "product enquiry, no condition named"
+    },
+    {
+      "id": "health2-crm-category-cancer-insurance-general",
+      "text": "Category: ประกัน[[~GENERAL:โรคมะเร็ง]] | Status: closed",
+      "boundary": "outbound",
+      "note": "category label"
+    },
+    {
+      "id": "health2-crm-policy-do-not-disclose-general",
+      "text": "ห้ามเปิดเผยข้อมูลสุขภาพของลูกค้า เช่น [[~GENERAL:HIV]] หรือ[[~GENERAL:มะเร็ง]] ต่อบุคคลภายนอก",
+      "boundary": "outbound",
+      "note": "internal policy text"
+    },
+    {
+      "id": "health2-crm-correction-not-diabetes",
+      "text": "บันทึก: ลูกค้าแก้ไขว่าไม่ได้เป็น[[~NEGATED:เบาหวาน]]ตามที่พนักงานจดผิดไว้",
+      "boundary": "outbound",
+      "note": "correction of an earlier note"
+    },
+    {
+      "id": "health2-crm-auto-reply-dengue-general",
+      "text": "Auto-reply: หากท่านมีอาการ[[~GENERAL:ไข้เลือดออก]] เช่น ไข้สูงลอยกว่า 2 วัน ให้พบแพทย์ทันที",
+      "boundary": "outbound",
+      "note": "public advice"
+    },
+    {
+      "id": "health2-crm-script-ask-pregnant-en",
+      "text": "Agent script: ask whether the customer is currently [[~QUESTION:pregnant]] before booking",
+      "boundary": "outbound",
+      "note": "script instruction"
+    },
+    {
+      "id": "health2-crm-apology-delay-plain",
+      "text": "เรียนลูกค้า ขออภัยที่การจัดส่งล่าช้า เรากำลังเร่งดำเนินการค่ะ",
+      "boundary": "outbound",
+      "note": "plain"
+    },
+    {
+      "id": "health2-form-csv-condition-column",
+      "text": "id,name,condition\n1001,สมชาย ใจดี,[[HEALTH:Diabetes]]",
+      "note": "CSV with a condition column"
+    },
+    {
+      "id": "health2-form-pipe-dx-ca-breast",
+      "text": "HN-20931|นางสมศรี|dx=[[HEALTH:CA breast]]",
+      "note": "pipe-separated record"
+    },
+    {
+      "id": "health2-form-kv-medical-history",
+      "text": "patient_id=88; medical_history=[[HEALTH:hypertension]]; city=Bangkok",
+      "note": "semicolon key-value"
+    },
+    {
+      "id": "health2-form-json-chronic-disease",
+      "text": "{\"chronic_disease\":\"[[HEALTH:CKD]]\"}",
+      "note": "health-named JSON field"
+    },
+    {
+      "id": "health2-form-json-blood-group-rh",
+      "text": "{\"blood_group\":\"[[HEALTH:O+]]\"}",
+      "note": "blood_group field, Rh sign"
+    },
+    {
+      "id": "health2-form-json-medication-insulin",
+      "text": "{\"medication\":\"[[HEALTH:insulin glargine]]\",\"dose\":\"20 units\"}",
+      "note": "medication field"
+    },
+    {
+      "id": "health2-form-treatment-history-radiation",
+      "text": "ชื่อ: สมชาย\nประวัติการรักษา: [[HEALTH:ฉายแสง 25 ครั้ง]]",
+      "note": "Thai label, whole value"
+    },
+    {
+      "id": "health2-form-regular-drug-insulin",
+      "text": "ผู้ป่วย: นางมาลี\nยาที่ใช้ประจำ: [[HEALTH:อินซูลิน]]\nห้องพัก: 304",
+      "note": "regular medication label"
+    },
+    {
+      "id": "health2-form-table-hn-dx-tb",
+      "text": "| HN | Dx |\n| 4471 | [[HEALTH:Pulmonary TB]] |",
+      "note": "markdown table"
+    },
+    {
+      "id": "health2-form-query-string-diagnosis-hiv",
+      "text": "name=Somchai&diagnosis=[[HEALTH:HIV]]&token=abc",
+      "note": "URL query style"
+    },
+    {
+      "id": "health2-form-xml-dx-asthma",
+      "text": "<patient><dx>[[HEALTH:Asthma]]</dx></patient>",
+      "note": "XML tag dx"
+    },
+    {
+      "id": "health2-form-json-department-kidney-general",
+      "text": "{\"department\":\"[[~GENERAL:อายุรกรรมโรคไต]]\",\"floor\":4}",
+      "note": "department name in JSON"
+    },
+    {
+      "id": "health2-form-csv-hiv-test-kit-order",
+      "text": "order_id,item,qty\n7731,ชุดตรวจ[[~GENERAL:HIV]],2",
+      "note": "product order line"
+    },
+    {
+      "id": "health2-form-json-empty-health-fields",
+      "text": "{\"blood_type\":\"\",\"diagnosis\":null,\"note\":\"ok\"}",
+      "note": "health-named fields that are empty"
+    },
+    {
+      "id": "health2-form-json-blood-bank-branch",
+      "text": "{\"blood_bank_branch\":\"ศูนย์บริการโลหิต\",\"queue\":42}",
+      "note": "key looks like blood_ but is a donation site"
+    },
+    {
+      "id": "health2-form-food-allergy-peanut-minor",
+      "text": "ชื่อ: สมหญิง\nแพ้อาหาร: [[~MINOR:ถั่วลิสง]]\nที่อยู่: ส่งที่ทำงาน",
+      "note": "ambiguous in claim: allergy-labelled field is health data, yet everyday allergies are minor"
+    }
+  ]
+}

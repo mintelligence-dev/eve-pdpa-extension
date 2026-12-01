@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "id": "health-ctx-underlying-diabetes",
+      "text": "[[HEALTH:เบาหวาน]]ค่ะ",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "boundary": "inbound",
+      "note": "short reply answering a health question"
+    },
+    {
+      "id": "health-ctx-blood-group-o",
+      "text": "[[HEALTH:O]] ค่ะ",
+      "context": "กรุ๊ปเลือดอะไรคะ",
+      "boundary": "inbound",
+      "note": "single letter reply"
+    },
+    {
+      "id": "health-ctx-mother-hypertension",
+      "text": "[[HEALTH:ความดันสูง]]ครับ",
+      "context": "คุณแม่มีโรคประจำตัวไหมครับ",
+      "boundary": "inbound",
+      "note": "reply about relative"
+    },
+    {
+      "id": "health-ctx-insurance-two-diseases",
+      "text": "[[HEALTH:โรคไต]] กับ [[HEALTH:เบาหวาน]]",
+      "context": "ขอทราบโรคประจำตัวของผู้เอาประกันค่ะ",
+      "boundary": "inbound",
+      "note": "list reply"
+    },
+    {
+      "id": "health-ctx-past-cancer",
+      "text": "เคยเป็น[[HEALTH:มะเร็ง]]ค่ะ หายแล้ว",
+      "context": "เคยเข้ารับการรักษาโรคอะไรบ้างคะ",
+      "boundary": "inbound",
+      "note": "past"
+    },
+    {
+      "id": "health-ctx-en-blood-type",
+      "text": "[[HEALTH:AB]]",
+      "context": "What is your blood type?",
+      "boundary": "inbound",
+      "note": "English question, bare reply"
+    },
+    {
+      "id": "health-ctx-none-denial",
+      "text": "ไม่มีค่ะ",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "boundary": "inbound",
+      "note": "plain 'none' to a health question, nothing to find"
+    },
+    {
+      "id": "health-ctx-negated-in-answer",
+      "text": "ไม่มี[[~NEGATED:เบาหวาน]]ค่ะ",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "boundary": "inbound",
+      "note": "denial naming the condition"
+    },
+    {
+      "id": "health-ctx-shipping-question-product",
+      "text": "เครื่อง[[~GENERAL:วัดความดัน]]รุ่นไหนดีคะ",
+      "context": "สนใจสินค้าอะไรคะ",
+      "boundary": "inbound",
+      "note": "product enquiry, no condition"
+    },
+    {
+      "id": "health-json-diagnosis-field",
+      "text": "{\"name\":\"สมชาย\",\"diagnosis\":\"[[HEALTH:Type 2 diabetes]]\"}",
+      "note": "field named diagnosis"
+    },
+    {
+      "id": "health-json-allergy-field",
+      "text": "{\"allergy\":\"[[HEALTH:penicillin]]\",\"order\":\"A-2041\"}",
+      "note": "field named allergy holds health data whatever the value"
+    },
+    {
+      "id": "health-json-underlying-disease-field",
+      "text": "{\"underlying_disease\":\"[[HEALTH:เบาหวาน, ความดันสูง]]\"}",
+      "note": "whole value is marked"
+    },
+    {
+      "id": "health-json-thai-key-none",
+      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\"}",
+      "note": "Thai key; value says 'none'; claim says whatever its value"
+    },
+    {
+      "id": "health-json-blood-type-field",
+      "text": "{\"blood_type\":\"[[HEALTH:AB+]]\"}",
+      "note": "blood_type field"
+    },
+    {
+      "id": "health-form-lines",
+      "text": "ชื่อ: สมหญิง\nโรคประจำตัว: [[HEALTH:หอบหืด]]\nกรุ๊ปเลือด: [[HEALTH:A]]",
+      "note": "form with line breaks"
+    },
+    {
+      "id": "health-json-product-diabetes-kit",
+      "text": "{\"product\":\"ชุดตรวจ[[~GENERAL:เบาหวาน]]\",\"qty\":2}",
+      "note": "decoy: a product name inside JSON, not a health field"
+    },
+    {
+      "id": "health-json-note-negated",
+      "text": "{\"note\":\"ลูกค้าไม่ได้เป็น[[~NEGATED:เบาหวาน]]\"}",
+      "note": "decoy: negation inside a free text JSON field"
+    }
+  ]
+}

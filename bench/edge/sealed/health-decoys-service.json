@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "id": "health-s-neg-th-not-cancer",
+      "text": "พ่อไม่เคยเป็น[[~NEGATED:มะเร็ง]]ครับ",
+      "note": "denied"
+    },
+    {
+      "id": "health-s-neg-clear-heart",
+      "text": "หมอบอกว่าไม่ได้เป็น[[~NEGATED:โรคหัวใจ]]ค่ะ",
+      "note": "denied by doctor"
+    },
+    {
+      "id": "health-s-hyp-if-pregnant-en",
+      "text": "if I become [[~HYPOTHETICAL:pregnant]], can I change my plan?",
+      "note": "hypothetical English"
+    },
+    {
+      "id": "health-s-hyp-worry-hiv",
+      "text": "กังวลว่าจะเป็น[[~HYPOTHETICAL:HIV]] อยากไปตรวจที่ไหนดีคะ",
+      "note": "worry"
+    },
+    {
+      "id": "health-s-q-do-you-have-hypertension",
+      "text": "ลูกค้ามี[[~QUESTION:ความดันสูง]]ไหมคะ",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "health-s-gen-ad-supplement",
+      "text": "อาหารเสริมบำรุงตับ สำหรับผู้ที่เป็น[[~GENERAL:ไขมันพอกตับ]] ซื้อ 2 แถม 1",
+      "boundary": "outbound",
+      "note": "ad"
+    },
+    {
+      "id": "health-s-gen-hospital-dept-en",
+      "text": "the [[~GENERAL:oncology]] clinic is on the 4th floor",
+      "boundary": "outbound",
+      "note": "department"
+    },
+    {
+      "id": "health-s-gen-news",
+      "text": "สถิติผู้ป่วย[[~GENERAL:ซึมเศร้า]]ในไทยเพิ่มขึ้น 12% จากปีก่อน",
+      "note": "statistics"
+    },
+    {
+      "id": "health-s-gen-insurance-plan-names",
+      "text": "แผน Care Plus คุ้มครอง[[~GENERAL:มะเร็ง]] [[~GENERAL:หัวใจ]] [[~GENERAL:อัมพาต]] เบี้ยเริ่ม 890 บาท/เดือน",
+      "boundary": "outbound",
+      "note": "insurance product"
+    },
+    {
+      "id": "health-s-idiom-toxic-boss",
+      "text": "หัวหน้าคนนี้[[~IDIOM:มะเร็ง]]ของบริษัทเลยค่ะ",
+      "note": "slang"
+    },
+    {
+      "id": "health-s-idiom-tire-pressure",
+      "text": "เช็ก[[~IDIOM:ความดันลมยาง]]ฟรีทุกวันเสาร์ค่ะ",
+      "boundary": "outbound",
+      "note": "tyre pressure"
+    },
+    {
+      "id": "health-s-animal-rabbit",
+      "text": "กระต่ายของหนูเป็น[[~ANIMAL:มะเร็ง]]ค่ะ",
+      "note": "animal"
+    },
+    {
+      "id": "health-s-minor-fever",
+      "text": "ลูก[[~MINOR:ไข้หวัด]]ค่ะ ขอเลื่อนนัดตัดผม",
+      "note": "everyday"
+    },
+    {
+      "id": "health-s-minor-admit",
+      "text": "[[~MINOR:แอดมิท]]โรงพยาบาลเมื่อคืนค่ะ ขอเลื่อนส่งของ",
+      "note": "admitted, no condition stated"
+    },
+    {
+      "id": "health-s-unlisted-fabry",
+      "text": "ลูกชายป่วยเป็นโรค[[~UNLISTED:ฟาบรี]]ค่ะ",
+      "note": "เป็นโรค + rare disease"
+    },
+    {
+      "id": "health-s-svc-claim-doc-list",
+      "text": "เอกสารเคลมต้องใช้ ใบเสร็จค่ารักษา ใบรับรองแพทย์ และสำเนาบัตรประชาชนค่ะ",
+      "boundary": "outbound",
+      "note": "insurance checklist, no condition"
+    },
+    {
+      "id": "health-s-svc-vaccine-booking",
+      "text": "จองคิวฉีดวัคซีนไข้หวัดใหญ่วันเสาร์นี้ได้ไหมคะ",
+      "note": "clinic booking; vaccine"
+    },
+    {
+      "id": "health-s-svc-dm-hashtag",
+      "text": "ติดแฮชแท็ก [[~IDIOM:HT]] แล้ว [[~IDIOM:DM]] มาหาร้านนะคะ",
+      "note": "both abbreviations as social media words"
+    },
+    {
+      "id": "health-s-svc-pharmacy-bp-monitor",
+      "text": "ที่ร้านมีเครื่อง[[~GENERAL:วัดความดัน]]ฟรีนะคะ",
+      "boundary": "outbound",
+      "note": "pharmacy service"
+    },
+    {
+      "id": "health-s-svc-sick-leave-hr",
+      "text": "ขอ[[~MINOR:ลาป่วย]]พรุ่งนี้ค่ะ จะส่งใบรับรองแพทย์ตามหลัง",
+      "note": "HR"
+    },
+    {
+      "id": "health-s-svc-gym-trainer",
+      "text": "ขอเทรนเนอร์ส่วนตัวคอร์ส 10 ครั้ง ลดน้ำหนักค่ะ",
+      "note": "fitness, no condition"
+    }
+  ]
+}

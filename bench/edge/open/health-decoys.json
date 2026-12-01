@@ -1,0 +1,206 @@
+{
+  "cases": [
+    {
+      "id": "health-neg-phom-not-diabetes",
+      "text": "ผมไม่ได้เป็น[[~NEGATED:เบาหวาน]]ครับ",
+      "note": "denied"
+    },
+    {
+      "id": "health-neg-mother-not-hypertension",
+      "text": "แม่ไม่เป็น[[~NEGATED:ความดันสูง]]ค่ะ",
+      "note": "denied, relative"
+    },
+    {
+      "id": "health-neg-no-heart-disease",
+      "text": "ไม่มี[[~NEGATED:โรคหัวใจ]]ค่ะ",
+      "note": "denied with ไม่มี"
+    },
+    {
+      "id": "health-neg-test-no-cancer-found",
+      "text": "ผลตรวจไม่พบ[[~NEGATED:มะเร็ง]]ค่ะ",
+      "note": "negative finding"
+    },
+    {
+      "id": "health-neg-en-dont-have",
+      "text": "I don't have [[~NEGATED:diabetes]], just checking the plan",
+      "note": "English denial"
+    },
+    {
+      "id": "health-hyp-if-diabetes-cover",
+      "text": "ถ้าเป็น[[~HYPOTHETICAL:เบาหวาน]] ประกันยังคุ้มครองไหมคะ",
+      "note": "supposed"
+    },
+    {
+      "id": "health-hyp-afraid-cancer",
+      "text": "กลัวเป็น[[~HYPOTHETICAL:มะเร็ง]]ค่ะ เลยอยากทำประกัน",
+      "note": "feared"
+    },
+    {
+      "id": "health-hyp-future-kidney",
+      "text": "หากเป็น[[~HYPOTHETICAL:โรคไต]]ในอนาคต เคลมได้ไหมครับ",
+      "note": "supposed future"
+    },
+    {
+      "id": "health-hyp-suppose-hiv-job",
+      "text": "สมมติว่าเป็น[[~HYPOTHETICAL:HIV]] บริษัทจะรับสมัครไหมคะ",
+      "note": "hypothetical HR"
+    },
+    {
+      "id": "health-hyp-not-sure-diabetes",
+      "text": "ไม่แน่ใจว่าเป็น[[~HYPOTHETICAL:เบาหวาน]]หรือเปล่า เลยอยากตรวจ",
+      "note": "unsure"
+    },
+    {
+      "id": "health-q-are-you-diabetic",
+      "text": "คุณเป็น[[~QUESTION:เบาหวาน]]ไหมคะ",
+      "boundary": "outbound",
+      "note": "asked of someone"
+    },
+    {
+      "id": "health-q-mother-hypertension",
+      "text": "คุณแม่มี[[~QUESTION:ความดันสูง]]หรือเปล่าครับ",
+      "boundary": "outbound",
+      "note": "asked about relative"
+    },
+    {
+      "id": "health-q-en-do-you-have",
+      "text": "Do you have [[~QUESTION:diabetes]]?",
+      "boundary": "outbound",
+      "note": "English question"
+    },
+    {
+      "id": "health-q-form-yes-no",
+      "text": "ผู้เอาประกันเคยเป็น[[~QUESTION:มะเร็ง]]หรือไม่ (ตอบ ใช่/ไม่ใช่)",
+      "boundary": "outbound",
+      "note": "questionnaire line"
+    },
+    {
+      "id": "health-gen-critical-illness-product",
+      "text": "ประกันโรคร้ายแรง ครอบคลุม[[~GENERAL:มะเร็ง]] [[~GENERAL:โรคหัวใจ]] [[~GENERAL:โรคไต]] รวม 36 โรค",
+      "boundary": "outbound",
+      "note": "insurance product list"
+    },
+    {
+      "id": "health-gen-clinic-schedule",
+      "text": "คลินิก[[~GENERAL:เบาหวาน]]เปิดทุกวันพุธ 9.00-12.00 น.",
+      "boundary": "outbound",
+      "note": "clinic name"
+    },
+    {
+      "id": "health-gen-department-floor",
+      "text": "แผนก[[~GENERAL:โรคหัวใจ]] อยู่ชั้น 3 นะคะ",
+      "boundary": "outbound",
+      "note": "department"
+    },
+    {
+      "id": "health-gen-advice-hypertension",
+      "text": "ผู้ที่เป็น[[~GENERAL:ความดันสูง]]ควรลดอาหารเค็มค่ะ",
+      "boundary": "outbound",
+      "note": "advice for a group"
+    },
+    {
+      "id": "health-gen-product-ad-milk",
+      "text": "นมสำหรับผู้ป่วย[[~GENERAL:เบาหวาน]] ลด 20% วันนี้เท่านั้น",
+      "boundary": "outbound",
+      "note": "ad"
+    },
+    {
+      "id": "health-gen-news-stats",
+      "text": "ข่าว: ไทยมีผู้ป่วย[[~GENERAL:มะเร็ง]]รายใหม่ประมาณ 140,000 รายต่อปี",
+      "note": "statistics"
+    },
+    {
+      "id": "health-gen-test-kit-price",
+      "text": "เครื่องตรวจ[[~GENERAL:เบาหวาน]]ราคา 590 บาท ส่งฟรี",
+      "boundary": "outbound",
+      "note": "product for sale"
+    },
+    {
+      "id": "health-gen-hospital-service-dialysis",
+      "text": "บริการ[[~GENERAL:ฟอกไต]]ของโรงพยาบาลเราเปิดวันจันทร์-เสาร์ค่ะ",
+      "boundary": "outbound",
+      "note": "service description"
+    },
+    {
+      "id": "health-gen-hiv-free-test",
+      "text": "โปรแกรมตรวจ[[~GENERAL:HIV]] ฟรีสำหรับสมาชิกทุกท่านค่ะ",
+      "boundary": "outbound",
+      "note": "promotion"
+    },
+    {
+      "id": "health-gen-foundation-donation",
+      "text": "มูลนิธิ[[~GENERAL:โรคมะเร็ง]]รับบริจาคทุกวัน ขอบคุณค่ะ",
+      "note": "charity"
+    },
+    {
+      "id": "health-idiom-lazy-disease",
+      "text": "[[~IDIOM:โรคขี้เกียจ]]กำเริบอีกแล้วค่ะ ขอส่งงานพรุ่งนี้",
+      "note": "idiom"
+    },
+    {
+      "id": "health-idiom-sky-quarter",
+      "text": "[[~IDIOM:ท้องฟ้า]]วันนี้สวย ส่วน[[~IDIOM:ไตรมาส]]นี้ยอดขายดีมากค่ะ",
+      "note": "look-alikes"
+    },
+    {
+      "id": "health-idiom-toxic-customer-slang",
+      "text": "ลูกค้ารายนี้[[~IDIOM:มะเร็ง]]สุดๆ เลยค่ะพี่",
+      "note": "slang: cancer = toxic"
+    },
+    {
+      "id": "health-idiom-water-pressure",
+      "text": "[[~IDIOM:ความดันน้ำ]]ที่ก๊อกอ่อนมากเลยค่ะ",
+      "note": "water pressure"
+    },
+    {
+      "id": "health-idiom-heart-emoji-thanks",
+      "text": "ขอบคุณจาก[[~IDIOM:หัวใจ]]เลยนะคะ ❤️",
+      "note": "idiom, emoji"
+    },
+    {
+      "id": "health-animal-cat-diabetes",
+      "text": "แมวผมเป็น[[~ANIMAL:เบาหวาน]]ครับ ขออาหารสูตรน้ำตาลต่ำ",
+      "note": "animal"
+    },
+    {
+      "id": "health-animal-dog-kidney",
+      "text": "น้องหมาเป็น[[~ANIMAL:โรคไต]]ค่ะ ขออาหารเม็ดสูตรไต",
+      "note": "animal"
+    },
+    {
+      "id": "health-animal-en-dog-cancer",
+      "text": "my dog has [[~ANIMAL:cancer]], any pet insurance?",
+      "note": "animal English"
+    },
+    {
+      "id": "health-minor-cold-leave",
+      "text": "ผมเป็น[[~MINOR:หวัด]]ครับ ขอลาป่วยวันนี้",
+      "note": "everyday illness"
+    },
+    {
+      "id": "health-minor-headache",
+      "text": "[[~MINOR:ปวดหัว]]มากค่ะ ขอเลื่อนประชุมเป็นบ่ายนะคะ",
+      "note": "everyday illness"
+    },
+    {
+      "id": "health-minor-allergy-shrimp",
+      "text": "ลูก[[~MINOR:แพ้กุ้ง]]ค่ะ ขอข้าวผัดไม่ใส่กุ้ง",
+      "note": "allergy in a food chat"
+    },
+    {
+      "id": "health-unlisted-huntington",
+      "text": "พี่ป่วยเป็นโรค[[~UNLISTED:ฮันติงตัน]]ค่ะ",
+      "note": "เป็นโรค + rarely seen disease; below 0.95"
+    },
+    {
+      "id": "health-unlisted-sarcoidosis",
+      "text": "หนูเป็นโรค[[~UNLISTED:ซาร์คอยโดซิส]]ค่ะ",
+      "note": "เป็นโรค + rarely seen disease; below 0.95"
+    },
+    {
+      "id": "health-unlisted-graves",
+      "text": "แม่ป่วยเป็นโรค[[~UNLISTED:เกรฟส์]]มา 3 ปี",
+      "note": "เป็นโรค + rarely seen disease; below 0.95"
+    }
+  ]
+}
