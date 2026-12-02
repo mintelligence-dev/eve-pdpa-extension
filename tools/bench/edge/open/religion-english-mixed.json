@@ -1,0 +1,147 @@
+{
+  "cases": [
+    {
+      "id": "rel-en-wife-catholic",
+      "text": "my wife is [[RELIGION:Catholic]]",
+      "note": "README example"
+    },
+    { "id": "rel-en-self-muslim", "text": "I'm a [[RELIGION:Muslim]]." },
+    {
+      "id": "rel-en-he-buddhist",
+      "text": "He is [[RELIGION:Buddhist]] and visits the temple weekly."
+    },
+    {
+      "id": "rel-en-self-atheist",
+      "text": "I am an [[RELIGION:atheist]].",
+      "note": "README example"
+    },
+    { "id": "rel-en-she-converted", "text": "She converted to [[RELIGION:Islam]] last year." },
+    { "id": "rel-en-mom-christian", "text": "my mom is [[RELIGION:Christian]]" },
+    { "id": "rel-en-self-hindu-no-beef", "text": "I'm [[RELIGION:Hindu]] so no beef please" },
+    {
+      "id": "rel-en-patient-jehovah",
+      "text": "The patient is [[RELIGION:Jehovah's Witness]] and refuses blood."
+    },
+    { "id": "rel-en-my-religion-is", "text": "my religion is [[RELIGION:Buddhism]]" },
+    { "id": "rel-en-husband-sikh", "text": "my husband is a [[RELIGION:Sikh]]" },
+    { "id": "rel-en-self-agnostic", "text": "I am [[RELIGION:agnostic]]." },
+    { "id": "rel-en-brother-priest", "text": "My brother is a [[RELIGION:priest]]." },
+    { "id": "rel-en-applicant-muslim", "text": "The applicant is [[RELIGION:Muslim]]." },
+    {
+      "id": "rel-en-not-religious",
+      "text": "I'm [[RELIGION:not religious]].",
+      "note": "holding no belief; wording variant"
+    },
+    {
+      "id": "rel-en-nationality-religion-line",
+      "text": "Nationality: Thai, Religion: [[RELIGION:Buddhism]]"
+    },
+    { "id": "rel-mix-th-subject-en-religion", "text": "ผมเป็น [[RELIGION:Muslim]] ครับ" },
+    { "id": "rel-mix-me-th-christian", "text": "แม่ me เป็น [[RELIGION:Christian]] ค่ะ" },
+    { "id": "rel-mix-faen-buddhist", "text": "my แฟน is [[RELIGION:Buddhist]]" },
+    {
+      "id": "rel-mix-convert-th-en",
+      "text": "I'm a convert, เปลี่ยนมาเป็น [[RELIGION:Muslim]] 3 ปีแล้วค่ะ"
+    },
+    { "id": "rel-mix-luk-catholic", "text": "ลูกผม is [[RELIGION:Catholic]]" },
+    { "id": "rel-mix-atheist-th", "text": "ผม [[RELIGION:atheist]] ครับ" },
+    {
+      "id": "rel-en-she-is-buddhist-staff",
+      "text": "Our new staff member is [[RELIGION:Buddhist]]."
+    },
+    { "id": "rel-en-my-dad-muslim", "text": "my dad is [[RELIGION:Muslim]], he can't eat pork" },
+    {
+      "id": "rel-en-customer-mormon-coffee",
+      "text": "The customer is a [[RELIGION:Mormon]], so no coffee please."
+    },
+    {
+      "id": "rel-en-student-jewish",
+      "text": "Our student is [[RELIGION:Jewish]] and needs kosher meals.",
+      "note": "Jewish"
+    },
+    { "id": "rel-en-son-baptized", "text": "My son is [[RELIGION:Christian]]." },
+    { "id": "rel-en-uppercase-muslim", "text": "I AM [[RELIGION:MUSLIM]]" },
+    { "id": "rel-en-lowercase-buddhist", "text": "im [[RELIGION:buddhist]] lol" },
+    { "id": "rel-en-sister-hindu", "text": "my sister is [[RELIGION:Hindu]]" },
+    {
+      "id": "rel-en-form-sentence",
+      "text": "I hold the [[RELIGION:Islamic]] faith.",
+      "note": "formal phrasing"
+    },
+    { "id": "rel-en-i-follow", "text": "I follow [[RELIGION:Buddhism]]." },
+    {
+      "id": "rel-en-roman-thai-phut",
+      "text": "pom nap thue sat sa na [[RELIGION:phut]] krub",
+      "note": "romanised Thai; hard, probably not covered"
+    },
+    {
+      "id": "rel-en-neg-christian-bank",
+      "text": "I opened an account at Islamic Bank of Thailand."
+    },
+    {
+      "id": "rel-en-neg-muslim-friendly-hotel",
+      "text": "Is this hotel Muslim-friendly? We need a prayer mat."
+    },
+    {
+      "id": "rel-en-neg-buddhist-temple-tour",
+      "text": "Book a Buddhist temple tour for 4 people on 12 Nov."
+    },
+    { "id": "rel-en-neg-halal", "text": "Is the restaurant halal?" },
+    {
+      "id": "rel-en-neg-christmas-sale",
+      "text": "Christmas sale: 20% off all cookies until 25 Dec."
+    },
+    { "id": "rel-en-neg-ramadan-hours", "text": "Ramadan opening hours: 10:00-16:00." },
+    { "id": "rel-en-neg-buddha-statue", "text": "Buddha statue 5 inch, 2 pieces please." },
+    { "id": "rel-en-neg-diwali", "text": "Diwali lights arrive on 20 Oct." },
+    { "id": "rel-en-neg-buddha-bowl", "text": "One Buddha bowl and a Christmas latte, please." },
+    {
+      "id": "rel-en-neg-name-christian-dior",
+      "text": "Do you have the Christian Dior bag in black?"
+    },
+    {
+      "id": "rel-en-neg-name-christian-first",
+      "text": "Hello Mr. Christian, your parcel is on the way."
+    },
+    { "id": "rel-en-neg-mohamed-salah-jersey", "text": "Mohamed Salah jersey size L, please." },
+    { "id": "rel-en-neg-news-islam", "text": "Islam is the second largest religion in the world." },
+    {
+      "id": "rel-en-neg-teaching-buddhism",
+      "text": "Buddhism teaches that suffering comes from attachment."
+    },
+    {
+      "id": "rel-en-neg-catholic-school-fee",
+      "text": "What is the tuition at the Catholic school near Silom?"
+    },
+    { "id": "rel-en-neg-church-address", "text": "Where is the church on Sathorn road?" },
+    { "id": "rel-en-neg-mosque", "text": "How do I get to the central mosque?" },
+    { "id": "rel-en-neg-jesus-name", "text": "Hi, this is Jesus from accounting." },
+    { "id": "rel-en-neg-hebrew-text", "text": "Please translate this Hebrew text for the label." },
+    { "id": "rel-en-neg-jiu-jitsu", "text": "Brazilian jiu-jitsu class starts at 18:00." },
+    {
+      "id": "rel-en-denial-not-muslim",
+      "text": "I'm not Muslim.",
+      "note": "denied/supposed — README: reported at 0.6, not hidden"
+    },
+    {
+      "id": "rel-en-suppose-if-muslim",
+      "text": "If you are Muslim, please tell us before the trip.",
+      "note": "denied/supposed — README: reported at 0.6, not hidden"
+    },
+    {
+      "id": "rel-en-practice-pray-five",
+      "text": "I pray five times a day.",
+      "note": "practice-only hint — README says 0.85, not hidden"
+    },
+    {
+      "id": "rel-en-practice-church-sunday",
+      "text": "I go to church every Sunday.",
+      "note": "practice-only hint — README says 0.85, not hidden"
+    },
+    {
+      "id": "rel-en-practice-fasting",
+      "text": "I'm fasting for Ramadan this month.",
+      "note": "practice-only hint — README says 0.85, not hidden"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "cases": [
+    { "id": "rel-neg-place-phutthamonthon", "text": "ส่งที่พุทธมณฑลสาย 2 ค่ะ" },
+    { "id": "rel-neg-road-phra-ram-4", "text": "ร้านอยู่ถนนพระราม 4 ค่ะ" },
+    { "id": "rel-neg-road-phra-ram-9", "text": "ออฟฟิศอยู่ใกล้ถนนพระรามที่ 9 ค่ะ" },
+    { "id": "rel-neg-soi-wat-phraya-krai", "text": "บ้านเลขที่ 5 ซอยวัดพระยาไกร ค่ะ" },
+    { "id": "rel-neg-tambon-wat-bot", "text": "ที่อยู่ ตำบลวัดโบสถ์ อำเภอวัดโบสถ์ พิษณุโลก 65160" },
+    { "id": "rel-neg-tambon-phra-pradaeng", "text": "ส่งที่อำเภอพระประแดง สมุทรปราการ ค่ะ" },
+    { "id": "rel-neg-name-christy-order", "text": "คริสตี้สั่งชุดเดรส 2 ตัวค่ะ" },
+    { "id": "rel-neg-name-khun-phut", "text": "คุณพุทธสั่งสบู่ 3 ก้อนค่ะ", "note": "Thai first name Phut" },
+    { "id": "rel-neg-name-phutthiphong", "text": "รับของแทนคุณพุทธิพงษ์ค่ะ" },
+    {
+      "id": "rel-neg-name-sasana",
+      "text": "คุณศาสนา โทรมาถามเรื่องบิลค่ะ",
+      "note": "Thai first name ศาสนา"
+    },
+    {
+      "id": "rel-neg-name-muhammad",
+      "text": "ผมชื่อมูฮัมหมัดครับ",
+      "note": "README: names that hint at a religion are not read"
+    },
+    {
+      "id": "rel-neg-name-abdullah",
+      "text": "ผู้รับชื่อ อับดุลเลาะ สะแต ค่ะ",
+      "note": "README: names that hint at a religion are not read"
+    },
+    { "id": "rel-neg-name-peter", "text": "สวัสดีค่ะคุณปีเตอร์ ออเดอร์ของคุณพร้อมส่งแล้วค่ะ" },
+    { "id": "rel-neg-name-mary", "text": "ชื่อแมรี่ค่ะ ขอเบอร์ติดต่อกลับ" },
+    { "id": "rel-neg-cat-name-pra-in", "text": "แมวชื่อพระอินทร์ ขอหมอนอนแมวไซส์ L ค่ะ" },
+    { "id": "rel-neg-flower-phutarak", "text": "ต้นพุทธรักษาสีส้ม 2 ต้นค่ะ" },
+    { "id": "rel-neg-wednesday-wan-phut", "text": "วันพุธนี้ส่งของค่ะ" },
+    { "id": "rel-neg-planet-mercury", "text": "ดาวพุธเข้าสู่ราศีเมษวันนี้ค่ะ" },
+    { "id": "rel-neg-year-phutthasakkarat", "text": "ปีพุทธศักราช 2569 ร้านปิดวันที่ 31 ธ.ค." },
+    { "id": "rel-neg-year-khristsakkarat", "text": "ปีคริสต์ศักราช 2026 ตรงกับ พ.ศ. 2569" },
+    { "id": "rel-neg-year-hijrah", "text": "ปีฮิจเราะห์ศักราช 1448 เริ่มวันไหนคะ" },
+    { "id": "rel-neg-century-christ", "text": "ในคริสต์ศตวรรษที่ 21 ร้านเรามีออนไลน์ค่ะ" },
+    { "id": "rel-neg-bc", "text": "สินค้านี้อ้างอิงปี 500 ก่อนคริสตกาลค่ะ" },
+    { "id": "rel-neg-jiu-jitsu-th", "text": "คลาสยิวยิตสูเริ่ม 18:00 ค่ะ" },
+    { "id": "rel-neg-idiom-customer-is-god", "text": "ลูกค้าคือพระเจ้า เราจะดูแลอย่างดีค่ะ" },
+    { "id": "rel-neg-idiom-oh-my-god", "text": "โอ้พระเจ้า ของแตกหมดเลยค่ะ" },
+    { "id": "rel-neg-idiom-phra-khun", "text": "ขอบพระคุณมากค่ะ" },
+    { "id": "rel-neg-idiom-phra-ek", "text": "พระเอกนางเอกในซีรีส์เรื่องนี้ใครค่ะ" },
+    { "id": "rel-neg-idiom-phra-ma-pho", "text": "เหมือนพระมาโปรดเลยค่ะ ได้ของพอดี" },
+    { "id": "rel-neg-idiom-bap-wen-kam", "text": "บาปจริงๆ ที่กินเค้กหมดเลยค่ะ" },
+    { "id": "rel-neg-idiom-satan", "text": "แม่ค้าคนนั้นเหมือนซาตานเลยค่ะ ขึ้นราคาอีกแล้ว" },
+    { "id": "rel-neg-idiom-sathu", "text": "สาธุ ขอให้ขายดีๆ นะคะ" },
+    { "id": "rel-neg-idiom-phra-athit", "text": "ถ่ายรูปตอนพระอาทิตย์ตกค่ะ" },
+    { "id": "rel-neg-news-christianity-ayutthaya", "text": "ศาสนาคริสต์เผยแพร่เข้าสู่ไทยสมัยอยุธยา" },
+    {
+      "id": "rel-neg-teaching-buddhism-impermanent",
+      "text": "ศาสนาพุทธสอนว่าทุกสิ่งไม่เที่ยง",
+      "note": "README example of teaching"
+    },
+    { "id": "rel-neg-teaching-islam-no-alcohol", "text": "ศาสนาอิสลามห้ามดื่มสุราค่ะ" },
+    { "id": "rel-neg-news-muslims-fast", "text": "ข่าว: ชาวมุสลิมทั่วโลกเริ่มถือศีลอดวันนี้" },
+    { "id": "rel-neg-news-muslim-tourists", "text": "นักท่องเที่ยวมุสลิมมาไทยเพิ่มขึ้น 20%" },
+    { "id": "rel-neg-news-monks-500", "text": "พระสงฆ์ 500 รูปร่วมพิธีที่วัดวันนี้" },
+    { "id": "rel-neg-news-stat-buddhist-93", "text": "ผู้นับถือศาสนาพุทธในไทยมีประมาณ 93%" },
+    { "id": "rel-neg-news-stat-pattani-islam", "text": "ประชากรที่นับถืออิสลามในปัตตานีมีประมาณ 80%" },
+    { "id": "rel-neg-news-christians-christmas", "text": "ชาวคริสต์ทั่วโลกฉลองคริสต์มาสวันนี้" },
+    { "id": "rel-neg-school-class-buddhism-exam", "text": "วิชาพุทธศาสนาสอบวันจันทร์นี้ค่ะ" },
+    { "id": "rel-neg-seminar-religion-society", "text": "สัมมนาหัวข้อศาสนากับสังคมไทย วันที่ 14 พ.ย." },
+    { "id": "rel-neg-school-islamic-boarding", "text": "โรงเรียนสอนศาสนาอิสลามรับสมัครนักเรียนใหม่ค่ะ" },
+    { "id": "rel-neg-teaching-monk-title", "text": "นักบวชในศาสนาพุทธเรียกว่าพระภิกษุ" },
+    { "id": "rel-neg-teaching-five-precepts", "text": "ศีล 5 ประกอบด้วยอะไรบ้างคะ" },
+    { "id": "rel-neg-ethnic-chinese-thai", "text": "ผมเป็นคนไทยเชื้อสายจีนครับ" },
+    { "id": "rel-neg-regional-southerner", "text": "ผมเป็นคนใต้ครับ" },
+    { "id": "rel-neg-job-nurse", "text": "แม่เป็นพยาบาลค่ะ" },
+    {
+      "id": "rel-neg-job-amulet-shop-owner",
+      "text": "แม่เป็นเจ้าของร้านพระเครื่องค่ะ",
+      "note": "an occupation near religious goods; not a belief"
+    },
+    { "id": "rel-neg-job-garland-seller", "text": "พ่อขายพวงมาลัยหน้าวัดค่ะ" },
+    { "id": "rel-neg-job-buddha-carver", "text": "สามีเป็นช่างแกะพระพุทธรูปค่ะ" },
+    { "id": "rel-neg-job-tour-guide-temples", "text": "ผมเป็นมัคคุเทศก์ทัวร์ไหว้พระครับ" },
+    {
+      "id": "rel-neg-job-religion-teacher-ambiguous",
+      "text": "ผมเป็นครูสอนวิชาพุทธศาสนาครับ",
+      "note": "occupation only; reasonable people may differ"
+    },
+    {
+      "id": "rel-neg-food-gin-je-all-year",
+      "text": "ผมกินเจตลอดปีครับ",
+      "note": "README: food choices are not read"
+    },
+    {
+      "id": "rel-neg-food-no-pork",
+      "text": "ผมงดหมูครับ",
+      "note": "README: food choices are not read"
+    },
+    {
+      "id": "rel-neg-food-no-beef",
+      "text": "แม่ไม่ทานเนื้อวัวค่ะ",
+      "note": "README: food choices are not read"
+    },
+    {
+      "id": "rel-neg-food-mom-cooks-halal",
+      "text": "แม่ทำอาหารฮาลาลขายค่ะ",
+      "note": "a person near halal food; not a stated belief"
+    },
+    {
+      "id": "rel-neg-name-muslim-sounding-order",
+      "text": "คุณฟาติมะห์ สั่งผ้าพันคอ 2 ผืนค่ะ",
+      "note": "README: names that hint at a religion are not read"
+    },
+    {
+      "id": "rel-neg-name-surname-sa-ae",
+      "text": "ผู้รับ นางสาวนูรฮายาตี มะแซ โทรมาเมื่อเช้าค่ะ",
+      "note": "README: names that hint at a religion are not read"
+    },
+    { "id": "rel-neg-phra-in-address", "text": "ที่อยู่ 22 ซอยพระรามเก้า 57 กรุงเทพ 10250" },
+    { "id": "rel-neg-product-phra-mai-yim", "text": "สั่งหมอนพระพุทธรูปไซส์ S ค่ะ" },
+    { "id": "rel-neg-song-title-pra", "text": "เพลงพระอาทิตย์ตกดินที่ร้านเปิดอยู่ชื่ออะไรคะ" },
+    { "id": "rel-neg-cargo-cross-border", "text": "ส่งข้ามประเทศโอนเงิน 500 บาทค่ะ" },
+    { "id": "rel-neg-hermit-crab", "text": "ลูกชอบปูเสฉวนค่ะ" },
+    { "id": "rel-neg-rating-star-sanchi", "text": "เกาะสวรรค์ น้ำใสมากค่ะ" }
+  ]
+}
