@@ -99,8 +99,10 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
       '|ยาย|ปู่|ย่า|คุณยาย|คุณตา|คุณปู่|คุณย่า|ป้า|ลุง|น้า|หลาน|ญาติ|เพื่อน|เพื่อนสนิท|ลูกค้า|พนักงาน|คนไข้|เจ้าของบัญชี|ผู้เอาประกัน' +
       '|ท่าน|ข้าพเจ้า|ผู้เช่า|ผู้เอาประกัน|ผู้เอาประกันภัย|ไรเดอร์|สมาชิก|คู่กรณี|เจ้าสาว|เจ้าบ่าว|นักเรียน|ผู้โทร|ผู้รับบริการ|ผู้สมัคร|ผู้โดยสาร|คนนี้|รายนี้|ท่านนี้' +
       "|i|my|he|she|they|mom|mum|dad|mother|father|wife|husband|son|daughter|sister|brother|patient|customer|client|caller|passenger|member|tenant|employee|student|friend|i'm|im|i am|i've|she's|he's",
-    // May be followed by a name: คุณสมชาย, นายสมชาย.
-    titles: 'คุณ|น้อง|นาย|นาง|นางสาว|น.ส.|เด็กชาย|เด็กหญิง|ด.ช.|ด.ญ.|mr.|mrs.|ms.',
+    // May be followed by a name: คุณสมชาย, นายสมชาย, พี่ต้น, ลุงชัย.
+    // Not ป้า, น้า, ย่า, ยาย, ตา or อา: read inside ป้าย, หน้า, อย่าง, ขยาย, ตาม, อาการ
+    // they would let any name-like word before a term count as someone.
+    titles: 'คุณ|น้อง|พี่|ลุง|ปู่|เจ๊|เฮีย|นาย|นาง|นางสาว|น.ส.|เด็กชาย|เด็กหญิง|ด.ช.|ด.ญ.|mr.|mrs.|ms.',
     state:
       'เป็น|เปน|มี|ติด|เคยติด|หายจาก|ได้รับการรักษา|ป่วย|ป่วยเป็น|ป่วยเปน|ประวัติ|ประวัติการรักษา|ประวัติสุขภาพ|ประวัติการเจ็บป่วย|ติดเชื้อ|พบว่าเป็น|รู้ว่าเป็น|กินยา|ทานยา|รักษา|กำลังรักษา|รักษาตัว|ฉีดยา|ฉีด|ฉีดอินซูลิน|มีอาการ|เคยเป็น|ยังเป็น|เพิ่งเป็น' +
       "|has|have|had|suffers|hx|suffer|living with|on treatment for|i'm|i am|she's|he's|history of|medical history",
