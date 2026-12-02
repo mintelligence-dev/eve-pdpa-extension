@@ -1,0 +1,91 @@
+/**
+ * Words that say a sentence is about a person, shared by every section 26
+ * word list (HEALTH, and the categories after it).
+ *
+ * A category's own words (condition names, a place that treats them, the
+ * verbs that say someone has it) stay in its own list, which adds them to
+ * these: `neg: PERSON_CUES.neg + '|ไม่ป่วย'`. Fixing a word here fixes it
+ * for every category.
+ *
+ * Self-written for this package (data/LICENCES.md). Each string is a list
+ * joined by `|`, which minifies smaller than an array of strings.
+ */
+/** Each field is a list of words joined by `|`. */
+export interface PersonCues {
+  readonly who: string
+  readonly titles: string
+  readonly state: string
+  readonly bridge: string
+  readonly connector: string
+  readonly end: string
+  readonly terminator: string
+  readonly neg: string
+  readonly negAfter: string
+  readonly hypo: string
+  readonly question: string
+  readonly generic: string
+  readonly animal: string
+  readonly news: string
+  readonly asking: string
+  readonly defines: string
+}
+
+export const PERSON_CUES: PersonCues = {
+  // Someone the sentence can be about: the writer, family, a customer.
+  who:
+    'ผม|กระผม|ดิฉัน|ฉัน|หนู|เขา|เค้า|เธอ|ตัวเอง|แม่|พ่อ|คุณแม่|คุณพ่อ|แม่ผม' +
+    '|พ่อผม|ลูก|ลูกสาว|ลูกชาย|สามี|ภรรยา|ภรรยาผม|แฟน|พี่|น้อง|พี่สาว|พี่ชาย' +
+    '|น้องสาว|น้องชาย|ยาย|ปู่|ย่า|คุณยาย|คุณตา|คุณปู่|คุณย่า|ป้า|ลุง|น้า' +
+    '|หลาน|ญาติ|เพื่อน|เพื่อนสนิท|ลูกค้า|พนักงาน|คนไข้|เจ้าของบัญชี' +
+    '|ผู้เอาประกัน|ท่าน|ข้าพเจ้า|ผู้เช่า|ผู้เอาประกัน|ผู้เอาประกันภัย' +
+    '|ไรเดอร์|สมาชิก|คู่กรณี|เจ้าสาว|เจ้าบ่าว|นักเรียน|ผู้โทร|ผู้รับบริการ' +
+    '|ผู้สมัคร|ผู้โดยสาร|คนนี้|รายนี้|ท่านนี้|i|my|he|she|they|mom|mum|dad' +
+    '|mother|father|wife|husband|son|daughter|sister|brother|patient' +
+    '|customer|client|caller|passenger|member|tenant|employee|student' +
+    "|friend|i'm|im|i am|i've|she's|he's",
+  // May be followed by a name: คุณสมชาย, นายสมชาย, พี่ต้น, ลุงชัย.
+  // Not ป้า, น้า, ย่า, ยาย, ตา or อา: read inside ป้าย, หน้า, อย่าง, ขยาย, ตาม, อาการ
+  // they would let any name-like word before a term count as someone.
+  titles: 'คุณ|น้อง|พี่|ลุง|ปู่|เจ๊|เฮีย|นาย|นาง|นางสาว|น.ส.|เด็กชาย|เด็กหญิง' + '|ด.ช.|ด.ญ.|mr.|mrs.|ms.',
+  // Says the person is or has it. Each category adds its own verbs.
+  state: "เป็น|เปน|มี|เคยเป็น|ยังเป็น|เพิ่งเป็น|has|have|had|i'm|i am|she's|he's",
+  // Words that may sit between a person and a term without breaking the chain.
+  bridge:
+    'ก็|ยัง|เคย|จะ|ได้|มี|อยู่|แล้ว|มา|ด้วย|ของ|เรื่อง|เพิ่ง|ว่า|รู้ว่า' +
+    '|เพิ่งรู้ว่า|บอกว่า|ตอนนี้|นะ|น่ะ|ท่านนี้|รายนี้|คนนี้|ทั้ง|เลย|คือ' +
+    '|อีก|เหมือนกัน|กำลัง|ต้อง|ให้|อายุ|ปี|:|ช่วงนี้|ล่าสุด|วันนี้|พรุ่งนี้' +
+    '|เมื่อวาน|ทุกวัน|ทุกเดือน|ทุกสัปดาห์|ของเรา|ของผม|ของฉัน|ของดิฉัน' +
+    '|ของหนู|แจ้งว่า|เล่าว่า|ระบุว่า|ให้ข้อมูลว่า|a|an|the|of|from|been|is' +
+    '|are|was|also|on|in|now|still|currently',
+  // A list: terms joined by these share what was said of the first.
+  connector: 'และ|กับ|หรือ|แล้วก็|รวมถึง|,|、|/|&|and|or',
+  // Polite endings: a space after one ends a sentence.
+  end: 'ครับ|ค่ะ|คะ|ค่า|คับ|จ้า|จ้ะ|ฮะ|ค้าบ',
+  // Starts a new clause: what came before no longer applies.
+  terminator: 'แต่|แต่ว่า|ส่วน|ทว่า|แม้ว่า|but',
+  // Denies it, read before the term.
+  neg: 'ไม่ได้เป็น|ไม่เป็น|ไม่เคยเป็น|ไม่ใช่|ไม่มี|ไม่ได้มี|no|not|never|without',
+  // Denies it, read after the term.
+  negAfter: 'ไม่มี|ไม่ใช่',
+  // Supposes it.
+  hypo: 'ถ้า|หาก|เมื่อ|ใครที่|ท่านใด|ผู้ใด|สมมติ|สมมุติ|กรณี|ในกรณีที่' + '|อยากรู้ว่า|if|whether|in case',
+  // Asks it, right after the term.
+  question: 'ไหม|มั้ย|ไม๊|หรือเปล่า|รึเปล่า|หรือไม่|ป่าว|รึป่าว|ใช่ไหม|ใช่มั้ย|ใช่รึเปล่า|?|？',
+  // Speaking of anyone, not of someone.
+  generic:
+    'ท่านใด|ผู้ใด|ที่เป็น|ผู้ที่|คนที่|ทุกคน|ใครที่|ผู้เป็น|คนเป็น|ใครเป็น' +
+    '|มีใครเป็น|ผู้มี|ประชากร|คนไทย|people with|anyone',
+  // The subject is an animal, not a person.
+  animal: 'แมว|หมา|สุนัข|น้องหมา|น้องแมว|ปลา|กระต่าย|สัตว์เลี้ยง|cat|dog|pet',
+  // Read anywhere in the sentence: news, statistics, research.
+  news: 'ข่าว|สถิติ|เพิ่มขึ้น|ร้อยละ|รายงานว่า|อัตราการ|ความรู้|งานวิจัย|news|study',
+  // A question or request anywhere in the sentence, and what counts as one
+  // in the other side's last message.
+  asking:
+    'ที่ไหน|ไหน|อะไร|บ้าง|เท่าไหร่|เท่าไร|ยังไง|อย่างไร|ไหม|มั้ย|ไม๊' +
+    '|หรือเปล่า|รึเปล่า|หรือไม่|?|？|how|what|where|which|can i|should' +
+    '|ขอทราบ|รบกวนแจ้ง|รบกวนขอ|กรุณาแจ้ง|กรุณาระบุ|โปรดแจ้ง|โปรดระบุ' +
+    '|แจ้งด้วย|please',
+  // Explaining a word, read like `asking`: "ฉายแสงคือ…".
+  defines: 'คือ|หมายถึง|เป็นคำ|เป็นการ|เป็นวิธี|is a|is an|is the|refers to|means',
+}

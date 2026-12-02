@@ -22,3 +22,4 @@ export function hasDictionary(id: string): boolean {
 }
 
 export { HEALTH_LEXICON } from './health.js'
+export { PERSON_CUES, type PersonCues } from './person-cues.js'
