@@ -1,5 +1,10 @@
 # @eve-pdpa-extension/eve
 
+## Unreleased
+
+- Health data (`HEALTH`, PDPA section 26) is read: `createPdpa` passes core's health word list, so a policy rule for `HEALTH`, or `onUnmapped`, applies to it. Audit events are `schemaVersion: "2.1"` (core).
+- A blocked message names health data as `ข้อมูลสุขภาพ` / `health information`.
+
 ## 0.4.0
 
 Built on core 0.3.0. No source in this package changed: it now depends on `@eve-pdpa-extension/core` `^0.3.0` instead of `^0.2.0`. This is a minor release, not a patch, because what an agent sees changes.

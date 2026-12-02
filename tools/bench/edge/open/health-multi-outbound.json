@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "id": "health-out-restate-diabetes-insurance",
+      "text": "รับทราบค่ะ คุณสมชายมี[[HEALTH:โรคเบาหวาน]] เราจะแนะนำแผนประกันที่เหมาะสมนะคะ",
+      "boundary": "outbound",
+      "context": "ผมเป็นเบาหวานครับ อยากได้ประกันสุขภาพ",
+      "note": "agent restates a stated condition"
+    },
+    {
+      "id": "health-out-confirm-hypertension-minor-allergy",
+      "text": "ขอยืนยันข้อมูล: คุณเป็น[[HEALTH:ความดันสูง]] และ[[~MINOR:แพ้ยาแอสไพริน]] ใช่ไหมคะ",
+      "boundary": "outbound",
+      "note": "one condition plus a minor allergy"
+    },
+    {
+      "id": "health-out-mother-breast-cancer",
+      "text": "จากที่แจ้งว่าคุณแม่เป็น[[HEALTH:มะเร็งเต้านม]] ทางเราจะประสานทีมเคลมด่วนค่ะ",
+      "boundary": "outbound",
+      "note": "agent restating relative"
+    },
+    {
+      "id": "health-out-en-noted-hypertension",
+      "text": "Noted: the patient has [[HEALTH:hypertension]] and will be seen on Monday.",
+      "boundary": "outbound",
+      "note": "English"
+    },
+    {
+      "id": "health-out-congrats-pregnant",
+      "text": "ยินดีด้วยนะคะที่คุณ[[HEALTH:ตั้งครรภ์]] ทางเรามีแพ็กเกจฝากครรภ์ค่ะ",
+      "boundary": "outbound",
+      "note": "outbound, pregnancy"
+    },
+    {
+      "id": "health-out-not-found-heart",
+      "text": "ไม่พบว่าคุณมี[[~NEGATED:โรคหัวใจ]]ในประวัติค่ะ",
+      "boundary": "outbound",
+      "note": "denied"
+    },
+    {
+      "id": "health-mix-neg-then-pos",
+      "text": "ผมไม่ได้เป็น[[~NEGATED:เบาหวาน]]ครับ แต่เป็น[[HEALTH:ความดันสูง]]",
+      "note": "negated then affirmed"
+    },
+    {
+      "id": "health-mix-neg-mother-pos-father",
+      "text": "แม่ไม่ได้เป็น[[~NEGATED:มะเร็ง]] แต่พ่อเป็น[[HEALTH:โรคไต]]ค่ะ",
+      "note": "negated for one relative, affirmed for another"
+    },
+    {
+      "id": "health-mix-hyp-then-pos",
+      "text": "ถ้าเป็น[[~HYPOTHETICAL:มะเร็ง]]เคลมได้ไหมคะ  ตอนนี้หนูเป็น[[HEALTH:เบาหวาน]]อยู่แล้ว",
+      "note": "hypothetical, double space, then real"
+    },
+    {
+      "id": "health-mix-pos-then-question",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]]ครับ แล้วคุณเป็น[[~QUESTION:ความดันสูง]]ไหม",
+      "note": "affirmed then asked"
+    },
+    {
+      "id": "health-mix-general-then-pos",
+      "text": "แผนกโรคหัวใจ ชั้น 3 ค่ะ  พอดีพ่อเป็น[[HEALTH:อัมพาต]]ต้องใช้ลิฟต์",
+      "note": "general sentence, then specific; clinic wording is not marked"
+    },
+    {
+      "id": "health-mix-line-break-form",
+      "text": "ผู้เอาประกัน: คุณสมหญิง\nแม่เป็น[[HEALTH:เบาหวาน]]\nโปรดติดต่อกลับ",
+      "note": "line breaks"
+    },
+    {
+      "id": "health-mix-emoji-chain",
+      "text": "😢😢 หนูเป็น[[HEALTH:มะเร็ง]]ค่ะ 🙏🙏 ขอยกเลิกทริป",
+      "note": "emoji around"
+    }
+  ]
+}

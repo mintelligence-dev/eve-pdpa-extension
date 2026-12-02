@@ -116,6 +116,31 @@ const MONTHS = [
   'ธ.ค.',
 ]
 
+// Long-standing conditions, as people name them in a chat. Any one fits every
+// HEALTH slot, so a template never says which; most are Thai, some English.
+const CONDITIONS = [
+  'เบาหวาน',
+  'ความดันสูง',
+  'ความดันโลหิตสูง',
+  'ไขมันในเลือดสูง',
+  'โรคหัวใจ',
+  'ไตวาย',
+  'มะเร็งเต้านม',
+  'มะเร็งลำไส้',
+  'หอบหืด',
+  'โรคซึมเศร้า',
+  'ไบโพลาร์',
+  'ลมชัก',
+  'ไวรัสตับอักเสบบี',
+  'ไทรอยด์',
+  'เกาต์',
+  'ธาลัสซีเมีย',
+  'วัณโรค',
+  'HIV',
+  'diabetes',
+  'asthma',
+]
+
 const upper = () => 'ABCDEFGHJKLMNPRSTUVWXYZ'[Math.floor(rand() * 23)]
 
 /** A canonical value for one slot. The same {X:n} in a conversation reuses it. */
@@ -149,6 +174,8 @@ function makeValue(entity) {
       return chance(0.5)
         ? `${1 + Math.floor(rand() * 28)} ${pick(MONTHS)} ${2500 + Math.floor(rand() * 50)}`
         : `${String(1 + Math.floor(rand() * 28)).padStart(2, '0')}/${String(1 + Math.floor(rand() * 12)).padStart(2, '0')}/${1960 + Math.floor(rand() * 45)}`
+    case 'HEALTH':
+      return pick(CONDITIONS)
     case 'PASSPORT':
       // Two letters and seven digits, the evidenced Thai format. Made up, never a real number.
       return `${upper()}${upper()}${digits(7)}`
@@ -281,7 +308,14 @@ function disguise(entity, s) {
 
 // ---------------------------------------------------------------- fill
 
-const SLOT = /\{([A-Z_]+)(?::(\d+))?\}/g
+// {HEALTH:1/negated}: the part after the slash names the row the value is
+// reported in. negated and hypothetical are not scored as health until Q1 is
+// answered; evaluate.mjs shows them both ways.
+//
+// [[HEALTH:เบาหวาน]] labels words already written in the template, so a set
+// written before HEALTH was measured keeps its text, and the other entities'
+// numbers, unchanged.
+const SLOT = /\{([A-Z_]+)(?::(\d+))?(?:\/([a-z-]+))?\}|\[\[([A-Z_]+):(.+?)\]\]/g
 /** Slots that look like personal data and are not. Labelled DECOY, never measured. */
 const DECOYS = ['ORDER_NO', 'AMOUNT', 'DATE_DOTS', 'SHORT_CODE', 'BOOKING_REF']
 const KNOWN = new Set([
@@ -296,6 +330,7 @@ const KNOWN = new Set([
   'LICENSE_PLATE',
   'DATE_OF_BIRTH',
   'PASSPORT',
+  'HEALTH',
   ...DECOYS,
 ])
 
@@ -309,7 +344,18 @@ function fill(text, values) {
   for (const m of text.matchAll(SLOT)) {
     out += text.slice(at, m.index)
     at = m.index + m[0].length
-    const [, entity, n] = m
+    if (m[4] !== undefined) {
+      spans.push({
+        entity: m[4],
+        start: out.length,
+        end: out.length + m[5].length,
+        transforms: [],
+        row: 'plain',
+      })
+      out += m[5]
+      continue
+    }
+    const [, entity, n, row] = m
     // A slot name the writer invented is left as written, with no label.
     if (!KNOWN.has(entity)) {
       out += m[0]
@@ -347,6 +393,7 @@ function fill(text, values) {
       transforms: applied,
     }
     if (style !== undefined) Object.assign(span, { style, group })
+    if (entity === 'HEALTH') span.row = row ?? 'plain'
     spans.push(span)
     out += typed
   }

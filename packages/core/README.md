@@ -24,9 +24,10 @@
    · passport number (with a cue word)
    · PromptPay ID · address · person name
    — in Thai or Arabic digits.
+   Health data (PDPA section 26) too, from a word list read by default. See [Health data](#health-data-pdpa-section-26).
 2. **Protects each one the way your policy says**, in 6 ways chosen per type. See [The 6 actions](#the-6-actions).
 3. **Audits every scan**, and an audit event **never contains the real value**. See [Audit](#audit).
-4. **Runs anywhere:** zero dependencies · ~83 KB minified (~30 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
+4. **Runs anywhere:** zero dependencies · ~111 KB minified (~38 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
 
 ## Safeguards
 
@@ -171,6 +172,34 @@ Result for the text `เบอร์ 091-888-7777 ค่ะ`:
 
 A blocked message always returns `text: ''`, so forgetting to check `outcome` does not leak it. Use `blockedBy` to choose what to tell the customer.
 
+## Health data (PDPA section 26)
+
+On by default: the guard reads it with its word list (~17 KB of core). Pass `dictionaries: []` to turn it off, or your own list to replace it (`HEALTH_LEXICON` is exported from `@eve-pdpa-extension/core/data` to build on). A guard given its own `detectors` reads no word list unless `dictionaries` is passed too:
+
+```ts
+import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+
+const guard = createGuard({
+  policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
+  onAudit: (event) => console.log(JSON.stringify(event)),
+})
+
+const { text } = guard.processSync('แม่ผมเป็นเบาหวานค่ะ', { boundary: 'inbound' })
+// text: 'แม่ผมเป็น[ข้อมูลสุขภาพ]ค่ะ'
+```
+
+- **A word is not enough:** `HEALTH` is found when the sentence says a particular person has a condition — the writer ("ผมเป็นเบาหวาน", or no pronoun at all), a relative, a customer, someone named with a title, "my husband is on dialysis". "คลินิกเบาหวานเปิดกี่โมง", "สนใจประกันมะเร็ง", "คนที่เป็นเบาหวานควรกินอะไร", news, adverts and animals are not
+- **What counts:** long-term and serious illness, mental health, infections such as HIV, pregnancy, a blood group, treatments that give the condition away (chemotherapy, dialysis, insulin), in Thai, English and lay terms ("น้ำตาลขึ้น") · a disease not on the list is read after "เป็นโรค…" · the value of a health field in JSON or a form (`diagnosis`, `allergy`, `โรคประจำตัว`, `dx=`) is health whatever it says
+- **Under the default 0.95, reported but not hidden:** a denied or supposed condition ("ผมไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน…", 0.6) · a question ("คุณเป็นเบาหวานไหม") · everyday illness, sick leave, being admitted and allergies (0.85) · set `minConfidence` on `HEALTH` to hide more
+- **Every action works.** Before you choose one:
+  - `mask` and tokenise with `display: 'mask'` show the last four characters of the word (`xxxหวาน`), which can give the condition away · use `redact`, or `display: 'redact'`
+  - `hash` and token reuse read every name of one condition as one value ("DM", "น้ำตาลขึ้น" and "เบาหวาน" hash alike), so anyone holding `hmacKey` can hash the few hundred words on the list and read every hash back
+  - the allowlist never applies to `HEALTH`: an entry has no type, and one allowed word would let every customer with that condition through
+- **Replies going out are read more strictly:** a treatment opening an outbound sentence ("ฉายแสงใช้เวลา 5 สัปดาห์") is not taken as the writer's own, so it stays at 0.75 unless a person is named ("คุณแม่ฟอกไตรอบหน้า…")
+- **A policy that does not name `HEALTH` follows `onUnmapped`**, which is `redact` by default · an app that upgrades without a `HEALTH` rule starts hiding health words · set `HEALTH: { action: 'flag' }` to see first, or `dictionaries: []` to keep it off · `engine.entitiesSupported` in the `policy.loaded` audit event says whether it is read
+- `start` and `end` in findings and audit events give the word's length, and the list is short · keep audit logs that hold `HEALTH` findings as private as the messages
+- Works with `createBrowserGuard` and `createStreamGuard` the same way
+
 ## Audit
 
 Every time the guard runs, it calls `onAudit` with one event:
@@ -183,7 +212,7 @@ Every time the guard runs, it calls `onAudit` with one event:
 
 ```json
 {
-  "schemaVersion": "2.0",
+  "schemaVersion": "2.1",
   "type": "scan",
   "timestamp": "2026-11-20T04:20:10.339Z",
   "sessionId": "conv_8f2a",
@@ -337,6 +366,8 @@ All are `PdpaError`; check `error.code` · error messages never contain real val
 - **Phone numbers inside parcel tracking numbers are caught too**, e.g. `TH0812345678` · this is deliberate: if letters before the digits stopped detection, anyone could hide a real number by typing `x0918887777`
 - **Credit cards from an unknown issuer** get confidence 0.6, below the default 0.95 · to protect them too, set `minConfidence: 0.6` · a run written after a key that names a time (`ts:`, `timestamp=`, `message_ts:`) scores 0.2 and is never taken for a card, so a Slack timestamp that happens to pass Luhn does not block a message
 - **Numbers inside links are not read as cards or national ids** · a post or product id in `https://…`, `www.…` or `host.com/…` passes the check digit one time in ten, so it scores 0.2 and is not hidden · the value of a query key that names a card or an id (`?card=`, `?citizen_id=`, `?thai_id=`) is still read as usual · a 13-digit number named as a post, product, barcode, order or parcel is not read as an id either, unless an id cue such as "เลขบัตร" is nearer
+- **Health articles and bot answers are sometimes flagged:** text that explains conditions and names no one (a RAG bot's answers, drug leaflets, hospital and insurance pages) got a `HEALTH` finding at 0.95 in about 5–7 messages per 1,000 in our tests; ordinary chat got none in about 2,100 · for a bot that answers from health documents, run outbound messages through a second guard whose policy gives `HEALTH` the action `flag`, and decide what to hide from the finding
+- **Health data is read from a word list and the words around it**, not understood · a bare name ("สมชายเป็นเบาหวาน", no title), a misspelling, a very indirect sentence ("ช่วงนี้ไม่ค่อยสบาย"), a request with no subject ("ขอเบิกค่าฟอกไต"), tables and CSV are missed · see [Accuracy](#accuracy)
 - **Confidence values and cues were set by reasoning**, not yet tuned on real customer data
 
 ## Accuracy
@@ -359,6 +390,14 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 
 - **Passport recall is low without `context` on purpose:** a passport number needs a cue word (see above), and many replies are only the number after the bot asked for it. With the question passed as `context`, recall is 94.4%.
 - **`context` costs some precision:** after "what's your phone number?" or "your passport number?", a 9-digit job or order number in the reply is read as the value asked for (15 of the 55 such numbers in this set).
+
+**Health data** is measured on a different set: sentences written by a tester who never saw the word list, kept sealed (the person tuning the detector sees counts only). 211 values, 1 December 2026:
+
+| Type | Values | Precision | Recall |
+|---|---|---|---|
+| Health data | 211 | 95.8% | 76.3% |
+
+- **About one in four is missed** at the default threshold, mostly sentences that tie the condition to a person in a way the rules do not read · it is below the 85% target, so do not rely on it alone for health data
 
 > **Read these numbers with care** — every message is synthetic, so they only measure the shapes we thought of.
 > Real data always has shapes nobody anticipated. **Every figure is an upper bound**, not what you will see in production,

@@ -33,7 +33,7 @@ describe('every event carries timestamp, not at', () => {
     guard.resolveSync('[tok:bbbbbbbbbbbbbbbb]', { purpose: 'otp_send', sessionId: 's' })
     expect(events.map((e) => e.type)).toEqual(['policy.loaded', 'scan', 'token.resolve'])
     for (const e of events) {
-      expect(e.schemaVersion).toBe('2.0')
+      expect(e.schemaVersion).toBe('2.1')
       expect(e.timestamp).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/)
       expect('at' in e).toBe(false)
     }

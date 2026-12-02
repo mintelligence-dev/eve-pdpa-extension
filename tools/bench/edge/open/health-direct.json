@@ -1,0 +1,119 @@
+{
+  "cases": [
+    {
+      "id": "health-direct-pron-phom-diabetes",
+      "text": "ผมเป็น[[HEALTH:เบาหวาน]]ครับ ต้องกินยาทุกวัน",
+      "note": "baseline: writer, Thai text glued after the condition"
+    },
+    {
+      "id": "health-direct-pron-nu-hypertension",
+      "text": "หนูเป็น [[HEALTH:ความดันสูง]] ค่ะ",
+      "note": "writer 'หนู', spaces around"
+    },
+    {
+      "id": "health-direct-dropped-pronoun-heart",
+      "text": "เป็น[[HEALTH:โรคหัวใจ]]มาตั้งแต่เด็กค่ะ",
+      "note": "pronoun dropped"
+    },
+    {
+      "id": "health-direct-dropped-pronoun-diagnosed",
+      "text": "ตรวจเจอ[[HEALTH:เบาหวาน]]เมื่อวานค่ะ",
+      "note": "pronoun dropped, diagnosed wording"
+    },
+    {
+      "id": "health-direct-bipolar-chan",
+      "text": "ฉันเป็น[[HEALTH:ไบโพลาร์]]นะ ช่วงนี้ต้องพบหมอทุกเดือน",
+      "note": "mental health"
+    },
+    {
+      "id": "health-direct-cancer-stage",
+      "text": "พี่เป็น[[HEALTH:มะเร็ง]]ระยะสองค่ะ ขอเลื่อนนัดติดตั้งเน็ต",
+      "note": "serious illness in an ISP chat"
+    },
+    {
+      "id": "health-direct-kidney-disease-dichan",
+      "text": "ดิฉันป่วยเป็น[[HEALTH:โรคไต]]ค่ะ ขอเลื่อนนัดนะคะ",
+      "note": "ป่วยเป็น + listed disease"
+    },
+    {
+      "id": "health-direct-doctor-said-depression",
+      "text": "หมอบอกว่าเป็น[[HEALTH:ซึมเศร้า]]ค่ะ",
+      "note": "reported diagnosis"
+    },
+    {
+      "id": "health-direct-english-diabetes",
+      "text": "I have [[HEALTH:diabetes]] so I can't eat sweets",
+      "note": "English"
+    },
+    {
+      "id": "health-direct-english-hiv-diagnosed",
+      "text": "I was diagnosed with [[HEALTH:HIV]] last year",
+      "note": "English, past"
+    },
+    {
+      "id": "health-direct-hiv-insurance-ask",
+      "text": "ผมเป็น [[HEALTH:HIV]] ครับ ทำประกันได้ไหม",
+      "note": "infectious disease in an insurance chat"
+    },
+    {
+      "id": "health-direct-pregnant-yoga",
+      "text": "ตอนนี้ [[HEALTH:ตั้งครรภ์]] 3 เดือนค่ะ ขอเลื่อนคลาสโยคะ",
+      "note": "pregnancy, fitness chat"
+    },
+    {
+      "id": "health-direct-blood-group-o",
+      "text": "หนูเลือดกรุ๊ป [[HEALTH:O]] ค่ะ",
+      "note": "blood group, group letter marked"
+    },
+    {
+      "id": "health-direct-emoji-diabetes",
+      "text": "เป็น[[HEALTH:เบาหวาน]]จ้า 😭😭 ไปไหนก็ลำบาก",
+      "note": "emoji after"
+    },
+    {
+      "id": "health-direct-space-break-dialysis",
+      "text": "ขอโทษที่ตอบช้านะคะ  หนูเป็น[[HEALTH:โรคไต]] วันนี้ต้องไป[[HEALTH:ฟอกไต]]",
+      "note": "double space as sentence break; condition plus treatment"
+    },
+    {
+      "id": "health-direct-insulin-menu",
+      "text": "ผมต้อง[[HEALTH:ฉีดอินซูลิน]]ก่อนอาหารทุกมื้อ ขอเมนูที่ไม่หวานนะครับ",
+      "note": "treatment that gives the condition away, food chat"
+    },
+    {
+      "id": "health-direct-chemo-wig",
+      "text": "กำลังทำ[[HEALTH:คีโม]]อยู่ค่ะ ผมร่วงหมดเลย อยากได้วิก",
+      "note": "treatment, e-commerce"
+    },
+    {
+      "id": "health-direct-lay-sugar-up",
+      "text": "ช่วงนี้[[HEALTH:น้ำตาลขึ้น]]ค่ะ หมอให้งดของหวาน",
+      "note": "lay term for diabetes control"
+    },
+    {
+      "id": "health-direct-past-stroke",
+      "text": "ผมเคยเป็น[[HEALTH:เส้นเลือดในสมองแตก]]เมื่อปีก่อนครับ",
+      "note": "lay name, past tense (had)"
+    },
+    {
+      "id": "health-direct-past-tb-recovered",
+      "text": "เคยเป็น[[HEALTH:วัณโรค]]แต่หายแล้วครับ",
+      "note": "had, recovered; claim says HAS or had"
+    },
+    {
+      "id": "health-direct-hepb-job",
+      "text": "เป็น[[HEALTH:ไวรัสตับอักเสบบี]]ค่ะ ต้องแจ้งตอนสมัครงานไหม",
+      "note": "HR chat"
+    },
+    {
+      "id": "health-direct-polite-particle-insurance",
+      "text": "สวัสดีค่ะ เรื่องกรมธรรม์ ดิฉันเป็น[[HEALTH:ความดันสูง]]ค่ะ จะซื้อได้ไหมคะ",
+      "note": "greeting + polite particles"
+    },
+    {
+      "id": "health-direct-gout-asthma",
+      "text": "ผมเป็น[[HEALTH:เก๊าท์]]ครับ ส่วนลูกเป็น[[HEALTH:หอบหืด]]",
+      "note": "two people, two conditions"
+    }
+  ]
+}

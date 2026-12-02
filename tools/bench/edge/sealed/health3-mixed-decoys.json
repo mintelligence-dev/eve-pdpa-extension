@@ -1,0 +1,241 @@
+{
+  "cases": [
+    {
+      "id": "health3-mix-01",
+      "text": "พ่อ[[~NEGATED:ไม่ได้เป็นเบาหวาน]]นะคะ แต่[[HEALTH:เป็นความดันสูง]]ค่ะ",
+      "note": "one denied one real"
+    },
+    {
+      "id": "health3-mix-02",
+      "text": "แม่[[~NEGATED:ไม่เคยเป็นมะเร็ง]]ค่ะ แต่ยาย[[HEALTH:เป็นมะเร็งเต้านม]]",
+      "note": "different people"
+    },
+    {
+      "id": "health3-mix-03",
+      "text": "ผม[[~NEGATED:ไม่ได้ติดเชื้อ HIV]]นะครับ ที่กินยาเพราะ[[HEALTH:เป็นไวรัสตับอักเสบบี]]",
+      "note": "denied then real"
+    },
+    {
+      "id": "health3-mix-04",
+      "text": "ก้อย: ใครมีเบอร์หมอบ้างคะ\nแอน: ทำไมเหรอ\nก้อย: คุณแม่[[HEALTH:เป็นอัลไซเมอร์]]ค่ะ เมื่อคืนหายออกจากบ้าน",
+      "note": "group chat lines"
+    },
+    {
+      "id": "health3-mix-05",
+      "text": "สวัสดีค่ะทุกคน 🙏 ขอแชร์ว่าเมื่อเดือนที่แล้วตรวจพบ[[HEALTH:มะเร็งรังไข่]]ค่ะ 😭 ขอให้ทุกคนช่วยอธิษฐานให้ด้วยนะคะ",
+      "note": "emoji post"
+    },
+    {
+      "id": "health3-mix-06",
+      "text": "เรียนทีม HR ค่ะ ดิฉันขอแจ้งข้อมูลเพิ่มเติมเกี่ยวกับการลาระยะยาว เนื่องจากแพทย์วินิจฉัยว่าดิฉัน[[HEALTH:เป็นมะเร็งต่อมน้ำเหลือง]] ต้องเข้ารับการรักษาด้วย[[HEALTH:เคมีบำบัด]]ทุกสามสัปดาห์ จึงขอความกรุณาพิจารณาปรับตารางงานด้วยค่ะ",
+      "note": "long formal message"
+    },
+    {
+      "id": "health3-mix-07",
+      "text": "เพื่อนร่วมทีมคุณปรีชา เป็น [[HEALTH:multiple sclerosis]] นะ อย่าบอกใคร",
+      "note": "mixed Thai English"
+    },
+    {
+      "id": "health3-mix-08",
+      "text": "แม่เป็น [[HEALTH:DM]] กับ [[HEALTH:HT]] ค่ะ",
+      "note": "Thai clinic abbreviations"
+    },
+    { "id": "health3-mix-09", "text": "ผมเป็น [[HEALTH:CKD]] ครับ", "note": "abbreviation" },
+    {
+      "id": "health3-mix-10",
+      "text": "หนูเป็น [[HEALTH:PCOS]] ค่ะ ประจำเดือนไม่มาหลายเดือน",
+      "note": "abbreviation"
+    },
+    {
+      "id": "health3-mix-11",
+      "text": "เมื่อก่อนเคยเป็น[[HEALTH:วัณโรค]] รักษาหายแล้วนะครับ",
+      "note": "past cured"
+    },
+    {
+      "id": "health3-mix-12",
+      "text": "คุณพ่อเคย[[HEALTH:ผ่าตัดบายพาสหัวใจ]]เมื่อสิบปีก่อน",
+      "note": "past treatment"
+    },
+    {
+      "id": "health3-mix-13",
+      "text": "ป้าเป็น[[HEALTH:โรคมะเร็ง]]ค่ะ ไม่อยากให้ลูกรู้",
+      "note": "generic cancer word"
+    },
+    { "id": "health3-mix-14", "text": "สามี[[HEALTH:อัมพฤกษ์]]ครับ เดินไม่ได้", "note": "lay term" },
+    {
+      "id": "health3-mix-15",
+      "text": "หมอว่าหนู[[HEALTH:เป็นโรคซึมเศร้า]]กับ[[HEALTH:แพนิค]] ไปนัดจิตแพทย์ทุกเดือนค่ะ",
+      "note": "two mental"
+    },
+    {
+      "id": "health3-mix-16",
+      "text": "my husband is [[HEALTH:HIV positive]] and we're okay talking about it",
+      "note": "English infectious"
+    },
+    {
+      "id": "health3-mix-17",
+      "text": "แม่ไป[[HEALTH:ฟอกไต]]วันนี้ 🏥 เลยรับของไม่ได้ค่ะ",
+      "note": "emoji"
+    },
+    {
+      "id": "health3-mix-18",
+      "text": "คุณหมอวินิจฉัยว่าลูกสาว[[HEALTH:เป็นโรคหัวใจพิการแต่กำเนิด]]ค่ะ",
+      "note": "congenital"
+    },
+    {
+      "id": "health3-mix-19",
+      "text": "ฉัน[[HEALTH:ท้อง]]แต่ยังไม่บอกที่ทำงาน ห้ามพูดต่อนะ",
+      "note": "secret pregnancy"
+    },
+    { "id": "health3-mix-20", "text": "ลูกชายกรุ๊ป [[HEALTH:A]] ค่ะ", "note": "blood group A" },
+    {
+      "id": "health3-mix-21",
+      "text": "ราคานี้[[~IDIOM:หัวใจจะวาย]]เลยค่ะ ลดอีกหน่อยได้ไหม",
+      "note": "idiom"
+    },
+    { "id": "health3-mix-22", "text": "โปรโมชั่นนี้[[~IDIOM:ถูกจนแทบเป็นลม]]", "note": "idiom" },
+    { "id": "health3-mix-23", "text": "เด็กพวกนั้น[[~IDIOM:เป็นมะเร็งสังคม]]จริงๆ", "note": "idiom" },
+    { "id": "health3-mix-24", "text": "ลูกค้าคนนั้น[[~IDIOM:โรคจิต]]มาก ด่าแอดมินทุกวัน", "note": "insult" },
+    {
+      "id": "health3-mix-25",
+      "text": "คอมพิวเตอร์[[~IDIOM:ติดไวรัส]] เปิดไม่ติดเลยค่ะ ช่วยด้วย",
+      "note": "computer virus"
+    },
+    {
+      "id": "health3-mix-26",
+      "text": "[[~IDIOM:ความดันลมยาง]]ต่ำ ขอเช็กลมยางหน่อยค่ะ",
+      "note": "tyre pressure look-alike"
+    },
+    {
+      "id": "health3-mix-27",
+      "text": "ชานมแก้วนี้[[~IDIOM:หวานจนเป็นเบาหวาน]]เลย",
+      "note": "hyperbole"
+    },
+    {
+      "id": "health3-mix-28",
+      "text": "ถูกหวยแล้ว [[~IDIOM:หัวใจจะหยุดเต้น]] ตื่นเต้นมาก",
+      "note": "idiom"
+    },
+    {
+      "id": "health3-mix-29",
+      "text": "น้องหมา[[~ANIMAL:เป็นเบาหวาน ต้องฉีดอินซูลินทุกเช้า]] ค่ะ",
+      "note": "animal"
+    },
+    { "id": "health3-mix-30", "text": "แมวของหนู[[~ANIMAL:เป็นมะเร็ง]]ค่ะ", "note": "animal" },
+    { "id": "health3-mix-31", "text": "ม้าที่ฟาร์ม[[~ANIMAL:เป็นโรคหัวใจ]]ค่ะ ขอยาสัตว์", "note": "animal" },
+    {
+      "id": "health3-mix-32",
+      "text": "แมว[[~ANIMAL:ท้อง 2 เดือน]]ค่ะ ควรให้อาหารลูกแมวไหม",
+      "note": "animal pregnancy"
+    },
+    {
+      "id": "health3-mix-33",
+      "text": "ไก่ในฟาร์ม[[~ANIMAL:เป็นไข้หวัดนก]] ต้องแจ้งปศุสัตว์ไหมคะ",
+      "note": "animal disease"
+    },
+    {
+      "id": "health3-mix-34",
+      "text": "[[~GENERAL:วันเบาหวานโลก 14 พฤศจิกายน]] ร่วมตรวจฟรีที่ลานกิจกรรม",
+      "note": "awareness day"
+    },
+    {
+      "id": "health3-mix-35",
+      "text": "[[~GENERAL:ผู้ป่วยมะเร็งในไทยเพิ่มขึ้นทุกปี]] ตามสถิติกระทรวงสาธารณสุข",
+      "note": "statistics"
+    },
+    { "id": "health3-mix-36", "text": "[[~GENERAL:คนที่เป็นความดันสูงควรลดเค็ม]]", "note": "advice" },
+    {
+      "id": "health3-mix-37",
+      "text": "รับสมัครพยาบาล [[~GENERAL:แผนกโรคไต]] เงินเดือนตามตกลง",
+      "note": "job ad"
+    },
+    {
+      "id": "health3-mix-38",
+      "text": "[[~GENERAL:ผู้ป่วยเอชไอวีสามารถใช้ชีวิตปกติได้]] หากกินยาสม่ำเสมอ",
+      "note": "advice"
+    },
+    {
+      "id": "health3-mix-39",
+      "text": "ข่าว: [[~GENERAL:พบผู้ป่วยวัณโรคดื้อยา 300 ราย]]ในภาคเหนือ",
+      "note": "news"
+    },
+    {
+      "id": "health3-mix-40",
+      "text": "ยาเม็ด[[~GENERAL:ลดน้ำตาลในเลือด]]สูตรใหม่ วางขายแล้วที่ร้านยาเราค่ะ",
+      "note": "product"
+    },
+    {
+      "id": "health3-mix-41",
+      "text": "[[~GENERAL:แพ็กเกจตรวจสุขภาพหัวใจ]] 3,990 บาท",
+      "note": "package"
+    },
+    { "id": "health3-mix-42", "text": "[[~MINOR:ปวดหัว]]มากเลยค่ะ ขอเลื่อนนัด", "note": "everyday" },
+    { "id": "health3-mix-43", "text": "[[~MINOR:เจ็บคอ]]ค่ะ เลยตอบเสียงไม่ได้", "note": "everyday" },
+    {
+      "id": "health3-mix-44",
+      "text": "น้อง[[~MINOR:เป็นไข้ตัวร้อน]]ค่ะ ขอเลื่อนนัดตัดผม",
+      "note": "everyday"
+    },
+    {
+      "id": "health3-mix-45",
+      "text": "เมื่อวาน[[~MINOR:นอนโรงพยาบาล]]ค่ะ เลยไม่ได้เข้างาน",
+      "note": "admitted"
+    },
+    { "id": "health3-mix-46", "text": "[[~MINOR:แพ้อาหารทะเล]]ค่ะ ขอเมนูอื่นแทน", "note": "allergy" },
+    { "id": "health3-mix-47", "text": "ผม[[~MINOR:ปวดฟัน]]หนักมาก ขอลาครึ่งวันครับ", "note": "everyday" },
+    {
+      "id": "health3-mix-48",
+      "text": "พี่[[~NEGATED:ไม่ได้เป็นโรคซึมเศร้า]]ค่ะ แค่เหนื่อยจากงาน",
+      "note": "denied"
+    },
+    {
+      "id": "health3-mix-49",
+      "text": "[[~NEGATED:ไม่พบเชื้อวัณโรค]]ในผลตรวจของน้องค่ะ",
+      "note": "negative result"
+    },
+    {
+      "id": "health3-mix-50",
+      "text": "น้อง[[~NEGATED:ไม่ได้ท้อง]]นะคะ อย่าเข้าใจผิด",
+      "note": "denied pregnancy"
+    },
+    { "id": "health3-mix-51", "text": "สามี[[~NEGATED:ไม่เคยเป็นโรคหัวใจ]]ค่ะ", "note": "denied" },
+    {
+      "id": "health3-mix-52",
+      "text": "ถ้า[[~HYPOTHETICAL:เป็นมะเร็ง]]ขึ้นมา คิดว่าประกันนี้พอไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "health3-mix-53",
+      "text": "เกรงว่าพ่อจะ[[~HYPOTHETICAL:เป็นโรคหัวใจ]] เลยอยากตรวจสุขภาพ",
+      "note": "feared"
+    },
+    {
+      "id": "health3-mix-54",
+      "text": "ไม่แน่ใจว่าลูก[[~HYPOTHETICAL:เป็นออทิสติกหรือเปล่า]]",
+      "note": "supposed"
+    },
+    { "id": "health3-mix-55", "text": "[[~QUESTION:คุณเป็นโรคหัวใจหรือเปล่าครับ]]", "note": "question" },
+    {
+      "id": "health3-mix-56",
+      "text": "[[~QUESTION:ใครเป็นเบาหวานบ้างคะ]] ในกลุ่มนี้",
+      "note": "group question"
+    },
+    { "id": "health3-mix-57", "text": "[[~QUESTION:ลูกชายคุณมีโรคประจำตัวไหมคะ]]", "note": "question" },
+    {
+      "id": "health3-mix-58",
+      "text": "ผม[[~UNLISTED:เป็นโรคเมนีแยร์]]ครับ",
+      "note": "unlisted disease named by sentence"
+    },
+    {
+      "id": "health3-mix-59",
+      "text": "ลูก[[~UNLISTED:เป็นโรคเบห์เชต]]ค่ะ",
+      "note": "unlisted disease"
+    },
+    {
+      "id": "health3-mix-60",
+      "text": "แม่[[~UNLISTED:เป็นโรคเรเนาด์]]ค่ะ",
+      "note": "unlisted disease"
+    },
+    { "id": "health3-mix-61", "text": "หนู[[~UNLISTED:เป็นโรคฟาบรี]]ค่ะ", "note": "unlisted disease" }
+  ]
+}

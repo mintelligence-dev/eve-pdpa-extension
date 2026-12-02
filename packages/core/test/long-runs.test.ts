@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { HEALTH_LEXICON } from '../src/data/health.js'
 import { createGuard } from '../src/guard.js'
 import { definePolicy } from '../src/policy.js'
 import { ENTITY_TYPES } from '../src/types.js'
@@ -30,6 +31,7 @@ const guard = createGuard({
     entities: Object.fromEntries(ENTITY_TYPES.map((e) => [e, { action: 'redact' }])),
   }),
   onAudit: () => {},
+  dictionaries: [HEALTH_LEXICON],
 })
 
 describe(`a text of ${LENGTH.toLocaleString()} characters in one long run`, () => {

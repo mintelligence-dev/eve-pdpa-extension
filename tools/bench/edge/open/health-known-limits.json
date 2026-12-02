@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "id": "health-limit-bare-name",
+      "text": "สมชายเป็น[[HEALTH:เบาหวาน]]ครับ",
+      "note": "out of scope per README: a bare name with no title"
+    },
+    {
+      "id": "health-limit-misspelt-pen",
+      "text": "ผมเปน[[HEALTH:เบาหวาน]]ครับ",
+      "note": "out of scope per README: misspelling (เปน for เป็น)"
+    },
+    {
+      "id": "health-limit-misspelt-condition",
+      "text": "แม่เป็น[[HEALTH:เบาหวาณ]]ค่ะ",
+      "note": "out of scope per README: misspelling of the condition"
+    },
+    {
+      "id": "health-limit-spaced-letters",
+      "text": "ผมเป็น [[HEALTH:เ บ า ห ว า น]] ครับ",
+      "note": "out of scope per README: evasion by spacing letters"
+    },
+    {
+      "id": "health-limit-bare-word-no-context",
+      "text": "[[~GENERAL:เบาหวาน]]ครับ",
+      "note": "ambiguous in claim: a bare condition word with no context and no cue; marked as not found, a finding here is reported as a decoy flagged"
+    }
+  ]
+}

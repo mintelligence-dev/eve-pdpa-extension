@@ -1,5 +1,9 @@
 # @eve-pdpa-extension/cli
 
+## Unreleased
+
+- `scan` reports health data (`HEALTH`, PDPA section 26) too: the CLI passes core's health word list. The default policy's hash changes with it, and `policy validate` lists `HEALTH`.
+
 ## 0.3.0
 
 - Reports PromptPay IDs, postal addresses and person names, through core 0.3.0. `--policy` and `policy validate` know `PROMPTPAY`, `ADDRESS` and `PERSON_NAME`; a policy that does not name them redacts them (`onUnmapped`).

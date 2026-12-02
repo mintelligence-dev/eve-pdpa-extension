@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import { afterEach, describe, expect, it, vi } from 'vitest'
+import { HEALTH_LEXICON } from '../src/data/health.js'
 import { BUILTIN_DETECTORS } from '../src/detectors/index.js'
 import { PdpaError } from '../src/errors.js'
 import { createGuard } from '../src/guard.js'
@@ -66,6 +67,7 @@ const MESSAGES = [
   'พร้อมเพย์ 081-888-7777',
   'ดิฉันนางสาวสุดา รักไทย ขอเปลี่ยนเบอร์ค่ะ',
   'ที่อยู่ 99/9 หมู่ 5 ซอยสุขุมวิท 101 ต.บางจาก อ.พระโขนง จ.กรุงเทพมหานคร 10260',
+  'แม่ผมเป็นเบาหวานค่ะ ส่วนผมไม่ได้เป็น {"diagnosis":"asthma"}',
   'สวัสดีครับ ไม่มีอะไร',
   '',
   'เบอร์ ๐๙๑-๘๘๘-๗๗๗๗ ติดต่อร้านที่ 02-123-4567 หรือ support@myshop.co.th',
@@ -89,6 +91,7 @@ function build(input: PolicyInput, extra: Partial<GuardOptions> = {}) {
   const guard = createGuard({
     policy: definePolicy(input),
     hmacKey: KEY,
+    dictionaries: [HEALTH_LEXICON],
     onAudit: (e) => {
       // Through JSON as well, as a log pipeline would see it: no undefined, no symbols.
       for (const event of [e, JSON.parse(JSON.stringify(e))]) {

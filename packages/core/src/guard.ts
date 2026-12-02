@@ -11,7 +11,9 @@ import {
 import { allowlistDigestForm, compileAllowlist } from './allowlist.js'
 import type { Hmac } from './crypto/hmac.js'
 import { sha256 } from './crypto/sha256.js'
+import { HEALTH_LEXICON } from './data/health.js'
 import { BUILTIN_DETECTORS } from './detectors/index.js'
+import { createSensitiveDetector } from './detectors/sensitive.js'
 import { createEngine, type EngineResult } from './engine.js'
 import { PdpaError } from './errors.js'
 import { normalise, toOriginalSpan } from './normalise.js'
@@ -42,7 +44,7 @@ import type {
   TokenResolveEvent,
   TokenStore,
 } from './types.js'
-import { BOUNDARIES, ENTITY_TYPES, type EntityType } from './types.js'
+import { BOUNDARIES, ENTITY_TYPES, type EntityType, SECTION_26 } from './types.js'
 import { VERSION } from './version.js'
 
 const PLACEHOLDER_TH: Readonly<Record<EntityType, string>> = {
@@ -58,6 +60,7 @@ const PLACEHOLDER_TH: Readonly<Record<EntityType, string>> = {
   PROMPTPAY: '[พร้อมเพย์]',
   ADDRESS: '[ที่อยู่]',
   PERSON_NAME: '[ชื่อ]',
+  HEALTH: '[ข้อมูลสุขภาพ]',
 }
 
 const PLACEHOLDER_EN: Readonly<Record<EntityType, string>> = {
@@ -73,6 +76,7 @@ const PLACEHOLDER_EN: Readonly<Record<EntityType, string>> = {
   PROMPTPAY: '[promptpay]',
   ADDRESS: '[address]',
   PERSON_NAME: '[name]',
+  HEALTH: '[health]',
 }
 
 /** For a token the guard cannot vouch for: not issued here, or not to this session. */
@@ -273,7 +277,14 @@ export function createGuard(options: GuardOptions): Guard {
   // overlaps once the policy has judged each candidate (settle.ts, D18).
   // Its detectorIds and entitiesSupported describe the detectors really loaded,
   // so the audit event cannot claim cover this build does not have.
-  const engine = createEngine(options.detectors ?? BUILTIN_DETECTORS)
+  // HEALTH is read by default. A caller who picks its own detectors picks
+  // its word lists too, so `detectors: []` still means a guard that reads nothing.
+  const dictionaries =
+    options.dictionaries ?? (options.detectors === undefined ? [HEALTH_LEXICON] : [])
+  const engine = createEngine([
+    ...(options.detectors ?? BUILTIN_DETECTORS),
+    ...dictionaries.map(createSensitiveDetector),
+  ])
 
   // Compiled once per guard, not per message.
   const allowlist = compileAllowlist(policy.allowlist)
@@ -325,7 +336,7 @@ export function createGuard(options: GuardOptions): Guard {
   // explains itself. Emitted last, once nothing above can still refuse to build.
   if (onAudit !== undefined) {
     const loaded: PolicyLoadedEvent = {
-      schemaVersion: '2.0',
+      schemaVersion: '2.1',
       eventId: newEventId(Date.now()),
       type: 'policy.loaded',
       timestamp: nowIso(),
@@ -375,7 +386,7 @@ export function createGuard(options: GuardOptions): Guard {
 
     if (onAudit !== undefined) {
       const event: TokenResolveEvent = {
-        schemaVersion: '2.0',
+        schemaVersion: '2.1',
         eventId: newEventId(Date.now()),
         type: 'token.resolve',
         timestamp: nowIso(),
@@ -442,6 +453,7 @@ export function createGuard(options: GuardOptions): Guard {
       }
       const allowlisted =
         !allowlist.isEmpty &&
+        !SECTION_26.has(c.entity) &&
         allowlist.allows(c.entity, canonicalValue(c.entity, norm.text.slice(c.start, c.end)))
       claims.push({ ...c, action, allowlisted })
     }
@@ -518,7 +530,7 @@ export function createGuard(options: GuardOptions): Guard {
           const id = yield* tokeniser.issue(
             sessionId,
             c.entity,
-            canonicalValue(c.entity, c.folded),
+            c.canonical ?? canonicalValue(c.entity, c.folded),
             rule,
             display,
           )
@@ -555,7 +567,7 @@ export function createGuard(options: GuardOptions): Guard {
         // hash — the only action left. Reads the canonical value, not the
         // span as typed, so every way of writing one number gives one hash.
         if (hmac === null) throw new TypeError('unreachable: hash without an HMAC key')
-        replacement = hashValue(hmac, c.entity, canonicalValue(c.entity, c.folded))
+        replacement = hashValue(hmac, c.entity, c.canonical ?? canonicalValue(c.entity, c.folded))
       }
 
       if (replacement !== null) {
@@ -642,7 +654,7 @@ export function createGuard(options: GuardOptions): Guard {
     if (onAudit !== undefined) {
       // Built only when someone will receive it.
       const event: AuditEvent = {
-        schemaVersion: '2.0',
+        schemaVersion: '2.1',
         eventId: newEventId(startedAt),
         type: 'scan',
         timestamp: nowIso(),
@@ -712,7 +724,7 @@ export function createGuard(options: GuardOptions): Guard {
     } catch {}
     const given = opts?.sessionId
     const event: AuditEvent = {
-      schemaVersion: '2.0',
+      schemaVersion: '2.1',
       eventId: newEventId(startedAt),
       type: 'scan',
       timestamp: nowIso(),

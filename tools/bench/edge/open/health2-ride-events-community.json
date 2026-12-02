@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "id": "health2-ride-motorbike-epilepsy-fewer-trips",
+      "text": "พี่วินครับ ผมมี[[HEALTH:โรคลมชัก]] ขอลดรอบวิ่งช่วงนี้",
+      "note": "rider to dispatcher"
+    },
+    {
+      "id": "health2-ride-rider-code-lung-cancer",
+      "text": "ไรเดอร์รหัส R-4821 ตรวจพบ[[HEALTH:มะเร็งปอด]] ขอพักงานระยะยาว",
+      "note": "rider code before the condition"
+    },
+    {
+      "id": "health2-ride-deliver-to-grandma-diabetes",
+      "text": "ส่งอาหารไปให้ยาย ท่านมี[[HEALTH:เบาหวาน]] ห้ามใส่น้ำตาลนะคะ",
+      "note": "delivery instruction"
+    },
+    {
+      "id": "health2-ride-wheelchair-user-ramp",
+      "text": "ผมนั่งวีลแชร์เพราะ[[HEALTH:อัมพาต]] รถคุณมีทางลาดไหมครับ",
+      "note": "ride request"
+    },
+    {
+      "id": "health2-ride-rider-depression-pause",
+      "text": "ขอพักงาน เพราะ[[HEALTH:ซึมเศร้า]]หนักช่วงนี้ครับ",
+      "note": "no subject, condition after เพราะ"
+    },
+    {
+      "id": "health2-ride-pharmacy-order-plain",
+      "text": "ออเดอร์ #88421 ส่งร้านยา ค่ายา 245 บาท",
+      "boundary": "outbound",
+      "note": "pharmacy delivery, no condition"
+    },
+    {
+      "id": "health2-ride-pregnant-seat-policy-general",
+      "text": "ผู้โดยสารที่[[~GENERAL:ตั้งครรภ์]]ได้สิทธิ์เลือกที่นั่งด้านหน้าค่ะ",
+      "boundary": "outbound",
+      "note": "policy"
+    },
+    {
+      "id": "health2-ride-stomach-upset-minor",
+      "text": "ผม[[~MINOR:ท้องเสีย]] ขอหยุดวิ่งวันนี้ครับ",
+      "note": "everyday illness"
+    },
+    {
+      "id": "health2-event-bride-pregnant-dress",
+      "text": "งานแต่งวันที่ 20 เจ้าสาว[[HEALTH:ตั้งครรภ์]]ได้ 6 เดือน ขอชุดเอวสูงค่ะ",
+      "note": "wedding"
+    },
+    {
+      "id": "health2-event-guest-dialysis-menu",
+      "text": "ขอเมนูแยกสำหรับแขกที่ต้อง[[HEALTH:ฟอกไต]] ต้องจำกัดโพแทสเซียมค่ะ",
+      "note": "catering, a guest"
+    },
+    {
+      "id": "health2-event-postpone-wedding-stomach-cancer",
+      "text": "ขอเลื่อนงานแต่ง พ่อเจ้าสาวเพิ่งตรวจพบ[[HEALTH:มะเร็งกระเพาะอาหาร]]ค่ะ",
+      "note": "relative of a third party"
+    },
+    {
+      "id": "health2-event-diabetic-menu-surcharge-general",
+      "text": "เมนูสำหรับ[[~GENERAL:ผู้ป่วยเบาหวาน]] เพิ่ม 50 บาทต่อที่ค่ะ",
+      "boundary": "outbound",
+      "note": "price list"
+    },
+    {
+      "id": "health2-event-ask-guests-diabetes",
+      "text": "ในหมู่แขกมีใครเป็น[[~QUESTION:เบาหวาน]]บ้างไหมคะ จะได้จัดเมนู",
+      "boundary": "outbound",
+      "note": "asked of guests"
+    },
+    {
+      "id": "health2-event-mother-bride-hypothetical-bp",
+      "text": "ถ้าแม่เจ้าสาวเป็น[[~HYPOTHETICAL:ความดันสูง]] ต้องลดเค็มในเมนูไหมคะ",
+      "note": "supposed"
+    },
+    {
+      "id": "health2-event-groom-seafood-allergy-minor",
+      "text": "เจ้าบ่าว[[~MINOR:แพ้อาหารทะเล]] ขอเมนูไม่มีกุ้งปูค่ะ",
+      "note": "allergy, minor"
+    },
+    {
+      "id": "health2-event-catering-price-plain",
+      "text": "ค่าจัดเลี้ยงโต๊ะละ 8,900 บาท รวมเครื่องดื่มค่ะ",
+      "boundary": "outbound",
+      "note": "plain price"
+    },
+    {
+      "id": "health2-car-crash-heart-dizzy",
+      "text": "รถชนเมื่อวาน ผมมี[[HEALTH:โรคหัวใจ]] ตกใจจนหน้ามืดเลยครับ ขอแจ้งเคลมด้วย",
+      "note": "car insurance claim"
+    },
+    {
+      "id": "health2-car-claim-other-driver-epilepsy",
+      "text": "เคลมประกันรถ คู่กรณีมี[[HEALTH:โรคลมชัก]]และชักขณะขับ",
+      "note": "third party, claim"
+    },
+    {
+      "id": "health2-car-policy-alcohol-plain",
+      "text": "ประกันรถยนต์ไม่คุ้มครองกรณีผู้ขับขี่ดื่มแอลกอฮอล์ค่ะ",
+      "boundary": "outbound",
+      "note": "plain policy"
+    },
+    {
+      "id": "health2-gym-doctor-forbids-running-heart",
+      "text": "หมอห้ามวิ่งหนักเพราะ[[HEALTH:โรคหัวใจ]]ค่ะ ขอเปลี่ยนเป็นคอร์สเดินเร็ว",
+      "note": "running club"
+    },
+    {
+      "id": "health2-gym-member-number-heart-outbound",
+      "text": "สมาชิกหมายเลข 0421 ตรวจพบ[[HEALTH:โรคหัวใจ]]ขณะออกกำลังกาย",
+      "boundary": "outbound",
+      "note": "staff incident note, member number"
+    },
+    {
+      "id": "health2-gym-pregnant-cancel-membership",
+      "text": "[[HEALTH:ตั้งครรภ์]]อยู่ ขอยกเลิกสมาชิกเดือนนี้ค่ะ",
+      "note": "pregnancy as the opening word"
+    },
+    {
+      "id": "health2-gym-newcomer-discount-plain",
+      "text": "สมาชิกใหม่ได้ส่วนลดคลาสโยคะ 30% ถึงสิ้นเดือนนี้",
+      "boundary": "outbound",
+      "note": "plain promotion"
+    },
+    {
+      "id": "health2-comm-group-just-learned-bipolar",
+      "text": "สวัสดีทุกคน เพิ่งรู้ว่าตัวเองมี[[HEALTH:ไบโพลาร์]] มีใครเคยเจอบ้างไหม 🥺",
+      "note": "online community"
+    },
+    {
+      "id": "health2-comm-group-hiv-tell-partner",
+      "text": "พี่ๆ ในกลุ่มคะ หนู[[HEALTH:ติดเชื้อเอชไอวี]]แต่กินยาต้านแล้ว ขอคำแนะนำเรื่องบอกแฟน",
+      "note": "sensitive disclosure in a group"
+    },
+    {
+      "id": "health2-comm-group-friend-leukemia",
+      "text": "เพื่อนสนิทเพิ่งรู้ว่ากำลังป่วย[[HEALTH:มะเร็งเม็ดเลือดขาว]] ใครมีโรงพยาบาลแนะนำบ้างคะ",
+      "note": "friend, third party"
+    },
+    {
+      "id": "health2-comm-group-rules-diabetes-general",
+      "text": "กลุ่มนี้สำหรับผู้ป่วย[[~GENERAL:เบาหวาน]]และญาติ ห้ามโฆษณานะคะ",
+      "boundary": "outbound",
+      "note": "group description"
+    },
+    {
+      "id": "health2-comm-charity-run-cancer-general",
+      "text": "งานวิ่งการกุศลเพื่อผู้ป่วย[[~GENERAL:มะเร็ง]] ระยะ 10 กม. สมัครได้ถึงสิ้นเดือน",
+      "boundary": "outbound",
+      "note": "event ad"
+    },
+    {
+      "id": "health2-comm-sweet-dessert-idiom",
+      "text": "ขนมหวานจน[[~IDIOM:เบาหวานถามหา]]ค่ะ",
+      "note": "idiom: too sweet"
+    },
+    {
+      "id": "health2-comm-cat-insulin-animal",
+      "text": "ต้อง[[~ANIMAL:ฉีดอินซูลิน]]ให้แมววันละสองเข็มเลยค่ะ",
+      "note": "treatment, animal"
+    },
+    {
+      "id": "health2-comm-traffic-heart-attack-idiom-en",
+      "text": "this traffic is giving me a [[~IDIOM:heart attack]] lol",
+      "note": "English idiom"
+    }
+  ]
+}

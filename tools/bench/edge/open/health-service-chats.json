@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "id": "health-svc-claim-status",
+      "text": "ขอสถานะเคลมค่ารักษาพยาบาลหน่อยค่ะ ส่งเอกสารไปเมื่อวานแล้ว",
+      "note": "insurance, health words but no condition"
+    },
+    {
+      "id": "health-svc-reschedule-doctor",
+      "text": "เลื่อนนัดหมอวันพฤหัสเป็นวันศุกร์ได้ไหมคะ",
+      "note": "clinic booking"
+    },
+    {
+      "id": "health-svc-medical-certificate",
+      "text": "ขอใบรับรองแพทย์ไปยื่นบริษัทค่ะ เอาแบบไม่ระบุโรคได้ไหม",
+      "note": "HR, no condition"
+    },
+    {
+      "id": "health-svc-sick-leave-minor",
+      "text": "แจ้ง[[~MINOR:ลาป่วย]] 2 วันนะคะ มีใบรับรองแพทย์แนบ",
+      "note": "sick leave, below 0.95"
+    },
+    {
+      "id": "health-svc-pharmacy-hours",
+      "text": "ร้านขายยาเปิดกี่โมงคะ อยากได้พาราเซตามอล 2 กล่อง",
+      "note": "pharmacy"
+    },
+    {
+      "id": "health-svc-checkup-package",
+      "text": "แพ็กเกจตรวจสุขภาพประจำปี 2,900 บาท รวมเจาะเลือดค่ะ",
+      "boundary": "outbound",
+      "note": "hospital package"
+    },
+    {
+      "id": "health-svc-low-sugar-snack-general",
+      "text": "มีขนมน้ำตาลน้อยสำหรับ[[~GENERAL:ผู้ป่วยเบาหวาน]]ไหมคะ",
+      "note": "product question, no one stated as having it (ambiguous)"
+    },
+    {
+      "id": "health-svc-pregnancy-yoga-class",
+      "text": "มีคลาสโยคะสำหรับ[[~GENERAL:คนท้อง]]ไหมคะ",
+      "note": "class enquiry, no one stated"
+    },
+    {
+      "id": "health-svc-dm-direct-message",
+      "text": "ทัก [[~IDIOM:DM]] มาได้เลยนะคะ แอดมินตอบไว",
+      "note": "DM = direct message"
+    },
+    {
+      "id": "health-svc-dm-sent",
+      "text": "ส่ง [[~IDIOM:DM]] ไปให้แล้วนะคะ รบกวนเช็กกล่องข้อความ",
+      "boundary": "outbound",
+      "note": "DM = direct message"
+    },
+    {
+      "id": "health-svc-ht-hashtag",
+      "text": "โพสต์รีวิวพร้อมติด [[~IDIOM:HT]] #เติมสุข รับส่วนลดค่ะ",
+      "note": "HT = hashtag"
+    },
+    {
+      "id": "health-svc-ht-tag-product",
+      "text": "รบกวนแท็ก [[~IDIOM:HT]] ร้านด้วยนะคะ",
+      "boundary": "outbound",
+      "note": "HT = hashtag"
+    },
+    {
+      "id": "health-svc-delivery-to-cancer-ward",
+      "text": "ส่งพัสดุไปที่แผนก[[~GENERAL:มะเร็งวิทยา]] ตึก 5 โรงพยาบาลจุฬาได้ไหมคะ",
+      "note": "address with a department name"
+    },
+    {
+      "id": "health-svc-food-keto-menu",
+      "text": "ขอเมนู[[~GENERAL:คีโต]]หน่อยค่ะ ไม่เอาข้าว",
+      "note": "diet, look-alike of คีโม"
+    },
+    {
+      "id": "health-svc-fitness-membership",
+      "text": "สมัครฟิตเนสรายเดือนราคาเท่าไหร่คะ มีคลาสลดไขมันไหม",
+      "note": "fitness, no condition"
+    },
+    {
+      "id": "health-svc-order-parcel-ok",
+      "text": "ของถึงแล้วค่ะ ห่อมาดีมาก ขอบคุณนะคะ 🙏",
+      "note": "plain, nothing sensitive"
+    },
+    {
+      "id": "health-svc-bank-limit-hospital-merchant",
+      "text": "ยอดรูดบัตรที่โรงพยาบาลเมื่อวาน 12,500 บาท ขอแบ่งจ่าย 10 เดือนค่ะ",
+      "note": "banking, hospital as merchant, no condition"
+    },
+    {
+      "id": "health-svc-insurance-exclusion-explainer",
+      "text": "กรมธรรม์นี้ไม่คุ้มครอง[[~GENERAL:โรคเรื้อรัง]]ที่เป็นก่อนทำประกันค่ะ",
+      "boundary": "outbound",
+      "note": "policy wording"
+    }
+  ]
+}

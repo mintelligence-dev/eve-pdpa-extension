@@ -20,3 +20,5 @@ export const DICTIONARIES: readonly DictionaryEntry[] = []
 export function hasDictionary(id: string): boolean {
   return DICTIONARIES.some((d) => d.id === id)
 }
+
+export { HEALTH_LEXICON } from './health.js'

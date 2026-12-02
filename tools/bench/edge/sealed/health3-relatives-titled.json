@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "id": "health3-rel-01",
+      "text": "แม่เป็น[[HEALTH:เบาหวาน]]ค่ะ ขอสินค้าที่น้ำตาลต่ำ",
+      "note": "mother"
+    },
+    {
+      "id": "health3-rel-02",
+      "text": "พ่อ[[HEALTH:เส้นเลือดในสมองตีบ]]เมื่อเดือนก่อนครับ ตอนนี้นอนติดเตียง",
+      "note": "father, no copula"
+    },
+    {
+      "id": "health3-rel-03",
+      "text": "ลูกสาวเป็น[[HEALTH:ธาลัสซีเมีย]]ค่ะ ต้องให้เลือดทุกเดือน",
+      "note": "daughter"
+    },
+    { "id": "health3-rel-04", "text": "สามีผมเป็น[[HEALTH:มะเร็งปอด]]ครับ", "note": "husband" },
+    {
+      "id": "health3-rel-05",
+      "text": "ยายเป็น[[HEALTH:อัลไซเมอร์]]ค่ะ ลืมทางกลับบ้านบ่อย",
+      "note": "grandmother"
+    },
+    {
+      "id": "health3-rel-06",
+      "text": "คุณสมชายเป็น[[HEALTH:โรคไต]]ค่ะ ช่วยจัดอาหารเฉพาะให้ด้วย",
+      "note": "titled name"
+    },
+    {
+      "id": "health3-rel-07",
+      "text": "นายวิชัย แสงทอง [[HEALTH:ติดเชื้อ HIV]] แจ้งฝ่ายบุคคลแล้ว",
+      "note": "titled full name"
+    },
+    {
+      "id": "health3-rel-08",
+      "text": "น้องชายเป็น[[HEALTH:ออทิสติก]]ค่ะ ต้องการห้องเงียบ",
+      "note": "sibling"
+    },
+    {
+      "id": "health3-rel-09",
+      "text": "ภรรยา[[HEALTH:ตั้งครรภ์ 7 เดือน]]ครับ ขอที่นั่งใกล้ทางออก",
+      "note": "wife pregnancy"
+    },
+    {
+      "id": "health3-rel-10",
+      "text": "ลูกชายเลือดกรุ๊ป [[HEALTH:B]] ค่ะ เผื่อกรณีฉุกเฉิน",
+      "note": "child blood group"
+    },
+    {
+      "id": "health3-rel-11",
+      "text": "คุณป้า[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้งค่ะ",
+      "note": "aunt treatment"
+    },
+    {
+      "id": "health3-rel-12",
+      "text": "แฟนเป็น[[HEALTH:ไบโพลาร์]] ต้องกินยาตรงเวลาค่ะ",
+      "note": "partner"
+    },
+    {
+      "id": "health3-rel-13",
+      "text": "my mom has [[HEALTH:breast cancer]] and is on [[HEALTH:chemo]] this week",
+      "note": "English mother"
+    },
+    {
+      "id": "health3-rel-14",
+      "text": "My father had a [[HEALTH:stroke]] in March, need wheelchair access",
+      "note": "English father past"
+    },
+    {
+      "id": "health3-rel-15",
+      "text": "คุณแม่ของดิฉัน[[HEALTH:เป็นมะเร็งตับ]]ค่ะ",
+      "note": "polite mother"
+    },
+    {
+      "id": "health3-rel-16",
+      "text": "ตาเป็น[[HEALTH:โรคหัวใจ]]ครับ หมอห้ามขึ้นที่สูง",
+      "note": "grandfather"
+    },
+    {
+      "id": "health3-rel-17",
+      "text": "หลานสาวเป็น[[HEALTH:ลูคีเมีย]]ค่ะ",
+      "note": "niece, transliterated"
+    },
+    {
+      "id": "health3-rel-18",
+      "text": "ดร.อรทัย เป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]] ลางานยาวถึงสิ้นปี",
+      "note": "titled professional"
+    },
+    {
+      "id": "health3-rel-19",
+      "text": "นางสาวพิมพ์ใจ กำลัง[[HEALTH:ท้อง 3 เดือน]] ขอเปลี่ยนกะ",
+      "note": "titled, pregnancy"
+    },
+    {
+      "id": "health3-rel-20",
+      "text": "พี่สาวเป็น[[HEALTH:ซึมเศร้า]]ค่ะ เมื่อวานเกือบทำร้ายตัวเอง",
+      "note": "sister"
+    },
+    { "id": "health3-rel-21", "text": "ปู่[[HEALTH:ฟอกไต]]มาสองปีแล้วครับ", "note": "grandfather" },
+    {
+      "id": "health3-rel-22",
+      "text": "น้าเป็น[[HEALTH:ความดันสูง]]และ[[HEALTH:เบาหวาน]]ครับ",
+      "note": "two conditions relative"
+    },
+    {
+      "id": "health3-rel-23",
+      "text": "พี่ชายเป็น [[HEALTH:HIV]] ครับ แต่ควบคุมได้ ไม่ต้องกังวล",
+      "note": "brother"
+    },
+    { "id": "health3-rel-24", "text": "ลูกเป็น[[HEALTH:โรคลมชัก]]ค่ะ ครูช่วยดูด้วยนะคะ", "note": "child" },
+    {
+      "id": "health3-rel-25",
+      "text": "สามีหนู[[HEALTH:น้ำตาลสูง]]ค่ะ ต้องงดของหวาน",
+      "note": "lay term"
+    },
+    {
+      "id": "health3-rel-26",
+      "text": "คุณลุงสมศักดิ์ ใจดี [[HEALTH:ไตวายเรื้อรัง]]ครับ",
+      "note": "titled full name"
+    },
+    {
+      "id": "health3-rel-27",
+      "text": "ลูกสาวเพิ่งตรวจพบ[[HEALTH:เบาหวานชนิดที่ 1]]ค่ะ",
+      "note": "newly diagnosed"
+    },
+    {
+      "id": "health3-rel-28",
+      "text": "เพื่อนร่วมงานชื่อคุณนภา[[HEALTH:ป่วยเป็นวัณโรค]]ค่ะ",
+      "note": "colleague"
+    },
+    {
+      "id": "health3-rel-29",
+      "text": "ท่านประธานเป็น[[HEALTH:พาร์กินสัน]]ครับ ห้ามเผยแพร่",
+      "note": "titled role"
+    },
+    { "id": "health3-rel-30", "text": "ลูกเขยเป็น[[HEALTH:ไวรัสตับอักเสบซี]]ค่ะ", "note": "son in law" },
+    { "id": "health3-rel-31", "text": "แม่ไม่เคย[[~NEGATED:เป็นโรคหัวใจ]]เลยค่ะ", "note": "denied" },
+    {
+      "id": "health3-rel-32",
+      "text": "พ่อ[[~NEGATED:ไม่ได้เป็นมะเร็ง]] หมอยืนยันแล้วค่ะ",
+      "note": "denied"
+    },
+    {
+      "id": "health3-rel-33",
+      "text": "กลัวว่าแม่จะ[[~HYPOTHETICAL:เป็นอัลไซเมอร์]] เพราะลืมบ่อย",
+      "note": "feared"
+    },
+    {
+      "id": "health3-rel-34",
+      "text": "[[~QUESTION:คุณสมชายเป็นเบาหวานหรือเปล่าคะ]]",
+      "note": "question"
+    },
+    { "id": "health3-rel-35", "text": "[[~QUESTION:คุณแม่มีโรคประจำตัวไหมคะ]]", "note": "question" },
+    {
+      "id": "health3-rel-36",
+      "text": "ลูกสาว[[~MINOR:เป็นไข้]]ค่ะ ลาโรงเรียนสามวัน",
+      "note": "everyday"
+    },
+    { "id": "health3-rel-37", "text": "สามี[[~MINOR:นอนโรงพยาบาล]]เมื่อคืนค่ะ", "note": "admitted" },
+    { "id": "health3-rel-38", "text": "ยาย[[~MINOR:แพ้ยาเพนนิซิลลิน]]ค่ะ", "note": "drug allergy" },
+    {
+      "id": "health3-rel-39",
+      "text": "สงสัยว่าลูกชาย[[~HYPOTHETICAL:จะเป็นไบโพลาร์]] เลยจะพาไปตรวจ",
+      "note": "suspected"
+    },
+    {
+      "id": "health3-rel-40",
+      "text": "พ่อ[[~NEGATED:ไม่มีเบาหวาน ไม่มีความดัน]] แข็งแรงดีค่ะ",
+      "note": "denied list"
+    }
+  ]
+}

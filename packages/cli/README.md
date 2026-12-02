@@ -64,7 +64,7 @@ m7,สั่งเพิ่ม 2 ตัว, ส่งด่วน
 ```
 $ eve-pdpa scan chats.csv
 eve-pdpa scan  chats.csv
-policy   none given — every entity reported, nothing rewritten  (fnv1a64:545936cbd8a59fb3)
+policy   none given — every entity reported, nothing rewritten  (fnv1a64:d1b13c2384d6d0d7)
 messages 6 scanned · 4 with personal data · 1 line unreadable
 
 found
@@ -169,7 +169,7 @@ In LINE OA Manager, download the chat history (needs a plan that includes this f
 ```
 $ eve-pdpa scan "3_20261001_20261007_สมชาย ตัวอย่าง.csv"
 eve-pdpa scan  3_20261001_20261007_….csv
-policy   none given — every entity reported, nothing rewritten  (fnv1a64:545936cbd8a59fb3)
+policy   none given — every entity reported, nothing rewritten  (fnv1a64:d1b13c2384d6d0d7)
 messages 3 scanned · 2 with personal data
          from customers 1 of 2 · from the shop 1 of 1
 
@@ -204,6 +204,7 @@ pdpa-policy.json  valid  fnv1a64:ee142dc8b1111706
   PROMPTPAY       not in the policy → redact (onUnmapped)
   ADDRESS         not in the policy → redact (onUnmapped)
   PERSON_NAME     not in the policy → redact (onUnmapped)
+  HEALTH          not in the policy → redact (onUnmapped)
 
 allowlist   2 exact · 1 pattern (values not shown)
 placeholders [เบอร์โทร]

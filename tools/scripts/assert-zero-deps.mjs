@@ -126,7 +126,11 @@ try {
   // PERSON_NAME merged on top of the three above, only dist/ and its maps. The
   // two maps are 400 KB each, against 135 KB for each bundle. Room is left for
   // the stream guard, which is about 2 KB of code and so about 8 KB shipped.
-  const MAX_UNPACKED = 1300 * 1024
+  //
+  // Raised to 1700 KB on 2026-12-02: 1,641,724 bytes with HEALTH, whose word
+  // list core now reads by default and so ships in both core and /data, with
+  // the detector and their maps.
+  const MAX_UNPACKED = 1700 * 1024
   if (meta.unpackedSize > MAX_UNPACKED) {
     note(`tarball: unpacked ${meta.unpackedSize} bytes exceeds the ${MAX_UNPACKED} byte tripwire`)
   }

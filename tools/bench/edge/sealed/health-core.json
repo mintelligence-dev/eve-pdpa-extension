@@ -1,0 +1,139 @@
+{
+  "cases": [
+    {
+      "id": "health-s-direct-kru-hypertension",
+      "text": "เรา[[HEALTH:ความดันสูง]]นะ ห้ามกินเค็ม ช่วยเลือกเมนูให้หน่อย",
+      "note": "pronoun 'เรา', food chat"
+    },
+    {
+      "id": "health-s-direct-phi-diabetes-dropped",
+      "text": "มี[[HEALTH:เบาหวาน]]ค่ะ ขอเปลี่ยนเป็นน้ำเปล่า",
+      "note": "มี + condition, pronoun dropped"
+    },
+    {
+      "id": "health-s-direct-nong-kidney",
+      "text": "หนูป่วยเป็น[[HEALTH:โรคไตเรื้อรัง]]มา 2 ปีแล้วค่ะ",
+      "note": "chronic kidney disease"
+    },
+    {
+      "id": "health-s-direct-cancer-remission-en",
+      "text": "I had [[HEALTH:breast cancer]] in 2021, now in remission",
+      "note": "English past"
+    },
+    {
+      "id": "health-s-direct-schizo",
+      "text": "ผมเป็น[[HEALTH:จิตเภท]]ครับ ต้องกินยาตรงเวลา",
+      "note": "mental health"
+    },
+    {
+      "id": "health-s-direct-panic-en-mix",
+      "text": "เป็น [[HEALTH:panic disorder]] ค่ะ เลยไม่ค่อยออกไปไหน",
+      "note": "Thai-English mix"
+    },
+    {
+      "id": "health-s-direct-hiv-lay-th",
+      "text": "ผมมีเชื้อ [[HEALTH:HIV]] ครับ กินยาต้านทุกวัน",
+      "note": "มีเชื้อ"
+    },
+    {
+      "id": "health-s-direct-hepc-en",
+      "text": "tested positive for [[HEALTH:hepatitis C]] yesterday",
+      "note": "English infectious"
+    },
+    {
+      "id": "health-s-direct-gestational",
+      "text": "หนูเป็น[[HEALTH:เบาหวานขณะตั้งครรภ์]]ค่ะ",
+      "note": "pregnancy-related condition"
+    },
+    {
+      "id": "health-s-direct-pregnant-rental",
+      "text": "[[HEALTH:ตั้งครรภ์]]ได้ 7 สัปดาห์ค่ะ ขอเลื่อนวันเข้าอยู่คอนโด",
+      "note": "pregnancy, pronoun dropped"
+    },
+    {
+      "id": "health-s-direct-insulin-pen",
+      "text": "ขอกล่องเย็นสำหรับเก็บ[[HEALTH:อินซูลิน]]ของผมด้วยครับ ไว้ใช้ตอนเดินทาง",
+      "note": "treatment, e-commerce"
+    },
+    {
+      "id": "health-s-direct-blood-b-english",
+      "text": "blood group [[HEALTH:B]] ค่ะ",
+      "note": "blood group"
+    },
+    {
+      "id": "health-s-direct-sugar-high-lay",
+      "text": "ตรวจแล้ว[[HEALTH:น้ำตาลสูง]]ค่ะ หมอให้คุมอาหาร",
+      "note": "lay term"
+    },
+    {
+      "id": "health-s-direct-stroke-lay-en",
+      "text": "สามีเป็น[[HEALTH:stroke]]ตอนอายุ 50 ค่ะ",
+      "note": "English term in Thai sentence"
+    },
+    {
+      "id": "health-s-direct-fat-in-liver",
+      "text": "ผมเป็น[[HEALTH:ไวรัสตับอักเสบซี]]ครับ ต้องรักษาอีก 3 เดือน",
+      "note": "infectious"
+    },
+    {
+      "id": "health-s-rel-aunt-ovarian",
+      "text": "ป้าเป็น[[HEALTH:มะเร็งรังไข่]]ค่ะ",
+      "note": "relative"
+    },
+    {
+      "id": "health-s-rel-uncle-title-gout",
+      "text": "คุณลุงสมศักดิ์เป็น[[HEALTH:เก๊าท์]]ค่ะ เดินไม่สะดวก",
+      "note": "titled relative"
+    },
+    {
+      "id": "health-s-rel-ms-title-hiv",
+      "text": "นางสาวสมหญิงเป็น[[HEALTH:HIV]]ค่ะ",
+      "note": "นางสาว + name"
+    },
+    {
+      "id": "health-s-rel-brother-leukemia",
+      "text": "น้องชายเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]]ค่ะ ตอนนี้ทำ[[HEALTH:คีโม]]",
+      "note": "relative with condition and treatment"
+    },
+    {
+      "id": "health-s-rel-wife-depression-en",
+      "text": "my wife has [[HEALTH:depression]], can the plan cover therapy?",
+      "note": "English relative"
+    },
+    {
+      "id": "health-s-rel-colleague",
+      "text": "เพื่อนร่วมงานผมเป็น[[HEALTH:โรคหัวใจ]]ครับ ห้ามยกของหนัก",
+      "note": "colleague"
+    },
+    {
+      "id": "health-s-rel-child-dialysis",
+      "text": "ลูกชายอายุ 7 ขวบต้อง[[HEALTH:ฟอกไต]]ทุกวันอังคารค่ะ",
+      "note": "treatment, number nearby"
+    },
+    {
+      "id": "health-s-list-three-th",
+      "text": "ยายเป็น[[HEALTH:เบาหวาน]] [[HEALTH:ความดันสูง]] และ[[HEALTH:โรคไต]]ค่ะ",
+      "note": "space-separated list"
+    },
+    {
+      "id": "health-s-list-en-abbrev",
+      "text": "pt has [[HEALTH:DM]], [[HEALTH:HT]], [[HEALTH:CAD]]",
+      "note": "clinical abbreviations"
+    },
+    {
+      "id": "health-s-list-emoji",
+      "text": "เป็น[[HEALTH:เบาหวาน]]🥲 [[HEALTH:ไขมันในเลือดสูง]]😅 ค่ะ",
+      "note": "emoji between conditions"
+    },
+    {
+      "id": "health-s-lay-brain-vessel",
+      "text": "คุณตา[[HEALTH:เส้นเลือดในสมองแตก]]ค่ะ เมื่อสัปดาห์ก่อน",
+      "note": "lay"
+    },
+    {
+      "id": "health-s-lay-pregnant-th-en-mix",
+      "text": "หนู[[HEALTH:pregnant]]ค่ะ ขอเปลี่ยนไซส์เสื้อ",
+      "note": "Thai-English mix"
+    }
+  ]
+}

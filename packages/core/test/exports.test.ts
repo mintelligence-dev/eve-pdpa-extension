@@ -47,6 +47,7 @@ describe('public surface', () => {
       'PROMPTPAY',
       'ADDRESS',
       'PERSON_NAME',
+      'HEALTH',
     ])
   })
 })

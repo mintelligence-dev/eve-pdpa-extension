@@ -1,0 +1,314 @@
+{
+  "cases": [
+    {
+      "id": "health3-svc-ins-01",
+      "text": "ขอเคลมประกันค่ะ ผมเป็น[[HEALTH:มะเร็งต่อมลูกหมาก]]ตั้งแต่ปีที่แล้ว",
+      "note": "insurance claim"
+    },
+    {
+      "id": "health3-svc-ins-02",
+      "text": "สมัครประกันสุขภาพ แจ้งไว้เลยว่า[[HEALTH:เป็นความดันสูง]]ค่ะ จะขอเบี้ยเพิ่มไหม",
+      "note": "insurance application"
+    },
+    {
+      "id": "health3-svc-ins-03",
+      "text": "ผู้เอาประกันเป็น[[HEALTH:โรคหัวใจ]]มาก่อนทำประกันค่ะ",
+      "note": "pre-existing"
+    },
+    {
+      "id": "health3-svc-ins-04",
+      "text": "ประกันโรคร้ายแรง ครอบคลุม [[~GENERAL:มะเร็ง หัวใจ อัมพาต]] เบี้ยเริ่มเดือนละ 299 บาท",
+      "note": "product ad"
+    },
+    {
+      "id": "health3-svc-ins-05",
+      "text": "[[~QUESTION:ผู้ขอเอาประกันเคยเป็นโรคมะเร็งหรือไม่]] (ตอบในแบบฟอร์ม)",
+      "note": "form question"
+    },
+    {
+      "id": "health3-svc-hos-01",
+      "text": "ขอนัดจักษุค่ะ พ่อ[[HEALTH:เบาหวานขึ้นตา]]",
+      "note": "hospital booking lay term"
+    },
+    {
+      "id": "health3-svc-hos-02",
+      "text": "ผู้ป่วยชื่อนางสมหมาย [[HEALTH:เป็นวัณโรคปอด]] ขอห้องแยกค่ะ",
+      "note": "titled patient"
+    },
+    {
+      "id": "health3-svc-hos-03",
+      "text": "[[~GENERAL:ศูนย์โรคหัวใจ ชั้น 4]] เปิดให้บริการทุกวันค่ะ",
+      "note": "department"
+    },
+    {
+      "id": "health3-svc-hos-04",
+      "text": "[[~GENERAL:คลินิกเบาหวานเปิดทุกวันพุธ]] ลงทะเบียนหน้าเคาน์เตอร์ค่ะ",
+      "note": "clinic hours"
+    },
+    {
+      "id": "health3-svc-pha-01",
+      "text": "ขอซื้อยาให้พ่อค่ะ พ่อ[[HEALTH:เป็นโรคไต]] ห้ามยาแก้ปวดกลุ่ม NSAIDs ใช่ไหมคะ",
+      "note": "pharmacy"
+    },
+    {
+      "id": "health3-svc-pha-02",
+      "text": "ผมกินยา[[HEALTH:ต้านไวรัสเอชไอวี]]ทุกวัน ขอถามเรื่องยาตีกันครับ",
+      "note": "treatment reveals HIV"
+    },
+    {
+      "id": "health3-svc-pha-03",
+      "text": "[[~GENERAL:ยาลดความดันและเบาหวาน ลด 20%]] เฉพาะสมาชิกค่ะ",
+      "note": "medicine for sale"
+    },
+    {
+      "id": "health3-svc-pha-04",
+      "text": "[[~GENERAL:ผู้ที่เป็นโรคไตควรหลีกเลี่ยงยาแก้ปวดกลุ่ม NSAIDs]] ปรึกษาเภสัชกรก่อนใช้ค่ะ",
+      "note": "advice"
+    },
+    {
+      "id": "health3-svc-hr-01",
+      "text": "ขอแจ้งลางานค่ะ ต้องไป[[HEALTH:ฉายแสงรักษามะเร็ง]]ที่ รพ. ทุกวันจันทร์",
+      "note": "HR leave"
+    },
+    {
+      "id": "health3-svc-hr-02",
+      "text": "พนักงานคุณอุไร[[HEALTH:เป็นโรคซึมเศร้า]] HR ช่วยปรับภาระงานด้วยครับ",
+      "note": "HR employee"
+    },
+    {
+      "id": "health3-svc-hr-03",
+      "text": "ใบรับรองแพทย์: ผู้ป่วย[[HEALTH:เป็นโรคเบาหวาน]] ควรหลีกเลี่ยงงานกะดึก",
+      "note": "medical certificate"
+    },
+    {
+      "id": "health3-svc-hr-04",
+      "text": "ขอลาป่วย 2 วัน [[~MINOR:เป็นไข้หวัดใหญ่]] มีใบรับรองแพทย์ค่ะ",
+      "note": "sick leave"
+    },
+    {
+      "id": "health3-svc-hr-05",
+      "text": "ลาป่วยวันนี้นะครับ [[~MINOR:ท้องเสียหนัก]]",
+      "note": "sick leave"
+    },
+    {
+      "id": "health3-svc-hr-06",
+      "text": "[[~GENERAL:พนักงานที่เป็นโรคติดต่อต้องแจ้ง HR ภายใน 24 ชั่วโมง]]",
+      "note": "policy"
+    },
+    {
+      "id": "health3-svc-shop-01",
+      "text": "รบกวนวางหน้าบ้านค่ะ ผม[[HEALTH:เป็นโรคหัวใจ]] ห้ามยกของหนัก",
+      "note": "e-commerce delivery note"
+    },
+    {
+      "id": "health3-svc-shop-02",
+      "text": "สั่งอาหารเสริมให้แม่ค่ะ แม่[[HEALTH:ไตวายเรื้อรัง]] ตัวนี้มีโพแทสเซียมสูงไหม",
+      "note": "e-commerce product question"
+    },
+    {
+      "id": "health3-svc-shop-03",
+      "text": "[[~GENERAL:อาหารเสริมสำหรับผู้ป่วยเบาหวาน]] ลดราคาพิเศษ 1 แถม 1",
+      "note": "ad"
+    },
+    {
+      "id": "health3-svc-shop-04",
+      "text": "[[~HYPOTHETICAL:ถ้าเป็นเบาหวาน]] กินตัวนี้ได้ไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "health3-svc-bank-01",
+      "text": "ขอเลื่อนชำระสินเชื่อค่ะ ผมป่วย[[HEALTH:เป็นมะเร็งกระเพาะอาหาร]] กำลังรักษาตัว",
+      "note": "banking hardship"
+    },
+    {
+      "id": "health3-svc-bank-02",
+      "text": "ขอผ่อนผันหนี้ เนื่องจากภรรยา[[HEALTH:ฟอกไต]]ทุกสัปดาห์ค่ะ",
+      "note": "banking hardship relative"
+    },
+    {
+      "id": "health3-svc-bank-03",
+      "text": "บัตรเครดิตของเราคุ้มครอง [[~GENERAL:โรคร้ายแรง เช่น มะเร็ง หัวใจ]] วงเงินสูงสุด 1 ล้านบาท",
+      "note": "product"
+    },
+    {
+      "id": "health3-svc-sch-01",
+      "text": "ครูคะ น้องเป็น[[HEALTH:โรคลมชัก]] ถ้าชักให้ทำตามนี้นะคะ",
+      "note": "school"
+    },
+    {
+      "id": "health3-svc-sch-02",
+      "text": "เด็กชายธนา เป็น[[HEALTH:โรคเบาหวานชนิดที่ 1]] ต้อง[[HEALTH:ฉีดอินซูลิน]]ก่อนอาหารกลางวัน",
+      "note": "school two values"
+    },
+    {
+      "id": "health3-svc-sch-03",
+      "text": "[[~GENERAL:นักเรียนที่มีโรคประจำตัวต้องแจ้งครูประจำชั้น]] ก่อนเปิดเทอม",
+      "note": "school notice"
+    },
+    {
+      "id": "health3-svc-sch-04",
+      "text": "[[~MINOR:ลูกเป็นหวัด]] ขอหยุดเรียน 2 วันค่ะ",
+      "note": "everyday"
+    },
+    {
+      "id": "health3-svc-trv-01",
+      "text": "ขอ wheelchair assist ค่ะ แม่[[HEALTH:เป็นอัมพาตครึ่งซีก]]",
+      "note": "airline"
+    },
+    {
+      "id": "health3-svc-trv-02",
+      "text": "Passenger has [[HEALTH:epilepsy]], please seat near the aisle",
+      "note": "airline English"
+    },
+    {
+      "id": "health3-svc-trv-03",
+      "text": "ขอสิทธิ์ที่นั่งพิเศษค่ะ ตอนนี้[[HEALTH:ท้อง 34 สัปดาห์]] สายการบินให้บินได้ไหมคะ",
+      "note": "airline pregnancy"
+    },
+    {
+      "id": "health3-svc-trv-04",
+      "text": "[[~GENERAL:หญิงตั้งครรภ์เกิน 36 สัปดาห์ต้องมีใบรับรองแพทย์]] ก่อนเดินทางค่ะ",
+      "note": "airline rule"
+    },
+    {
+      "id": "health3-svc-trv-05",
+      "text": "ประกันเดินทางไม่ครอบคลุม [[~GENERAL:โรคประจำตัวที่เป็นมาก่อน]] ค่ะ",
+      "note": "policy term"
+    },
+    {
+      "id": "health3-svc-con-01",
+      "text": "แจ้งนิติ ห้อง 12B มีผู้อยู่อาศัย[[HEALTH:เป็นโรคหัวใจ]] ขอให้เปิดลิฟต์ตอนไฟดับ",
+      "note": "condo"
+    },
+    {
+      "id": "health3-svc-con-02",
+      "text": "ลูกบ้านชั้น 5 [[HEALTH:ติดเชื้อวัณโรค]] ขอให้ไม่ประกาศในกลุ่มนะคะ",
+      "note": "condo"
+    },
+    {
+      "id": "health3-svc-con-03",
+      "text": "ห้องชุดนี้ติดทางด่วน ฝุ่นเยอะจน[[~IDIOM:หายใจไม่ออก]]เลยค่ะ",
+      "note": "idiom"
+    },
+    {
+      "id": "health3-svc-bty-01",
+      "text": "ก่อนทำเลเซอร์ แจ้งว่าหนู[[HEALTH:เป็น SLE]] ได้ไหมคะ",
+      "note": "beauty clinic"
+    },
+    {
+      "id": "health3-svc-bty-02",
+      "text": "ลูกค้าคุณกานดา[[HEALTH:เป็นโรคเบาหวาน]] แผลหายช้า ระวังเรื่องฉีดฟิลเลอร์",
+      "note": "beauty clinic customer"
+    },
+    {
+      "id": "health3-svc-bty-03",
+      "text": "คอร์สลดสิว [[~GENERAL:ไม่เหมาะกับผู้ที่ตั้งครรภ์]] นะคะ",
+      "note": "contraindication"
+    },
+    {
+      "id": "health3-svc-bty-04",
+      "text": "[[~MINOR:แพ้ยาชา]]ค่ะ ต้องแจ้งอะไรเพิ่มไหมคะ",
+      "note": "allergy"
+    },
+    {
+      "id": "health3-svc-eld-01",
+      "text": "คุณตาเป็น[[HEALTH:สมองเสื่อม]] ขอผู้ดูแลที่มีประสบการณ์ค่ะ",
+      "note": "elderly care"
+    },
+    {
+      "id": "health3-svc-eld-02",
+      "text": "คุณยายเคย[[HEALTH:เส้นเลือดในสมองแตก]] ตอนนี้ต้องป้อนอาหารทางสายค่ะ",
+      "note": "elderly care past"
+    },
+    {
+      "id": "health3-svc-eld-03",
+      "text": "[[~GENERAL:บ้านพักคนชรารับผู้ป่วยอัลไซเมอร์]] ติดต่อสอบถามได้ค่ะ",
+      "note": "service ad"
+    },
+    {
+      "id": "health3-svc-tel-01",
+      "text": "ปรึกษาหมอออนไลน์ค่ะ หนูเป็น[[HEALTH:ไบโพลาร์]] ยาตัวเดิมหมด",
+      "note": "telemedicine"
+    },
+    {
+      "id": "health3-svc-tel-02",
+      "text": "Hi doctor, I have [[HEALTH:hypertension]] and [[HEALTH:high cholesterol]] — need a refill",
+      "note": "telemedicine English"
+    },
+    {
+      "id": "health3-svc-tel-03",
+      "text": "[[~QUESTION:คุณหมอคะ ผมเป็นโรคอะไรกันแน่]]",
+      "note": "asking doctor"
+    },
+    {
+      "id": "health3-svc-gov-01",
+      "text": "ขอยื่นสิทธิ์ผู้พิการ ผม[[HEALTH:เป็นโรคพาร์กินสัน]] มีใบรับรองแพทย์แล้ว",
+      "note": "government"
+    },
+    {
+      "id": "health3-svc-gov-02",
+      "text": "ขอรับเบี้ยยังชีพ ผู้ป่วย[[HEALTH:เอดส์]]ในชุมชน นายบุญมี",
+      "note": "government named"
+    },
+    {
+      "id": "health3-svc-gov-03",
+      "text": "[[~GENERAL:บัตรทองครอบคลุมการฟอกไต]] ผู้ป่วยไม่ต้องจ่ายเองค่ะ",
+      "note": "coverage"
+    },
+    {
+      "id": "health3-svc-dlv-01",
+      "text": "ไรเดอร์ช่วยวางหน้าประตูนะคะ ในห้องมีคน[[HEALTH:เป็นวัณโรค]] ไม่รับสัมผัสใกล้ชิด",
+      "note": "delivery instruction"
+    },
+    {
+      "id": "health3-svc-dlv-02",
+      "text": "ส่งตู้เย็นยาด่วนนะครับ พ่อ[[HEALTH:ฉีดอินซูลิน]]ทุกวัน",
+      "note": "delivery urgency"
+    },
+    {
+      "id": "health3-svc-dlv-03",
+      "text": "ได้รับพัสดุแล้วค่ะ [[~IDIOM:ปวดหัวกับขนส่งมาก]] ส่งช้าตลอด",
+      "note": "idiom"
+    },
+    {
+      "id": "health3-svc-dlv-04",
+      "text": "[[~ANIMAL:แมวเป็นโรคไต]] เลยสั่งอาหารเม็ดสูตรพิเศษค่ะ",
+      "note": "animal"
+    },
+    {
+      "id": "health3-svc-fit-01",
+      "text": "ผมเป็น[[HEALTH:โรคหัวใจ]] เทรนเนอร์ช่วยปรับโปรแกรมได้ไหมครับ",
+      "note": "fitness"
+    },
+    {
+      "id": "health3-svc-fit-02",
+      "text": "สมาชิกคุณมาลี[[HEALTH:ตั้งครรภ์]] ขอพักสมาชิก 6 เดือน",
+      "note": "fitness member"
+    },
+    {
+      "id": "health3-svc-fit-03",
+      "text": "คลาสโยคะ [[~GENERAL:เหมาะกับผู้ที่เป็นความดันสูง]]",
+      "note": "class ad"
+    },
+    {
+      "id": "health3-svc-fit-04",
+      "text": "[[~MINOR:ปวดหลัง]]ค่ะ เลยอยากเล่นฟิตเนส",
+      "note": "everyday"
+    },
+    {
+      "id": "health3-svc-evt-01",
+      "text": "แจ้งผู้จัดงาน ผู้เข้าร่วมท่านหนึ่ง[[HEALTH:เป็นโรคเบาหวาน]] ขอสแน็กน้ำตาลต่ำ",
+      "note": "event"
+    },
+    {
+      "id": "health3-svc-evt-02",
+      "text": "ขอเปลี่ยนที่นั่งงานแต่งค่ะ เจ้าสาว[[HEALTH:ท้อง 6 เดือน]] ยืนนานไม่ได้",
+      "note": "event pregnancy"
+    },
+    {
+      "id": "health3-svc-evt-03",
+      "text": "งานวิ่งการกุศล [[~GENERAL:เพื่อผู้ป่วยมะเร็งเด็ก]] สมัครได้ที่เว็บไซต์",
+      "note": "charity"
+    }
+  ]
+}

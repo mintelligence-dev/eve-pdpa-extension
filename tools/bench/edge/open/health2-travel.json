@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "id": "health2-travel-wheelchair-hemiplegia",
+      "text": "ขอวีลแชร์ที่สนามบินค่ะ แม่เป็น[[HEALTH:อัมพาตครึ่งซีก]]เดินไกลไม่ได้",
+      "note": "airport assistance request"
+    },
+    {
+      "id": "health2-travel-pregnant-30-weeks-flight",
+      "text": "ดิฉัน[[HEALTH:ตั้งครรภ์]] 30 สัปดาห์ จะขึ้นเครื่องวันที่ 14 ต้องมีใบรับรองแพทย์ไหมคะ",
+      "note": "pregnancy with weeks and a date"
+    },
+    {
+      "id": "health2-travel-insulin-needles-security",
+      "text": "ต้องพกเข็มและยาเพราะ[[HEALTH:ฉีดอินซูลิน]]วันละ 4 ครั้งค่ะ ผ่านเครื่องสแกนได้ไหม",
+      "note": "treatment gives condition away, security check"
+    },
+    {
+      "id": "health2-travel-booking-note-parkinson-en",
+      "text": "Booking XK29PL: passenger requires wheelchair assistance, has [[HEALTH:Parkinson's disease]]",
+      "boundary": "outbound",
+      "note": "English booking note with a reference code"
+    },
+    {
+      "id": "health2-travel-daughter-epilepsy-preboard-en",
+      "text": "My daughter has [[HEALTH:epilepsy]], can we pre-board?",
+      "note": "English, relative"
+    },
+    {
+      "id": "health2-travel-medical-cert-heart",
+      "text": "ใบรับรองแพทย์ระบุว่าเป็น[[HEALTH:โรคหัวใจ]] ใช้ยื่นสายการบินได้ไหมคะ",
+      "note": "certificate names the condition"
+    },
+    {
+      "id": "health2-travel-past-heart-surgery-seat",
+      "text": "เคย[[HEALTH:ผ่าตัดหัวใจ]]เมื่อสามปีก่อน ขอที่นั่งใกล้ห้องน้ำค่ะ",
+      "note": "past treatment, pronoun dropped"
+    },
+    {
+      "id": "health2-travel-policy-pregnant-36-weeks",
+      "text": "สายการบินไม่รับผู้โดยสารที่[[~GENERAL:ตั้งครรภ์]]เกิน 36 สัปดาห์โดยไม่มีใบรับรองแพทย์ค่ะ",
+      "boundary": "outbound",
+      "note": "airline policy"
+    },
+    {
+      "id": "health2-travel-agent-asks-heart-condition-en",
+      "text": "Do you have a [[~QUESTION:heart condition]] we should know about before boarding?",
+      "boundary": "outbound",
+      "note": "question to passenger"
+    },
+    {
+      "id": "health2-travel-insurance-covid-limit",
+      "text": "ประกันเดินทางคุ้มครองค่ารักษา[[~GENERAL:COVID-19]]สูงสุด 500,000 บาทค่ะ",
+      "boundary": "outbound",
+      "note": "product wording"
+    },
+    {
+      "id": "health2-travel-refund-hypothetical-cancer",
+      "text": "หากผมตรวจพบ[[~HYPOTHETICAL:มะเร็ง]]ก่อนวันบิน ขอคืนเงินตั๋วได้ไหมครับ",
+      "note": "supposed future"
+    },
+    {
+      "id": "health2-travel-cat-heart-cabin",
+      "text": "น้องแมวมี[[~ANIMAL:โรคหัวใจ]] ขอขึ้นเครื่องพร้อมกรงได้ไหมคะ",
+      "note": "animal"
+    },
+    {
+      "id": "health2-travel-wheelchair-48h-plain",
+      "text": "ผู้โดยสารที่ใช้วีลแชร์โปรดแจ้งล่วงหน้า 48 ชั่วโมงค่ะ",
+      "boundary": "outbound",
+      "note": "assistance mentioned, no condition"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "cases": [
+    {
+      "id": "health-rel-mother-colon-cancer-chemo",
+      "text": "แม่เป็น[[HEALTH:มะเร็งลำไส้]]ค่ะ กำลังทำ[[HEALTH:คีโม]]",
+      "note": "mother, condition + treatment"
+    },
+    {
+      "id": "health-rel-father-paralysis",
+      "text": "พ่อเป็น[[HEALTH:อัมพฤกษ์]]ครับ ขอรถเข็นด้วย",
+      "note": "father, lay serious illness"
+    },
+    {
+      "id": "health-rel-daughter-heart",
+      "text": "ลูกสาวเป็น[[HEALTH:โรคหัวใจ]]แต่กำเนิดค่ะ",
+      "note": "daughter"
+    },
+    {
+      "id": "health-rel-husband-two",
+      "text": "สามีเป็น[[HEALTH:เบาหวาน]]และ[[HEALTH:ความดันสูง]]ค่ะ",
+      "note": "husband, two with และ"
+    },
+    {
+      "id": "health-rel-grandma-alzheimer",
+      "text": "ยายเป็น[[HEALTH:อัลไซเมอร์]]ค่ะ ลืมทางกลับบ้านบ่อย",
+      "note": "grandmother"
+    },
+    {
+      "id": "health-rel-title-khun-lung-cancer",
+      "text": "คุณสมชายเป็น[[HEALTH:มะเร็งปอด]]ค่ะ",
+      "note": "named with title คุณ"
+    },
+    {
+      "id": "health-rel-title-nai-dialysis",
+      "text": "นายสมชาย ใจดี ป่วยเป็น[[HEALTH:โรคไต]] ต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละสามครั้ง",
+      "note": "title นาย + full name"
+    },
+    {
+      "id": "health-rel-son-autism",
+      "text": "ลูกชายผมเป็น[[HEALTH:ออทิสติก]]ครับ ขอที่นั่งใกล้ทางออก",
+      "note": "son, airline/venue chat"
+    },
+    {
+      "id": "health-rel-employee-tb-hr",
+      "text": "พนักงานของเราคนนี้เป็น[[HEALTH:วัณโรค]] HR ต้องทำอย่างไรคะ",
+      "note": "employee"
+    },
+    {
+      "id": "health-rel-customer-epilepsy",
+      "text": "ลูกค้าท่านนี้แจ้งว่าเป็น[[HEALTH:โรคลมชัก]]ค่ะ",
+      "note": "customer, agent relaying"
+    },
+    {
+      "id": "health-rel-sister-pregnant",
+      "text": "น้องสาว[[HEALTH:ตั้งครรภ์]]แปดเดือนแล้วค่ะ ขอส่งของล่วงหน้า",
+      "note": "sister, pregnancy"
+    },
+    {
+      "id": "health-rel-partner-bipolar",
+      "text": "แฟนเป็น[[HEALTH:ไบโพลาร์]]ค่ะ",
+      "note": "partner"
+    },
+    {
+      "id": "health-rel-father-just-found-liver-cancer",
+      "text": "คุณพ่อผมเพิ่งตรวจพบ[[HEALTH:มะเร็งตับ]]ครับ",
+      "note": "just found; father with คุณ"
+    },
+    {
+      "id": "health-rel-en-mom-breast-cancer",
+      "text": "my mom has [[HEALTH:breast cancer]] and I need to file a claim",
+      "note": "English relative"
+    },
+    {
+      "id": "health-rel-en-husband-hypertension",
+      "text": "My husband has [[HEALTH:hypertension]], is he covered?",
+      "note": "English relative"
+    },
+    {
+      "id": "health-rel-ms-aids",
+      "text": "นางสมศรีเป็น[[HEALTH:เอดส์]]ค่ะ",
+      "note": "named with title นาง, infectious"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import type { SensitiveLexicon } from './detectors/sensitive.js'
 import type { PdpaErrorCode } from './errors.js'
 
 // erasableSyntaxOnly is on, so no enums: const arrays + derived unions instead.
@@ -15,8 +16,17 @@ export const ENTITY_TYPES = [
   'PROMPTPAY',
   'ADDRESS',
   'PERSON_NAME',
+  // Section 26.
+  'HEALTH',
 ] as const
 export type EntityType = (typeof ENTITY_TYPES)[number]
+
+/**
+ * Sensitive data under PDPA section 26. Read from a word list, `HEALTH_LEXICON`
+ * by default (see `dictionaries`), and never matched against the allowlist: an allowlist entry has no entity, and "เบาหวาน" allowed for one
+ * reason would let every diabetic customer's message through.
+ */
+export const SECTION_26: ReadonlySet<EntityType> = new Set<EntityType>(['HEALTH'])
 
 export const ACTIONS = ['redact', 'mask', 'tokenise', 'hash', 'flag', 'block'] as const
 export type Action = (typeof ACTIONS)[number]
@@ -64,6 +74,18 @@ export interface Candidate {
    * a policy that redacts phones and only flags accounts.
    */
   readonly yieldsTo?: EntityType
+  /**
+   * Sensitive data (section 26) only: the sentence denies it ("ไม่ได้เป็น…")
+   * or supposes it ("ถ้าเป็น…"). Such a candidate is capped under the default
+   * threshold.
+   */
+  readonly qualifier?: 'negated' | 'hypothetical'
+  /**
+   * The value's one form when the detector knows it better than the text does:
+   * "น้ำตาลขึ้น" and "DM" are both เบาหวาน. Used by hash and token reuse in
+   * place of canonicalValue(). As sensitive as the value.
+   */
+  readonly canonical?: string
 }
 
 export interface DetectContext {
@@ -165,7 +187,7 @@ export interface AuditFinding {
 
 /** Carries positions and types. Never a real value. D2. */
 export interface AuditEvent {
-  readonly schemaVersion: '2.0'
+  readonly schemaVersion: '2.1'
   readonly eventId: string
   readonly type: 'scan'
   /** When the event was written: UTC, milliseconds, as Date.prototype.toISOString writes it. */
@@ -255,7 +277,7 @@ export type ResolveReason =
  * the token format, so a raw number passed by mistake cannot reach the log.
  */
 export interface TokenResolveEvent {
-  readonly schemaVersion: '2.0'
+  readonly schemaVersion: '2.1'
   readonly eventId: string
   readonly type: 'token.resolve'
   /** When the event was written: UTC, milliseconds, as Date.prototype.toISOString writes it. */
@@ -288,7 +310,7 @@ export interface TokenResolveEvent {
  * It does not hide a phone number from someone willing to try all of them.
  */
 export interface PolicyLoadedEvent {
-  readonly schemaVersion: '2.0'
+  readonly schemaVersion: '2.1'
   readonly eventId: string
   readonly type: 'policy.loaded'
   /** When the event was written: UTC, milliseconds, as Date.prototype.toISOString writes it. */
@@ -422,6 +444,13 @@ export interface GuardOptions {
    * readable as "nothing was there".
    */
   readonly detectors?: readonly Detector[]
+  /**
+   * Word lists for sensitive data (PDPA section 26). Each adds a detector to
+   * the set above. Defaults to `[HEALTH_LEXICON]` (from
+   * `@eve-pdpa-extension/core/data`), or to `[]` when `detectors` is given.
+   * Pass `[]` to read no health data; pass your own list to replace it.
+   */
+  readonly dictionaries?: readonly SensitiveLexicon[]
 }
 
 export interface ProcessResult {

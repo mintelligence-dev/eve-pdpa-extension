@@ -27,6 +27,7 @@
 //
 // Scoring follows D5: a value found only in part is a miss.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { HEALTH_LEXICON } from '../../packages/core/dist/data/index.js'
 import * as core from '../../packages/core/dist/index.js'
 
 const here = (p) => new URL(p, import.meta.url)
@@ -47,6 +48,10 @@ const MEASURED = [
   'LICENSE_PLATE',
   'DATE_OF_BIRTH',
   'PASSPORT',
+  // Section 26. Where a condition's name ends is a judgement call (มะเร็ง or
+  // มะเร็งปอด), so a HEALTH finding that overlaps the marked words counts as
+  // found; a different span is listed, not failed.
+  'HEALTH',
 ]
 const THRESHOLD = 0.95
 
@@ -57,7 +62,11 @@ const policy = core.definePolicy({
     MEASURED.map((e) => [e, { action: 'redact', minConfidence: THRESHOLD }]),
   ),
 })
-const guard = core.createGuard({ policy, onAudit: () => {} })
+const guard = core.createGuard({
+  policy,
+  detectors: [...core.BUILTIN_DETECTORS, core.createSensitiveDetector(HEALTH_LEXICON)],
+  onAudit: () => {},
+})
 
 const MARK = /\[\[(~?)([A-Z_]+):(.*?)\]\]/gs
 
@@ -79,6 +88,10 @@ function parse(marked) {
   return { text: text + marked.slice(at), gold, decoys }
 }
 
+/** Per entity: marked values, how many were found, findings that matched nothing of that entity. */
+const tallies = {}
+const tally = (e) => (tallies[e] ??= { gold: 0, found: 0, wrong: 0 })
+
 const covers = (p, g) => p.start <= g.start && p.end >= g.end
 const overlaps = (p, g) => p.start < g.end && g.start < p.end
 
@@ -93,10 +106,20 @@ function judge(c) {
     .filter((f) => MEASURED.includes(f.entity))
 
   const problems = []
+  const spans = []
   for (const g of gold) {
     const value = text.slice(g.start, g.end)
     const same = found.filter((p) => p.entity === g.kind && overlaps(p, g))
-    if (same.some((p) => covers(p, g))) continue
+    tally(g.kind).gold++
+    if (same.some((p) => covers(p, g))) {
+      tally(g.kind).found++
+      continue
+    }
+    if (g.kind === 'HEALTH' && same.length > 0) {
+      tally(g.kind).found++
+      spans.push({ value, got: same.map((p) => text.slice(p.start, p.end)).join(' | ') })
+      continue
+    }
     if (same.length > 0) {
       const got = same.map((p) => text.slice(p.start, p.end)).join(' | ')
       problems.push({ type: 'partial', entity: g.kind, value, got })
@@ -118,10 +141,12 @@ function judge(c) {
     }
   }
   for (const p of found) {
+    if (gold.some((g) => g.kind === p.entity && overlaps(p, g))) continue
+    tally(p.entity).wrong++
     if (gold.some((g) => overlaps(p, g)) || decoys.some((d) => overlaps(p, d))) continue
     problems.push({ type: 'false-positive', entity: p.entity, value: text.slice(p.start, p.end) })
   }
-  return { text, problems }
+  return { text, problems, spans }
 }
 
 const dir = here(`./edge/${SET}/`)
@@ -160,7 +185,24 @@ const lines = [
   '',
   ...Object.entries(byType).map(([t, n]) => `- ${t}: ${n}`),
   '',
+  '| entity | marked | found | recall | wrong findings | precision |',
+  '|---|---|---|---|---|---|',
+  ...Object.entries(tallies)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([e, t]) => {
+      const pct = (n, d) => (d === 0 ? '—' : `${((100 * n) / d).toFixed(1)}%`)
+      return `| ${e} | ${t.gold} | ${t.found} | ${pct(t.found, t.gold)} | ${t.wrong} | ${pct(t.found, t.found + t.wrong)} |`
+    }),
+  '',
 ]
+const spanNotes = results.flatMap((r) => (r.spans ?? []).map((s) => ({ id: r.id, ...s })))
+if (spanNotes.length > 0) {
+  lines.push(`HEALTH found with a different span: ${spanNotes.length}`, '')
+  if (DETAIL)
+    for (const s of spanNotes)
+      lines.push(`- ${s.id}: marked ${JSON.stringify(s.value)} → found ${JSON.stringify(s.got)}`)
+  lines.push('')
+}
 for (const r of failed) {
   lines.push(`## ${r.id} (${r.file})`)
   if (!DETAIL) {
@@ -182,5 +224,5 @@ writeFileSync(here(`./out/edge-${SET}.md`), lines.join('\n'))
 if (DETAIL) {
   writeFileSync(here(`./out/edge-${SET}.json`), JSON.stringify(failed, null, 2))
 }
-console.log(lines.slice(0, 4 + Object.keys(byType).length).join('\n'))
+console.log(lines.slice(0, 7 + Object.keys(byType).length + Object.keys(tallies).length).join('\n'))
 console.log(`report: tools/bench/out/edge-${SET}.md`)
