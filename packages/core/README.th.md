@@ -24,7 +24,7 @@
    · เลขพาสปอร์ต (ต้องมีคำบอกใบ้)
    · พร้อมเพย์ · ที่อยู่ · ชื่อบุคคล
    ทั้งเลขไทยและเลขอารบิก
-   ข้อมูลสุขภาพ (มาตรา 26) ด้วย เมื่อส่งคลังคำให้ ดู [ข้อมูลสุขภาพ](#ข้อมูลสุขภาพ-มาตรา-26)
+   ข้อมูลสุขภาพ (มาตรา 26) ด้วย จากคลังคำที่เปิดเป็นค่าเริ่มต้น ดู [ข้อมูลสุขภาพ](#ข้อมูลสุขภาพ-มาตรา-26)
 2. **ปิดตาม policy** เลือกได้ 6 แบบต่อประเภท ดู [action ทั้ง 6](#action-ทั้ง-6)
 3. **บันทึก audit ทุกครั้งที่ตรวจ** โดย audit event **ไม่มีค่าจริงอยู่ข้างใน** ดู [audit](#audit)
 4. **ใช้ได้ทุกที่** ไม่มี dependency · ~83 KB minified (~30 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browser
@@ -174,15 +174,13 @@ await guard.process('123-4-56789-0', { sessionId: 'conv_8f2a', context: 'รบ�
 
 ## ข้อมูลสุขภาพ (มาตรา 26)
 
-ปิดอยู่จนกว่าจะส่งคลังคำให้ คลังคำอยู่ใน entry แยก `@eve-pdpa-extension/core/data` (~17 KB) bundle ที่ไม่ใช้จึงไม่ต้องแบกไปด้วย:
+เปิดเป็นค่าเริ่มต้น: guard อ่านด้วยคลังคำที่อยู่ใน core (~17 KB) · ส่ง `dictionaries: []` เพื่อปิด หรือส่งคลังคำของตัวเองแทน (`HEALTH_LEXICON` export จาก `@eve-pdpa-extension/core/data` ไว้ต่อยอด) · guard ที่ส่ง `detectors` เองจะไม่อ่านคลังคำ เว้นแต่ส่ง `dictionaries` มาด้วย:
 
 ```ts
 import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
-import { HEALTH_LEXICON } from '@eve-pdpa-extension/core/data'
 
 const guard = createGuard({
   policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
-  dictionaries: [HEALTH_LEXICON],
   onAudit: (event) => console.log(JSON.stringify(event)),
 })
 
@@ -198,7 +196,7 @@ const { text } = guard.processSync('แม่ผมเป็นเบาหว�
   - `hash` และการใช้ token ซ้ำอ่านชื่อทุกแบบของโรคเดียวกันเป็นค่าเดียว ("DM" "น้ำตาลขึ้น" "เบาหวาน" ได้ hash เดียวกัน) ใครมี `hmacKey` ก็ hash คำในคลังไม่กี่ร้อยคำแล้วอ่าน hash ทุกตัวกลับได้
   - allowlist ไม่ใช้กับ `HEALTH`: รายการไม่ระบุประเภท และคำเดียวที่ allow จะปล่อยลูกค้าทุกคนที่เป็นโรคนั้นผ่าน
 - **ข้อความขาออกอ่านเข้มกว่า:** คำรักษาที่ขึ้นต้นประโยคขาออก ("ฉายแสงใช้เวลา 5 สัปดาห์") ไม่ถือว่าเป็นของคนเขียน จึงอยู่ที่ 0.75 เว้นแต่มีคนในประโยค ("คุณแม่ฟอกไตรอบหน้า…")
-- **ถ้าไม่ส่งคลังคำ `HEALTH` จะไม่ถูกตรวจ แม้ policy ระบุไว้** · audit event `policy.loaded` บอกว่าตรวจอะไรบ้างใน `engine.entitiesSupported` ให้เช็คที่นั่น
+- **policy ที่ไม่ระบุ `HEALTH` จะใช้ `onUnmapped`** ซึ่งค่าเริ่มต้นคือ `redact` · แอปที่อัปเกรดโดยไม่มีกฎ `HEALTH` จะเริ่มปิดคำโรคทันที · ตั้ง `HEALTH: { action: 'flag' }` เพื่อดูก่อน หรือ `dictionaries: []` เพื่อไม่ตรวจ · `engine.entitiesSupported` ใน audit event `policy.loaded` บอกว่าตรวจอยู่หรือไม่
 - `start` และ `end` ใน finding และ audit event บอกความยาวคำ และคลังคำก็สั้น · เก็บ audit log ที่มี finding ของ `HEALTH` ให้เป็นความลับเท่ากับตัวข้อความ
 - ใช้กับ `createBrowserGuard` และ `createStreamGuard` ได้แบบเดียวกัน
 

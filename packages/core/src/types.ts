@@ -22,9 +22,8 @@ export const ENTITY_TYPES = [
 export type EntityType = (typeof ENTITY_TYPES)[number]
 
 /**
- * Sensitive data under PDPA section 26. Read from a word list passed in
- * `dictionaries`, never on by default, and never matched against the
- * allowlist: an allowlist entry has no entity, and "เบาหวาน" allowed for one
+ * Sensitive data under PDPA section 26. Read from a word list, `HEALTH_LEXICON`
+ * by default (see `dictionaries`), and never matched against the allowlist: an allowlist entry has no entity, and "เบาหวาน" allowed for one
  * reason would let every diabetic customer's message through.
  */
 export const SECTION_26: ReadonlySet<EntityType> = new Set<EntityType>(['HEALTH'])
@@ -446,10 +445,10 @@ export interface GuardOptions {
    */
   readonly detectors?: readonly Detector[]
   /**
-   * Word lists for sensitive data (PDPA section 26), from
-   * `@eve-pdpa-extension/core/data`: `[HEALTH_LEXICON]`. Each adds a detector
-   * to the set above. Kept out of core so a browser bundle that does not need
-   * them does not carry them.
+   * Word lists for sensitive data (PDPA section 26). Each adds a detector to
+   * the set above. Defaults to `[HEALTH_LEXICON]` (from
+   * `@eve-pdpa-extension/core/data`), or to `[]` when `detectors` is given.
+   * Pass `[]` to read no health data; pass your own list to replace it.
    */
   readonly dictionaries?: readonly SensitiveLexicon[]
 }

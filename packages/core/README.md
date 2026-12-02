@@ -24,7 +24,7 @@
    · passport number (with a cue word)
    · PromptPay ID · address · person name
    — in Thai or Arabic digits.
-   Health data (PDPA section 26) too, when you pass its word list. See [Health data](#health-data-pdpa-section-26).
+   Health data (PDPA section 26) too, from a word list read by default. See [Health data](#health-data-pdpa-section-26).
 2. **Protects each one the way your policy says**, in 6 ways chosen per type. See [The 6 actions](#the-6-actions).
 3. **Audits every scan**, and an audit event **never contains the real value**. See [Audit](#audit).
 4. **Runs anywhere:** zero dependencies · ~83 KB minified (~30 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
@@ -174,15 +174,13 @@ A blocked message always returns `text: ''`, so forgetting to check `outcome` do
 
 ## Health data (PDPA section 26)
 
-Off unless you pass its word list. The list ships in a separate entry, `@eve-pdpa-extension/core/data` (~17 KB), so a bundle that does not need it does not carry it:
+On by default: the guard reads it with its word list (~17 KB of core). Pass `dictionaries: []` to turn it off, or your own list to replace it (`HEALTH_LEXICON` is exported from `@eve-pdpa-extension/core/data` to build on). A guard given its own `detectors` reads no word list unless `dictionaries` is passed too:
 
 ```ts
 import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
-import { HEALTH_LEXICON } from '@eve-pdpa-extension/core/data'
 
 const guard = createGuard({
   policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
-  dictionaries: [HEALTH_LEXICON],
   onAudit: (event) => console.log(JSON.stringify(event)),
 })
 
@@ -198,7 +196,7 @@ const { text } = guard.processSync('แม่ผมเป็นเบาหว�
   - `hash` and token reuse read every name of one condition as one value ("DM", "น้ำตาลขึ้น" and "เบาหวาน" hash alike), so anyone holding `hmacKey` can hash the few hundred words on the list and read every hash back
   - the allowlist never applies to `HEALTH`: an entry has no type, and one allowed word would let every customer with that condition through
 - **Replies going out are read more strictly:** a treatment opening an outbound sentence ("ฉายแสงใช้เวลา 5 สัปดาห์") is not taken as the writer's own, so it stays at 0.75 unless a person is named ("คุณแม่ฟอกไตรอบหน้า…")
-- **Without the word list, `HEALTH` is not read even if the policy names it** · the `policy.loaded` audit event lists what is read in `engine.entitiesSupported`, so check it there
+- **A policy that does not name `HEALTH` follows `onUnmapped`**, which is `redact` by default · an app that upgrades without a `HEALTH` rule starts hiding health words · set `HEALTH: { action: 'flag' }` to see first, or `dictionaries: []` to keep it off · `engine.entitiesSupported` in the `policy.loaded` audit event says whether it is read
 - `start` and `end` in findings and audit events give the word's length, and the list is short · keep audit logs that hold `HEALTH` findings as private as the messages
 - Works with `createBrowserGuard` and `createStreamGuard` the same way
 

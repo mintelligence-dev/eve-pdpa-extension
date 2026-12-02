@@ -11,6 +11,7 @@ import {
 import { allowlistDigestForm, compileAllowlist } from './allowlist.js'
 import type { Hmac } from './crypto/hmac.js'
 import { sha256 } from './crypto/sha256.js'
+import { HEALTH_LEXICON } from './data/health.js'
 import { BUILTIN_DETECTORS } from './detectors/index.js'
 import { createSensitiveDetector } from './detectors/sensitive.js'
 import { createEngine, type EngineResult } from './engine.js'
@@ -276,9 +277,13 @@ export function createGuard(options: GuardOptions): Guard {
   // overlaps once the policy has judged each candidate (settle.ts, D18).
   // Its detectorIds and entitiesSupported describe the detectors really loaded,
   // so the audit event cannot claim cover this build does not have.
+  // HEALTH is read by default. A caller who picks its own detectors picks
+  // its word lists too, so `detectors: []` still means a guard that reads nothing.
+  const dictionaries =
+    options.dictionaries ?? (options.detectors === undefined ? [HEALTH_LEXICON] : [])
   const engine = createEngine([
     ...(options.detectors ?? BUILTIN_DETECTORS),
-    ...(options.dictionaries ?? []).map(createSensitiveDetector),
+    ...dictionaries.map(createSensitiveDetector),
   ])
 
   // Compiled once per guard, not per message.

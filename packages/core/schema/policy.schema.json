@@ -70,7 +70,7 @@
         },
         "HEALTH": {
           "$ref": "#/$defs/rule",
-          "description": "Health data, sensitive under PDPA section 26: a sentence that says a particular person has a condition (ผมเป็นเบาหวาน, แม่เป็นมะเร็ง, my husband is on dialysis), a blood group, or the value of a health field in JSON or a form (diagnosis, allergy, โรคประจำตัว). Read only when the guard is given its word list (dictionaries: [HEALTH_LEXICON] from @eve-pdpa-extension/core/data); without one it is not read, and the policy.loaded audit event leaves it out of engine.entitiesSupported. A denied or supposed condition (ไม่ได้เป็น…, ถ้าเป็น…), everyday illness, sick leave and allergies are reported under the default threshold. Never matched against the allowlist."
+          "description": "Health data, sensitive under PDPA section 26: a sentence that says a particular person has a condition (ผมเป็นเบาหวาน, แม่เป็นมะเร็ง, my husband is on dialysis), a blood group, or the value of a health field in JSON or a form (diagnosis, allergy, โรคประจำตัว). Read by default with a built-in word list; with no HEALTH rule it follows onUnmapped. Turned off in code, not here: createGuard({ dictionaries: [] }); the policy.loaded audit event then leaves it out of engine.entitiesSupported. A denied or supposed condition (ไม่ได้เป็น…, ถ้าเป็น…), everyday illness, sick leave and allergies are reported under the default threshold. Never matched against the allowlist."
         },
         "LICENSE_PLATE": {
           "$ref": "#/$defs/rule",

@@ -249,9 +249,20 @@ describe('in a guard', () => {
     return { guard, events }
   }
 
-  it('is read only when its word list is passed', () => {
+  it('is read by default', () => {
     const guard = createGuard({
       policy: definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' }),
+      onAudit: () => {},
+    })
+    expect(guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text).toBe(
+      'ผมเป็น[ข้อมูลสุขภาพ]ครับ',
+    )
+  })
+
+  it('a guard given its own detectors reads no word list unless given one', () => {
+    const guard = createGuard({
+      policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
+      detectors: [],
       onAudit: () => {},
     })
     expect(guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text).toBe(
@@ -259,10 +270,11 @@ describe('in a guard', () => {
     )
   })
 
-  it('a policy that names it with no word list reads nothing, and the audit says so', () => {
+  it('dictionaries: [] turns it off, and the audit says so', () => {
     const events: AuditRecord[] = []
     const guard = createGuard({
       policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
+      dictionaries: [],
       onAudit: (e) => events.push(e),
     })
     expect(guard.processSync('ผมเป็นเบาหวานครับ', { boundary: 'inbound' }).text).toBe(
