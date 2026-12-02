@@ -8,7 +8,7 @@ import {
   type GuardOptions,
   parsePolicy,
 } from '@eve-pdpa-extension/core'
-import { HEALTH_LEXICON } from '@eve-pdpa-extension/core/data'
+import { HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
 import { defaultPolicy, policyProblem } from './policy.js'
 
 /** A new audit file is readable by its owner only. */
@@ -126,7 +126,7 @@ export function prepare(args: readonly string[], io: CliIo): Prepared {
       onAudit,
       onError,
       // Health data (PDPA section 26) is read too: a server has room for the word list.
-      dictionaries: [HEALTH_LEXICON],
+      dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON],
       ...(hmacKey === undefined || hmacKey === '' ? {} : { hmacKey }),
     })
     return { ok: true, guard, version }
