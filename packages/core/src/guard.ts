@@ -12,6 +12,7 @@ import { allowlistDigestForm, compileAllowlist } from './allowlist.js'
 import type { Hmac } from './crypto/hmac.js'
 import { sha256 } from './crypto/sha256.js'
 import { HEALTH_LEXICON } from './data/health.js'
+import { RELIGION_LEXICON } from './data/religion.js'
 import { BUILTIN_DETECTORS } from './detectors/index.js'
 import { createSensitiveDetector } from './detectors/sensitive.js'
 import { createEngine, type EngineResult } from './engine.js'
@@ -61,6 +62,7 @@ const PLACEHOLDER_TH: Readonly<Record<EntityType, string>> = {
   ADDRESS: '[ที่อยู่]',
   PERSON_NAME: '[ชื่อ]',
   HEALTH: '[ข้อมูลสุขภาพ]',
+  RELIGION: '[ศาสนา]',
 }
 
 const PLACEHOLDER_EN: Readonly<Record<EntityType, string>> = {
@@ -77,6 +79,7 @@ const PLACEHOLDER_EN: Readonly<Record<EntityType, string>> = {
   ADDRESS: '[address]',
   PERSON_NAME: '[name]',
   HEALTH: '[health]',
+  RELIGION: '[religion]',
 }
 
 /** For a token the guard cannot vouch for: not issued here, or not to this session. */
@@ -280,7 +283,8 @@ export function createGuard(options: GuardOptions): Guard {
   // HEALTH is read by default. A caller who picks its own detectors picks
   // its word lists too, so `detectors: []` still means a guard that reads nothing.
   const dictionaries =
-    options.dictionaries ?? (options.detectors === undefined ? [HEALTH_LEXICON] : [])
+    options.dictionaries ??
+    (options.detectors === undefined ? [HEALTH_LEXICON, RELIGION_LEXICON] : [])
   const engine = createEngine([
     ...(options.detectors ?? BUILTIN_DETECTORS),
     ...dictionaries.map(createSensitiveDetector),

@@ -624,10 +624,23 @@ const BLOOD_GROUP =
   /^([\s:：]*(?:(?:คือ|เป็น|is)\s*)?)((?:ab|a|b|o|เอบี|เอ|บี|โอ)(?:\s?(?:rh)?\s?[+\-−]|\s?(?:บวก|ลบ))?)/i
 
 /** A field and its value: JSON, a form line or query string, an XML element. */
-const FIELDS = [
-  /"([^"\n]{1,40})"\s*:\s*"([^"\n]{1,64})"/g,
-  /(?:^|[\n;&|,{])[ \t]*([A-Za-zก-๙][A-Za-zก-๙_ .\-]{0,29}?)[ \t]*[=:：][ \t]*([^\s;&|,<>"][^\n;&|,<>"]{0,63})/g,
-  /<([A-Za-z_]{1,30})>([^<\n]{1,64})<\/\1>/g,
+/** Field shapes, each with how many characters follow the value in a match. */
+const FIELDS: readonly [RegExp, (key: string) => number][] = [
+  [/"([^"\n]{1,40})"\s*:\s*"([^"\n]{1,64})"/g, () => 1],
+  [
+    /(?:^|[\n;&|,{])[ \t]*([A-Za-zก-๙][A-Za-zก-๙_ .\-]{0,29}?)[ \t]*[=:：][ \t]*([^\s;&|,<>"'][^\n;&|,<>"']{0,63})/g,
+    () => 0,
+  ],
+  [/<([A-Za-z_]{1,30})>([^<\n]{1,64})<\/\1>/g, (key) => key.length + 3],
+  // {'religion': 'Hindu'}, as Python prints a dict.
+  [/'([^'\n]{1,40})'\s*:\s*'([^'\n]{1,64})'/g, () => 1],
+  // religion: "Christian"
+  [
+    /(?:^|[\n;&|,{])[ \t]*([A-Za-zก-๙][A-Za-zก-๙_ .\-]{0,29}?)[ \t]*[=:：][ \t]*["']([^"'\n]{1,64})["']/g,
+    () => 1,
+  ],
+  // <input name="religion" value="พุทธ">
+  [/name=["']([^"'\n]{1,40})["'][^>\n]{0,40}?value=["']([^"'\n]{1,64})["']/g, () => 1],
 ]
 
 export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
@@ -649,7 +662,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
 
       // A field named for health holds health, whatever its value.
       const keyed: [number, number][] = []
-      for (const [f, re] of FIELDS.entries()) {
+      for (const [re, tail] of FIELDS) {
         if (!/["=:：<]/.test(text)) break
         re.lastIndex = 0
         for (let m = re.exec(text); m !== null; m = re.exec(text)) {
@@ -660,11 +673,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           )
             continue
           const value = (m[2] as string).trimEnd()
-          const start =
-            m.index +
-            m[0].length -
-            (m[2] as string).length -
-            (f === 0 ? 1 : f === 2 ? (m[1] as string).length + 3 : 0)
+          const start = m.index + m[0].length - (m[2] as string).length - tail(m[1] as string)
           const end = start + value.length
           if (keyed.some(([s]) => s === start)) continue
           keyed.push([start, end])
@@ -755,7 +764,12 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       }
 
       // The answer to "what blood group?" may be the group alone.
-      if (asked && raws.length === 0 && /กรุ๊ปเลือด|หมู่เลือด|blood/.test(ctx.previous ?? '')) {
+      if (
+        asked &&
+        raws.length === 0 &&
+        lexicon.blood !== '' &&
+        /กรุ๊ปเลือด|หมู่เลือด|blood/.test(ctx.previous ?? '')
+      ) {
         const g = /^\s*(ab|a|b|o|เอบี|เอ|บี|โอ)(?:\s?[+\-−])?(?![A-Za-zก-๎]|\s*[A-Za-z])/i.exec(text)
         if (g !== null) {
           const start = g[0].length - g[0].trimStart().length

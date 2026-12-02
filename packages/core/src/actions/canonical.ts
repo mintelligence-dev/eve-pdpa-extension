@@ -61,6 +61,7 @@ export function canonicalValue(entity: EntityType, folded: string): string {
     // Section 26. The detector gives a condition's group name where it knows
     // one; this is the fallback, for a value read from a form field.
     case 'HEALTH':
+    case 'RELIGION':
       return folded.replace(/\s+/g, ' ').trim().toLowerCase()
 
     // Address.

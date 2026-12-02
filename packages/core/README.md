@@ -24,10 +24,10 @@
    · passport number (with a cue word)
    · PromptPay ID · address · person name
    — in Thai or Arabic digits.
-   Health data (PDPA section 26) too, from a word list read by default. See [Health data](#health-data-pdpa-section-26).
+   Health data and religion (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26) and [Religion](#religion-pdpa-section-26).
 2. **Protects each one the way your policy says**, in 6 ways chosen per type. See [The 6 actions](#the-6-actions).
 3. **Audits every scan**, and an audit event **never contains the real value**. See [Audit](#audit).
-4. **Runs anywhere:** zero dependencies · ~111 KB minified (~38 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
+4. **Runs anywhere:** zero dependencies · ~120 KB minified (~41 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
 
 ## Safeguards
 
@@ -200,6 +200,22 @@ const { text } = guard.processSync('แม่ผมเป็นเบาหว�
 - `start` and `end` in findings and audit events give the word's length, and the list is short · keep audit logs that hold `HEALTH` findings as private as the messages
 - Works with `createBrowserGuard` and `createStreamGuard` the same way
 
+## Religion (PDPA section 26)
+
+Read the same way as health data, from its own word list (`RELIGION_LEXICON`, also on by default; `dictionaries: []` turns off both). Its label is `[ศาสนา]` / `[religion]`:
+
+```ts
+guard.processSync('ผมนับถือศาสนาพุทธครับ', { boundary: 'inbound' }).text
+// 'ผมนับถือศาสนา[ศาสนา]ครับ'
+```
+
+- **A word is not enough:** `RELIGION` is found when the sentence says a particular person holds a religion or belief ("แม่เป็นมุสลิม", "ภรรยาผมเป็นคาทอลิก", "my wife is Catholic"), is clergy or ordained ("พ่อเป็นอิหม่าม", "ลูกชายบวชเป็นพระอยู่"), or answers "นับถือศาสนาอะไรคะ" · halal food, temples, mosques and churches, festivals (วันพระ, คริสต์มาส, รอมฎอน), schools and banks named for a religion, and teaching or news ("ศาสนาพุทธสอนว่า…") are not
+- **Holding no religion counts** ("ผมไม่มีศาสนา", "atheist"): section 26 covers belief, not only religion · "ผมไม่ใช่มุสลิม" is a denial, reported at 0.6
+- **Under the default 0.95, reported but not hidden:** practice that only hints at a religion ("ผมละหมาดวันละ 5 เวลา", "ถือศีลอด", 0.85) · a denied or supposed one (0.6)
+- **A religion field in JSON or a form** (`religion`, `ศาสนา`) is religion whatever it says, "ไม่มี" included · "-" and "ไม่ระบุ" are reported at 0.6
+- **Not read:** food choices that hint at a religion ("งดหมู", "ไม่ทานเนื้อวัว"), names that hint at one, and "we" or "เรา" as the person
+- **A policy that does not name `RELIGION` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
+
 ## Audit
 
 Every time the guard runs, it calls `onAudit` with one event:
@@ -368,6 +384,7 @@ All are `PdpaError`; check `error.code` · error messages never contain real val
 - **Numbers inside links are not read as cards or national ids** · a post or product id in `https://…`, `www.…` or `host.com/…` passes the check digit one time in ten, so it scores 0.2 and is not hidden · the value of a query key that names a card or an id (`?card=`, `?citizen_id=`, `?thai_id=`) is still read as usual · a 13-digit number named as a post, product, barcode, order or parcel is not read as an id either, unless an id cue such as "เลขบัตร" is nearer
 - **Health articles and bot answers are sometimes flagged:** text that explains conditions and names no one (a RAG bot's answers, drug leaflets, hospital and insurance pages) got a `HEALTH` finding at 0.95 in about 5–7 messages per 1,000 in our tests; ordinary chat got none in about 2,100 · for a bot that answers from health documents, run outbound messages through a second guard whose policy gives `HEALTH` the action `flag`, and decide what to hide from the finding
 - **Health data is read from a word list and the words around it**, not understood · a bare name ("สมชายเป็นเบาหวาน", no title), a misspelling, a very indirect sentence ("ช่วงนี้ไม่ค่อยสบาย"), a request with no subject ("ขอเบิกค่าฟอกไต"), tables and CSV are missed · see [Accuracy](#accuracy)
+- **Religion is read from a word list and the words around it** · a bare name, "คริส" (also a name) and "พุธ" (also Wednesday), southern Thai and romanised Thai, a one-word answer without `context`, and a kinship word with no person named ("ตา") are missed · "เจ้านาย" can be read as a title and a name by the person-name detector, which then takes the span
 - **Confidence values and cues were set by reasoning**, not yet tuned on real customer data
 
 ## Accuracy
@@ -391,13 +408,15 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 - **Passport recall is low without `context` on purpose:** a passport number needs a cue word (see above), and many replies are only the number after the bot asked for it. With the question passed as `context`, recall is 94.4%.
 - **`context` costs some precision:** after "what's your phone number?" or "your passport number?", a 9-digit job or order number in the reply is read as the value asked for (15 of the 55 such numbers in this set).
 
-**Health data** is measured on a different set: sentences written by a tester who never saw the word list, kept sealed (the person tuning the detector sees counts only). 211 values, 1 December 2026:
+**Health data and religion** are measured on a different set: sentences written by a tester who never saw the word list, kept sealed (the person tuning the detector sees counts only). Health 1 December, religion 2 December 2026:
 
 | Type | Values | Precision | Recall |
 |---|---|---|---|
 | Health data | 211 | 95.8% | 76.3% |
+| Religion | 221 | 99.4% | 74.2% |
 
-- **About one in four is missed** at the default threshold, mostly sentences that tie the condition to a person in a way the rules do not read · it is below the 85% target, so do not rely on it alone for health data
+- **About one in four is missed** at the default threshold, mostly sentences that tie the condition or religion to a person in a way the rules do not read · both are below the 85% target, so do not rely on them alone
+- **Religion is rarely flagged wrongly:** 1 of 120 sealed bot answers written from articles about religion, and none of about 2,300 chat and health messages
 
 > **Read these numbers with care** — every message is synthetic, so they only measure the shapes we thought of.
 > Real data always has shapes nobody anticipated. **Every figure is an upper bound**, not what you will see in production,

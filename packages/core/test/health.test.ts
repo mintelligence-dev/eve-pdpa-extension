@@ -152,6 +152,10 @@ describe('fields and forms', () => {
   table([
     ['{"name":"x","diagnosis":"Type 2 diabetes"}', ['Type 2 diabetes:1']],
     ['{"underlying_disease":"ไม่มี"}', ['ไม่มี:0.6/n']],
+    // Field shapes read for every word list: a Python dict, a quoted value, an HTML input.
+    ["{'diagnosis': 'asthma'}", ['asthma:1']],
+    ['allergy: "penicillin"', ['penicillin:0.85']],
+    ['<input name="diagnosis" value="หอบหืด">', ['หอบหืด:1']],
     ['{"order_history":"3 items"}', []],
     ['โรคประจำตัว: เบาหวาน', ['เบาหวาน:1']],
     ['O ค่ะ', ['O:1'], 'กรุ๊ปเลือดอะไรคะ'],

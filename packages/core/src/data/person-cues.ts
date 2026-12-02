@@ -42,7 +42,9 @@ export const PERSON_CUES: PersonCues = {
     '|ผู้สมัคร|ผู้โดยสาร|คนนี้|รายนี้|ท่านนี้|i|my|he|she|they|mom|mum|dad' +
     '|mother|father|wife|husband|son|daughter|sister|brother|patient' +
     '|customer|client|caller|passenger|member|tenant|employee|student' +
-    "|friend|i'm|im|i am|i've|she's|he's",
+    "|friend|i'm|im|i am|i've|she's|he's" +
+    '|ครู|อาจารย์|เจ้านาย|หัวหน้า|เพื่อนบ้าน|หลานสาว|หลานชาย|แขก|ป๊า|ปะป๊า|หม่าม้า|หม่ามี้|มาม้า' +
+    '|ที่บ้าน|บ้านนี้|บ้านผม|บ้านเรา|applicant|candidate|guest|boss|neighbour|neighbor|teacher',
   // May be followed by a name: คุณสมชาย, นายสมชาย, พี่ต้น, ลุงชัย.
   // Not ป้า, น้า, ย่า, ยาย, ตา or อา: read inside ป้าย, หน้า, อย่าง, ขยาย, ตาม, อาการ
   // they would let any name-like word before a term count as someone.
