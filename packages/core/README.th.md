@@ -27,7 +27,7 @@
    ข้อมูลสุขภาพ (มาตรา 26) ด้วย จากคลังคำที่เปิดเป็นค่าเริ่มต้น ดู [ข้อมูลสุขภาพ](#ข้อมูลสุขภาพ-มาตรา-26)
 2. **ปิดตาม policy** เลือกได้ 6 แบบต่อประเภท ดู [action ทั้ง 6](#action-ทั้ง-6)
 3. **บันทึก audit ทุกครั้งที่ตรวจ** โดย audit event **ไม่มีค่าจริงอยู่ข้างใน** ดู [audit](#audit)
-4. **ใช้ได้ทุกที่** ไม่มี dependency · ~83 KB minified (~30 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browser
+4. **ใช้ได้ทุกที่** ไม่มี dependency · ~111 KB minified (~38 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browser
 
 ## หลักความปลอดภัย
 
