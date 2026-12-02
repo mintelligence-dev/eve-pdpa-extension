@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "id": "rel-self-hr-muslim-prayer-break",
+      "text": "สมัครงานตำแหน่งแคชเชียร์ค่ะ หนูเป็น[[RELIGION:มุสลิม]]ค่ะ ขอเวลาพักตอนบ่ายได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-buddhist-short", "text": "ผมเป็น[[RELIGION:พุทธ]]ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-self-christian-religion-word",
+      "text": "ดิฉันนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-christian-noun",
+      "text": "ฉันเป็น[[RELIGION:คริสเตียน]]นะคะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-sikh", "text": "หนูนับถือ[[RELIGION:ซิกข์]]ค่ะ", "boundary": "inbound" },
+    {
+      "id": "rel-self-hindu-formal",
+      "text": "กระผมนับถือ[[RELIGION:ศาสนาฮินดู]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-en-buddhist-meat",
+      "text": "I am a [[RELIGION:Buddhist]], so please no meat on holy days.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-en-muslim-prayer-room",
+      "text": "Hi, I'm [[RELIGION:Muslim]] and I need a prayer room at the hotel.",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-chao-phut", "text": "ผมเป็น[[RELIGION:ชาวพุทธ]]ครับ", "boundary": "inbound" },
+    { "id": "rel-self-chao-khrit", "text": "ดิฉันเป็น[[RELIGION:ชาวคริสต์]]ค่ะ", "boundary": "inbound" },
+    { "id": "rel-self-chao-muslim", "text": "ผมเป็น[[RELIGION:ชาวมุสลิม]]ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-self-tue-religion-phut",
+      "text": "ผมถือ[[RELIGION:ศาสนาพุทธ]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-sikh-religion-word",
+      "text": "ฉันนับถือ[[RELIGION:ศาสนาซิกข์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-jewish", "text": "ผมเป็น[[RELIGION:ยิว]]ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-self-protestant",
+      "text": "หนูเป็น[[RELIGION:โปรเตสแตนต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-catholic-school-form",
+      "text": "ผมเป็น[[RELIGION:คาทอลิก]]ครับ ลูกอยากเข้าโรงเรียนที่มีมิสซา",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-taoism", "text": "ผมนับถือ[[RELIGION:ศาสนาเต๋า]]ครับ", "boundary": "inbound" },
+    { "id": "rel-self-confucian", "text": "ดิฉันนับถือ[[RELIGION:ลัทธิขงจื๊อ]]ค่ะ", "boundary": "inbound" },
+    {
+      "id": "rel-self-jehovah-th",
+      "text": "ผมเป็น[[RELIGION:พยานพระยะโฮวา]]ครับ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-mormon-th", "text": "ฉันเป็น[[RELIGION:มอร์มอน]]ค่ะ", "boundary": "inbound" },
+    { "id": "rel-self-shinto", "text": "ผมนับถือ[[RELIGION:ศาสนาชินโต]]ครับ", "boundary": "inbound" },
+    { "id": "rel-self-brahmin", "text": "หนูนับถือ[[RELIGION:ศาสนาพราหมณ์]]ค่ะ", "boundary": "inbound" },
+    {
+      "id": "rel-self-en-hindu-vegetarian",
+      "text": "I'm a [[RELIGION:Hindu]] vegetarian, is the set menu ok?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-two-people-buddhist-christian",
+      "text": "หนูเป็น[[RELIGION:พุทธ]]แต่แฟนเป็น[[RELIGION:คริสต์]]ค่ะ จะจัดงานแต่งแบบไหนดี",
+      "boundary": "inbound"
+    },
+    { "id": "rel-self-khon-phut", "text": "ผมเป็นคน[[RELIGION:พุทธ]]ครับ", "boundary": "inbound" },
+    { "id": "rel-self-islam-short", "text": "ผมเป็น[[RELIGION:อิสลาม]]ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-self-phu-nap-thue",
+      "text": "ดิฉันเป็นผู้นับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-born-buddhist",
+      "text": "ผมเกิดมาก็เป็น[[RELIGION:พุทธ]]เลยครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-no-pronoun-muslim",
+      "text": "เป็น[[RELIGION:มุสลิม]]ครับ ขอเมนูที่ไม่มีหมู",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-no-pronoun-christian-tonight",
+      "text": "เป็น[[RELIGION:คริสเตียน]]ค่ะ คืนนี้ขอไปโบสถ์ก่อน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-religion-word-before-name",
+      "text": "ดิฉันนับถือ[[RELIGION:ศาสนาอิสลาม]] ชื่อฟาติมะห์ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-self-uni-student-scholarship",
+      "text": "นักศึกษาปี 2 ค่ะ ผมนับถือ[[RELIGION:ศาสนาคริสต์]] ขอทุนของมูลนิธิได้ไหมครับ",
+      "boundary": "inbound"
+    }
+  ]
+}

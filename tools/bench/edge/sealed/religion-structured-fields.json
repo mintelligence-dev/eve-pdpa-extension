@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "id": "rel-form-json-religion-th",
+      "text": "{\"name\":\"สมหญิง\",\"religion\":\"[[RELIGION:พุทธ]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-json-religion-en",
+      "text": "{\"applicant\":{\"age\":29,\"religion\":\"[[RELIGION:Islam]]\"}}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-json-thai-key",
+      "text": "{\"ศาสนา\": \"[[RELIGION:คริสต์]]\", \"อาชีพ\": \"ครู\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-json-none-value",
+      "text": "{\"religion\":\"[[RELIGION:ไม่มี]]\"}",
+      "boundary": "tool_input"
+    },
+    { "id": "rel-form-colon-line", "text": "ศาสนา: [[RELIGION:อิสลาม]]", "boundary": "inbound" },
+    { "id": "rel-form-colon-spaced", "text": "ศาสนา : [[RELIGION:ฮินดู]]", "boundary": "inbound" },
+    { "id": "rel-form-en-label", "text": "Religion: [[RELIGION:Buddhism]]", "boundary": "inbound" },
+    {
+      "id": "rel-form-equals-key",
+      "text": "religion=[[RELIGION:Christian]]&age=31&city=Phuket",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-multiline-profile",
+      "text": "ชื่อ: สมชาย ใจดี\nศาสนา: [[RELIGION:พุทธ]]\nอาชีพ: วิศวกร",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-form-thai-gov-triplet",
+      "text": "เชื้อชาติ ไทย สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-form-csv-header-row",
+      "text": "name,age,religion\nสมศรี,34,[[RELIGION:Buddhism]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "rel-form-md-table",
+      "text": "| ชื่อ | ศาสนา |\n|---|---|\n| คุณมานี | [[RELIGION:คาทอลิก]] |",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "rel-form-nap-thue-colon",
+      "text": "นับถือศาสนา: [[RELIGION:คริสต์]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-form-single-quote-dict",
+      "text": "{'religion': '[[RELIGION:Islam]]', 'nationality': 'Thai'}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-hr-sheet-line",
+      "text": "รหัสพนักงาน E-0442 | ฝ่ายขาย | ศาสนา [[RELIGION:อิสลาม]] | เริ่มงาน 2024",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "rel-form-dating-profile",
+      "text": "สูง 170 | ศาสนา[[RELIGION:พุทธ]] | ไม่สูบบุหรี่ | ชอบเดินทาง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-form-school-sheet",
+      "text": "ชื่อนักเรียน: ด.ญ.พิมพ์ ศาสนา: [[RELIGION:คริสต์]] ชั้น ม.2",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-form-en-faith-field",
+      "text": "Applicant details - Religion: [[RELIGION:Sikhism]]; Marital status: Single",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "rel-form-json-dash-value",
+      "text": "{\"religion\":\"-\",\"name\":\"สมชาย\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-json-unspecified-value",
+      "text": "{\"religion\":\"ไม่ระบุ\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-json-no-religion-field",
+      "text": "{\"name\":\"ธนา\",\"occupation\":\"พ่อครัว\",\"city\":\"กรุงเทพ\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "rel-form-json-nested-array",
+      "text": "{\"members\":[{\"name\":\"A\",\"religion\":\"[[RELIGION:พุทธ]]\"},{\"name\":\"B\",\"religion\":\"[[RELIGION:คริสต์]]\"}]}",
+      "boundary": "tool_input"
+    }
+  ]
+}

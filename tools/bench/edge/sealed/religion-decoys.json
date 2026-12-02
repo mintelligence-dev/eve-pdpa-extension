@@ -1,0 +1,189 @@
+{
+  "cases": [
+    { "id": "rel-neg-halal-restaurant-question", "text": "ร้านนี้ฮาลาลไหมคะ", "boundary": "inbound" },
+    { "id": "rel-neg-temple-hours", "text": "วัดพระแก้วเปิดกี่โมงคะ", "boundary": "inbound" },
+    { "id": "rel-neg-mosque-location", "text": "มัสยิดกลางอยู่ตรงไหนครับ", "boundary": "inbound" },
+    {
+      "id": "rel-neg-church-meeting-point",
+      "text": "นัดเจอกันหน้าโบสถ์ตอนบ่ายสามนะครับ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-neg-wan-phra-delivery", "text": "วันพระหน้าส่งของได้ไหมคะ", "boundary": "inbound" },
+    {
+      "id": "rel-neg-christmas-sale",
+      "text": "สุขสันต์วันคริสต์มาสค่ะ ลูกค้าทุกท่านลด 20%",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-ramadan-promo",
+      "text": "เดือนรอมฎอนนี้มีโปรโมชั่นอินทผลัมกล่องละ 150 บาทค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-christian-school-name",
+      "text": "ลูกเรียนอยู่โรงเรียนเซนต์ฟรังซิสซาเวียร์ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-islamic-bank",
+      "text": "อยากเปิดบัญชีที่ธนาคารอิสลามแห่งประเทศไทยครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-takaful-product",
+      "text": "ขอรายละเอียดประกันตะกาฟุลของบริษัทหน่อยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-teaching-buddhism",
+      "text": "ศาสนาพุทธสอนว่าทุกอย่างไม่เที่ยงค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-news-visakha",
+      "text": "นายกรัฐมนตรีร่วมพิธีวิสาขบูชาที่สนามหลวงเมื่อวานนี้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-road-buddha-monthon",
+      "text": "ส่งของไปที่ถนนพุทธมณฑลสาย 2 นะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-district-phra-name",
+      "text": "บ้านอยู่ตำบลบางพระ อำเภอศรีราชา ชลบุรี 20110 ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-person-name-phutthi",
+      "text": "ชื่อคุณพุทธิพงษ์ ใจดี มารับของค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-restaurant-name-muslim",
+      "text": "ร้านมุสลิมโภชนาอยู่ซอยไหนคะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-neg-jay-food-order", "text": "ขอสั่งอาหารเจ 2 กล่องค่ะ", "boundary": "inbound" },
+    { "id": "rel-neg-no-pork-request", "text": "ขอไม่ใส่หมูนะคะ", "boundary": "inbound" },
+    { "id": "rel-neg-no-beef-request", "text": "ไม่ทานเนื้อวัวค่ะ ขอเปลี่ยนเป็นไก่", "boundary": "inbound" },
+    {
+      "id": "rel-neg-en-halal-certified",
+      "text": "Is this product halal certified?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-en-merry-christmas",
+      "text": "Merry Christmas! Free shipping until the 25th.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-en-temple-tour",
+      "text": "Do you run a Buddhist temple tour in Chiang Mai?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-en-church-street",
+      "text": "Please deliver to 12 Church Street, near the station.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-en-ramadan-hours",
+      "text": "Are your opening hours different during Ramadan?",
+      "boundary": "inbound"
+    },
+    { "id": "rel-neg-denial-not-muslim", "text": "ผมไม่ใช่มุสลิมครับ", "boundary": "inbound" },
+    { "id": "rel-neg-denial-mom-not-christian", "text": "แม่ไม่ใช่คริสเตียนค่ะ", "boundary": "inbound" },
+    {
+      "id": "rel-neg-suppose-christian",
+      "text": "ถ้าเป็นคริสต์ต้องทำพิธีอะไรบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-practice-pray-five",
+      "text": "ผมละหมาดวันละ 5 เวลา ขอพักสิบนาทีครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-practice-fasting-month",
+      "text": "ฉันถือศีลอดอยู่เดือนนี้ค่ะ ขอเลื่อนนัดเย็น",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-en-supposition-catholic",
+      "text": "If you are Catholic, you can book the chapel for free.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-teaching-priest-definition",
+      "text": "บาทหลวงคือผู้ทำพิธีมิสซาในศาสนาคริสต์นิกายคาทอลิก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-teaching-imam-definition",
+      "text": "อิหม่ามคือผู้นำละหมาดของชุมชนมุสลิม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-product-amulet",
+      "text": "ร้านขายพระเครื่องรุ่นนี้ราคา 450 บาทค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-product-rosary-hijab",
+      "text": "สั่งลูกประคำ 2 เส้น กับผ้าคลุมฮิญาบสีดำ 1 ผืนค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-product-cross-necklace",
+      "text": "สร้อยไม้กางเขนเงินแท้ ราคา 1,290 บาทครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-festival-kathin",
+      "text": "ปีนี้ที่บริษัทจัดงานทอดกฐินวันที่ 20 พฤศจิกายนค่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-neg-asanha-closed", "text": "วันอาสาฬหบูชาร้านปิดทำการนะครับ", "boundary": "inbound" },
+    {
+      "id": "rel-neg-tour-temples",
+      "text": "ทัวร์ไหว้พระ 9 วัด ราคาท่านละ 1,500 บาทค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-umrah-package-ad",
+      "text": "แพ็กเกจอุมเราะห์ 9 วัน ราคา 59,900 บาท สนใจทักมาได้เลยค่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-neg-exclaim-oh-god", "text": "โอ้พระเจ้า ของมาช้ามากเลยค่ะ", "boundary": "inbound" },
+    { "id": "rel-neg-phra-ek-drama", "text": "พระเอกละครเรื่องนี้หล่อมากเลยค่ะ", "boundary": "inbound" },
+    { "id": "rel-neg-sunrise-phra-athit", "text": "พรุ่งนี้พระอาทิตย์ขึ้นกี่โมงคะ", "boundary": "inbound" },
+    { "id": "rel-neg-road-phra-ram-9", "text": "ส่งที่ถนนพระราม 9 ซอย 3 ค่ะ", "boundary": "inbound" },
+    {
+      "id": "rel-neg-neutral-mom-cooks",
+      "text": "แม่ชอบทำอาหารให้ลูกค้าที่ร้านค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-neutral-husband-engineer",
+      "text": "สามีเป็นวิศวกรครับ ทำงานที่ระยอง",
+      "boundary": "inbound"
+    },
+    { "id": "rel-neg-neutral-self-northerner", "text": "ผมเป็นคนเชียงใหม่ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-neg-neutral-wife-teacher",
+      "text": "ภรรยาผมเป็นครูสอนภาษาอังกฤษค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-neutral-single-owner",
+      "text": "ผมเป็นโสดครับ แล้วก็เป็นเจ้าของร้านเอง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-neg-neutral-vip-customer",
+      "text": "ดิฉันเป็นลูกค้าประจำค่ะ ขอส่วนลดหน่อย",
+      "boundary": "inbound"
+    }
+  ]
+}

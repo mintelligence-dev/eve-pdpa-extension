@@ -1,0 +1,160 @@
+{
+  "cases": [
+    {
+      "id": "rel-ctx-bare-phut-ka",
+      "text": "[[RELIGION:พุทธ]]ค่ะ",
+      "context": "ขอทราบว่านับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-bare-islam-krub",
+      "text": "[[RELIGION:อิสลาม]]ครับ",
+      "context": "นับถือศาสนาอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-bare-christ",
+      "text": "[[RELIGION:คริสต์]]",
+      "context": "ศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-sentence-phut",
+      "text": "ศาสนา[[RELIGION:พุทธ]]ค่ะ",
+      "context": "ช่วยระบุศาสนาด้วยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-en-buddhist",
+      "text": "[[RELIGION:Buddhist]]",
+      "context": "What is your religion?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-en-christian-sentence",
+      "text": "I'm [[RELIGION:Christian]].",
+      "context": "May I ask your religion for the meal arrangement?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-muslim-form-request",
+      "text": "[[RELIGION:มุสลิม]]",
+      "context": "รบกวนระบุศาสนาในใบสมัครด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-son-catholic",
+      "text": "[[RELIGION:คาทอลิก]]ค่ะ",
+      "context": "ลูกชายนับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-mother-what-faith",
+      "text": "คุณแม่นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "context": "ผู้ป่วยนับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-funeral-ceremony-type",
+      "text": "คุณพ่อเป็น[[RELIGION:คริสเตียน]]",
+      "context": "ผู้เสียชีวิตนับถือศาสนาอะไร จะได้จัดพิธีให้ถูกต้องคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-umrah-registration",
+      "text": "[[RELIGION:อิสลาม]]ครับ ทั้งครอบครัว",
+      "context": "ผู้เดินทางนับถือศาสนาอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-hindu-bare",
+      "text": "[[RELIGION:ฮินดู]]",
+      "context": "ขอศาสนาของผู้เข้าพักค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-sikh-wedding",
+      "text": "[[RELIGION:ซิกข์]]ค่ะ",
+      "context": "เจ้าสาวนับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-none-answer",
+      "text": "[[RELIGION:ไม่มีศาสนา]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-no-religion-short-en",
+      "text": "[[RELIGION:No religion]]",
+      "context": "Religion?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-en-religion-islam",
+      "text": "[[RELIGION:Islam]]",
+      "context": "What religion do you follow?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-both-parents",
+      "text": "พ่อ[[RELIGION:พุทธ]] แม่[[RELIGION:คริสต์]]ค่ะ",
+      "context": "บิดามารดานับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-decline-answer",
+      "text": "ขอไม่ตอบค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-skip-answer",
+      "text": "ข้ามข้อนี้นะครับ",
+      "context": "ศาสนาอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-unrelated-question-store-name",
+      "text": "ร้านพุทธศิลป์ค่ะ",
+      "context": "ร้านที่สั่งของชื่ออะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-unrelated-question-province",
+      "text": "จังหวัดมุสลิมภูมิครับ",
+      "context": "ส่งไปจังหวัดอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-thai-diet-question",
+      "text": "[[RELIGION:พุทธ]]ครับ ไม่ทานเนื้อวันพระ",
+      "context": "ศาสนาอะไรคะ มีอะไรที่ต้องงดไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-outbound-question-only",
+      "text": "ขอทราบศาสนาของผู้เข้าพักด้วยนะคะ",
+      "context": "ลูกค้าจองห้องพัก 2 ท่าน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-ctx-school-enrolment",
+      "text": "[[RELIGION:คริสต์]]ค่ะ",
+      "context": "ศาสนาของนักเรียนคะ เพื่อจัดวิชาศาสนา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-belief-question-en-christian",
+      "text": "[[RELIGION:Orthodox Christian]]",
+      "context": "Please state your religion or belief.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-ctx-thai-id-order-unrelated",
+      "text": "สั่งซื้อ 2 ชิ้นครับ",
+      "context": "ต้องการสั่งกี่ชิ้นคะ",
+      "boundary": "inbound"
+    }
+  ]
+}

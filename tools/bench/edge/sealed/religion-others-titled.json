@@ -1,0 +1,166 @@
+{
+  "cases": [
+    {
+      "id": "rel-oth-father-christian",
+      "text": "คุณพ่อเป็น[[RELIGION:คริสต์]]ค่ะ ขอจัดงานศพแบบคริสต์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-husband-buddhist",
+      "text": "สามีดิฉันเป็น[[RELIGION:พุทธ]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-wife-muslim",
+      "text": "ภรรยาผมเป็น[[RELIGION:มุสลิม]]ครับ ขอห้องที่มีทิศกิบลัตด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-son-islam",
+      "text": "ลูกชายนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-daughter-christian",
+      "text": "ลูกสาวผมเป็น[[RELIGION:คริสเตียน]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-grandma-buddhist",
+      "text": "คุณยายนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-oth-grandpa-hindu", "text": "คุณปู่เป็น[[RELIGION:ฮินดู]]ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-oth-boyfriend-catholic",
+      "text": "แฟนหนูเป็น[[RELIGION:คาทอลิก]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-girlfriend-muslim",
+      "text": "แฟนผมนับถือ[[RELIGION:อิสลาม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-younger-sibling-sikh",
+      "text": "น้องชายผมเป็น[[RELIGION:ซิกข์]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-older-sister-buddhist",
+      "text": "พี่สาวนับถือ[[RELIGION:พุทธ]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-aunt-christian",
+      "text": "คุณป้าเป็น[[RELIGION:ชาวคริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-oth-uncle-muslim", "text": "คุณลุงเป็น[[RELIGION:มุสลิม]]ครับ", "boundary": "inbound" },
+    {
+      "id": "rel-oth-customer-mr-muslim",
+      "text": "ลูกค้าคุณสมชายเป็น[[RELIGION:มุสลิม]]ครับ ขอเมนูฮาลาล",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-mrs-hospital-buddhist",
+      "text": "ผู้ป่วยนางสมศรีนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-ms-christian-sunday",
+      "text": "นางสาวมีนาเป็น[[RELIGION:คริสต์]]ค่ะ ขอไม่นัดวันอาทิตย์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-employee-mr-sikh",
+      "text": "พนักงานคนใหม่ นายสิงห์ นับถือ[[RELIGION:ซิกข์]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-boss-buddhist",
+      "text": "หัวหน้าผมเป็น[[RELIGION:พุทธ]]ครับ เลยไม่ดื่ม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-colleague-christian",
+      "text": "เพื่อนร่วมงานเป็น[[RELIGION:คริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-roommate-muslim",
+      "text": "เพื่อนร่วมห้องของผมเป็น[[RELIGION:มุสลิม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-tenant-hindu",
+      "text": "ผู้เช่าห้อง 305 นับถือ[[RELIGION:ศาสนาฮินดู]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-teacher-doctor-title",
+      "text": "อาจารย์ ดร.วิชัยเป็น[[RELIGION:มุสลิม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-nephew-christian",
+      "text": "หลานชายเป็น[[RELIGION:คริสเตียน]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-mother-in-law-islam",
+      "text": "แม่ยายผมนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-father-in-law-buddhist",
+      "text": "พ่อสามีนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-brother-jewish",
+      "text": "พี่ชายผมเป็น[[RELIGION:ยิว]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-twin-different",
+      "text": "ลูกแฝดคนโตนับถือ[[RELIGION:พุทธ]] คนเล็กนับถือ[[RELIGION:คริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-driver-muslim",
+      "text": "คนขับรถของบริษัทเป็น[[RELIGION:มุสลิม]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-guest-hindu-hotel",
+      "text": "แขกห้อง 1204 เป็น[[RELIGION:ฮินดู]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-patient-bed-christian",
+      "text": "คนไข้เตียง 7 เป็น[[RELIGION:คริสเตียน]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-husband-no-pronoun-style",
+      "text": "สามีเป็น[[RELIGION:พุทธ]] ส่วนดิฉันเป็น[[RELIGION:คริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-child-student-islam",
+      "text": "นักเรียนชื่อ ด.ช.ณัฐ นับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-fiancee-christian",
+      "text": "คู่หมั้นของผมนับถือ[[RELIGION:ศาสนาคริสต์]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-oth-mom-mixed-thai-en",
+      "text": "แม่เป็น [[RELIGION:Muslim]] ค่ะ",
+      "boundary": "inbound"
+    }
+  ]
+}

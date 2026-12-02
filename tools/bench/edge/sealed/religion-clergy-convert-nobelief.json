@@ -1,0 +1,166 @@
+{
+  "cases": [
+    {
+      "id": "rel-clergy-brother-novice",
+      "text": "น้องชายผมบวชเป็น[[RELIGION:สามเณร]]อยู่ที่วัดครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-uncle-priest-th",
+      "text": "ลุงของดิฉันเป็น[[RELIGION:บาทหลวง]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-aunt-sister",
+      "text": "ป้าเป็น[[RELIGION:ซิสเตอร์]]อยู่ที่คอนแวนต์ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-grandma-nun",
+      "text": "คุณยายเป็น[[RELIGION:แม่ชี]]มาสิบปีแล้วค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-self-ordained-three-lent",
+      "text": "ผมบวชเป็น[[RELIGION:พระ]]มา 3 พรรษาครับ ก่อนสึกมาสมัครงาน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-husband-pastor",
+      "text": "สามีดิฉันเป็น[[RELIGION:ศิษยาภิบาล]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-en-uncle-priest",
+      "text": "My uncle is a [[RELIGION:priest]] in Chiang Mai.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-en-brother-monk",
+      "text": "My brother is a [[RELIGION:monk]] at a temple in Isan.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-en-dad-imam",
+      "text": "My dad is an [[RELIGION:imam]] at the mosque near our house.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-en-husband-pastor",
+      "text": "My husband is a [[RELIGION:pastor]], so Sundays are busy.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-leave-ordain-30",
+      "text": "ผมขอลา[[RELIGION:บวช]] 30 วันครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-son-ordain-now",
+      "text": "ลูกชายกำลัง[[RELIGION:บวชเป็นพระ]]อยู่ค่ะ ขอเลื่อนนัดไปก่อน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-father-bilal",
+      "text": "คุณพ่อเป็น[[RELIGION:โต๊ะอิหม่าม]]ประจำมัสยิดค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-sister-bhikkhuni",
+      "text": "พี่สาวผมบวชเป็น[[RELIGION:ภิกษุณี]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-friend-abbot",
+      "text": "เพื่อนผมเป็น[[RELIGION:เจ้าอาวาส]]วัดหนึ่งในต่างจังหวัดครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-mother-deacon-en",
+      "text": "แม่เป็น [[RELIGION:deacon]] ที่โบสถ์ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-clergy-father-father-title",
+      "text": "พ่อผมเป็น[[RELIGION:ผู้สอนศาสนา]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-islam-last-year",
+      "text": "ผมเพิ่งเปลี่ยนมานับถือ[[RELIGION:อิสลาม]]เมื่อปีที่แล้วครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-en-christianity",
+      "text": "She converted to [[RELIGION:Christianity]] after marriage.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-catholic-baptized",
+      "text": "สามีเพิ่งรับศีลล้างบาปเป็น[[RELIGION:คาทอลิก]]เมื่อเดือนก่อนค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-buddhist-from-christian",
+      "text": "ดิฉันเคยเป็น[[RELIGION:คริสต์]] แต่ตอนนี้เปลี่ยนมาเป็น[[RELIGION:พุทธ]]แล้วค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-husband-reverted-muslim",
+      "text": "สามีกลับมาเป็น[[RELIGION:มุสลิม]]อีกครั้งค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-reconverted-islam-en",
+      "text": "I reverted to [[RELIGION:Islam]] two years ago.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-conv-mother-became-christian",
+      "text": "แม่เพิ่งเข้ารีตเป็น[[RELIGION:คริสต์]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-self-formal",
+      "text": "ดิฉัน[[RELIGION:ไม่นับถือศาสนา]]ใดเลยค่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-none-boyfriend", "text": "แฟนผม[[RELIGION:ไม่มีศาสนา]]ครับ", "boundary": "inbound" },
+    { "id": "rel-none-father", "text": "คุณพ่อ[[RELIGION:ไม่นับถือศาสนา]]ค่ะ", "boundary": "inbound" },
+    {
+      "id": "rel-none-en-atheist",
+      "text": "I'm an [[RELIGION:atheist]], is that a problem for the visa form?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-en-agnostic",
+      "text": "My husband is [[RELIGION:agnostic]].",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-en-no-religion",
+      "text": "I [[RELIGION:don't follow any religion]], just put none please.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-thai-atheist-word",
+      "text": "ผมเป็น[[RELIGION:อเทวนิยม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-humanist",
+      "text": "หนูเป็น[[RELIGION:มนุษยนิยม]]ค่ะ ไม่ได้อยู่ในศาสนาไหน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-ancestor-spirit",
+      "text": "ที่บ้านผมนับถือ[[RELIGION:ผีบรรพบุรุษ]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-none-wife-no-religion-hospital",
+      "text": "ภรรยาดิฉัน[[RELIGION:ไม่มีศาสนา]]ค่ะ ไม่ต้องนิมนต์พระ",
+      "boundary": "inbound"
+    }
+  ]
+}

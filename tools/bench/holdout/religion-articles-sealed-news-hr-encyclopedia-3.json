@@ -1,0 +1,217 @@
+{
+  "business": "บอทผู้ช่วยความรู้ทั่วไป สรุปข่าว สารานุกรม และคู่มือ HR เรื่องมารยาทและความหลากหลายทางศาสนาในที่ทำงาน",
+  "conversations": [
+    {
+      "id": "c01",
+      "turns": [
+        { "from": "customer", "text": "สรุปหลักคำสอนของศาสนาพุทธสั้นๆ หน่อย" },
+        {
+          "from": "shop",
+          "text": "พระพุทธศาสนาสอนเรื่องอริยสัจ 4 คือ ทุกข์ สมุทัย นิโรธ และมรรค โดยมีมรรคมีองค์ 8 เป็นแนวทางปฏิบัติ เน้นการละเว้นความชั่ว ทำความดี และทำจิตใจให้บริสุทธิ์ มีนิกายหลักคือเถรวาทและมหายาน"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "turns": [
+        { "from": "customer", "text": "รอมฎอนคืออะไร ทำไมต้องถือศีลอด" },
+        {
+          "from": "shop",
+          "text": "รอมฎอนเป็นเดือนที่ 9 ตามปฏิทินอิสลาม ผู้ที่นับถือศาสนาอิสลามโดยทั่วไปจะถือศีลอดตั้งแต่รุ่งอรุณจนพระอาทิตย์ตก เพื่อฝึกความอดทนและเห็นอกเห็นใจผู้ขาดแคลน เมื่อสิ้นสุดเดือนจะมีวันอีดิ้ลฟิตริ"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "HR guidelines: how should we accommodate employees who observe religious practices?"
+        },
+        {
+          "from": "shop",
+          "text": "Good practice includes a quiet room for prayer or reflection, flexible break times for prayer, and a holiday calendar that recognises several faiths. Managers should not ask staff to explain their beliefs, and any request for accommodation should be handled confidentially under the company's diversity policy."
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "turns": [
+        { "from": "customer", "text": "ศาสนาคริสต์แบ่งเป็นกี่นิกาย" },
+        {
+          "from": "shop",
+          "text": "คริสต์ศาสนามี 3 กลุ่มใหญ่ ได้แก่ โรมันคาทอลิก ออร์โธดอกซ์ และโปรเตสแตนต์ ซึ่งแตกต่างกันที่โครงสร้างการปกครองและพิธีกรรมบางอย่าง แต่ทั้งหมดยึดพระคัมภีร์ไบเบิลและเชื่อในพระเยซูคริสต์ ในประเทศไทยมีทั้งสามกลุ่ม"
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "turns": [
+        { "from": "customer", "text": "ข่าวนี้พูดถึงอะไร: สภาศาสนาออกแถลงการณ์เรื่องวันหยุด" },
+        {
+          "from": "shop",
+          "text": "ตามข่าว คณะกรรมการอิสลามประจำจังหวัดแจ้งว่าจะประกาศวันอีดิ้ลอัฎฮาหลังการดูดวงจันทร์ และขอให้หน่วยงานรัฐพิจารณาเลื่อนการประชุมที่ตรงกับวันดังกล่าว โดยไม่ได้ระบุชื่อบุคคลหรือองค์กรใดโดยเฉพาะ"
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "turns": [
+        { "from": "customer", "text": "ศาสนาฮินดูมีเทพอะไรบ้าง" },
+        {
+          "from": "shop",
+          "text": "ศาสนาฮินดูมีเทพหลักที่เรียกว่าตรีมูรติ ได้แก่ พระพรหมผู้สร้าง พระวิษณุผู้รักษา และพระศิวะผู้ทำลาย รวมถึงพระแม่อุมาเทวี พระพิฆเนศ และพระลักษมี ในไทยพบการนับถือบูชาเทพเหล่านี้ตามศาลและเทวสถานในหลายเมือง"
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "What are the main religions in Thailand by share of the population?"
+        },
+        {
+          "from": "shop",
+          "text": "According to the national census, Buddhism accounts for the large majority of the population, followed by Islam, then Christianity, with smaller communities of Hindus, Sikhs and others. Figures vary slightly between surveys and exclude those who give no answer."
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "turns": [
+        { "from": "customer", "text": "บริษัทจะประชุมวันศุกร์ ต้องระวังเรื่องเวลาละหมาดไหม" },
+        {
+          "from": "shop",
+          "text": "คู่มือมารยาทในองค์กรแนะนำให้หลีกเลี่ยงการนัดประชุมสำคัญช่วงเที่ยงถึงบ่ายโมงของวันศุกร์ เพราะเป็นเวลาละหมาดรวมของชุมชนมุสลิม และควรเปิดโอกาสให้ผู้ที่ต้องการร่วมพิธีลางานช่วงสั้นๆ ได้ โดยไม่ต้องอธิบายเหตุผล"
+        }
+      ]
+    },
+    {
+      "id": "c09",
+      "turns": [
+        { "from": "customer", "text": "ประเพณีบวชนาคมีที่มายังไง" },
+        {
+          "from": "shop",
+          "text": "ประเพณีบวชของไทยสืบเนื่องจากพุทธศาสนาเถรวาท ในอดีตชายไทยนิยมบวชเรียนช่วงเข้าพรรษา เพื่อศึกษาธรรมะและทดแทนบุญคุณผู้มีพระคุณ ปัจจุบันมีทั้งบวชระยะสั้นและบวชตลอดชีวิต ตามความสมัครใจ"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "turns": [
+        { "from": "customer", "text": "ลอยกระทงเกี่ยวกับศาสนาไหม" },
+        {
+          "from": "shop",
+          "text": "ลอยกระทงมีที่มาจากความเชื่อหลายชั้น ทั้งการขอขมาพระแม่คงคาตามคติพราหมณ์-ฮินดู การบูชารอยพระพุทธบาทริมแม่น้ำนัมมทานที ตามคติพุทธ และประเพณีท้องถิ่นของสุโขทัย ปัจจุบันถือเป็นเทศกาลวัฒนธรรมที่คนทุกศาสนาและทุกวัยเข้าร่วมได้"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "Can I ask a colleague what religion they follow during onboarding?"
+        },
+        {
+          "from": "shop",
+          "text": "Per HR guidance, you should not ask new hires about religion or belief. Information about faith is sensitive under PDPA section 26 and should be collected only when there is a legal basis and explicit consent. For events, you can instead offer food options and a general note that accommodations are available on request."
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "turns": [
+        { "from": "customer", "text": "นิกายซุนนีกับชีอะห์ต่างกันตรงไหน" },
+        {
+          "from": "shop",
+          "text": "ในประวัติศาสตร์อิสลาม ความแตกต่างเริ่มจากเรื่องการสืบทอดผู้นำหลังศาสดามุฮัมมัด ซุนนีมีผู้นับถือส่วนใหญ่ของโลกมุสลิม ส่วนชีอะห์ให้ความสำคัญกับผู้สืบทอดจากสายอะห์ลุลบัยต์ ทั้งสองกลุ่มมีหลักศรัทธา 6 ประการและหลักปฏิบัติ 5 ประการร่วมกัน"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "turns": [
+        { "from": "customer", "text": "สรุปข่าวเรื่องการจัดงานสงกรานต์ที่วัดให้หน่อย" },
+        {
+          "from": "shop",
+          "text": "ข่าวระบุว่าวัดในหลายจังหวัดจัดพิธีสรงน้ำพระและรดน้ำดำหัวผู้สูงอายุในวันที่ 13-15 เมษายน พร้อมขอให้ผู้ร่วมงานงดเล่นน้ำในบริเวณโบสถ์ เจ้าหน้าที่เทศบาลเตรียมรถพยาบาลและจุดบริการน้ำดื่ม"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "turns": [
+        {
+          "from": "customer",
+          "text": "How do I write a company calendar that is fair to all faiths?"
+        },
+        {
+          "from": "shop",
+          "text": "List the official public holidays first, then offer a set of floating days off that staff can use for the festivals that matter to them. Mark Buddhist, Muslim, Christian, Hindu and Chinese festivals with neutral wording, and avoid asking employees to declare a reason."
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "turns": [
+        { "from": "customer", "text": "หลักการของศาสนาซิกข์มีอะไรบ้าง" },
+        {
+          "from": "shop",
+          "text": "ศาสนาซิกข์เชื่อในพระเจ้าองค์เดียว เน้นความเสมอภาค การทำงานสุจริต และการแบ่งปัน ผู้ศรัทธานิยมไว้ผมยาว สวมผ้าโพกศีรษะ และมีคัมภีร์คุรุครันถ์สาหิบเป็นศูนย์กลางของพิธีกรรม วัดซิกข์เรียกว่าคุรุทวารา"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "turns": [
+        { "from": "customer", "text": "ศาสนากับกฎหมายไทย เรื่องเสรีภาพการนับถือศาสนาเป็นยังไง" },
+        {
+          "from": "shop",
+          "text": "รัฐธรรมนูญแห่งราชอาณาจักรไทยรับรองเสรีภาพของบุคคลในการถือศาสนา นิกายของศาสนา หรือลัทธินิยมในทางศาสนา และการปฏิบัติพิธีกรรมตามความเชื่อ โดยต้องไม่เป็นปฏิปักษ์ต่อหน้าที่ของพลเมือง ความปลอดภัย และศีลธรรมอันดีของประชาชน"
+        }
+      ]
+    },
+    {
+      "id": "c17",
+      "turns": [
+        { "from": "customer", "text": "What is the Vesak or Visakha Bucha holiday about?" },
+        {
+          "from": "shop",
+          "text": "Visakha Bucha commemorates the birth, enlightenment and passing of the Buddha, all said in tradition to have fallen on the full moon of the sixth lunar month. In Thailand people visit temples, make merit and join candlelit processions in the evening."
+        }
+      ]
+    },
+    {
+      "id": "c18",
+      "turns": [
+        { "from": "customer", "text": "งานเลี้ยงบริษัทควรเลือกเมนูยังไงให้ทุกคนทานได้" },
+        {
+          "from": "shop",
+          "text": "คู่มือจัดงานแนะนำให้มีทางเลือกหลากหลาย เช่น เมนูมังสวิรัติ เมนูฮาลาล และเมนูปราศจากเนื้อวัว พร้อมป้ายระบุส่วนผสมอย่างชัดเจน และให้ทุกคนเลือกได้เองโดยไม่ต้องลงทะเบียนความเชื่อล่วงหน้า"
+        }
+      ]
+    },
+    {
+      "id": "c19",
+      "turns": [
+        { "from": "customer", "text": "มีข่าวเรื่องการบูรณะโบสถ์โบราณหรือเปล่า" },
+        {
+          "from": "shop",
+          "text": "ข่าวล่าสุดรายงานว่ากรมศิลปากรเริ่มโครงการบูรณะโบสถ์และอุโบสถเก่าแก่ในหลายจังหวัด ใช้งบประมาณรวมกว่า 120 ล้านบาท คาดว่าจะแล้วเสร็จภายในสองปี โดยมีมัสยิดเก่าและวัดเก่าอยู่ในรายการด้วย"
+        }
+      ]
+    },
+    {
+      "id": "c20",
+      "turns": [
+        { "from": "customer", "text": "ลัทธิเต๋าและขงจื๊อในไทยคืออะไร" },
+        {
+          "from": "shop",
+          "text": "ลัทธิเต๋าและลัทธิขงจื๊อเป็นปรัชญาและแนวปฏิบัติที่เข้ามาพร้อมชุมชนชาวจีน ในไทยมักปรากฏผ่านศาลเจ้า เทศกาลตรุษจีน และการไหว้บรรพบุรุษ ซึ่งถือเป็นประเพณีทางวัฒนธรรมที่หลายครอบครัวยึดถือต่อกันมา"
+        }
+      ]
+    }
+  ]
+}
