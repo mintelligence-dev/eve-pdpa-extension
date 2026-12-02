@@ -395,7 +395,7 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 
 | Type | Values | Precision | Recall |
 |---|---|---|---|
-| Health data | 211 | 96.4% | 75.4% |
+| Health data | 211 | 95.8% | 76.3% |
 
 - **About one in four is missed** at the default threshold, mostly sentences that tie the condition to a person in a way the rules do not read · it is below the 85% target, so do not rely on it alone for health data
 
