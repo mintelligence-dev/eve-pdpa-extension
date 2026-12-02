@@ -64,7 +64,7 @@ m7,สั่งเพิ่ม 2 ตัว, ส่งด่วน
 ```
 $ eve-pdpa scan chats.csv
 eve-pdpa scan  chats.csv
-policy   none given — every entity reported, nothing rewritten  (fnv1a64:d1b13c2384d6d0d7)
+policy   none given — every entity reported, nothing rewritten  (fnv1a64:9688ea16c198e286)
 messages 6 scanned · 4 with personal data · 1 line unreadable
 
 found
@@ -169,7 +169,7 @@ CLI **หยุดแทนที่จะอ่านต่อแบบเพ�
 ```
 $ eve-pdpa scan "3_20261001_20261007_สมชาย ตัวอย่าง.csv"
 eve-pdpa scan  3_20261001_20261007_….csv
-policy   none given — every entity reported, nothing rewritten  (fnv1a64:d1b13c2384d6d0d7)
+policy   none given — every entity reported, nothing rewritten  (fnv1a64:9688ea16c198e286)
 messages 3 scanned · 2 with personal data
          from customers 1 of 2 · from the shop 1 of 1
 
@@ -205,6 +205,7 @@ pdpa-policy.json  valid  fnv1a64:ee142dc8b1111706
   ADDRESS         not in the policy → redact (onUnmapped)
   PERSON_NAME     not in the policy → redact (onUnmapped)
   HEALTH          not in the policy → redact (onUnmapped)
+  RELIGION        not in the policy → redact (onUnmapped)
 
 allowlist   2 exact · 1 pattern (values not shown)
 placeholders [เบอร์โทร]

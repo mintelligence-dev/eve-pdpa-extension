@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- `scan` reports health data (`HEALTH`, PDPA section 26) too: the CLI passes core's health word list. The default policy's hash changes with it, and `policy validate` lists `HEALTH`.
+- `scan` reports health data and religion (`HEALTH`, `RELIGION`, PDPA section 26) too: the CLI passes core's word lists for both. The default policy's hash changes with it, and `policy validate` lists `HEALTH` and `RELIGION`.
 
 ## 0.3.0
 
