@@ -1,5 +1,5 @@
 import type { Candidate, Detector, NormalisedText } from '../types.js'
-import { isAsciiDigit, isAsciiLetter, isIsolated } from './boundary.js'
+import { isAsciiDigit, isAsciiLetter } from './boundary.js'
 
 /**
  * A deliberate subset of RFC 5322, not the whole grammar.
@@ -115,9 +115,41 @@ function isFilename(match: string): boolean {
   return FILE_EXTENSIONS.has(tld)
 }
 
-/** Anything that could be part of the same address, on either side. */
+/** Anything that could be part of the same address, read back from its start. */
 function belongsToAddress(ch: string): boolean {
   return isLocalChar(ch) || ch === '.' || ch === '@'
+}
+
+/**
+ * What, right after the TLD, means the run carries on: more of a domain label,
+ * or another @. Nothing else can extend a domain, so any other character ends
+ * the address. This side used to read atext too, and atext includes ? ! ' * _ ~
+ * and backticks: "somchai@example.com?" and "**somchai@example.com**", the bold
+ * a model writes in Markdown, failed the check and passed through unmasked
+ * (found 1 Dec). An underscore still counts, as it does in an identifier.
+ */
+function continuesDomain(ch: string): boolean {
+  return isAsciiLetter(ch) || isAsciiDigit(ch) || ch === '-' || ch === '_' || ch === '@'
+}
+
+/** Markdown and quote marks that wrap a word: **bold**, _italic_, `code`, ~~strike~~, 'quote'. */
+const WRAPPERS = "*_~`'"
+
+/**
+ * How many wrapper marks open the local part and close again, mirrored, right
+ * after the domain: 2 for "**somchai@example.com**". They are atext, so the
+ * local part read back from the @ takes them in; they are not part of the
+ * address, and the span starts after them. A mark with no closing twin, as in
+ * "_somchai@example.com", stays in: it can begin a real mailbox.
+ */
+function mirroredWrapper(text: string, start: number, at: number, end: number): number {
+  let lead = 0
+  while (start + lead < at && WRAPPERS.includes(text[start + lead] as string)) lead++
+  for (let n = lead; n > 0; n--) {
+    const open = text.slice(start, start + n)
+    if (text.slice(end, end + n) === [...open].reverse().join('')) return n
+  }
+  return 0
 }
 
 export const emailDetector: Detector = {
@@ -149,14 +181,19 @@ export const emailDetector: Detector = {
       // dotted label can follow — each of which means the run was cut short and
       // this is not the whole address. A full stop, or an ellipsis, with nothing
       // of the run after it ends the sentence instead, and stays out of the span.
+      // A closing wrapper ends the address whatever comes after it.
+      const wrap = mirroredWrapper(text, start, at, end)
       let tail = end
       while (text[tail] === '.') tail++
-      if (!isIsolated(text, start, tail, belongsToAddress)) continue
+      const before = start > 0 ? text[start - 1] : undefined
+      if (before !== undefined && belongsToAddress(before)) continue
+      const after = text[tail]
+      if (wrap === 0 && after !== undefined && continuesDomain(after)) continue
       if (isFilename(text.slice(start, end))) continue
-      // After the isolation check, which reads the run whole: the key is part
-      // of what was typed, only not part of the address.
-      const key = KEY_PREFIX.exec(text.slice(start, at))
-      const from = key === null ? start : start + key[0].length
+      // After the isolation check, which reads the run whole: the wrapper and
+      // the key are part of what was typed, only not part of the address.
+      const key = KEY_PREFIX.exec(text.slice(start + wrap, at))
+      const from = start + wrap + (key === null ? 0 : key[0].length)
       if (from === at) continue
 
       found.push({

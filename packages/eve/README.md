@@ -5,7 +5,9 @@
 [![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/eve)](https://www.npmjs.com/package/@eve-pdpa-extension/eve)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
-[![eve](https://img.shields.io/badge/eve-0.80.1-black)](https://eve.dev)
+[![eve](https://img.shields.io/badge/eve-1.5-black)](https://eve.dev)
+
+**[Try it →](https://eve-pdpa-extension.vercel.app/#s11)** a live eve agent wrapped with this package: type a phone number and see the token the model reads, the real number the tool gets, and the masked reply the customer sees.
 
 ```text
 Customer writes          ขอ OTP ที่เบอร์ 091-888-7777
@@ -28,14 +30,14 @@ Reply the customer sees   ส่ง OTP ไปที่ xxx-xxx-7777 แล้�
 4. **Checks your project:** `eve-pdpa-check` says by name which channel, model or hook you forgot to wrap.
 5. **Audits without real values:** detection comes from [`@eve-pdpa-extension/core`](../core) (Thai national ID, phone number, email, bank account, credit card, LINE user ID, license plate, date of birth and passport number), and audit events **never contain the real value**.
 
-Node 24+, tested with eve **0.80.1**. Only eve 0.80.x is supported: eve 1.x, which `npm install eve` gives you today, is not supported yet, so install `eve@0.80.1`. From 0.2.0 the peer dependency says so (`>=0.80.0 <0.81.0`).
+Node 24+, tested with eve **1.5.0**. From 0.3.0 the package supports eve 1.5 and later 1.x releases (peer dependency `>=1.5.0 <2.0.0`); for eve 0.80.x, stay on 0.2.0.
 
 ## Safeguards
 
 | Rule | How it is enforced |
 |---|---|
 | Nothing left unwrapped by mistake | `eve-pdpa-check` exits 1 when a channel, the model or the hook is not wrapped, and `pdpaHook` warns at runtime about messages from an unwrapped channel. |
-| No masking on an eve it was not tested with | `eve-pdpa-check` fails when the installed eve is not 0.80.x. |
+| No masking on an eve it was not tested with | `eve-pdpa-check` fails when the installed eve is not 1.5 or a later 1.x, and `withPdpaGuard` refuses a channel that posts through an event it does not know. |
 | No dev keys in production | Without both keys, `eve dev` uses dev keys and says so once, but production refuses to start. `eve-pdpa-check --production` also fails when a key or a shared token store is not set. |
 | No unchecked path in | A create request that carries a message with `callback` or `operationId` is refused with `400 pdpa_unsupported` instead of reaching eve unmasked. |
 
@@ -76,7 +78,7 @@ From an agent made with `eve init`: add the item, edit `agent/agent.ts`, set two
 
 <!-- pdpa-install -->
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
 # Then fill in the two keys eve add put in .env.local, one `openssl rand -hex 32` each:
 # PDPA_HMAC_KEY=...
 # PDPA_SESSION_KEY=...
@@ -115,7 +117,7 @@ npx eve-pdpa-check                # channels, model, hook, eve version
 npx eve-pdpa-check --production   # also both keys and a shared token store
 ```
 
-If jsDelivr is down, the same file is at `https://unpkg.com/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json`.
+If jsDelivr is down, the same file is at `https://unpkg.com/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json`.
 
 ### Deploy on Vercel
 
@@ -340,7 +342,7 @@ It returns `{ guard, sessionKey, policy, channel, model, tool, hook }`:
 | channels | a file in `agent/channels/` is not wrapped with `pdpa.channel(` or `withPdpaGuard(` |
 | model | `agent/agent.ts` has no `pdpa.model(` or `guardModel(` |
 | hook | no file in `agent/hooks/` default-exports `pdpa.hook` or `pdpaHook(…)` |
-| eve | the installed eve is not 0.80.x |
+| eve | the installed eve is not 1.5 or a later 1.x |
 | keys, store | with `--production`: a key, or a shared token store, is not set (in the environment or a `.env` file) |
 | defaultTools | a warning only, when `agent/agent.ts` does not set `defaultTools: false` |
 
@@ -358,32 +360,36 @@ Returns a copy of the channel whose every inbound message is masked first, and w
 | `onBlock({ reason, blockedBy })` | called when a message is blocked, e.g. to send the customer a notice |
 | `language` | language of the notice, `'th'` (default) |
 | `outbound` | `true` (default) masks what the channel posts; `false` leaves its handlers as they are |
-| `policy`, `allowRawTokensInOutput` | for eve's HTTP channel (below) |
+| `policy`, `allowRawTokensInOutput` | for channels that would show a token as it is (below) |
 
 **What is checked**
 
 | Way in | Checked |
 |---|---|
-| `from(address).send()`, used by Slack, Teams, Telegram, the Chat SDK bridge and custom channels | the message, `context` and `title` |
+| `from(address).send()`, used by Slack, Teams, Telegram, the Chat SDK bridge and custom channels | the message, `context`, `title`, `history` and `answerText` |
+| `from(address).create()`: a session that starts from stored conversation | `history` and `title` |
 | `attachSession(id).send()`, `to(channel, target).send()`, `receive`'s `ctx.from().send()` and WebSocket routes | the same |
-| `respond()` on the same handles: the answer to an approval or a question | the typed answer or denial note (`text`) and `context`; a pressed button (`requestId`, `optionId`) passes as it is |
-| eve's HTTP channel: `POST /eve/v1/session` and `POST /eve/v1/session/:sessionId` | `message`, `inputResponses[].text` and `clientContext` in the JSON body |
+| `respond()` on the same handles: the answer to an approval or a question | the typed answer or denial note (`text`) and `context`; a pressed button (`interactionId`, `optionId`) passes as it is |
+| eve's HTTP channel: `POST /eve/v1/session` and `POST /eve/v1/session/:sessionId` | `message`, `answers[].text` and `clientContext` in the JSON body |
 
 **When a message is blocked** it is never sent on: `onBlock` runs, then the send throws `PdpaBlockedError` (eve's channels catch and log it). A blocked answer works the same way, and its request stays open, so the person can answer again. On eve's HTTP routes the answer is `422 { ok: false, code: "pdpa_blocked", error }`. A token store that is down blocks too, with its own reason.
 
-**What is masked on the way out.** eve's channels post from one handler per event. For each handler the channel has, `withPdpaGuard` masks the text of the event (boundary `outbound`) and then calls the channel's own handler with the masked copy, so the channel posts exactly as it does without the guard:
+**What is masked on the way out.** eve's channels post from one handler per session event. For each handler the channel has that posts text from its event, `withPdpaGuard` masks that text (boundary `outbound`) and then calls the channel's own handler with the masked copy, so the channel posts exactly as it does without the guard:
 
 | Event | Masked |
 |---|---|
-| `message.completed` | the reply, and the narration before a tool call (Slack shows it as the thread status) |
-| `input.requested` | the question, the choices, and the input of the tool call an approval gates |
-| `input.resolved` | a typed answer shown back on the card |
-| `actions.requested`, `action.partial`, `action.result` | the label a tool shows while it runs (a label built from the tool's input would show a token) |
-| `reasoning.completed` | a finished reasoning block |
+| `content.completed` | the reply, the narration before a tool call (Slack shows it as the thread status), and finished reasoning |
+| `call.requested`, `call.progress` | the label a tool shows while it runs, and the tool's input (a label built from the input would show a token) |
+| `interaction.opened` | the question or approval's prompt, title and choices, and the input of the call it gates; a sign-in link is left as it is |
+| `interaction.settled` | a typed answer shown back on the card |
+| `turn.settled`, `session.ended` | the error message and hint a failed turn or session shows |
+| `content.delta` | dropped: a value split across two streamed fragments cannot be found in either. The channel posts the reply whole when it completes |
 
 A known token is shown in its `display` form, e.g. `xxx-xxx-7777`; an unknown one, or another chat's, becomes `[ข้อมูลที่ปิดไว้]`; text the policy blocks is replaced by a notice (in `language`). If the guard cannot answer, such as when the token store is down, nothing is posted. What eve keeps and streams is not changed: a session's history still holds the token.
 
-The handlers are on the channel's `adapter`, which eve does not document (0.80.1). The package's tests run it under the real eve runtime, so a release of eve that changes it fails there. A channel whose adapter posts only through events eve 0.80.x does not have — eve 1.0.0-rc.1's `interaction.opened` and `interaction.settled` — throws `ERR_PDPA_EVE_ADAPTER` when it is wrapped, rather than post replies unmasked.
+**Cards built from the session record.** Since eve 1.0 the built-in channels build approval, question and task cards, and some statuses, from the session record (`ctx.view`) rather than from the event. The record holds only what the inbound guard, the tool guards and the model guard let through, so no personal data reaches those cards. A token does, though, and such a card would show `[tok:…]` as it is. So wrapping a channel that has these handlers (`interaction.*`, `response.*`, `committed`, `model.*`, `turn.started`, `turn.paused`, `call.settled`) with a policy that tokenises throws `ERR_PDPA_EVE_ADAPTER`, unless you pass `allowRawTokensInOutput: true`. A policy that only masks needs nothing: the record already holds `xxx-xxx-7777`.
+
+The handlers are on the channel's `adapter`, which eve does not document (1.5.0). The package's tests run it under the real eve runtime, so a release of eve that changes it fails there. Every handler must be one of those listed here: a channel with a handler for any other event — one a later eve adds — throws `ERR_PDPA_EVE_ADAPTER` when it is wrapped, rather than post through it unmasked.
 
 **eve's HTTP channel and tokens.** This channel streams the model's reply as written, so a `[tok:…]` the model repeats reaches the caller. Wrapping it with a policy that tokenises therefore throws unless `allowRawTokensInOutput: true` — use that for local work only.
 
@@ -430,9 +436,9 @@ Register it in `agent/hooks/pdpa.ts`. Its options are checked when it is created
 
 | Event | What the hook does |
 |---|---|
-| `message.received` | stores the session's pdpa id for tools, the model and the channel, and cancels the turn when the message holds data the policy blocks, or a type in `blockOn` |
-| `session.completed`, `session.failed` | calls `guard.endSession`, which deletes that chat's tokens |
-| eve's `reset` | reaches no hook: those tokens expire with `ttlSec` |
+| `delivery.consumed` | stores the session's pdpa id for tools, the model and the channel, and cancels the turn when what the person sent (or the history it brought) holds data the policy blocks, or a type in `blockOn` |
+| `session.ended` | calls `guard.endSession`, which deletes that chat's tokens |
+| a session cleared without ending | reaches no hook: those tokens expire with `ttlSec` |
 
 **A channel you forgot to wrap.** A wrapped channel hands eve text that is already masked. When the hook still finds personal data in a recorded message, that message came through a channel nobody wrapped (types set to `flag` do not count: they pass on purpose). The hook then:
 
@@ -464,7 +470,8 @@ The function every layer uses underneath: masks a string or an AI SDK `UserConte
 ## Known limitations
 
 - **eve's HTTP channel is not masked on the way out**: it streams every event as the model wrote it, so `useEveAgent` web UIs and other clients of `/eve/v1/session/:id/stream` see tokens as written. Other channels, built in or your own, are masked where they post
-- **Streamed deltas are not masked**: `message.appended` is only counted by Slack, not posted, but `reasoning.appended` can show part of the model's reasoning as the thread status until the finished (masked) reasoning replaces it. A token in it is a token, never the real value
+- **Streamed fragments are dropped**: with the guard, Slack shows no "Writing a reply…" status and no live reasoning, and a Chat SDK channel with `streaming: true` posts the reply once, when it completes
+- **Cards built from the session record show a token as it is** under a tokenising policy, which is why that combination needs `allowRawTokensInOutput: true` (see [`withPdpaGuard`](#withpdpaguardchannel-options))
 - **The unwrapped-channel warning sees messages only**: `pdpaHook` gets no event for an answer to a question or an approval, so an answer through a channel nobody wrapped is not reported
 - **Tokens issued on a `to()` hand-off cannot be resolved** in the receiving channel's session
 - **Subagents have their own session state**: a tool in a subagent cannot resolve the parent's tokens
@@ -477,7 +484,7 @@ The function every layer uses underneath: masks a string or an AI SDK `UserConte
 ## Requirements
 
 - Node 24+
-- eve 0.80.1 (tested)
+- eve 1.5.0 (tested); 1.5 and later 1.x supported. For eve 0.80.x, use 0.2.0
 - AI SDK 7 (`ai`, a peer dependency, as for eve)
 
 ## Reporting a vulnerability

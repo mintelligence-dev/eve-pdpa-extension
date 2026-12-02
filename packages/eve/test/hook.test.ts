@@ -27,7 +27,7 @@ const CARD = '4111 1111 1111 1111'
 type Part = { type: 'text'; text: string } | { type: 'file'; mediaType: string; filename?: string }
 type Handler = (event: unknown, ctx: unknown) => Promise<void>
 
-/** An event and hook context, shaped as eve 0.80.1 passes them. */
+/** An event and hook context, shaped as eve 1.5 passes them. */
 function event(type: string, data: Record<string, unknown> = {}, token?: string) {
   const ctx = {
     cancel: vi.fn(),
@@ -37,10 +37,22 @@ function event(type: string, data: Record<string, unknown> = {}, token?: string)
   }
   return { event: { type, data, meta: { id: 'evt_1', at: '2026-10-20T00:00:00.000Z' } }, ctx }
 }
+/**
+ * `delivery.consumed` (eve 1.x): what the person sent, as recorded parts. A
+ * message alone becomes one text part; explicit parts replace it, as eve
+ * records the parts and not a summary.
+ */
 const received = (message: string, parts?: Part[], token?: string) =>
   event(
-    'message.received',
-    { message, ...(parts ? { parts } : {}), sequence: 1, turnId: 'turn_1' },
+    'delivery.consumed',
+    {
+      deliveryId: 'dlv_1',
+      turnId: 'turn_1',
+      parts: (parts ?? [{ type: 'text', text: message }]).map(({ type, ...rest }) => ({
+        kind: type,
+        ...rest,
+      })),
+    },
     token,
   )
 const on = (hook: { events?: Record<string, unknown> }, name: string) =>
@@ -51,7 +63,7 @@ describe('pdpaHook', () => {
     slots.clear()
     const { guard } = makeGuard()
     const { event: e, ctx } = received(`บัตร ${CARD} ครับ`)
-    await on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'message.received')(e, ctx)
+    await on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'delivery.consumed')(e, ctx)
     expect(ctx.cancel).toHaveBeenCalledOnce()
   })
 
@@ -60,7 +72,7 @@ describe('pdpaHook', () => {
     const { guard } = makeGuard(MASK)
     const hook = on(
       pdpaHook({ guard, sessionKey: SESSION_KEY, blockOn: ['TH_NATIONAL_ID'] }),
-      'message.received',
+      'delivery.consumed',
     )
     const clean = received('สวัสดีค่ะ')
     await hook(clean.event, clean.ctx)
@@ -73,7 +85,7 @@ describe('pdpaHook', () => {
   it('reads text parts, and cancels a file under files: "block"', async () => {
     slots.clear()
     const { guard } = makeGuard()
-    const parts = on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'message.received')
+    const parts = on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'delivery.consumed')
     const card = received('[file: a.png (image/png)]', [
       { type: 'text', text: `บัตร ${CARD}` },
       { type: 'file', mediaType: 'image/png', filename: 'a.png' },
@@ -82,7 +94,7 @@ describe('pdpaHook', () => {
     expect(card.ctx.cancel).toHaveBeenCalledOnce()
     const files = on(
       pdpaHook({ guard, sessionKey: SESSION_KEY, files: 'block' }),
-      'message.received',
+      'delivery.consumed',
     )
     const pdf = received('ดูไฟล์', [{ type: 'file', mediaType: 'application/pdf' }])
     await files(pdf.event, pdf.ctx)
@@ -92,7 +104,7 @@ describe('pdpaHook', () => {
   it('stores the pdpa id from the continuation token, and keeps the first one', async () => {
     slots.clear()
     const { guard, audit } = makeGuard(MASK)
-    const hook = on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'message.received')
+    const hook = on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'delivery.consumed')
     const first = received('สวัสดี', undefined, 'slack:C1:1800.1')
     await hook(first.event, first.ctx)
     const expected = await derivePdpaSessionId(SESSION_KEY, 'slack:C1:1800.1')
@@ -110,19 +122,19 @@ describe('pdpaHook', () => {
     slots.clear()
     const { guard } = makeGuard(MASK)
     const { event: e, ctx } = received('สวัสดี')
-    await on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'message.received')(e, ctx)
+    await on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'delivery.consumed')(e, ctx)
     expect(slots.get('eve-pdpa-extension.session')).toEqual({
       id: await derivePdpaSessionId(SESSION_KEY, 'session:wrun_H1'),
     })
   })
 
   it('ends the pdpa session when eve ends the session: its tokens stop resolving', async () => {
-    for (const end of ['session.completed', 'session.failed']) {
+    for (const end of ['session.ended']) {
       slots.clear()
       const { guard } = makeGuard()
       const hook = pdpaHook({ guard, sessionKey: SESSION_KEY })
       const first = received('สวัสดี', undefined, 'slack:C1:1800.1')
-      await on(hook, 'message.received')(first.event, first.ctx)
+      await on(hook, 'delivery.consumed')(first.event, first.ctx)
       const sessionId = await derivePdpaSessionId(SESSION_KEY, 'slack:C1:1800.1')
       const out = await guardContent(`โทร ${PHONE}`, { guard, sessionId })
       if (out.blocked) throw new Error('unexpected block')
@@ -143,7 +155,7 @@ describe('pdpaHook', () => {
     slots.clear()
     const { guard, audit } = makeGuard()
     const { event: e, ctx } = received(`เลขบัตร ${dashed(ID)} โทร ${PHONE} บัตร ${CARD}`)
-    await on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'message.received')(e, ctx)
+    await on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'delivery.consumed')(e, ctx)
     expect(audit.at(-1)).toMatchObject({ type: 'scan', outcome: 'blocked', boundary: 'inbound' })
     expectNoLeak(audit, [ID, PHONE, CARD, SESSION_KEY])
   })
@@ -173,7 +185,7 @@ describe('pdpaHook — options', () => {
     const hook = pdpaHook(options)
     expect(options).not.toHaveBeenCalled()
     const { event: e, ctx } = received('สวัสดี')
-    await expect(on(hook, 'message.received')(e, ctx)).rejects.toThrow(/createGuard/)
+    await expect(on(hook, 'delivery.consumed')(e, ctx)).rejects.toThrow(/createGuard/)
   })
 })
 
@@ -200,7 +212,7 @@ describe('the extension', () => {
     )
     extension({ guard, sessionKey: SESSION_KEY })
     const { event: e, ctx } = received(`บัตร ${CARD}`)
-    await on(extensionHook, 'message.received')(e, ctx)
+    await on(extensionHook, 'delivery.consumed')(e, ctx)
     expect(ctx.cancel).toHaveBeenCalledOnce()
     expect(audit.at(-1)).toMatchObject({ type: 'scan', outcome: 'blocked' })
   })
@@ -221,7 +233,7 @@ describe('pdpaHook — a channel nobody wrapped', () => {
     const reports: unknown[] = []
     const hook = on(
       pdpaHook({ guard, sessionKey: SESSION_KEY, onUnmasked: (i) => void reports.push(i) }),
-      'message.received',
+      'delivery.consumed',
     )
     const { event: e, ctx } = received(
       `โทร ${PHONE} เลขบัตร ${dashed(ID)}`,
@@ -242,7 +254,7 @@ describe('pdpaHook — a channel nobody wrapped', () => {
     const out = await guardContent(`โทร ${PHONE} เลขบัตร ${dashed(ID)}`, { guard, sessionId })
     if (out.blocked) throw new Error('unexpected block')
     const { event: e, ctx } = received(out.content, undefined, 'slack:C1:1800.1')
-    await on(pdpaHook({ guard, sessionKey: SESSION_KEY, onUnmasked }), 'message.received')(e, ctx)
+    await on(pdpaHook({ guard, sessionKey: SESSION_KEY, onUnmasked }), 'delivery.consumed')(e, ctx)
     expect(onUnmasked).not.toHaveBeenCalled()
   })
 
@@ -253,7 +265,7 @@ describe('pdpaHook — a channel nobody wrapped', () => {
     const { event: e, ctx } = received(`โทร ${PHONE}`)
     await on(
       pdpaHook({ guard, sessionKey: SESSION_KEY, strict: true, onUnmasked }),
-      'message.received',
+      'delivery.consumed',
     )(e, ctx)
     expect(onUnmasked).toHaveBeenCalledWith({ channel: 'eve', entities: ['PHONE'] })
     expect(ctx.cancel).toHaveBeenCalledOnce()
@@ -264,7 +276,7 @@ describe('pdpaHook — a channel nobody wrapped', () => {
     const { guard } = flagPhones()
     const onUnmasked = vi.fn()
     const { event: e, ctx } = received(`โทร ${PHONE}`, undefined, 'teams:T1')
-    await on(pdpaHook({ guard, sessionKey: SESSION_KEY, onUnmasked }), 'message.received')(e, ctx)
+    await on(pdpaHook({ guard, sessionKey: SESSION_KEY, onUnmasked }), 'delivery.consumed')(e, ctx)
     expect(onUnmasked).not.toHaveBeenCalled()
   })
 
@@ -272,7 +284,7 @@ describe('pdpaHook — a channel nobody wrapped', () => {
     slots.clear()
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
     const { guard } = makeGuard(MASK)
-    const hook = on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'message.received')
+    const hook = on(pdpaHook({ guard, sessionKey: SESSION_KEY }), 'delivery.consumed')
     for (const token of ['discord:A', 'discord:B', 'linear:C']) {
       const { event: e, ctx } = received(`โทร ${PHONE}`, undefined, token)
       await hook(e, ctx)

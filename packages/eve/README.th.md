@@ -5,7 +5,9 @@
 [![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/eve)](https://www.npmjs.com/package/@eve-pdpa-extension/eve)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
-[![eve](https://img.shields.io/badge/eve-0.80.1-black)](https://eve.dev)
+[![eve](https://img.shields.io/badge/eve-1.5-black)](https://eve.dev)
+
+**[ลองใช้ →](https://eve-pdpa-extension.vercel.app/#s11)** eve agent ตัวจริงที่ห่อด้วยแพ็กเกจนี้ ลองพิมพ์เบอร์โทรแล้วดู token ที่โมเดลอ่าน เลขจริงที่ tool ได้ และคำตอบที่ปิดแล้วที่ลูกค้าเห็น
 
 ```text
 ลูกค้าพิมพ์          ขอ OTP ที่เบอร์ 091-888-7777
@@ -28,14 +30,14 @@ tool otp_send ได้     0918887777                     ← ค่าจร�
 4. **ตรวจโปรเจกต์ให้** `eve-pdpa-check` บอกชื่อ channel, model หรือ hook ที่ลืมห่อ
 5. **audit ไม่มีค่าจริง** ใช้ตัวตรวจจากแพ็กเกจ [`@eve-pdpa-extension/core`](../core) ได้แก่ เลขบัตรประชาชน, เบอร์โทร, อีเมล, เลขบัญชี, บัตรเครดิต, LINE user ID, ทะเบียนรถ, วันเกิด และเลขพาสปอร์ต และ audit event **ไม่มีค่าจริงอยู่ข้างใน**
 
-ใช้กับ Node 24 ขึ้นไป ทดสอบกับ eve **0.80.1** รองรับเฉพาะ eve 0.80.x · eve 1.x ซึ่งเป็นรุ่นที่ `npm install eve` ให้มาตอนนี้ยังไม่รองรับ ให้ติดตั้ง `eve@0.80.1` · ตั้งแต่ 0.2.0 peer dependency ระบุช่วงนี้ไว้ (`>=0.80.0 <0.81.0`)
+ใช้กับ Node 24 ขึ้นไป ทดสอบกับ eve **1.5.0** ตั้งแต่ 0.3.0 รองรับ eve 1.5 และรุ่น 1.x ที่ใหม่กว่า (peer dependency `>=1.5.0 <2.0.0`) ถ้ายังใช้ eve 0.80.x ให้ใช้ 0.2.0
 
 ## หลักความปลอดภัย
 
 | กฎ | บังคับใช้อย่างไร |
 |---|---|
 | ไม่มีอะไรลืมห่อโดยไม่รู้ตัว | `eve-pdpa-check` ได้ exit 1 ถ้า channel, model หรือ hook ไม่ได้ห่อ และ `pdpaHook` เตือนตอนรันเมื่อมีข้อความมาจาก channel ที่ไม่ได้ห่อ |
-| ไม่ใช้กับ eve รุ่นที่ไม่ได้ทดสอบ | `eve-pdpa-check` ไม่ผ่านถ้า eve ที่ติดตั้งไม่ใช่ 0.80.x |
+| ไม่ใช้กับ eve รุ่นที่ไม่ได้ทดสอบ | `eve-pdpa-check` ไม่ผ่านถ้า eve ที่ติดตั้งไม่ใช่ 1.5 หรือ 1.x ที่ใหม่กว่า และ `withPdpaGuard` ไม่ยอมห่อ channel ที่ส่งออกผ่าน event ที่แพ็กเกจไม่รู้จัก |
 | ไม่มี key สำหรับ dev หลุดไป production | ไม่ตั้ง key 2 ตัว `eve dev` จะใช้ key สำหรับ dev และบอกครั้งเดียว ส่วน production จะไม่ยอมเริ่ม · `eve-pdpa-check --production` ก็ไม่ผ่านถ้าไม่ได้ตั้ง key หรือ token store ที่ใช้ร่วมกัน |
 | ไม่มีทางเข้าที่ไม่ถูกตรวจ | request สร้าง session ที่มีข้อความพร้อม `callback` หรือ `operationId` ถูกปฏิเสธด้วย `400 pdpa_unsupported` แทนที่จะเข้า eve โดยไม่ถูกปิด |
 
@@ -76,7 +78,7 @@ tool otp_send ได้     0918887777                     ← ค่าจร�
 
 <!-- pdpa-install -->
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
 # แล้วใส่ค่า key 2 ตัวที่ eve add เขียนชื่อไว้ใน .env.local ตัวละ `openssl rand -hex 32`:
 # PDPA_HMAC_KEY=...
 # PDPA_SESSION_KEY=...
@@ -115,7 +117,7 @@ npx eve-pdpa-check                # channel, model, hook, รุ่นของ 
 npx eve-pdpa-check --production   # ตรวจ key ทั้งสองตัว และ token store ที่ใช้ร่วมกันด้วย
 ```
 
-ถ้า jsDelivr ล่ม ไฟล์เดียวกันอยู่ที่ `https://unpkg.com/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json`
+ถ้า jsDelivr ล่ม ไฟล์เดียวกันอยู่ที่ `https://unpkg.com/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json`
 
 ### ขึ้น Vercel
 
@@ -340,7 +342,7 @@ import { createPdpa } from '@eve-pdpa-extension/eve/guard'
 | channels | ไฟล์ใน `agent/channels/` ไม่ได้ห่อด้วย `pdpa.channel(` หรือ `withPdpaGuard(` |
 | model | `agent/agent.ts` ไม่มี `pdpa.model(` หรือ `guardModel(` |
 | hook | ไม่มีไฟล์ใน `agent/hooks/` ที่ default export เป็น `pdpa.hook` หรือ `pdpaHook(…)` |
-| eve | eve ที่ติดตั้งไม่ใช่ 0.80.x |
+| eve | eve ที่ติดตั้งไม่ใช่ 1.5 หรือ 1.x ที่ใหม่กว่า |
 | keys, store | ใช้ `--production` แล้วไม่ได้ตั้ง key หรือ token store ที่ใช้ร่วมกัน (ใน env หรือไฟล์ `.env`) |
 | defaultTools | เตือนอย่างเดียว เมื่อ `agent/agent.ts` ไม่ได้ตั้ง `defaultTools: false` |
 
@@ -358,32 +360,36 @@ exit 0 = ผ่าน · 1 = เจอปัญหา · 2 = ใช้คำส�
 | `onBlock({ reason, blockedBy })` | เรียกเมื่อข้อความถูก block เช่นใช้ส่งข้อความแจ้งลูกค้า |
 | `language` | ภาษาของข้อความแจ้ง `'th'` (ค่าตั้งต้น) |
 | `outbound` | `true` (ค่าตั้งต้น) ปิดสิ่งที่ channel โพสต์ · `false` ปล่อย handler ของ channel ไว้ตามเดิม |
-| `policy`, `allowRawTokensInOutput` | ใช้กับ HTTP channel ของ eve (ดูข้างล่าง) |
+| `policy`, `allowRawTokensInOutput` | ใช้กับ channel ที่จะแสดง token ตามที่เป็น (ดูข้างล่าง) |
 
 **ตรวจตรงไหนบ้าง**
 
 | ทางเข้า | ตรวจอะไร |
 |---|---|
-| `from(address).send()` ซึ่ง Slack, Teams, Telegram, Chat SDK bridge และ channel ที่เขียนเองใช้ | ข้อความ, `context` และ `title` |
+| `from(address).send()` ซึ่ง Slack, Teams, Telegram, Chat SDK bridge และ channel ที่เขียนเองใช้ | ข้อความ, `context`, `title`, `history` และ `answerText` |
+| `from(address).create()` สร้าง session จากบทสนทนาที่เก็บไว้ | `history` และ `title` |
 | `attachSession(id).send()`, `to(channel, target).send()`, `ctx.from().send()` ใน `receive` และ WebSocket route | เหมือนกัน |
-| `respond()` ของ handle เดียวกัน ที่ใช้ตอบการอนุมัติและคำถาม | คำตอบที่พิมพ์เองหรือหมายเหตุตอนกด cancel (`text`) และ `context` ส่วนการกดปุ่ม (`requestId`, `optionId`) ส่งผ่านตามเดิม |
-| HTTP channel ของ eve: `POST /eve/v1/session` และ `POST /eve/v1/session/:sessionId` | `message`, `inputResponses[].text` และ `clientContext` ใน JSON body |
+| `respond()` ของ handle เดียวกัน ที่ใช้ตอบการอนุมัติและคำถาม | คำตอบที่พิมพ์เองหรือหมายเหตุตอนกด cancel (`text`) และ `context` ส่วนการกดปุ่ม (`interactionId`, `optionId`) ส่งผ่านตามเดิม |
+| HTTP channel ของ eve: `POST /eve/v1/session` และ `POST /eve/v1/session/:sessionId` | `message`, `answers[].text` และ `clientContext` ใน JSON body |
 
 **เมื่อข้อความถูก block** ข้อความนั้นจะไม่ถูกส่งต่อ `onBlock` จะทำงาน แล้ว send จะ throw `PdpaBlockedError` (channel ของ eve จับไว้และเขียน log) ถ้าเป็น HTTP route ของ eve จะตอบ `422 { ok: false, code: "pdpa_blocked", error }` ถ้า token store ล่มก็ block เหมือนกัน แต่บอกเหตุผลอีกแบบ คำตอบของคำถามหรือการอนุมัติที่ถูก block ก็ทำแบบเดียวกัน และคำขอนั้นยังรอคำตอบอยู่ ผู้ใช้ตอบใหม่ได้
 
-**ปิดอะไรบ้างตอนขาออก** channel ของ eve โพสต์ข้อความจาก handler ซึ่งมีหนึ่งตัวต่อหนึ่งชนิด event `withPdpaGuard` จะปิดข้อความใน event (boundary `outbound`) ของทุก handler ที่ channel มี แล้วเรียก handler เดิมของ channel ด้วยข้อความที่ปิดแล้ว channel จึงโพสต์เหมือนตอนไม่มี guard ทุกอย่าง
+**ปิดอะไรบ้างตอนขาออก** channel ของ eve โพสต์ข้อความจาก handler ซึ่งมีหนึ่งตัวต่อหนึ่งชนิด event ของ session ทุก handler ที่โพสต์ข้อความจาก event ของตัวเอง `withPdpaGuard` จะปิดข้อความนั้น (boundary `outbound`) แล้วเรียก handler เดิมของ channel ด้วยข้อความที่ปิดแล้ว channel จึงโพสต์เหมือนตอนไม่มี guard ทุกอย่าง
 
 | event | ปิดอะไร |
 |---|---|
-| `message.completed` | คำตอบ และข้อความที่โมเดลพิมพ์ก่อนเรียก tool (Slack แสดงเป็นสถานะของ thread) |
-| `input.requested` | คำถาม ตัวเลือก และ input ของ tool ที่รออนุมัติ |
-| `input.resolved` | คำตอบที่พิมพ์เองซึ่งแสดงกลับบนการ์ด |
-| `actions.requested`, `action.partial`, `action.result` | label ที่ tool แสดงตอนทำงาน (ถ้า label สร้างจาก input ของ tool จะโชว์ token) |
-| `reasoning.completed` | ความคิดของโมเดลที่จบแล้ว |
+| `content.completed` | คำตอบ ข้อความที่โมเดลพิมพ์ก่อนเรียก tool (Slack แสดงเป็นสถานะของ thread) และความคิดของโมเดลที่จบแล้ว |
+| `call.requested`, `call.progress` | label ที่ tool แสดงตอนทำงาน และ input ของ tool (ถ้า label สร้างจาก input จะโชว์ token) |
+| `interaction.opened` | prompt, title และตัวเลือกของคำถามหรือการอนุมัติ และ input ของ tool ที่รออนุมัติ ส่วนลิงก์ sign-in คงไว้ตามเดิม |
+| `interaction.settled` | คำตอบที่พิมพ์เองซึ่งแสดงกลับบนการ์ด |
+| `turn.settled`, `session.ended` | ข้อความ error และคำแนะนำที่แสดงเมื่อ turn หรือ session ล้ม |
+| `content.delta` | ตัดทิ้ง เพราะค่าที่ถูกแบ่งอยู่ในสองชิ้นจะตรวจไม่เจอในชิ้นไหนเลย channel จะโพสต์คำตอบทั้งก้อนตอนจบ |
 
 token ที่รู้จักแสดงในรูปที่ตั้งไว้ใน `display` เช่น `xxx-xxx-7777` · token ที่ไม่รู้จักหรือเป็นของแชตอื่นกลายเป็น `[ข้อมูลที่ปิดไว้]` · ข้อความที่ policy สั่ง block ถูกแทนด้วยข้อความแจ้ง (ตาม `language`) · ถ้า guard ตอบไม่ได้ เช่น token store ล่ม จะไม่โพสต์อะไรเลย ส่วนที่ eve เก็บและ stream ไม่เปลี่ยน ประวัติของ session ยังมี token อยู่
 
-handler เหล่านี้อยู่ใน `adapter` ของ channel ซึ่ง eve ไม่ได้เขียนไว้ในเอกสาร (0.80.1) เทสต์ของแพ็กเกจรันมันบน eve จริง ถ้า eve รุ่นไหนเปลี่ยนโครงนี้ เทสต์จะล้ม ส่วน channel ที่ adapter ส่งออกผ่าน event ที่ eve 0.80.x ไม่มีเลย เช่น `interaction.opened` และ `interaction.settled` ของ eve 1.0.0-rc.1 จะ throw `ERR_PDPA_EVE_ADAPTER` ตอนห่อ แทนที่จะส่งคำตอบออกไปโดยไม่ได้ปิดข้อมูล
+**การ์ดที่สร้างจากประวัติ session** ตั้งแต่ eve 1.0 channel สำเร็จรูปสร้างการ์ดอนุมัติ การ์ดคำถาม การ์ดงาน และสถานะบางอย่างจากประวัติ session (`ctx.view`) ไม่ได้ใช้ข้อมูลใน event ประวัตินี้มีแค่สิ่งที่ guard ขาเข้า guard ของ tool และ guard ของโมเดลปล่อยผ่าน จึงไม่มีข้อมูลส่วนบุคคลไปถึงการ์ดเหล่านี้ แต่ token ไปถึงได้ และการ์ดจะแสดง `[tok:…]` ตามที่เป็น ดังนั้นการห่อ channel ที่มี handler พวกนี้ (`interaction.*`, `response.*`, `committed`, `model.*`, `turn.started`, `turn.paused`, `call.settled`) ด้วย policy ที่ tokenise จะ throw `ERR_PDPA_EVE_ADAPTER` เว้นแต่ตั้ง `allowRawTokensInOutput: true` ถ้า policy ปิดข้อมูลอย่างเดียว (mask) ไม่ต้องทำอะไร เพราะประวัติเก็บ `xxx-xxx-7777` อยู่แล้ว
+
+handler เหล่านี้อยู่ใน `adapter` ของ channel ซึ่ง eve ไม่ได้เขียนไว้ในเอกสาร (1.5.0) เทสต์ของแพ็กเกจรันมันบน eve จริง ถ้า eve รุ่นไหนเปลี่ยนโครงนี้ เทสต์จะล้ม ทุก handler ต้องเป็นหนึ่งในที่ระบุไว้ที่นี่ channel ที่มี handler ของ event อื่น เช่น event ที่ eve รุ่นหลังเพิ่มเข้ามา จะ throw `ERR_PDPA_EVE_ADAPTER` ตอนห่อ แทนที่จะส่งออกไปโดยไม่ได้ปิดข้อมูล
 
 **HTTP channel ของ eve กับ token** channel นี้ stream คำตอบออกไปตามที่โมเดลเขียน ถ้าโมเดลพิมพ์ `[tok:…]` ซ้ำ ผู้เรียกจะเห็น token นั้น ดังนั้นการห่อ channel นี้ด้วย policy ที่มี `tokenise` จะ throw เว้นแต่ตั้ง `allowRawTokensInOutput: true` ซึ่งควรใช้ในเครื่องเท่านั้น
 
@@ -430,9 +436,9 @@ description, schema, approval และ label ของ tool คงเดิม 
 
 | event | hook ทำอะไร |
 |---|---|
-| `message.received` | เก็บ pdpa id ของ session ไว้ให้ tool, model และ channel ใช้ และยกเลิก turn ถ้าข้อความมีข้อมูลที่ policy สั่ง block หรือมีประเภทที่อยู่ใน `blockOn` |
-| `session.completed`, `session.failed` | เรียก `guard.endSession` เพื่อลบ token ของแชตนั้น |
-| `reset` ของ eve | ไม่ส่ง event มาให้ hook token พวกนั้นจะหมดอายุเองตาม `ttlSec` |
+| `delivery.consumed` | เก็บ pdpa id ของ session ไว้ให้ tool, model และ channel ใช้ และยกเลิก turn ถ้าสิ่งที่ผู้ใช้ส่ง (หรือประวัติที่แนบมา) มีข้อมูลที่ policy สั่ง block หรือมีประเภทที่อยู่ใน `blockOn` |
+| `session.ended` | เรียก `guard.endSession` เพื่อลบ token ของแชตนั้น |
+| session ที่ถูกล้างโดยไม่ได้จบ | ไม่ส่ง event มาให้ hook token พวกนั้นจะหมดอายุเองตาม `ttlSec` |
 
 **channel ที่ลืมห่อ** channel ที่ห่อแล้วจะส่งข้อความที่ปิดข้อมูลแล้วให้ eve ถ้า hook ยังเจอข้อมูลส่วนบุคคลในข้อความที่ eve บันทึก แปลว่าข้อความนั้นมาทาง channel ที่ไม่ได้ห่อ (ข้อมูลที่ตั้งเป็น `flag` ไม่นับ เพราะตั้งใจปล่อยผ่าน) เมื่อเจอ hook จะทำอย่างนี้
 
@@ -464,7 +470,8 @@ conversation = "<channelName>:<address>"   หรือ   "session:<eve session 
 ## ข้อจำกัดที่ควรรู้
 
 - **HTTP channel ของ eve ไม่ถูกปิดตอนขาออก** channel นี้ stream ทุก event ตามที่โมเดลเขียน หน้าเว็บที่ใช้ `useEveAgent` และ client อื่นของ `/eve/v1/session/:id/stream` จึงเห็น token ตามที่เขียน ส่วน channel อื่น ทั้งของ eve และที่เขียนเอง ถูกปิดตรงที่โพสต์
-- **ชิ้นข้อความที่ stream ไม่ถูกปิด** Slack ใช้ `message.appended` แค่นับตัวอักษร ไม่ได้โพสต์ แต่ `reasoning.appended` อาจแสดงความคิดของโมเดลบางส่วนเป็นสถานะของ thread จนกว่าความคิดที่จบแล้ว (ปิดแล้ว) จะมาแทน token ในนั้นเป็นแค่ token ไม่ใช่ค่าจริง
+- **ชิ้นข้อความที่ stream ถูกตัดทิ้ง** เมื่อห่อแล้ว Slack จะไม่แสดงสถานะ "Writing a reply…" และความคิดของโมเดลระหว่างพิมพ์ ส่วน Chat SDK channel ที่ตั้ง `streaming: true` จะโพสต์คำตอบครั้งเดียวตอนจบ
+- **การ์ดที่สร้างจากประวัติ session แสดง token ตามที่เป็น** เมื่อใช้ policy ที่ tokenise จึงต้องตั้ง `allowRawTokensInOutput: true` ถ้าจะใช้แบบนั้น (ดู [`withPdpaGuard`](#withpdpaguardchannel-options))
 - **การเตือน channel ที่ลืมห่อเห็นแค่ข้อความ** `pdpaHook` ไม่ได้รับ event ของคำตอบคำถามหรือการอนุมัติ คำตอบที่มาทาง channel ที่ไม่ได้ห่อจึงไม่ถูกเตือน
 - **token ที่ออกระหว่างส่งต่องานด้วย `to()` แลกกลับไม่ได้** ใน session ของ channel ปลายทาง
 - **subagent มี session state ของตัวเอง** tool ใน subagent แลก token ของ agent หลักไม่ได้
@@ -477,7 +484,7 @@ conversation = "<channelName>:<address>"   หรือ   "session:<eve session 
 ## สิ่งที่ต้องมี
 
 - Node 24 ขึ้นไป
-- eve 0.80.1 (รุ่นที่ทดสอบแล้ว)
+- eve 1.5.0 (รุ่นที่ทดสอบแล้ว) รองรับ 1.5 และ 1.x ที่ใหม่กว่า ถ้าใช้ eve 0.80.x ให้ใช้ 0.2.0
 - AI SDK 7 (`ai` เป็น peer dependency เหมือนของ eve)
 
 ## แจ้งช่องโหว่

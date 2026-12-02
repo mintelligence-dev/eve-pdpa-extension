@@ -231,7 +231,7 @@ describe('Thai national ID checksum', () => {
       }
     }
     // Not 100%: folding 11 possible remainders into 10 digits collapses two of
-    // them onto the same check digit. Documented in bench/README.md.
+    // them onto the same check digit. Documented in tools/bench/README.md.
     expect(caught / tried).toBeGreaterThan(0.95)
   })
 })

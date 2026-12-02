@@ -18,10 +18,10 @@
     "check": "eve-pdpa-check"
   },
   "dependencies": {
-    "@eve-pdpa-extension/eve": "^0.2.0",
-    "@vercel/connect": "2.5.2",
-    "ai": "^7.0.137",
-    "eve": "0.80.1",
+    "@eve-pdpa-extension/eve": "^0.4.0",
+    "@vercel/connect": "2.9.6",
+    "ai": "^7.0.185",
+    "eve": "1.5.0",
     "zod": "4.6.6"
   },
   "devDependencies": {

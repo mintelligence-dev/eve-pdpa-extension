@@ -279,70 +279,77 @@ describe('pdpa.tool — purpose', () => {
 describe('withPdpaGuard — eve adapters it cannot mask (U-ADP-1, U-ADP-2)', () => {
   const route = { method: 'POST' as const, path: '/in', handler: async () => new Response() }
   const opts = { guard: null as never, sessionKey: SESSION_KEY, channelName: 'chat' }
-  const pdpa = () => createPdpa({ policy: TOKENISE, env: KEYS, ...quiet })
+  const tokenising = () => createPdpa({ policy: TOKENISE, env: KEYS, ...quiet })
+  const masking = () => createPdpa({ policy: MASK, env: KEYS, ...quiet })
 
-  // The event handlers of eve 1.0.0-rc.1's Telegram channel, as installed from npm.
-  const RC1_TELEGRAM = [
-    'session.ended',
-    'turn.started',
-    'turn.settled',
-    'content.completed',
-    'call.requested',
-    'interaction.opened',
-    'interaction.settled',
-  ]
-
-  it('throws, with a code and the eve version, for an adapter shaped like eve 1.0.0-rc.1', () => {
-    const rc1 = {
-      routes: [route],
-      adapter: { kind: 'chat', ...Object.fromEntries(RC1_TELEGRAM.map((k) => [k, () => {}])) },
-    }
-    for (const wrap of [
-      () => withPdpaGuard(rc1, { ...opts, guard: pdpa().guard }),
-      () => pdpa().channel(rc1, 'chat'),
+  it('throws, with a code and the eve version, for a handler of an event it does not know', () => {
+    // eve 0.80's reply event, and one a later eve might add: neither is masked here.
+    for (const adapter of [
+      { kind: 'chat', 'message.completed': () => {} },
+      { kind: 'chat', 'content.completed': () => {}, 'content.annotated': () => {} },
     ]) {
-      const error = thrown(wrap)
-      expect(error).toBeInstanceOf(PdpaConfigError)
-      expect(error?.code).toBe('ERR_PDPA_EVE_ADAPTER')
-      expect(error?.message).toContain('0.80.x')
-      expect(error?.message).toMatch(/eve (\d+\.\d+\.\d+|unknown)/)
+      const channel = { routes: [route], adapter }
+      for (const wrap of [
+        () => withPdpaGuard(channel, { ...opts, guard: masking().guard, policy: MASK }),
+        () => masking().channel(channel, 'chat'),
+      ]) {
+        const error = thrown(wrap)
+        expect(error).toBeInstanceOf(PdpaConfigError)
+        expect(error?.code).toBe('ERR_PDPA_EVE_ADAPTER')
+        expect(error?.message).toContain('eve 1.5')
+        expect(error?.message).toMatch(/eve (\d+\.\d+\.\d+|unknown)/)
+      }
     }
   })
 
-  it('does not throw for eve 0.80.1 channels: built-in, events only, or posting nothing', async () => {
+  it('does not throw for eve 1.5 channels under a masking policy: built-in, events only, or posting nothing', async () => {
     const { defineChannel, POST } = await import('eve/channels')
     const { telegramChannel } = await import('eve/channels/telegram')
     const { eveChannel } = await import('eve/channels/eve')
-    const { guard } = pdpa()
+    const { guard } = masking()
     const eventsOnly = defineChannel({
       routes: [POST('/in', async () => new Response())],
-      events: { 'message.completed': () => {} },
+      events: { 'content.completed': () => {} },
     })
     const silent = defineChannel({ routes: [POST('/in', async () => new Response())] })
     for (const channel of [eventsOnly, silent, telegramChannel({})]) {
-      expect(thrown(() => withPdpaGuard(channel, { ...opts, guard }))).toBeNull()
+      expect(thrown(() => withPdpaGuard(channel, { ...opts, guard, policy: MASK }))).toBeNull()
+      expect(thrown(() => masking().channel(channel, 'chat'))).toBeNull()
     }
     expect(
-      thrown(() => pdpa().channel(eveChannel({ auth: [] }), { allowRawTokensInOutput: true })),
+      thrown(() =>
+        tokenising().channel(eveChannel({ auth: [] }), { allowRawTokensInOutput: true }),
+      ),
     ).toBeNull()
   })
 
-  it('does not throw for 0.80.x events that post no text, or an unused name beside a masked one', () => {
-    const { guard } = pdpa()
-    for (const adapter of [
-      { 'turn.started': () => {}, 'turn.failed': () => {} },
-      { 'message.completed': () => {}, 'content.completed': () => {} },
-    ]) {
-      expect(
-        thrown(() => withPdpaGuard({ routes: [route], adapter }, { ...opts, guard })),
-      ).toBeNull()
-    }
+  it('refuses a tokenising policy on a channel that builds cards from the session record, unless raw tokens are allowed', async () => {
+    const { defineChannel, POST } = await import('eve/channels')
+    const { telegramChannel } = await import('eve/channels/telegram')
+    const replyOnly = defineChannel({
+      routes: [POST('/in', async () => new Response())],
+      events: { 'content.completed': () => {} },
+    })
+    // Replies come from the event, which the guard masks: a tokenising policy is fine.
+    expect(thrown(() => tokenising().channel(replyOnly, 'chat'))).toBeNull()
+    // Telegram's approval and question cards come from the record.
+    const error = thrown(() => tokenising().channel(telegramChannel({}), 'telegram'))
+    expect(error?.code).toBe('ERR_PDPA_EVE_ADAPTER')
+    expect(error?.message).toContain('interaction.opened')
+    expect(
+      thrown(() =>
+        tokenising().channel(telegramChannel({}), {
+          channelName: 'telegram',
+          allowRawTokensInOutput: true,
+        }),
+      ),
+    ).toBeNull()
   })
 
   it('outbound: false skips the check, as it skips the masking', () => {
-    const rc1 = { routes: [route], adapter: { 'interaction.opened': () => {} } }
+    const old = { routes: [route], adapter: { 'message.completed': () => {} } }
     expect(
-      thrown(() => withPdpaGuard(rc1, { ...opts, guard: pdpa().guard, outbound: false })),
+      thrown(() => withPdpaGuard(old, { ...opts, guard: masking().guard, outbound: false })),
     ).toBeNull()
   })
 })

@@ -1,0 +1,19 @@
+{
+  "name": "@eve-pdpa-extension/consumer-eve",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@eve-pdpa-extension/core": "workspace:*",
+    "@eve-pdpa-extension/eve": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "ai": "7.0.185",
+    "eve": "1.5.0",
+    "typescript": "7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

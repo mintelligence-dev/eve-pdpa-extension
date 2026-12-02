@@ -27,7 +27,7 @@ export default defineConfig(
       failOnWarn: true,
       // C1 + C5, enforced by the build itself rather than by a script.
       // Note: tsdown documents that require() in CJS output is NOT covered here.
-      // scripts/assert-no-node-builtins.mjs closes that gap.
+      // tools/scripts/assert-no-node-builtins.mjs closes that gap.
       deps: { onlyBundle: [], onlyImport: [] },
       outputOptions: { comments: { legal: true, annotation: true, jsdoc: false } },
       outExtensions: ({ format }) => ({

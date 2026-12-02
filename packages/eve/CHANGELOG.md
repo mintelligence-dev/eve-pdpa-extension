@@ -5,6 +5,28 @@
 - Health data (`HEALTH`, PDPA section 26) is read: `createPdpa` passes core's health word list, so a policy rule for `HEALTH`, or `onUnmapped`, applies to it. Audit events are `schemaVersion: "2.1"` (core).
 - A blocked message names health data as `ข้อมูลสุขภาพ` / `health information`.
 
+## 0.4.0
+
+Built on core 0.3.0. No source in this package changed: it now depends on `@eve-pdpa-extension/core` `^0.3.0` instead of `^0.2.0`. This is a minor release, not a patch, because what an agent sees changes.
+
+- **Breaking:** three new entity types, `PROMPTPAY`, `ADDRESS` and `PERSON_NAME`. A policy that does not name them, such as the one `eve add` writes, redacts them through `onUnmapped`, so names and postal addresses in a message are now hidden where 0.3.0 let them through: `ผมชื่อนายสมชาย ใจดี` reaches the model as `ผมชื่อ[ชื่อ]`. Name them in the policy to choose another action. The policy's `entitySet` is recorded in audit events and does not select detectors.
+- **Fixed:** an email address followed by a question or exclamation mark, a possessive, or Markdown (`somchai@example.com?`, `somchai@example.com's`, `**somchai@example.com**`) was passed through unmasked. The bold case is the one a model writes in a reply.
+- **Fixed:** a long run of digits and separators no longer takes seconds to scan.
+- `eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite` installs this version. eve 0.3.0 stays on core 0.2.x.
+
+## 0.3.0
+
+Built on core 0.2.0. **For eve 1.5 and later 1.x.** eve 0.80.x stays on 0.2.0.
+
+- **Breaking:** the `eve` peer dependency is `>=1.5.0 <2.0.0`, and `eve-pdpa-check` passes eve 1.5 and later 1.x instead of 0.80.x. Every masking path moved to eve 1.x's session events (stream v27).
+- **Inbound:** besides the message, `context` and `title`, a send's `history` and `answerText` are masked, and so are the `history` and `title` of `from(address).create()`. Answers are `{ interactionId, optionId?, text? }` and eve's HTTP follow-up takes them as `answers`; their free text is masked as before.
+- **pdpaHook** handles `delivery.consumed` (it reads the recorded parts, and any history the delivery brought) and `session.ended`. Its type is `HookDefinition<PdpaHookEvent>`; `PdpaHookEvent` is exported.
+- **Outbound:** `content.completed` (the reply, narration and finished reasoning), `call.requested` and `call.progress` (tool labels and input), `interaction.opened` (prompt, title, choices and the gated call's input; a sign-in link is left as it is), `interaction.settled` (a typed answer shown back), and `turn.settled` and `session.ended` (error message and hint) are masked before the channel posts them.
+- **Outbound:** streamed fragments (`content.delta`) are dropped, because a value split across two fragments cannot be found in either. Slack no longer shows "Writing a reply…" or live reasoning, and a Chat SDK channel with `streaming: true` posts the reply once, when it completes.
+- **The adapter check is an allowlist.** Every handler on a channel's adapter must be one this package masks, drops, or knows to post only from the session record. Any other event, such as one a later eve adds, throws `ERR_PDPA_EVE_ADAPTER` when the channel is wrapped.
+- **Cards built from the session record.** eve 1.x builds approval, question and task cards from the session record (`ctx.view`), which holds tokens, not their display form. Under a policy that tokenises, wrapping a channel with such handlers throws `ERR_PDPA_EVE_ADAPTER` unless `allowRawTokensInOutput: true`. A policy that only masks is not affected.
+- `eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.3.0/r/pdpa.json --overwrite` installs this version.
+
 ## 0.2.0
 
 Built on core 0.2.0.

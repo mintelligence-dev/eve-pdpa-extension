@@ -245,7 +245,7 @@ Every time the guard runs, it calls `onAudit` with one event:
 
 ## Running more than one process
 
-By default, tokens live in the memory of a single process. If you run several processes or pods, they need a shared store. Example with Redis ([node-redis](https://github.com/redis/node-redis) v4):
+By default, tokens live in the memory of a single process. If you run several processes or pods, they need a shared store. Example with Redis ([node-redis](https://github.com/redis/node-redis) v6):
 
 ```ts
 import { createGuard, type TokenStore } from '@eve-pdpa-extension/core'

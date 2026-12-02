@@ -58,15 +58,15 @@
     "@eve-pdpa-extension/core": "workspace:^"
   },
   "scripts": {
-    "prepack": "node ../../scripts/copy-legal.mjs",
+    "prepack": "node ../../tools/scripts/copy-legal.mjs",
     "build": "tsdown",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
     "@types/express": "5.0.6",
-    "express": "5.2.1",
-    "hono": "4.13.17",
-    "tsdown": "0.23.0",
-    "typescript": "5.9.3"
+    "express": "5.3.0",
+    "hono": "4.13.23",
+    "tsdown": "0.23.7",
+    "typescript": "7.0.2"
   }
 }

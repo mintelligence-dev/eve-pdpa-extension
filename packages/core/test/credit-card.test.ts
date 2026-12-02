@@ -9,7 +9,7 @@ const CTX: DetectContext = { sessionId: 'test', boundary: 'inbound' }
 
 /**
  * Published scheme test numbers. They pass Luhn and carry real issuer prefixes
- * but are not issued to anyone, which is what fixtures/ATTESTATION.md requires.
+ * but are not issued to anyone, which is what tools/fixtures/ATTESTATION.md requires.
  */
 const VISA = '4111111111111111'
 const MASTERCARD = '5555555555554444'

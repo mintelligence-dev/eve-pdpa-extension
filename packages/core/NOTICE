@@ -17,4 +17,4 @@ Algorithms implemented from public specifications:
     this file does not need to carry another project's licence.
 
 Datasets bundled with the library record their source and licence in
-data/LICENCES.md.
+docs/data-licences.md.

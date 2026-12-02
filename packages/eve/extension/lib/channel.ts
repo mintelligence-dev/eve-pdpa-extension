@@ -19,12 +19,7 @@
  */
 import type { CompiledPolicy } from '@eve-pdpa-extension/core'
 import type { UserContent } from 'ai'
-import type {
-  ChannelReceiveContext,
-  RouteDefinition,
-  RouteHandlerArgs,
-  Session,
-} from 'eve/channels'
+import type { ChannelReceiveContext, RouteDefinition, RouteHandlerArgs } from 'eve/channels'
 import {
   checkFiles,
   checkGuard,
@@ -58,10 +53,13 @@ export interface WithPdpaGuardOptions extends EveGuardOptions {
    */
   readonly policy?: CompiledPolicy
   /**
-   * eve's HTTP channel streams the model's reply as written, so a token the
-   * model repeats — `[tok:…]` — reaches the person as is. A tokenising policy
-   * on that channel is refused unless this is true. Set it for local use only:
-   * `eve dev`, the terminal UI, tests.
+   * Some posts show a token the model repeats — `[tok:…]` — as it is: eve's
+   * HTTP channel streams the model's reply as written, and since eve 1.0 the
+   * built-in channels build approval, question and task cards from the session
+   * record, which holds tokens rather than their display form. A tokenising
+   * policy on such a channel is refused unless this is true. No personal data
+   * is shown either way: only the token. Set it for local use (`eve dev`, the
+   * terminal UI, tests), or where showing a token in a card is acceptable.
    */
   readonly allowRawTokensInOutput?: boolean
   /**
@@ -77,16 +75,11 @@ export interface GuardableChannel {
   readonly routes: readonly RouteDefinition<any>[]
   /** What the channel posts from: one handler per event type. Not in eve's documentation (0.80.1). */
   readonly adapter?: object
-  readonly receive?: ((input: any, ctx: ChannelReceiveContext<any>) => Promise<Session>) | undefined
+  readonly receive?: ((input: any, ctx: ChannelReceiveContext<any>) => Promise<unknown>) | undefined
 }
 
 type Passed = Extract<DeliveryResult, { blocked: false }>
 type Scan = (input: Delivery, conversation: string) => Promise<DeliveryResult>
-
-interface Sendable {
-  send(message: UserContent, options: any): Promise<unknown>
-  respond?(responses: any, options: any): Promise<unknown>
-}
 
 const TOKENS_IN_OUTPUT =
   "withPdpaGuard: this policy tokenises, and eve's HTTP channel streams the model's reply as written — " +
@@ -98,20 +91,46 @@ export function policyTokenises(policy: CompiledPolicy | undefined): boolean {
   return Object.values(policy?.entities ?? {}).some((rule) => rule?.action === 'tokenise')
 }
 
-function field(options: unknown, name: 'context' | 'title'): any {
+function field(options: unknown, name: 'context' | 'title' | 'history' | 'answerText'): any {
   return typeof options === 'object' && options !== null
     ? (options as Record<string, unknown>)[name]
     : undefined
 }
 
-/** The caller's options, with `context` and `title` swapped for their masked copies. */
+/**
+ * The free text a send carries besides the message, as one list of strings:
+ * `context`, then each `history` message's text (eve 1.x), then `answerText`
+ * (eve 1.x: what the person typed, when `message` wraps it). Scanned as the
+ * delivery's context, then put back where each came from by `withMasked`.
+ */
+function extraTexts(options: unknown): string[] | undefined {
+  const context = field(options, 'context')
+  const history = field(options, 'history')
+  const answerText = field(options, 'answerText')
+  if (context === undefined && history === undefined && answerText === undefined) return undefined
+  return [
+    ...(Array.isArray(context) ? context : []),
+    ...(Array.isArray(history)
+      ? history.map((m: { text?: unknown }) => String(m?.text ?? ''))
+      : []),
+    ...(typeof answerText === 'string' ? [answerText] : []),
+  ]
+}
+
+/** The caller's options, with every free text swapped for its masked copy. */
 function withMasked<O>(options: O, out: Passed): O {
   if (typeof options !== 'object' || options === null) return options
-  return {
-    ...options,
-    ...(out.context === undefined ? {} : { context: out.context }),
-    ...(out.title === undefined ? {} : { title: out.title }),
+  const o = options as Record<string, any>
+  const masked = [...(out.context ?? [])]
+  const next: Record<string, unknown> = { ...o }
+  if (Array.isArray(o.context)) next.context = masked.splice(0, o.context.length)
+  if (Array.isArray(o.history)) {
+    const texts = masked.splice(0, o.history.length)
+    next.history = o.history.map((m: object, i: number) => ({ ...m, text: texts[i] ?? '' }))
   }
+  if (typeof o.answerText === 'string') next.answerText = masked.shift() ?? ''
+  if (out.title !== undefined) next.title = out.title
+  return next as O
 }
 
 async function notify(onBlock: EveGuardOptions['onBlock'], out: DeliveryResult): Promise<unknown> {
@@ -125,8 +144,8 @@ async function notify(onBlock: EveGuardOptions['onBlock'], out: DeliveryResult):
 }
 
 /**
- * The free text of a list of input responses — `{ requestId, optionId?, text? }`,
- * eve 0.80.1 — with where each sits. A pressed button carries only ids: nothing
+ * The free text of a list of answers — `{ interactionId, optionId?, text? }`,
+ * eve 1.x — with where each sits. A pressed button carries only ids: nothing
  * to scan. eve validates the shape; what is not a response is left to it.
  */
 function answerTexts(responses: unknown): { at: number; text: string }[] {
@@ -161,44 +180,57 @@ function blockedError(out: Extract<DeliveryResult, { blocked: true }>, failure: 
   return new PdpaBlockedError(out.reason, failure === undefined ? undefined : { cause: failure })
 }
 
-function guardSend<H extends Sendable>(
+function guardSend<H>(
   handle: H,
   scan: Scan,
   onBlock: EveGuardOptions['onBlock'],
   conversation: string,
 ): H {
+  const h = handle as any
   return {
-    ...handle,
+    ...h,
     // A blocked message never reaches the original send: nothing is recorded.
     send: async (message: UserContent, options: unknown) => {
       const out = await scan(
-        { message, context: field(options, 'context'), title: field(options, 'title') },
+        { message, context: extraTexts(options), title: field(options, 'title') },
         conversation,
       )
       if (out.blocked) throw blockedError(out, await notify(onBlock, out))
-      return handle.send(out.message, withMasked(options, out))
+      return h.send(out.message, withMasked(options, out))
     },
+    // eve 1.x: a session created without a turn can start with earlier
+    // conversation (`history`) and a `title`, both kept in the session.
+    ...(typeof h.create === 'function'
+      ? {
+          create: async (options: unknown) => {
+            const context = extraTexts(options)
+            const title = field(options, 'title')
+            if (context === undefined && title === undefined) return h.create(options)
+            const out = await scan({ message: [], context, title }, conversation)
+            if (out.blocked) throw blockedError(out, await notify(onBlock, out))
+            return h.create(withMasked(options, out))
+          },
+        }
+      : {}),
     // An answer typed into a question, or a note left with a denial, is free
     // text eve records and the model reads. A blocked one is never sent: the
     // request stays open, so the person can answer again.
-    ...(typeof handle.respond === 'function'
+    ...(typeof h.respond === 'function'
       ? {
-          respond: async (responses: unknown, options: unknown) => {
-            const texts = answerTexts(responses)
+          respond: async (answers: unknown, options: unknown) => {
+            const texts = answerTexts(answers)
             const context = field(options, 'context')
-            if (texts.length === 0 && context === undefined) {
-              return handle.respond?.(responses, options)
-            }
+            if (texts.length === 0 && context === undefined) return h.respond(answers, options)
             const out = await scan({ message: answerParts(texts), context }, conversation)
             if (out.blocked) throw blockedError(out, await notify(onBlock, out))
-            return handle.respond?.(
-              withAnswers(responses as unknown[], texts, out.message),
+            return h.respond(
+              withAnswers(answers as unknown[], texts, out.message),
               withMasked(options, out),
             )
           },
         }
       : {}),
-  }
+  } as H
 }
 
 // ---- eve's HTTP channel ----------------------------------------------------
@@ -254,7 +286,7 @@ interface HttpGuard {
 let warnedTokens = false
 
 /**
- * Reads `message` — or, in its place, the free text of `inputResponses` — and
+ * Reads `message` — or, in its place, the free text of `answers` — and
  * `clientContext`, masks them for eve session `sessionId`, and says what to send.
  */
 async function maskBody(
@@ -272,8 +304,8 @@ async function maskBody(
   }
   const contextStrings: string[] = []
   stringsIn(fields.clientContext, contextStrings)
-  // eve takes one of `message` and `inputResponses`, and refuses a body with both.
-  const answers = message === undefined ? answerTexts(fields.inputResponses) : []
+  // eve takes one of `message` and `answers`, and refuses a body with both.
+  const answers = message === undefined ? answerTexts(fields.answers) : []
 
   let out: DeliveryResult
   try {
@@ -311,7 +343,7 @@ async function maskBody(
   const body: Record<string, unknown> = { ...fields }
   if (message !== undefined) body.message = out.message
   if (answers.length > 0) {
-    body.inputResponses = withAnswers(fields.inputResponses as unknown[], answers, out.message)
+    body.answers = withAnswers(fields.answers as unknown[], answers, out.message)
   }
   if (fields.clientContext !== undefined) {
     body.clientContext = replaceStrings(fields.clientContext, () => masked[i++] ?? '')
@@ -419,7 +451,7 @@ function guardedFollowUp(followUp: Handler, http: HttpGuard): Handler {
       fields === null ||
       (fields.message === undefined &&
         fields.clientContext === undefined &&
-        answerTexts(fields.inputResponses).length === 0)
+        answerTexts(fields.answers).length === 0)
     ) {
       return followUp(request, args)
     }
@@ -470,7 +502,12 @@ export function withPdpaGuard<C extends GuardableChannel>(
   if (isEveHttp && policyTokenises(options.policy) && options.allowRawTokensInOutput !== true) {
     throw new TypeError(TOKENS_IN_OUTPUT)
   }
-  if (channel.adapter !== undefined && options.outbound !== false) checkAdapter(channel.adapter)
+  if (channel.adapter !== undefined && options.outbound !== false) {
+    checkAdapter(channel.adapter, {
+      tokenises: policyTokenises(options.policy),
+      allowRawTokensInOutput: options.allowRawTokensInOutput === true,
+    })
+  }
 
   const scan: Scan = async (input, conversation) =>
     scanDelivery(input, {

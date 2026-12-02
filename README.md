@@ -18,7 +18,7 @@ Detect and protect Thai personal data before it reaches an AI model, an AI agent
   </picture>
 </a>
 
-**[Try it in your browser →](https://eve-pdpa-extension.vercel.app)** The real library runs in the page. Nothing to install, and nothing you type leaves your browser.
+**[Try it in your browser →](https://eve-pdpa-extension.vercel.app)** The real library runs in the page: nothing to install, and nothing you type leaves your browser. The last step, [คุยกับ agent](https://eve-pdpa-extension.vercel.app/#s11), talks to a real eve agent wrapped with this package, and shows what the model, the tool and the customer each saw.
 
 Or deploy the example eve agent to your own Vercel account. The button asks for two keys and creates the Redis token store ([what each setting does](examples/pdpa-agent#deploy-to-vercel)):
 
@@ -32,11 +32,11 @@ Or deploy the example eve agent to your own Vercel account. The button asks for 
 |---|---|---|---|
 | [`packages/core`](packages/core) | The library your app calls on every message: detection, the six actions, tokens, audit. Zero dependencies | Node 18.18+, Deno, Bun, Cloudflare Workers, browsers | `npm install @eve-pdpa-extension/core` |
 | [`packages/cli`](packages/cli) | Scans old chat exports (JSONL, CSV, LINE OA) and checks a policy file, without writing code | Node 18.18+ | `npx @eve-pdpa-extension/cli scan chats.csv` |
-| [`packages/eve`](packages/eve) | An adapter for [eve](https://eve.dev) agents: wraps every channel, the model, the tools and the session | Node 24+, eve 0.80.x | `eve add` (see [Quick start](#quick-start)) |
-| [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet · coming in 0.3 |
+| [`packages/eve`](packages/eve) | An adapter for [eve](https://eve.dev) agents: wraps every channel, the model, the tools and the session | Node 24+, eve 1.5+ | `eve add` (see [Quick start](#quick-start)) |
+| [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet |
 | [`packages/mcp`](packages/mcp) | An MCP server with `pdpa_scan` and `pdpa_redact`, so an AI agent (Claude Code, Claude Desktop, Cursor) can find and hide personal data before text leaves it | Node 20+ | Not on npm yet |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | A complete eve agent for a Thai shop, set up with `eve add` | Your machine, or Vercel | `npm run dev` · [deploy your own](examples/pdpa-agent#deploy-to-vercel) |
-| [`apps/demo`](apps/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app) | Your browser | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
+| [`examples/demo`](examples/demo) | The live demo, built with Next.js and [Mintel UI](https://mintel-ui.vercel.app), with the eve agent its last step talks to | Your browser · the agent on Vercel | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
 
 All of them detect and mask with the same code in `packages/core`.
 
@@ -71,16 +71,16 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 | Blocked text does not leak | `block` always returns `text: ''`, so forgetting to check `outcome` still sends nothing. |
 | A broken token store fails closed | If tokens cannot be stored, the message is blocked rather than passed through. |
 | core cannot reach the network | No dependencies, no `node:` builtins, no network calls. Enforced by `pnpm gates` and a Deno smoke test run with no permissions. |
-| No real data in the repo | Every file under `fixtures/` must be listed in `fixtures/ATTESTATION.md` as synthetic. |
+| No real data in the repo | Every file under `tools/fixtures/` must be listed in `tools/fixtures/ATTESTATION.md` as synthetic. |
 
 ## Quick start
 
 ### Protect an eve agent
 
-Needs Node 24 or later and an eve 0.80.x agent (`npx eve@0.80.1 init my-agent`).
+Needs Node 24 or later and an eve agent on eve 1.5 or a later 1.x (`npx eve@latest init my-agent`). For eve 0.80.x, use `@eve-pdpa-extension/eve@0.2.0`.
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.2.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
 ```
 
 This writes a policy, wraps the channel and adds the session hook. Then wrap your model in `agent/agent.ts` and set two keys. The [eve README](packages/eve/README.md#install-in-3-steps) has the three steps; [`examples/pdpa-agent`](examples/pdpa-agent) is a finished agent made exactly this way.
@@ -123,7 +123,7 @@ It reports what personal data the file holds, per type and line, and never print
 
 - Names and addresses are found only when something points to them: a name needs a title (นาย, นางสาว, a rank, Mr, Dr …), an introduction ("ผมชื่อ", "my name is"), a form label, or to be the answer to a question that asked for one · an address must hold three kinds of part (house number, soi, tambon, amphoe, province, postcode), or two with a word such as "ที่อยู่" or "address" · a bare name in the middle of a sentence, a nickname, and a place named with no labels are not found (that needs NER).
 - Bank accounts, phone numbers without a leading 0, license plates, dates of birth and passport numbers need a cue word such as "เลขบัญชี" or "วันเกิด", or the other side's question passed as `context`.
-- eve: only **eve 0.80.x** is supported; eve 1.x, which `npm install eve` gives today, is not yet. eve's HTTP channel is not masked on the way out.
+- eve: eve 1.5 and later 1.x are supported (eve 0.80.x with 0.2.0). eve's HTTP channel is not masked on the way out, and under a tokenising policy the approval and question cards eve builds from the session record show a token as it is.
 - Accuracy figures come from synthetic data, so they are an upper bound, not what you will see in production.
 
 The full lists are under Known limitations in the [core](packages/core/README.md#known-limitations) and [eve](packages/eve/README.md#known-limitations) READMEs.
@@ -132,38 +132,48 @@ The full lists are under Known limitations in the [core](packages/core/README.md
 
 No versions are promised, and the order may change.
 
-- **eve 1.x.**
 - **Masking eve's HTTP channel on the way out.**
 - **Policy files from disk** (`@eve-pdpa-extension/policy`): YAML and full validation. Node only, so it stays out of the zero-dependency core.
 - **Name detection with an NER model** (`@eve-pdpa-extension/ner`), kept out of core because a model is hundreds of MB. No model is chosen yet; every candidate's licence has to be checked first.
 
-### Release 0.3 status (sensitive data and more runtimes)
+### Release 0.3
 
-0.3 is not released. This table says what is started, what can start, and what cannot, from what has been measured.
+core and cli 0.3.0 bring:
+
+| Item | Where | Notes |
+|---|---|---|
+| PromptPay IDs, postal addresses, person names | core · `PROMPTPAY` `ADDRESS` `PERSON_NAME` | Names and addresses are found when something points to them; see Known limits above |
+| HTML report | cli · `eve-pdpa scan --html` | No real values, nothing loaded from outside, everything from the file escaped |
+| Browser mode | core · `createBrowserGuard` | Only `redact` `mask` `flag` `block` · a policy using `hash` or `tokenise` is refused at construction, since anyone can read a key or token in the browser · **Cannot:** stop a user who means to get around it, so the server always needs its own guard |
+| Streaming protection | core · `createStreamGuard` · `protectStream` | The tail of the stream is held back until the detectors see their context, and streamed output equals whole-message output at every split (seeded test) · **Cannot:** be free of latency, or recall text sent before a `block` fired |
+
+Planned, not in 0.3:
 
 | Item | Status | Notes |
 |---|---|---|
-| HTML report | **Started** · `eve-pdpa scan --html` | No real values, nothing loaded from outside, everything from the file escaped |
-| Browser mode | **Started** · `createBrowserGuard` | Only `redact` `mask` `flag` `block` · a policy using `hash` or `tokenise` is refused at construction, since anyone can read a key or token in the browser · **Cannot:** stop a user who means to get around it, so the server always needs its own guard |
-| Streaming protection | **Started** · `createStreamGuard` · `protectStream` | The tail of the stream is held back until the detectors see their context, and streamed output equals whole-message output at every split (seeded test) · **Cannot:** be free of latency, or recall text sent before a `block` fired · **Not done:** wiring into the eve adapter |
-| Sensitive data (section 26) | Some types only · scope needs team sign-off first | Health, religion, union membership, criminal record, disability, when tied to a person in the sentence · default `flag` · **Cannot with rules:** political opinion, sexual behaviour, ethnicity, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
+| Streaming in the eve adapter | Not started | `createStreamGuard` is not wired into `@eve-pdpa-extension/eve` yet |
+| Sensitive data (section 26) | Scope needs team sign-off first | Health, religion, union membership, criminal record, disability, when tied to a person in the sentence · default `flag` · **Cannot with rules:** political opinion, sexual behaviour, ethnicity, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
 | Negation awareness | **Blocked** | Needs the sensitive types first, and legal must decide whether "ผมไม่ได้เป็นเบาหวาน" must be protected |
 | Thai NER (optional) | **Blocked** | The base model's licence must be confirmed and a run on real LINE OA chats must show it is worth it · measured today it masks about 40% of names in synthetic chats · not in `core`, not in the browser |
+| middleware and mcp on npm | Not released | Both are in this repository and tested |
 
 ## Repository layout
 
 ```
-packages/core/       @eve-pdpa-extension/core   zero deps · every runtime · 150 KB size budget
-packages/cli/        @eve-pdpa-extension/cli    Node only
-packages/eve/        @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
-packages/http/       @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
-packages/middleware/ @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet (0.3)
-packages/mcp/        @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
-apps/demo/           the live demo · Next.js + Mintel UI · a static export, hosted on Vercel
-examples/            pdpa-policy.json, an example policy · pdpa-agent/, a runnable eve agent
-bench/               chat templates and the accuracy harness · generated data stays out of git
-internal/            4 consumer fixtures proving the exports map works
-scripts/             gates enforcing core's constraints · smoke tests on 5 runtimes
+packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 150 KB size budget
+packages/cli/             @eve-pdpa-extension/cli    Node only
+packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
+packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
+packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet
+packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
+examples/demo/            the live demo · Next.js + Mintel UI · with an eve agent in agent/ · hosted on Vercel
+examples/pdpa-agent/      a runnable eve agent, installed from npm · Deploy to Vercel button
+examples/pdpa-policy.json an example policy
+tools/bench/              chat templates and the accuracy harness · generated data stays out of git
+tools/consumers/          4 consumer fixtures proving the exports map works
+tools/fixtures/           register of synthetic test fixtures (ATTESTATION.md), checked by a gate
+tools/scripts/            gates enforcing core's constraints · smoke tests on 5 runtimes
+docs/                     data-licences.md: where each dictionary comes from and its licence
 ```
 
 ## Development
@@ -175,9 +185,9 @@ Needs Node 22.19+ or 24.5+, and pnpm through corepack.
 | `corepack pnpm install` | Install the repo's dependencies |
 | `corepack pnpm exec playwright install chromium` | Once · used by the browser smoke test |
 | `corepack pnpm verify` | lint · build · typecheck · test · gates · size · smoke on 5 runtimes · README examples |
-| `corepack pnpm demo` | Run the live demo at http://localhost:3000 |
-| `node bench/generate.mjs --holdout` | Generate the holdout set (never used to tune the detectors) · run `pnpm build` first |
-| `node bench/evaluate.mjs --holdout --context` | Measure accuracy · writes a report to `bench/out/` |
+| `corepack pnpm demo` | Run the live demo at http://localhost:3000, with its agent (set `AI_GATEWAY_API_KEY` for the agent step) |
+| `node tools/bench/generate.mjs --holdout` | Generate the holdout set (never used to tune the detectors) · run `pnpm build` first |
+| `node tools/bench/evaluate.mjs --holdout --context` | Measure accuracy · writes a report to `tools/bench/out/` |
 
 TypeScript · pnpm workspaces · tsdown · Vitest · Biome · size-limit · Playwright · Next.js · smoke tests on Node, Deno, Bun, workerd and Chromium.
 

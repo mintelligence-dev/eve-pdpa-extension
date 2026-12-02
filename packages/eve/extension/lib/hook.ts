@@ -23,6 +23,9 @@ export interface PdpaHookOptions extends Omit<EveGuardOptions, 'onBlock'> {
   readonly strict?: boolean
 }
 
+/** The session events pdpaHook handles (eve 1.x, stream v27). */
+export type PdpaHookEvent = 'delivery.consumed' | 'session.ended'
+
 export interface UnmaskedInfo {
   readonly channel: string
   readonly entities: readonly string[]
@@ -40,15 +43,15 @@ function channelOf(token: string | undefined): string {
  * The hook every tokenising setup needs, and the second line of defence for
  * any setup.
  *
- * - On the first `message.received` of a session it works out the session's
+ * - On the first `delivery.consumed` of a session it works out the session's
  *   pdpa id — from eve's `ctx.channel.continuationToken`, or the eve session id
  *   when there is no address — and stores it, so tools, the model middleware
  *   and the Slack renderer can use the id the channel issued tokens under.
  * - It cancels the turn when the recorded message holds data the policy blocks
  *   (or a type in `blockOn`) — a channel nobody wrapped. It cannot mask: eve
  *   has already recorded the message by the time a hook runs.
- * - On `session.completed` and `session.failed` it ends the pdpa session, which
- *   deletes its tokens. eve's `reset` reaches no hook: those tokens expire
+ * - On `session.ended` it ends the pdpa session, which deletes its tokens.
+ *   A session eve clears without ending reaches no hook: those tokens expire
  *   with their `ttlSec`.
  *
  * Register it in `agent/hooks/pdpa.ts`, next to the tools that resolve tokens:
@@ -56,7 +59,7 @@ function channelOf(token: string | undefined): string {
  */
 export function pdpaHook(
   options: PdpaHookOptions | (() => PdpaHookOptions),
-): HookDefinition<'message.received' | 'session.completed' | 'session.failed'> {
+): HookDefinition<PdpaHookEvent> {
   let ready:
     | {
         guard: Guard
@@ -107,22 +110,23 @@ export function pdpaHook(
 
   return defineHook({
     events: {
-      async 'message.received'(event, ctx) {
+      async 'delivery.consumed'(event, ctx) {
         const s = settings()
         const id = await idFor(ctx)
         storePdpaSessionId(id)
-        const parts = event.data.parts
-        if (s.files === 'block' && parts?.some((p) => p.type === 'file')) {
+        const { parts, history } = event.data
+        if (s.files === 'block' && parts.some((p) => p.kind === 'file')) {
           ctx.cancel()
           return
         }
-        // `parts` when eve recorded them; otherwise the flattened summary.
-        const message: UserContent =
-          parts === undefined
-            ? event.data.message
-            : parts.flatMap((p) =>
-                p.type === 'text' ? [{ type: 'text' as const, text: p.text }] : [],
-              )
+        // What the person sent, and any earlier conversation the delivery
+        // brought with it: the model reads both.
+        const message: UserContent = [
+          ...(history ?? []).map((m) => ({ type: 'text' as const, text: m.text })),
+          ...parts.flatMap((p) =>
+            p.kind === 'text' ? [{ type: 'text' as const, text: p.text }] : [],
+          ),
+        ]
         const seen: string[] = []
         // A wrapped channel hands eve text with nothing left to find. Anything
         // found here — other than `flag`, which leaves values on purpose — came
@@ -163,10 +167,7 @@ export function pdpaHook(
         }
         if (cancel) ctx.cancel()
       },
-      async 'session.completed'(_event, ctx) {
-        await end(ctx)
-      },
-      async 'session.failed'(_event, ctx) {
+      async 'session.ended'(_event, ctx) {
         await end(ctx)
       },
     },
