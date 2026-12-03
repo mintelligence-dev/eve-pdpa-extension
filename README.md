@@ -160,7 +160,7 @@ Planned, not in 0.3:
 ## Repository layout
 
 ```
-packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 150 KB size budget
+packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 184 KB size budget
 packages/cli/             @eve-pdpa-extension/cli    Node only
 packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
 packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button

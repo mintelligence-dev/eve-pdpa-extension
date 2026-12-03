@@ -140,7 +140,7 @@ npx @eve-pdpa-extension/cli scan chats.csv
 ## โครงสร้าง repository
 
 ```
-packages/core/            @eve-pdpa-extension/core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 150 KB
+packages/core/            @eve-pdpa-extension/core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 184 KB
 packages/cli/             @eve-pdpa-extension/cli    Node เท่านั้น
 packages/eve/             @eve-pdpa-extension/eve    ตัวห่อ eve: channel · tool · model · ขาออก · hook
 packages/http/            @eve-pdpa-extension/http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
