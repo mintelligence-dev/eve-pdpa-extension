@@ -1,0 +1,17 @@
+{
+  "cases": [
+    { "id": "r6-fm-json-religion-th-value", "text": "{\"id\":\"U-401\",\"religion\":\"[[RELIGION:พุทธ]]\",\"age\":29}" },
+    { "id": "r6-fm-json-thai-key-islam", "text": "{\"ชื่อ\":\"ด.ช.ฟาริด\",\"ศาสนา\":\"[[RELIGION:อิสลาม]]\"}" },
+    { "id": "r6-fm-json-religion-none-en", "text": "{\"applicant\":\"A-19\",\"religion\":\"[[RELIGION:none]]\"}", "note": "a religion field is religion whatever it says" },
+    { "id": "r6-fm-csv-school-roster", "text": "เลขที่,ชื่อ,ศาสนา\n1,ด.ช.คิน,[[RELIGION:คริสต์]]\n2,ด.ญ.ใบเตย,[[RELIGION:พุทธ]]" },
+    { "id": "r6-fm-csv-en-staff", "text": "staff,dept,religion\n77,Kitchen,[[RELIGION:Hinduism]]\n78,Front,[[RELIGION:Christianity]]" },
+    { "id": "r6-fm-form-th-registration", "text": "ใบสมัครสมาชิก\nชื่อ: สุภาพร\nศาสนา: [[RELIGION:พุทธ]]\nอาชีพ: ครู" },
+    { "id": "r6-fm-log-crm-note", "text": "[crm] cust=6012 note=\"ลูกค้าเป็น[[RELIGION:ซิกข์]] ไม่รับสินค้าที่มีเขี้ยวหนัง\"" },
+    { "id": "r6-fm-yaml-guest-profile", "text": "guest:\n  name: Asha\n  religion: [[RELIGION:Hindu]]\n  meal: vegetarian" },
+    { "id": "r6-fm-neg-json-dash", "text": "{\"ศาสนา\":\"ไม่ระบุ\",\"อายุ\":31}", "note": "reported at 0.6 only" },
+    { "id": "r6-fm-neg-json-product", "text": "{\"sku\":\"P-88\",\"name\":\"สร้อยพระ\",\"price\":850}" },
+    { "id": "r6-fm-neg-csv-temples", "text": "id,name,province\n1,วัดสุทัศน์,กรุงเทพ\n2,วัดพระธาตุลำปางหลวง,ลำปาง" },
+    { "id": "r6-fm-neg-form-blank", "text": "ชื่อ: ________  ศาสนา: ________  สถานภาพ: ________" },
+    { "id": "r6-fm-neg-log-warn-calendar", "text": "2026-12-01 WARN holiday.sync: unknown event type 'buddhist_day' skipped" }
+  ]
+}

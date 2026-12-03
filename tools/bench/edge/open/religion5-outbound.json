@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "id": "r5-out-hotel-note-room-410-buddhist-monk-guest",
+      "text": "แจ้งแม่บ้าน: แขกห้อง 410 เป็น[[RELIGION:พระภิกษุ]] ไม่ต้องจัดห้องในช่วงเช้า และห้ามเข้าห้องเมื่อไม่มีผู้ติดตาม",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-hospital-nurse-note-bed8-muslim",
+      "text": "เตียง 8 ผู้ป่วยนับถือ[[RELIGION:ศาสนาอิสลาม]] ญาติขอให้จัดทิศหันไปทางกิบลัตตอนละหมาด",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-hr-record-ordination-approval",
+      "text": "บันทึก HR: คุณปิยะ ฝ่ายขาย ได้รับอนุมัติลา[[RELIGION:อุปสมบท]] 10 วัน ตั้งแต่ 1 พ.ย.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-hr-record-employee-sikh-dress",
+      "text": "พนักงานรายนี้เป็น[[RELIGION:ซิกข์]] ขออนุญาตสวมผ้าโพกศีรษะระหว่างปฏิบัติงานตามสัญญาจ้าง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-school-note-student-christian-camp",
+      "text": "นักเรียนห้อง 4/2 เป็น[[RELIGION:คริสต์]] ขออนุญาตไม่ร่วมกิจกรรมสวดมนต์ตอนเช้า",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-airline-meal-note-jain",
+      "text": "Meal note: passenger 31C follows [[RELIGION:Jainism]], no root vegetables please.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-airline-crew-note-hindu",
+      "text": "Crew note: guest in 2A is [[RELIGION:Hindu]], avoid beef options in the meal service.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-recap-user-buddhist",
+      "text": "รับทราบค่ะ คุณนับถือ[[RELIGION:ศาสนาพุทธ]] เราจะจัดชุดทำบุญและแจ้งเวลาที่วัดให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-recap-husband-christian",
+      "text": "ขอบคุณค่ะ สามีของคุณเป็น[[RELIGION:คริสต์]] ทางเราจะจัดงานให้ไม่ตรงกับเวลาไปโบสถ์วันอาทิตย์นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-handoff-en-buddhist",
+      "text": "Handoff: customer is [[RELIGION:Buddhist]], keep shop closed on Wan Phra in the delivery plan.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-profile-saved-religion",
+      "text": "บันทึกข้อมูลสมาชิกแล้วค่ะ ศาสนา: [[RELIGION:อิสลาม]] ความสนใจ: อาหารฮาลาล",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-gossip-boss-atheist",
+      "text": "ได้ยินว่าเจ้านายเป็น[[RELIGION:อเทวนิยม]] เลยไม่ไปงานทำบุญบริษัทเลย",
+      "boundary": "outbound",
+      "note": "may be outside list"
+    },
+    {
+      "id": "r5-out-bot-info-halal-label",
+      "text": "ผลิตภัณฑ์ของเราติดตราฮาลาลจากคณะกรรมการกลางอิสลามแห่งประเทศไทย ตรวจสอบเลขที่ได้ที่เว็บไซต์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-info-buddha-teaching",
+      "text": "ศาสนาพุทธสอนเรื่องการละกิเลสและการมีสติ ปัจจุบันมีวัดหลายแห่งเปิดสอนวิปัสสนาแก่ผู้สนใจ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-info-islam-fasting-how",
+      "text": "การถือศีลอดในเดือนรอมฎอนคืองดอาหารและเครื่องดื่มตั้งแต่รุ่งอรุณจนพระอาทิตย์ตก",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-info-christmas-closing",
+      "text": "ร้านเปิดตามปกติวันคริสต์มาส แต่ปิดเวลา 18.00 น. ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-info-privacy-religion",
+      "text": "เราจะเก็บข้อมูลศาสนาของท่านเมื่อได้รับความยินยอมเท่านั้น และลบเมื่อสิ้นสุดบริการค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-ask-diet-belief",
+      "text": "หากมีข้อจำกัดด้านอาหารตามความเชื่อ กรุณาแจ้งล่วงหน้าอย่างน้อย 24 ชั่วโมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r5-out-bot-guess-from-name",
+      "text": "จากชื่อดูเหมือนจะเป็นชาวมุสลิม ขออนุญาตถามยืนยันก่อนจัดเมนูนะคะ",
+      "boundary": "outbound",
+      "note": "guess from a name, supposed"
+    },
+    {
+      "id": "r5-out-bot-absence-record",
+      "text": "ขณะนี้ในระบบยังไม่มีข้อมูลศาสนาของท่านค่ะ",
+      "boundary": "outbound",
+      "note": "absence statement"
+    }
+  ]
+}

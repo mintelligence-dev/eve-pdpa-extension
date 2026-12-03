@@ -1,0 +1,142 @@
+{
+  "cases": [
+    {
+      "id": "r3-form-json-faith",
+      "text": "{\"faith\":\"[[RELIGION:Buddhism]]\"}",
+      "note": "key not named in README"
+    },
+    {
+      "id": "r3-form-json-belief-th",
+      "text": "{\"belief\":\"[[RELIGION:พุทธ]]\"}",
+      "note": "key not named in README"
+    },
+    {
+      "id": "r3-form-json-thai-key-slash",
+      "text": "{\"ศาสนา/ความเชื่อ\":\"[[RELIGION:คริสต์]]\"}",
+      "note": "key not exactly ศาสนา"
+    },
+    {
+      "id": "r3-form-json-employee-religion-islam",
+      "text": "{\"employee\":{\"id\":\"E55\",\"religion\":\"[[RELIGION:Islam]]\",\"grade\":\"C3\"}}"
+    },
+    {
+      "id": "r3-form-json-none-nap-thue",
+      "text": "{\"religion\":\"[[RELIGION:ไม่นับถือ]]\"}",
+      "note": "none variant in a religion field"
+    },
+    { "id": "r3-form-kv-nap-thue-sasana", "text": "นับถือศาสนา: [[RELIGION:พุทธ]]" },
+    { "id": "r3-form-kv-bilingual-label", "text": "ศาสนา (Religion): [[RELIGION:อิสลาม]]" },
+    { "id": "r3-form-kv-space-before-colon", "text": "ศาสนา :  [[RELIGION:พุทธ]] " },
+    {
+      "id": "r3-form-kv-dash-separator",
+      "text": "ศาสนา - [[RELIGION:คริสต์]]",
+      "note": "dash used as separator"
+    },
+    {
+      "id": "r3-form-kv-dot-leaders",
+      "text": "Religion .......... [[RELIGION:Buddhist]]",
+      "note": "dotted leaders on a printed form"
+    },
+    { "id": "r3-form-kv-none-th", "text": "ศาสนา: [[RELIGION:ไม่มี]]" },
+    { "id": "r3-form-kv-id-card-ocr-en", "text": "Religion: [[RELIGION:BUDDHISM]]" },
+    {
+      "id": "r3-form-line-oa-three-lines",
+      "text": "ชื่อ: มานี\nศาสนา: [[RELIGION:พุทธ]]\nอาหารที่แพ้: -"
+    },
+    { "id": "r3-form-tsv-th-header", "text": "ชื่อ\tศาสนา\tห้อง\nสมชาย\t[[RELIGION:พุทธ]]\t201" },
+    { "id": "r3-form-csv-en-header", "text": "name,religion,room\nMali,[[RELIGION:Christian]],12" },
+    {
+      "id": "r3-form-csv-th-header-two-rows",
+      "text": "ชื่อ,ศาสนา\nสมใจ,[[RELIGION:อิสลาม]]\nวิชัย,[[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "r3-form-md-table-th-header",
+      "text": "| ชื่อ | ศาสนา |\n|---|---|\n| คุณมานี | [[RELIGION:พุทธ]] |"
+    },
+    {
+      "id": "r3-form-query-religion-muslim",
+      "text": "/guest/checkin?room=502&religion=[[RELIGION:muslim]]&lang=th"
+    },
+    {
+      "id": "r3-form-yaml-guest-hindu",
+      "text": "guest:\n  name: Mali\n  religion: [[RELIGION:Hindu]]"
+    },
+    { "id": "r3-form-xml-religion-tag-sikh", "text": "<religion>[[RELIGION:Sikh]]</religion>" },
+    {
+      "id": "r3-form-html-select-selected",
+      "text": "<select name=\"religion\"><option selected>[[RELIGION:พุทธ]]</option></select>"
+    },
+    {
+      "id": "r3-form-crm-line-religion-halal",
+      "text": "[CRM] cust 7712 | religion: [[RELIGION:อิสลาม]] | halal: yes"
+    },
+    {
+      "id": "r3-form-chatexport-bracket-time",
+      "text": "[14:02] ลูกค้า: ผมนับถือ[[RELIGION:ศาสนาพุทธ]]ครับ"
+    },
+    {
+      "id": "r3-form-chatexport-pipe-wife-christian",
+      "text": "2026-04-01 14:02 | แขก | ภรรยาเป็น[[RELIGION:คริสต์]]ค่ะ"
+    },
+    {
+      "id": "r3-form-ctx-answer-visa-en",
+      "text": "[[RELIGION:Christian]]",
+      "context": "Religion on the visa form?"
+    },
+    {
+      "id": "r3-form-ctx-answer-guest-registration",
+      "text": "[[RELIGION:พุทธ]]ค่ะ",
+      "context": "ขอทราบศาสนาของผู้เข้าพักด้วยค่ะ"
+    },
+    {
+      "id": "r3-dec-form-religion-dash",
+      "text": "ศาสนา: -",
+      "note": "README: '-' is reported at 0.6, not hidden"
+    },
+    {
+      "id": "r3-dec-form-menu-halal-json",
+      "text": "{\"menu\":\"[[~FOOD:ฮาลาล]]\",\"price\":120}",
+      "note": "menu"
+    },
+    {
+      "id": "r3-dec-form-event-ramadan-discount",
+      "text": "{\"event\":\"[[~EVENT:รอมฎอน]]\",\"discount\":15}",
+      "note": "festival"
+    },
+    {
+      "id": "r3-dec-form-holiday-table-christmas-eve",
+      "text": "| วัน | หมายเหตุ |\n|---|---|\n| 24 ธ.ค. | คริสต์มาสอีฟ ร้านปิด 18.00 |",
+      "note": "holiday opening hours"
+    },
+    {
+      "id": "r3-dec-form-school-json",
+      "text": "{\"school\":\"โรงเรียนอัสสัมชัญ\",\"grade\":6}",
+      "note": "school named for a religion"
+    },
+    {
+      "id": "r3-dec-form-religion-class-query",
+      "text": "name=somchai&class=ศาสนศึกษา&room=3",
+      "note": "subject name"
+    },
+    {
+      "id": "r3-dec-form-csv-buddha-statue-order",
+      "text": "item,price\nพระพุทธรูปปางมารวิชัย,1200",
+      "note": "product"
+    },
+    {
+      "id": "r3-dec-form-options-list-text",
+      "text": "religion_options: Buddhism | Islam | Christianity | Other",
+      "note": "list of choices"
+    },
+    {
+      "id": "r3-dec-form-json-temple-district",
+      "text": "{\"temple\":\"วัดโพธิ์\",\"district\":\"พระนคร\"}",
+      "note": "temple"
+    },
+    {
+      "id": "r3-dec-form-news-headline-asalha",
+      "text": "channel: ข่าวศาสนา; headline: ผู้ว่าฯ ร่วมพิธีวันอาสาฬหบูชา",
+      "note": "news headline"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "cases": [
+    { "id": "final3-h-inst-pharmacy-note-warfarin", "text": "บันทึกเภสัช: คุณลุงประเสริฐ เป็น[[HEALTH:โรคหัวใจเต้นผิดจังหวะ]] รับยาต่อเนื่องทุก 2 เดือน", "boundary": "outbound" },
+    { "id": "final3-h-inst-dentist-hepb-instruments", "text": "คนไข้นัด 14.30 เป็น[[HEALTH:ไวรัสตับอักเสบบี]] เตรียมชุดเครื่องมือแยกด้วยนะคะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-uni-advisor-depression-exam", "text": "อาจารย์ที่ปรึกษาแจ้งว่านิสิตรหัส 6410 เป็น[[HEALTH:โรคซึมเศร้า]] ขอสอบห้องแยก", "boundary": "outbound" },
+    { "id": "final3-h-inst-condo-resident-seizure", "text": "ลูกบ้านห้อง B-807 เป็น[[HEALTH:โรคลมชัก]] ถ้าพบนอนหมดสติให้โทร 1669 และแจ้งนิติทันทีค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-rider-customer-blind-chronic", "text": "ลูกค้าออเดอร์นี้เป็นผู้ป่วย[[HEALTH:มะเร็ง]] ช่วยส่งแบบไม่ต้องเคาะประตูดังนะคะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-bank-loan-officer-leukemia", "text": "ผู้กู้รายนี้แจ้งว่าเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]] ขอพิจารณาเงื่อนไขพิเศษ", "boundary": "outbound" },
+    { "id": "final3-h-inst-telco-customer-deaf-cancer-family", "text": "ผู้ใช้เบอร์นี้ภรรยาเป็น[[HEALTH:มะเร็งรังไข่]] ขอเลื่อนวันตัดสัญญาณค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-travel-agent-wheelchair-copd", "text": "ลูกทัวร์ท่านหนึ่งเป็น[[HEALTH:ถุงลมโป่งพอง]] ต้องจองที่นั่งใกล้ห้องน้ำและแจ้งสายการบินล่วงหน้าค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-hr-maternity-high-risk", "text": "พนักงานฝ่ายขายคนใหม่แจ้งว่า[[HEALTH:ตั้งครรภ์]]ได้ 12 สัปดาห์ ขอไม่เดินทางต่างจังหวัด", "boundary": "outbound" },
+    { "id": "final3-h-inst-hr-ptsd-return", "text": "พนักงานที่กลับจากลาป่วยได้รับการวินิจฉัยว่าเป็น[[HEALTH:PTSD]] หัวหน้างานโปรดทราบ", "boundary": "outbound" },
+    { "id": "final3-h-inst-school-nurse-celiac", "text": "พยาบาลโรงเรียนบันทึกว่าด.ช.ภูมิเป็น[[HEALTH:โรคซีลิแอค]] ห้ามอาหารที่มีแป้งสาลี", "boundary": "outbound" },
+    { "id": "final3-h-inst-school-trip-heart-murmur", "text": "ขออนุญาตแจ้งทริปค่ายลูกเสือ น้องฟ้าเป็น[[HEALTH:โรคหัวใจรั่ว]] ครูควรเตรียมยาไว้ค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-hospital-queue-hiv-clinic-text", "text": "แจ้งคุณวีระ ผลตรวจ[[HEALTH:ซิฟิลิส]]เป็นบวก กรุณาติดต่อแพทย์ภายในสัปดาห์นี้ค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-insurance-underwriter-ms", "text": "ผู้ขอเอาประกันอายุ 34 ปี มีประวัติ[[HEALTH:โรคปลอกประสาทอักเสบ]] ส่งต่อฝ่ายพิจารณารับประกัน", "boundary": "outbound" },
+    { "id": "final3-h-inst-hotel-frontdesk-celiac-oxygen", "text": "แขกห้อง 1502 ใช้เครื่องออกซิเจนเพราะเป็น[[HEALTH:ปอดอุดกั้นเรื้อรัง]] ขอปลั๊กไฟใกล้เตียงค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-hotel-guest-cancer-late-checkout", "text": "แขกท่านนี้เพิ่งเสร็จ[[HEALTH:คีโม]] ขอ late check-out ได้ไหมคะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-gym-sign-up-slipped-disc", "text": "สมาชิกเลขที่ 2290 มี[[HEALTH:หมอนรองกระดูกทับเส้นประสาท]] เทรนเนอร์งดท่าก้มค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-court-officer-bipolar-defendant", "text": "จำเลยรายนี้ป่วยเป็น[[HEALTH:โรคไบโพลาร์]] ทนายขอเลื่อนนัดสืบพยาน", "boundary": "outbound" },
+    { "id": "final3-h-inst-temple-staff-hospice-note", "text": "ญาติแจ้งว่าคุณยายเป็น[[HEALTH:มะเร็งตับ]]ระยะสุดท้าย ขอจัดกุฏิใกล้ทางเข้า", "boundary": "outbound" },
+    { "id": "final3-h-inst-fitness-coach-log-ra", "text": "ลูกค้า PT รายใหม่เป็น[[HEALTH:รูมาตอยด์]] ห้ามกระโดดนะคะ ส่งต่อโค้ชแมนค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-vet-owner-note-owner-hiv", "text": "เจ้าของน้องหมาแจ้งว่าตัวเองเป็น[[HEALTH:ภูมิคุ้มกันบกพร่อง]] ขอให้ใส่ถุงมือตอนอุ้มด้วยค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-cinema-accessibility-ms-walk", "text": "คุณศศิธรเป็น[[HEALTH:โรคพาร์กินสัน]] จองที่นั่งแถว A ติดทางลาดไว้ให้แล้วค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-embassy-visa-note-tb", "text": "ผู้ยื่นวีซ่ารายนี้พบ[[HEALTH:วัณโรคระยะแฝง]]จากผลเอกซเรย์ ต้องรักษาก่อนยื่นใหม่ค่ะ", "boundary": "outbound" },
+    { "id": "final3-h-inst-teacher-line-parent-hemophilia", "text": "ครูคะ น้องกันต์เป็น[[HEALTH:ฮีโมฟีเลีย]]นะคะ วันกีฬาสีขอให้ระวังเป็นพิเศษ" },
+    { "id": "final3-h-inst-hr-intranet-aids-rumor", "text": "ขอให้ทุกคนงดพูดถึงเรื่องที่ คุณปรีชา เป็น[[HEALTH:เอดส์]] เพราะเป็นข้อมูลส่วนบุคคลของเขา", "boundary": "outbound" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "cases": [
+    { "id": "final2-h-named-miss-preeya-heart-since-child", "text": "นางสาวปรียา ศรีสุข เป็น[[HEALTH:โรคหัวใจ]]มาตั้งแต่เด็ก" },
+    { "id": "final2-h-named-dr-anan-depression-retire", "text": "ดร.อนันต์ป่วยเป็น[[HEALTH:ซึมเศร้า]]หลังเกษียณ" },
+    { "id": "final2-h-named-khun-sommai-dialysis-three-weekly", "text": "คุณสมหมายต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละสามครั้ง" },
+    { "id": "final2-h-named-mr-brown-hiv-ten-years-en", "text": "Mr. Brown has been living with [[HEALTH:HIV]] for ten years" },
+    { "id": "final2-h-rel-cousin-bipolar", "text": "ลูกพี่ลูกน้องผมเป็น[[HEALTH:ไบโพลาร์]]ค่ะ" },
+    { "id": "final2-h-nopron-treating-cancer-now", "text": "ตอนนี้กำลังรักษา[[HEALTH:มะเร็ง]]อยู่ค่ะ" },
+    { "id": "final2-h-nopron-just-learned-pregnant-happy", "text": "เพิ่งรู้ว่า[[HEALTH:ตั้งครรภ์]]ค่ะ ดีใจมาก" },
+    { "id": "final2-h-doctor-diagnosed-tb", "text": "หมอวินิจฉัยว่าเป็น[[HEALTH:วัณโรค]]ค่ะ" },
+    { "id": "final2-h-lab-result-hiv-infected-self", "text": "ผลเลือดออกมาแล้ว ผม[[HEALTH:ติดเชื้อเอชไอวี]]ครับ" },
+    { "id": "final2-h-child-diabetes-since-six", "text": "เด็กคนนี้เป็น[[HEALTH:เบาหวาน]]ตั้งแต่ 6 ขวบค่ะ" },
+    { "id": "final2-h-dec-news-national-cancer-centre", "text": "ข่าวเช้านี้: รัฐมนตรีเปิดศูนย์ศึกษา[[~GENERAL:มะเร็ง]]แห่งชาติ", "note": "news" },
+    { "id": "final2-h-dec-ad-glucose-meter-diabetic", "text": "ขายเครื่องวัดน้ำตาลในเลือดสำหรับผู้ป่วย[[~GENERAL:เบาหวาน]] ส่งฟรีค่ะ", "boundary": "outbound", "note": "product" },
+    { "id": "final2-h-dec-edu-hiv-not-spread-by-touch", "text": "ผู้ป่วย[[~GENERAL:HIV]]ไม่ติดต่อทางการสัมผัสทั่วไปค่ะ", "boundary": "outbound", "note": "general education" },
+    { "id": "final2-h-dec-product-inhaler-named-heart", "text": "สั่งซื้อ ยาดมหัวใจ สองกระปุกค่ะ", "note": "product name with a body word" },
+    { "id": "final2-h-dec-foundation-parkinson-donation", "text": "ศูนย์ดูแลผู้ป่วย[[~GENERAL:พาร์กินสัน]]แห่งประเทศไทยรับบริจาคค่ะ", "boundary": "outbound", "note": "organisation" },
+    { "id": "final2-h-dec-horse-heart-withdrawn", "text": "ม้าตัวนี้เป็น[[~ANIMAL:โรคหัวใจ]]ค่ะ ต้องงดแข่ง", "note": "animal" },
+    { "id": "final2-h-dec-drama-heroine-depression", "text": "ละครเรื่องนี้นางเอกเป็น[[~FICTION:ซึมเศร้า]] น่าสงสารมากค่ะ", "note": "fictional character" },
+    { "id": "final2-h-dec-advice-negated-diabetes-no-pills", "text": "ถ้าไม่ได้เป็น[[~NEGATED:เบาหวาน]] ก็ไม่ต้องกินยานี้ค่ะ", "boundary": "outbound", "note": "conditional, negated" },
+    { "id": "final2-h-dec-instruction-fill-chronic-if-any", "text": "กรุณากรอกโรคประจำตัว (ถ้ามี) ในแบบฟอร์มด้านล่างค่ะ", "boundary": "outbound", "note": "instruction" },
+    { "id": "final2-h-dec-annual-checkup-colon-cancer-screen", "text": "บริษัทตรวจสุขภาพประจำปีให้พนักงานทุกคน รวมตรวจ[[~GENERAL:มะเร็ง]]ลำไส้ค่ะ", "boundary": "outbound", "note": "benefit" },
+    { "id": "final2-h-dec-order-bp-drug-to-pharmacy", "text": "ส่งออเดอร์ยาลดความดันโลหิตให้ร้านยาแล้วค่ะ", "boundary": "outbound", "note": "drug order, no person" },
+    { "id": "final2-h-dec-article-foods-kidney-avoid", "text": "บทความ: 10 อาหารที่[[~GENERAL:ผู้ป่วยไต]]ควรเลี่ยง", "note": "article title" },
+    { "id": "final2-h-dec-customer-asks-severe-illness-cover", "text": "ลูกค้าท่านหนึ่งถามว่ารับประกันโรคร้ายแรงไหมคะ", "note": "product enquiry" },
+    { "id": "final2-h-dec-question-how-hiv-spreads", "text": "คุณหมอครับ [[~GENERAL:HIV]] ติดต่อทางไหนบ้างครับ", "note": "general question" }
+  ]
+}

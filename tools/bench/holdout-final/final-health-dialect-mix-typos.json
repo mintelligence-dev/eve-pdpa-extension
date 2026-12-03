@@ -1,0 +1,29 @@
+{
+  "cases": [
+    { "id": "final-h-dia-01-north-diabetes-sweet", "text": "ป๋มเป็น[[HEALTH:เบาหวาน]]เจ้า หมอสั่งอย่ากิ๋นของหวานเน้อ", "boundary": "inbound" },
+    { "id": "final-h-dia-02-north-mother-bp", "text": "แม่อุ๊ยเป็น[[HEALTH:โรคความดัน]]มาหลายปี๋แล้วเจ้า ไปส่งตรวจทุกเดือน", "boundary": "inbound" },
+    { "id": "final-h-dia-03-isan-diabetes-sticky-rice", "text": "ข้อยเป็น[[HEALTH:เบาหวาน]]เด้อ บ่ได้กินข้าวเหนียวหลาย", "boundary": "inbound" },
+    { "id": "final-h-dia-04-isan-grandpa-liver-cancer", "text": "พ่อใหญ่ข้อยเป็น[[HEALTH:มะเร็งตับ]]เด้อ ไปรักษาที่ขอนแก่น", "boundary": "inbound" },
+    { "id": "final-h-dia-05-south-diabetes-rice", "text": "ฉานเปน[[HEALTH:เบาหวาน]] หมอบอกให้ลดข้าวหรอย", "boundary": "inbound" },
+    { "id": "final-h-dia-06-south-mother-kidney-wash", "text": "แม่ฉานเปน[[HEALTH:โรคไต]] ต้อง[[HEALTH:ล้างไต]]ทุกอาทิตย์เลยหมายเหตุ", "boundary": "inbound" },
+    { "id": "final-h-dia-07-mix-cake-diabetes", "text": "อยากสั่ง cake ค่ะ แต่เราเป็น [[HEALTH:diabetes]] เลยขอ low sugar นะคะ", "boundary": "inbound" },
+    { "id": "final-h-dia-08-mix-chemo-late", "text": "sorry ตอบช้านิดนะคะ ต้องไปทำ [[HEALTH:chemo]] ที่ รพ. ก่อนค่ะ", "boundary": "inbound" },
+    { "id": "final-h-dia-09-mix-anxiety-remote", "text": "คุณหมอ diagnose ว่าเรามี [[HEALTH:anxiety disorder]] ขอ remote work ได้ไหมคะ", "boundary": "inbound" },
+    { "id": "final-h-dia-10-short-pen-lung-cancer", "text": "ผมเปน[[HEALTH:มะเร็งปอด]]ครับ ระยะสาม", "boundary": "inbound" },
+    { "id": "final-h-dia-11-typo-diabetes-spelling", "text": "เป็น[[HEALTH:เบาหวาณ]]ค่ะ น้ำตาลสูงตลอด", "boundary": "inbound", "note": "out of scope per README: a misspelling is missed" },
+    { "id": "final-h-dia-12-typo-depression-spelling", "text": "หนูเป็น[[HEALTH:ซึมเสร้า]]ค่ะ ไม่อยากออกไปไหนเลย", "boundary": "inbound", "note": "out of scope per README: a misspelling is missed" },
+    { "id": "final-h-dia-13-lay-sugar-up", "text": "ช่วงนี้[[HEALTH:น้ำตาลขึ้น]]ครับ ต้องคุมอาหารเลยอยากได้เมนูใหม่", "boundary": "inbound" },
+    { "id": "final-h-dia-14-lay-kidney-degenerate", "text": "[[HEALTH:ไตเสื่อม]]ค่ะ ยังไม่ต้องฟอก แต่ต้องคุมโปรตีนมาก", "boundary": "inbound" },
+    { "id": "final-h-dia-15-lay-leaky-heart-mother", "text": "แม่เป็น[[HEALTH:หัวใจรั่ว]]มาแต่เกิดค่ะ ห้ามออกแรงเยอะ", "boundary": "inbound" },
+    { "id": "final-h-dia-16-lay-clogged-vessels-father", "text": "พ่อเป็น[[HEALTH:ไขมันอุดตันในเส้นเลือด]]เพิ่งใส่ขดลวดเมื่อต้นเดือน", "boundary": "inbound" },
+    { "id": "final-h-dia-17-lay-brain-bleed", "text": "ผม[[HEALTH:เส้นเลือดในสมองแตก]]เมื่อปีที่แล้ว ตอนนี้เดินช้าครับ ช่วยรอด้วยนะ", "boundary": "inbound" },
+    { "id": "final-h-dia-18-psoriasis", "text": "เป็น[[HEALTH:สะเก็ดเงิน]]ค่ะ ใช้สบู่ทั่วไปไม่ได้เลย", "boundary": "inbound" },
+    { "id": "final-h-dia-19-unlisted-disease-addison", "text": "ผมเป็น[[HEALTH:โรคแอดดิสัน]]ครับ ต้องกินยาตลอดชีวิต", "boundary": "inbound", "note": "a disease unlikely to be on the list, read after 'เป็นโรค'" },
+    { "id": "final-h-dia-20-unlisted-kawasaki-child", "text": "ลูกเป็น[[HEALTH:โรคคาวาซากิ]]ตอนสามขวบค่ะ ตอนนี้ตามหมอทุกปี", "boundary": "inbound", "note": "a disease unlikely to be on the list, read after 'เป็นโรค'" },
+    { "id": "final-h-dia-21-genz-bipolar-not-crazy", "text": "เราเป็น[[HEALTH:ไบโพลาร์]]อ่ะ ไม่ได้บ้านะ ใครว่าบ้าบล็อกเลย", "boundary": "inbound" },
+    { "id": "final-h-dia-22-genz-abbrev-sle-adhd", "text": "เป็น [[HEALTH:SLE]] ค่ะ แพ้แดด ส่วนแฟนเป็น [[HEALTH:ADHD]] งะ", "boundary": "inbound" },
+    { "id": "final-h-dia-23-rude-third-person-aids", "text": "ไอ้นี่มันเป็น[[HEALTH:เอดส์]] อย่าไปใกล้มันนะ เดี๋ยวติด", "boundary": "inbound" },
+    { "id": "final-h-dia-24-north-she-breast-cancer", "text": "เปิ้นเป็น[[HEALTH:มะเร็งเต้านม]]แล้วเจ้า เลยไม่มาร่วมงานบุญ", "boundary": "inbound" },
+    { "id": "final-h-dia-25-long-mix-hr-radiation", "text": "หวัดดีค่ะแอดมิน คือเราอยู่ออฟฟิศ แล้ว HR ถามว่า why so often leave? เราก็ไม่อยากตอบ แต่จริงๆ คือต้องไป[[HEALTH:ฉายแสง]]ทุกวันที่ รพ. มา 6 สัปดาห์แล้วค่ะ", "boundary": "inbound" }
+  ]
+}

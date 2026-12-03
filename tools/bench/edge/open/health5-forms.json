@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "id": "h5-fm-json-diagnosis-th",
+      "text": "{\"visit\":\"V-2207\",\"diagnosis\":\"[[HEALTH:โรคเบาหวานชนิดที่ 2]]\",\"doctor\":\"นพ.อนันต์\"}"
+    },
+    {
+      "id": "h5-fm-json-underlying-disease-key",
+      "text": "{\"underlying_disease\":\"[[HEALTH:ความดันโลหิตสูง]]\",\"age\":61}"
+    },
+    {
+      "id": "h5-fm-json-health-note-key",
+      "text": "{\"customer\":\"C-910\",\"health_condition\":\"[[HEALTH:ภูมิแพ้ไรฝุ่น]]\"}"
+    },
+    {
+      "id": "h5-fm-json-chronic-array",
+      "text": "{\"chronic\":[\"[[HEALTH:ไขมันในเลือดสูง]]\",\"[[HEALTH:เก๊าท์]]\"],\"smoke\":\"no\"}"
+    },
+    {
+      "id": "h5-fm-json-blood-type-key",
+      "text": "{\"bloodType\":\"[[HEALTH:O]]\",\"rh\":\"+\"}",
+      "note": "blood group value"
+    },
+    {
+      "id": "h5-fm-json-chronic-none-th",
+      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\",\"แพ้ยา\":\"[[HEALTH:ไม่มี]]\"}",
+      "note": "a health field is health whatever it says"
+    },
+    { "id": "h5-fm-form-th-intake", "text": "ชื่อ: คุณธีระ\nโรคประจำตัว: [[HEALTH:หอบหืด]]\nอายุ: 29" },
+    {
+      "id": "h5-fm-form-en-intake",
+      "text": "Patient: Mr. Lee\nDiagnosis: [[HEALTH:migraine with aura]]\nRoom: 12"
+    },
+    { "id": "h5-fm-form-dx-short", "text": "dx: [[HEALTH:CKD stage 4]] | bed 7 | ward 2B" },
+    {
+      "id": "h5-fm-form-pipe-chat-export",
+      "text": "10:30 | ลูกค้า | ตอนนี้[[HEALTH:ตั้งครรภ์]]ได้ 3 เดือนค่ะ"
+    },
+    {
+      "id": "h5-fm-csv-employee-leave",
+      "text": "emp,leave_type,reason\nE81,sick,[[HEALTH:มะเร็งเต้านม]]\nE82,sick,[[HEALTH:ซึมเศร้า]]"
+    },
+    {
+      "id": "h5-fm-csv-th-roster",
+      "text": "ลำดับ,นักเรียน,โรคประจำตัว\n1,ด.ช.กล้า,[[HEALTH:หอบหืด]]\n2,ด.ญ.แพร,[[HEALTH:ลมชัก]]"
+    },
+    {
+      "id": "h5-fm-log-ehr-api",
+      "text": "2026-11-20 14:02:11 DEBUG ehr.sync patient=88012 diagnosis=[[HEALTH:โรคตับแข็ง]] status=ok"
+    },
+    {
+      "id": "h5-fm-log-crm-note",
+      "text": "[crm] note_added cust=4471 text=\"ลูกค้าเป็น[[HEALTH:เบาหวาน]] ขอสินค้าไม่หวาน\""
+    },
+    {
+      "id": "h5-fm-yaml-health-profile",
+      "text": "profile:\n  chronic_condition: [[HEALTH:ไทรอยด์]]\n  exercise: weekly"
+    },
+    {
+      "id": "h5-fm-sql-condition",
+      "text": "UPDATE members SET condition = '[[HEALTH:epilepsy]]' WHERE id = 55;"
+    },
+    {
+      "id": "h5-fm-query-allergy",
+      "text": "/order?item=cake&allergy=[[HEALTH:ไข่]]&size=m",
+      "note": "allergy field value; reported value is the food allergen"
+    },
+    {
+      "id": "h5-fm-json-empty-chronic",
+      "text": "{\"โรคประจำตัว\":\"\",\"อายุ\":35}",
+      "note": "empty"
+    },
+    {
+      "id": "h5-fm-json-chronic-options",
+      "text": "{\"โรคประจำตัว\":{\"options\":[\"เบาหวาน\",\"หัวใจ\",\"ความดัน\",\"อื่นๆ\"],\"multiple\":true}}",
+      "note": "choices only"
+    },
+    {
+      "id": "h5-fm-form-blank-template",
+      "text": "ชื่อ................ โรคประจำตัว................ ยาที่ใช้ประจำ................",
+      "note": "blank form"
+    },
+    {
+      "id": "h5-fm-json-product-catalog-glucometer",
+      "text": "{\"sku\":\"GM-9\",\"name\":\"เครื่องตรวจน้ำตาลปลายนิ้ว\",\"price\":890}",
+      "note": "product"
+    },
+    {
+      "id": "h5-fm-json-product-prenatal",
+      "text": "{\"sku\":\"PN-5\",\"name\":\"วิตามินสำหรับคุณแม่ตั้งครรภ์\",\"stock\":40}",
+      "note": "product"
+    },
+    {
+      "id": "h5-fm-csv-hospitals-directory",
+      "text": "name,province\nสถาบันมะเร็งแห่งชาติ,กรุงเทพฯ\nโรงพยาบาลจิตเวชเชียงใหม่,เชียงใหม่",
+      "note": "facility names"
+    },
+    {
+      "id": "h5-fm-csv-insurance-products",
+      "text": "plan,premium\nเบาหวานแคร์,12900\nหัวใจแข็งแรง,9800",
+      "note": "insurance products"
+    },
+    {
+      "id": "h5-fm-json-news-feed",
+      "text": "{\"headline\":\"พบผู้ป่วยไข้หวัดนกรายใหม่ในสัตว์ปีก\",\"source\":\"news\"}",
+      "note": "news, no person"
+    },
+    {
+      "id": "h5-fm-log-tech-timeout",
+      "text": "WARN 2026-11-20 14:05:00 gateway.timeout route=/clinic/slots ms=30012",
+      "note": "tech log"
+    },
+    {
+      "id": "h5-fm-json-faq-article",
+      "text": "{\"id\":\"faq-14\",\"title\":\"วิธีดูแลตัวเองเมื่อเป็นเบาหวาน\",\"body\":\"ผู้ป่วยเบาหวานควรตรวจน้ำตาลสม่ำเสมอและควบคุมอาหาร\"}",
+      "note": "article naming no one"
+    },
+    {
+      "id": "h5-fm-json-denial-note",
+      "text": "{\"remark\":\"ลูกค้าแจ้งว่าไม่ได้เป็นโรคหัวใจ\",\"table\":3}",
+      "note": "denial"
+    },
+    {
+      "id": "h5-fm-form-sleep-habit",
+      "text": "นอนเฉลี่ย: 6 ชม.\nออกกำลังกาย: สัปดาห์ละ 2 ครั้ง\nสูบบุหรี่: ไม่",
+      "note": "lifestyle fields, not conditions"
+    }
+  ]
+}

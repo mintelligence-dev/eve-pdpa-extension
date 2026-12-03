@@ -1,0 +1,113 @@
+{
+  "cases": [
+    {
+      "id": "h4-sf-self-hair-salon-chemo-scalp",
+      "text": "ช่างคะ หนูกำลังรอ[[HEALTH:คีโม]]รอบที่สี่ อยากได้วิกผมเหมือนทรงเดิมค่ะ ช่วยแนะนำร้านหน่อย"
+    },
+    {
+      "id": "h4-sf-self-bakery-diabetic-cake",
+      "text": "ผมเป็น[[HEALTH:เบาหวาน]]ครับ เค้กวันเกิดภรรยาขอแบบไม่ใส่น้ำตาลได้ไหม"
+    },
+    {
+      "id": "h4-sf-self-car-rental-seizure",
+      "text": "คุณคะ ฉันเป็น[[HEALTH:โรคลมชัก]]ค่ะ เลยไม่ขับเอง ขอเช่ารถพร้อมคนขับนะคะ"
+    },
+    {
+      "id": "h4-sf-self-coworking-panic",
+      "text": "ผมเป็น[[HEALTH:โรคแพนิก]]ครับ ขอที่นั่งใกล้ทางออกฉุกเฉินได้ไหม"
+    },
+    {
+      "id": "h4-sf-self-bus-ticket-pregnant",
+      "text": "ตอนนี้[[HEALTH:ตั้งครรภ์]]ได้ห้าเดือนค่ะ ขอที่นั่งหน้าสุดนะคะ"
+    },
+    { "id": "h4-sf-self-tutor-ocd", "text": "น้องเป็น[[HEALTH:โรคย้ำคิดย้ำทำ]]ค่ะ ขอครูที่ใจเย็นๆ หน่อยนะคะ" },
+    {
+      "id": "h4-sf-self-yoga-herniated",
+      "text": "หนูเป็น[[HEALTH:หมอนรองกระดูกทับเส้น]]ค่ะ ท่าก้มไม่ได้เลย"
+    },
+    {
+      "id": "h4-sf-self-travel-copd-altitude",
+      "text": "ผมเป็น[[HEALTH:ถุงลมโป่งพอง]]ครับ ทริปขึ้นดอยอินทนนท์จะไหวไหมคะ"
+    },
+    { "id": "h4-sf-self-ptsd", "text": "ฉันป่วยเป็น[[HEALTH:PTSD]]ค่ะ เสียงดังๆ ทำให้ตกใจ ขอห้องในสุดนะคะ" },
+    { "id": "h4-sf-self-ms", "text": "ผมเป็น[[HEALTH:โรคปลอกประสาทอักเสบ]]มาสามปีครับ เดินนานไม่ได้" },
+    {
+      "id": "h4-sf-self-hepb-carrier",
+      "text": "ผมเป็นพาหะ[[HEALTH:ไวรัสตับอักเสบบี]]ครับ แต่ไม่เคยมีอาการ"
+    },
+    {
+      "id": "h4-sf-self-kidney-stone-not-chronic",
+      "text": "เมื่อวานไปห้องฉุกเฉิน เป็นนิ่วในไตค่ะ ปวดมากเลย",
+      "note": "one-off acute episode, not long-term; unmarked"
+    },
+    {
+      "id": "h4-sf-fam-mom-stroke-rehab",
+      "text": "แม่เป็น[[HEALTH:โรคหลอดเลือดสมอง]]ค่ะ ต้องทำกายภาพที่บ้านทุกวัน"
+    },
+    {
+      "id": "h4-sf-fam-dad-copd-oxygen",
+      "text": "คุณพ่อผมเป็น[[HEALTH:ถุงลมโป่งพอง]]ครับ ต้องใช้ถังออกซิเจนตลอด"
+    },
+    { "id": "h4-sf-fam-wife-lupus", "text": "ภรรยาผมเป็น[[HEALTH:โรคลูปัส]]ครับ แพ้แดดมาก" },
+    { "id": "h4-sf-fam-husband-hiv-prep", "text": "สามีดิฉันเป็น[[HEALTH:เอชไอวี]]ค่ะ กินยาต้านทุกวัน" },
+    {
+      "id": "h4-sf-fam-son-autism-school",
+      "text": "ลูกชายหนูเป็น[[HEALTH:ออทิสติก]]ค่ะ เลยกลัวเรื่องเสียงดังๆ"
+    },
+    {
+      "id": "h4-sf-fam-daughter-leukemia",
+      "text": "ลูกสาวคนเล็กเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]]ค่ะ ตอนนี้นอน รพ."
+    },
+    { "id": "h4-sf-fam-grandpa-alz", "text": "ปู่เป็น[[HEALTH:อัลไซเมอร์]]ค่ะ ลืมทางกลับบ้านบ่อย" },
+    {
+      "id": "h4-sf-fam-aunt-chemo-wig",
+      "text": "น้าสาวกำลังทำ[[HEALTH:คีโม]]อยู่ค่ะ อยากได้หมวกไหมพรมนุ่มๆ"
+    },
+    { "id": "h4-sf-fam-sister-schizo", "text": "น้องสาวป่วยเป็น[[HEALTH:โรคจิตเภท]]มาตั้งแต่สิบแปดค่ะ" },
+    {
+      "id": "h4-sf-fam-cousin-diabetic-kid",
+      "text": "ลูกพี่ลูกน้องอายุ 9 ขวบเป็น[[HEALTH:เบาหวานชนิดที่ 1]]ค่ะ ต้องวัดน้ำตาลทุกมื้อ"
+    },
+    {
+      "id": "h4-sf-fam-friend-anorexia",
+      "text": "เพื่อนร่วมห้องผมเป็น[[HEALTH:โรคกลัวอ้วน]] เลยกินน้อยมาก",
+      "note": "eating disorder in lay words; may be missed"
+    },
+    {
+      "id": "h4-sf-fam-khun-wichai-dialysis",
+      "text": "คุณวิชัยต้อง[[HEALTH:ฟอกไต]]ทุกสองวันนะคะ เลยนัดช่วงเย็นไม่ได้"
+    },
+    {
+      "id": "h4-sf-fam-lady-neighbor-parkinson",
+      "text": "คุณป้าข้างบ้านเป็น[[HEALTH:พาร์กินสัน]]ค่ะ มือสั่นมาก"
+    },
+    {
+      "id": "h4-sf-fam-teacher-cancer",
+      "text": "ครูประจำชั้นของลูกเป็น[[HEALTH:มะเร็งเต้านม]]ค่ะ เลยลาไปรักษาตัว"
+    },
+    {
+      "id": "h4-sf-fam-ex-wife-depression",
+      "text": "อดีตภรรยาผมเป็น[[HEALTH:โรคซึมเศร้า]]ครับ ลูกเลยมาอยู่กับผม"
+    },
+    {
+      "id": "h4-sf-fam-baby-down-syndrome",
+      "text": "น้องสาวคลอดลูกเป็น[[HEALTH:ดาวน์ซินโดรม]]ค่ะ เรากำลังหาของใช้เด็กพิเศษ"
+    },
+    { "id": "h4-sf-fam-parents-both-bp", "text": "พ่อกับแม่เป็น[[HEALTH:ความดันสูง]]ทั้งคู่ครับ" },
+    {
+      "id": "h4-sf-self-prior-breast-cancer-cured",
+      "text": "หนูเคยเป็น[[HEALTH:มะเร็งเต้านม]]เมื่อห้าปีก่อนค่ะ ตอนนี้หายแล้ว"
+    },
+    { "id": "h4-sf-self-sugar-lay", "text": "ช่วงนี้[[HEALTH:น้ำตาลในเลือดสูง]]ค่ะ หมอให้ลดข้าว" },
+    {
+      "id": "h4-sf-self-denied-heart",
+      "text": "ผมไม่ได้เป็นโรคหัวใจนะครับ แค่ใจสั่นตอนกินกาแฟ",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "h4-sf-self-everyday-flu",
+      "text": "หนูเป็นไข้หวัดมาสองวันแล้วค่ะ เลยขอเลื่อนติวนะคะ",
+      "note": "everyday illness 0.85"
+    }
+  ]
+}

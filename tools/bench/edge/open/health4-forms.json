@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "id": "h4-form-json-emr-problem-list",
+      "text": "{\"mrn\":\"88-1021\",\"problem_list\":[\"[[HEALTH:CHF]]\",\"[[HEALTH:atrial fibrillation]]\"]}"
+    },
+    {
+      "id": "h4-form-json-th-medical-history-key",
+      "text": "{\"ประวัติการเจ็บป่วย\":\"[[HEALTH:ภูมิแพ้ไซนัส, เบาหวาน]]\",\"อายุ\":55}"
+    },
+    {
+      "id": "h4-form-json-chronic-conditions",
+      "text": "{\"chronic_conditions\":\"[[HEALTH:hypothyroidism]]\",\"smoker\":false}"
+    },
+    {
+      "id": "h4-form-json-disability-field",
+      "text": "{\"disability\":\"[[HEALTH:ตาบอดสนิท]]\",\"seat\":\"12A\"}"
+    },
+    {
+      "id": "h4-form-json-health-note-key",
+      "text": "{\"health_note\":\"[[HEALTH:เป็นโรคหัวใจ]] ห้ามเครียด\",\"booking\":\"B-771\"}"
+    },
+    {
+      "id": "h4-form-form-th-underlying-three",
+      "text": "ชื่อ: ธีระ\nโรคประจำตัว: [[HEALTH:ความดัน, เบาหวาน, ไขมัน]]\nยาที่ใช้: เมตฟอร์มิน"
+    },
+    { "id": "h4-form-form-allergy-drug", "text": "แพ้ยา: [[HEALTH:ซัลฟา]]\nแพ้อาหาร: [[HEALTH:ถั่ว]]" },
+    {
+      "id": "h4-form-form-en-medical-history",
+      "text": "Medical history: [[HEALTH:Crohn's disease]]\nSurgery: none"
+    },
+    { "id": "h4-form-form-pregnancy-week", "text": "สถานะการตั้งครรภ์: [[HEALTH:ตั้งครรภ์ 20 สัปดาห์]]" },
+    {
+      "id": "h4-form-csv-clinic-queue",
+      "text": "queue,name,dx\n21,สมศรี,[[HEALTH:SLE]]\n22,นพดล,[[HEALTH:ลมชัก]]"
+    },
+    {
+      "id": "h4-form-csv-th-header-condition-staff",
+      "text": "รหัส,ชื่อ,ข้อจำกัดสุขภาพ\nE31,มนัส,[[HEALTH:โรคหัวใจ]]"
+    },
+    {
+      "id": "h4-form-log-support-chat-summary",
+      "text": "2026-08-02 14:03:55 WARN chat.summary session=abc123 text=\"ลูกค้าเป็น[[HEALTH:ซึมเศร้า]] ขอพูดคุยเบาๆ\""
+    },
+    {
+      "id": "h4-form-log-audit-patient-field",
+      "text": "AUDIT patient=P-9021 field=diagnosis value=[[HEALTH:HIV]] actor=nurse01"
+    },
+    {
+      "id": "h4-form-sql-where-condition",
+      "text": "SELECT * FROM patients WHERE condition = '[[HEALTH:cancer]]' AND age > 50;"
+    },
+    {
+      "id": "h4-form-xml-medical-info",
+      "text": "<medicalInfo><condition>[[HEALTH:Epilepsy]]</condition></medicalInfo>"
+    },
+    {
+      "id": "h4-form-md-table-diagnosis-col",
+      "text": "| ผู้ป่วย | การวินิจฉัย |\n|---|---|\n| นางสมจิตร | [[HEALTH:โรคไตเรื้อรัง]] |"
+    },
+    {
+      "id": "h4-form-yaml-blood-group",
+      "text": "emergency_card:\n  name: Tom\n  blood_group: [[HEALTH:AB]]"
+    },
+    {
+      "id": "h4-form-query-diagnosis-param",
+      "text": "/claims?id=991&diagnosis=[[HEALTH:breast+cancer]]&status=open"
+    },
+    {
+      "id": "h4-form-json-sku-glucose",
+      "text": "{\"sku\":\"GM-200\",\"name\":\"เครื่องตรวจน้ำตาลปลายนิ้ว\",\"stock\":15}",
+      "note": "product"
+    },
+    {
+      "id": "h4-form-json-clinic-opening-hours",
+      "text": "{\"clinic\":\"คลินิกจิตเวช\",\"floor\":4,\"open\":\"09:00\",\"close\":\"17:00\"}",
+      "note": "clinic info"
+    },
+    {
+      "id": "h4-form-csv-supplement-catalog",
+      "text": "id,name,price\n301,วิตามินซีเม็ดฟู่,159\n302,น้ำมันปลา,420",
+      "note": "catalog"
+    },
+    {
+      "id": "h4-form-log-nlu-topic-only",
+      "text": "nlu intent=ask_price topic=diabetes_test_kit conf=0.84",
+      "note": "topic only"
+    },
+    {
+      "id": "h4-form-form-blank-condition-fields",
+      "text": "โรคประจำตัว: ________\nแพ้ยา: ________",
+      "note": "blank"
+    },
+    {
+      "id": "h4-form-json-faq-answer-hypertension",
+      "text": "{\"q\":\"ความดันสูงเกินกี่ถึงอันตราย\",\"a\":\"ค่าตั้งแต่ 140/90 ขึ้นไปถือว่าสูง ควรพบแพทย์\"}",
+      "note": "FAQ, no person"
+    },
+    {
+      "id": "h4-form-log-event-marathon-registration",
+      "text": "event=register race=10K name=Pim shirt=M status=ok",
+      "note": "no health data"
+    }
+  ]
+}

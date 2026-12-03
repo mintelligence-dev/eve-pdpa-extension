@@ -1,0 +1,25 @@
+{
+  "cases": [
+    { "id": "final4-ra-ctx-asked-religion-one-word", "text": "[[RELIGION:พุทธ]]ค่ะ", "context": "ขอทราบศาสนาของคุณลูกค้าด้วยนะคะ" },
+    { "id": "final4-ra-ctx-asked-religion-islam", "text": "[[RELIGION:อิสลาม]]ครับ", "context": "นับถือศาสนาอะไรครับ" },
+    { "id": "final4-ra-ctx-asked-religion-sentence", "text": "นับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ", "context": "ขอทราบศาสนาเพื่อจัดเมนูอาหารค่ะ" },
+    { "id": "final4-ra-ctx-asked-religion-en", "text": "[[RELIGION:Buddhist]]", "context": "What is your religion? (optional)" },
+    { "id": "final4-ra-ctx-asked-religion-none", "text": "[[RELIGION:ไม่มีศาสนา]]ครับ", "context": "ศาสนาของท่านคือ" },
+    { "id": "final4-ra-ctx-asked-diet-reason-muslim", "text": "เป็น[[RELIGION:มุสลิม]]ค่ะ", "context": "ทำไมไม่ทานเมนูหมูกรอบคะ" },
+    { "id": "final4-ra-ctx-asked-why-leave-ordain", "text": "จะไป[[RELIGION:บวช]]ครับ", "context": "เหตุผลที่ขอลาช่วงเดือนหน้าครับ" },
+    { "id": "final4-ra-ctx-asked-why-no-sat-class-adventist", "text": "เป็น[[RELIGION:เซเวนธ์เดย์]]ค่ะ เสาร์เป็นวันพักผ่อน", "context": "ทำไมน้องขอเลื่อนสอบวันเสาร์คะ" },
+    { "id": "final4-ra-ctx-asked-family-mother-religion", "text": "คุณแม่นับถือ[[RELIGION:พุทธ]]ค่ะ", "context": "ผู้ป่วยนับถือศาสนาอะไรคะ ต้องการให้นิมนต์พระไหม" },
+    { "id": "final4-ra-ctx-asked-family-father", "text": "พ่อเป็น[[RELIGION:คาทอลิก]]ครับ", "context": "ศาสนาของผู้เสียชีวิตเพื่อจัดพิธีค่ะ" },
+    { "id": "final4-ra-ctx-asked-wedding-groom", "text": "เจ้าบ่าวเป็น[[RELIGION:มุสลิม]]ครับ", "context": "เจ้าบ่าวนับถือศาสนาอะไรครับ จะได้จัดพิธีให้ถูก" },
+    { "id": "final4-ra-ctx-asked-wedding-bride", "text": "เจ้าสาวนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ", "context": "เจ้าสาวนับถือศาสนาอะไรคะ" },
+    { "id": "final4-ra-ctx-one-word-clergy-role", "text": "[[RELIGION:อิหม่าม]]ครับ", "context": "คุณพ่อของคุณทำงานอะไรครับ" },
+    { "id": "final4-ra-ctx-not-asked-religion-name-answer", "text": "คุณสุภาพรค่ะ", "context": "ขอชื่อผู้เข้าพักด้วยค่ะ", "note": "name answer, no religion" },
+    { "id": "final4-ra-ctx-not-asked-menu-answer", "text": "ขอข้าวมันไก่ไม่ใส่หนังค่ะ", "context": "ทานอะไรดีคะ", "note": "food order" },
+    { "id": "final4-ra-ctx-not-asked-date-answer", "text": "วันศุกร์หน้าตอนบ่ายสองค่ะ", "context": "สะดวกวันไหนคะ", "note": "scheduling" },
+    { "id": "final4-ra-ctx-halal-yes-no", "text": "ต้องการอาหารฮาลาลค่ะ", "context": "ต้องการอาหารพิเศษไหมคะ", "note": "food choice, README: not read" },
+    { "id": "final4-ra-ctx-question-back", "text": "คุณนับถือศาสนาอะไรคะ", "context": "ขอสั่งพวงหรีดค่ะ", "boundary": "outbound", "note": "question, no value" },
+    { "id": "final4-ra-ctx-decline-answer", "text": "ขอไม่ระบุครับ", "context": "ศาสนาของท่านคืออะไรครับ", "note": "declined to answer" },
+    { "id": "final4-ra-ctx-hypo-answer", "text": "ถ้าเป็นพุทธก็ต้องมีพิธีสงฆ์ใช่ไหมคะ", "context": "งานศพของญาติจัดแบบไหนดีคะ", "note": "hypothetical" },
+    { "id": "final4-ra-ctx-denial-answer", "text": "ไม่ใช่มุสลิมค่ะ ทานได้ทุกอย่าง", "context": "มีข้อจำกัดด้านอาหารไหมคะ", "note": "denied, README 0.6" }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "id": "h4-mix-en-self-epilepsy-driving",
+      "text": "I have [[HEALTH:epilepsy]] so I don't drive, can you arrange pickup?"
+    },
+    {
+      "id": "h4-mix-en-self-anxiety-flight",
+      "text": "I suffer from [[HEALTH:anxiety disorder]], is an aisle seat possible?"
+    },
+    {
+      "id": "h4-mix-en-partner-hiv",
+      "text": "My partner is [[HEALTH:HIV positive]] and we'd like private testing options."
+    },
+    {
+      "id": "h4-mix-en-mom-dementia",
+      "text": "My mom has [[HEALTH:dementia]], she may wander, please alert reception."
+    },
+    {
+      "id": "h4-mix-en-kid-type1",
+      "text": "Our daughter has [[HEALTH:type 1 diabetes]], we need to bring insulin to camp."
+    },
+    {
+      "id": "h4-mix-en-colleague-cancer",
+      "text": "My colleague was just diagnosed with [[HEALTH:lung cancer]], we're collecting donations."
+    },
+    {
+      "id": "h4-mix-en-self-chemo-flight",
+      "text": "I'm currently on [[HEALTH:chemotherapy]], may I board early?"
+    },
+    { "id": "h4-mix-th-en-ca-colon", "text": "พ่อเป็น [[HEALTH:colon cancer]] ค่ะ ต้องผ่าตัดเดือนหน้า" },
+    {
+      "id": "h4-mix-th-en-depression-therapy",
+      "text": "หนูเป็น [[HEALTH:depression]] ค่ะ ตอนนี้ทำ therapy สัปดาห์ละครั้ง"
+    },
+    { "id": "h4-mix-th-en-ibd-flare", "text": "ผมเป็น [[HEALTH:IBD]] ครับ ช่วงนี้ flare อยู่ ขอลาหน่อย" },
+    { "id": "h4-mix-th-en-stroke-physio", "text": "แม่เป็น [[HEALTH:stroke]] ค่ะ ตอนนี้ทำ physio ที่บ้าน" },
+    { "id": "h4-mix-abbrev-hiv-pos", "text": "ผล [[HEALTH:HIV]] positive ค่ะ ต้องแจ้งประกันไหม" },
+    { "id": "h4-mix-abbrev-ca-breast-th", "text": "ยายเป็น [[HEALTH:CA breast]] ค่ะ" },
+    { "id": "h4-mix-dialect-isan-heart", "text": "แม่ข้อยเป็น[[HEALTH:โรคหัวใจ]]เด้อ หมอให้งดงานหนัก" },
+    { "id": "h4-mix-dialect-north-cancer", "text": "ป้าเป๋น[[HEALTH:มะเร็ง]]เจ้า อยู่โรงพยาบาลสวนดอก" },
+    {
+      "id": "h4-mix-dialect-south-pressure",
+      "text": "พ่อหนูเป็น[[HEALTH:ความดันสูง]]หมิดเหลย ต้องกินยาทุกเช้า"
+    },
+    { "id": "h4-mix-informal-bipolar-friend", "text": "เพื่อนกูเป็น[[HEALTH:ไบโพลาร์]]ว่ะ ช่วงนี้ขึ้นๆ ลงๆ" },
+    {
+      "id": "h4-mix-informal-pregnant-surprise",
+      "text": "ตกใจมากเลยค่ะ เพิ่งไปตรวจมา[[HEALTH:ท้อง]]จริงๆ ด้วย"
+    },
+    { "id": "h4-mix-informal-sugar-slang", "text": "ปู่[[HEALTH:น้ำตาลขึ้น]]อีกแล้วค่ะ เมื่อวานแอบกินทุเรียน" },
+    {
+      "id": "h4-mix-informal-hiv-whisper",
+      "text": "บอกใครไม่ได้เลย เราติด[[HEALTH:เอชไอวี]]มาตั้งแต่ปีที่แล้ว"
+    },
+    {
+      "id": "h4-mix-informal-emoji-chemo",
+      "text": "วันนี้ต้องไป[[HEALTH:คีโม]]อีกแล้ว 🥲 ขอบคุณที่เป็นห่วงนะคะ"
+    },
+    {
+      "id": "h4-mix-typo-misspelt-heart",
+      "text": "แม่เป็น[[HEALTH:โรคหัวจาย]]ค่ะ",
+      "note": "out of scope per README: a misspelling is missed"
+    },
+    {
+      "id": "h4-mix-typo-split-thai",
+      "text": "ลูกเป็น [[HEALTH:ซึม เศร้า]] ค่ะ",
+      "note": "out of scope per README: a misspelling/split is missed"
+    },
+    {
+      "id": "h4-mix-en-news-diabetes-study",
+      "text": "A new study shows intermittent fasting may help with diabetes and obesity.",
+      "note": "news"
+    },
+    {
+      "id": "h4-mix-en-ad-heart-health",
+      "text": "Heart Health Package: free ECG and blood pressure check this weekend!",
+      "boundary": "outbound",
+      "note": "advert"
+    },
+    {
+      "id": "h4-mix-en-hypo-cancer-claim",
+      "text": "If I get cancer later, will the policy increase my premium?",
+      "note": "hypothetical"
+    },
+    {
+      "id": "h4-mix-en-denied-no-asthma",
+      "text": "No, I don't have asthma, just a cough from the smoke.",
+      "note": "denied"
+    },
+    {
+      "id": "h4-mix-en-question-pregnant-form",
+      "text": "Are you currently pregnant? Please tick yes or no.",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "h4-mix-th-en-product-bp-monitor",
+      "text": "Omron blood pressure monitor รุ่นใหม่ลด 20% ค่ะ",
+      "boundary": "outbound",
+      "note": "product"
+    },
+    {
+      "id": "h4-mix-th-en-brand-name-cancer-council",
+      "text": "บริจาคให้ Cancer Council ผ่านแอปธนาคารได้ไหมคะ",
+      "note": "organisation"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "id": "r3-hr-employee-islam-hijab-uniform",
+      "text": "พนักงานสมศรี ฝ่ายขาย นับถือ[[RELIGION:ศาสนาอิสลาม]] ขออนุญาตสวมฮิญาบในเครื่องแบบค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-hr-record-christian-sundays-en",
+      "text": "HR record: employee K. Siri is [[RELIGION:Christian]] and cannot work on Sundays",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-hr-self-muslim-friday-lunch",
+      "text": "ขออนุญาตแจ้งว่าผมเป็น[[RELIGION:มุสลิม]] ขอพักเที่ยงวันศุกร์ 90 นาทีครับ"
+    },
+    {
+      "id": "r3-school-p4-christian-exempt",
+      "text": "นักเรียน ป.4/2 นับถือ[[RELIGION:ศาสนาคริสต์]] ขอยกเว้นวิชาพุทธศึกษาค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-school-parent-fah-muslim-no-pork",
+      "text": "ผู้ปกครองแจ้งว่าน้องฟ้าเป็น[[RELIGION:มุสลิม]] ขอให้ครูไม่เสิร์ฟหมูตอนกลางวันค่ะ"
+    },
+    {
+      "id": "r3-hotel-room806-muslim-qibla",
+      "text": "แขกห้อง 806 เป็น[[RELIGION:มุสลิม]] ขอทราบทิศกิบละฮ์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-hotel-room214-jewish-kosher-en",
+      "text": "Guest in 214 is [[RELIGION:Jewish]] and requests a kosher breakfast",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-hospital-bed12-buddhist-chanting",
+      "text": "ผู้ป่วยเตียง 12 นับถือ[[RELIGION:ศาสนาพุทธ]] ขอพระมาสวดมนต์ที่เตียงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-hospital-patient-muslim-female-nurse-en",
+      "text": "Patient is [[RELIGION:Muslim]] and needs a female nurse",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-caterer-groom-muslim-halal-200",
+      "text": "เจ้าบ่าวเป็น[[RELIGION:มุสลิม]] จัดอาหารฮาลาล 200 ที่ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-caterer-table7-hindu-no-beef",
+      "text": "แขกโต๊ะ 7 นับถือ[[RELIGION:ศาสนาฮินดู]] ไม่ทานเนื้อวัวค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-wedding-bride-christian-church",
+      "text": "เจ้าสาวนับถือ[[RELIGION:ศาสนาคริสต์]] ขอจัดพิธีที่โบสถ์ แล้วเลี้ยงที่โรงแรมค่ะ"
+    },
+    {
+      "id": "r3-wedding-groom-buddhist-bride-muslim-en",
+      "text": "Groom is [[RELIGION:Buddhist]], bride is [[RELIGION:Muslim]]; we need a joint ceremony"
+    },
+    {
+      "id": "r3-funeral-deceased-muslim-bury-24h",
+      "text": "ผู้เสียชีวิตเป็น[[RELIGION:มุสลิม]] ต้องฝังภายใน 24 ชั่วโมงค่ะ"
+    },
+    {
+      "id": "r3-funeral-deceased-buddhist-seven-nights",
+      "text": "ผู้วายชนม์นับถือ[[RELIGION:พุทธ]] ขอสวดอภิธรรม 7 คืนค่ะ"
+    },
+    {
+      "id": "r3-insurer-islam-takaful",
+      "text": "ผู้เอาประกันนับถือ[[RELIGION:ศาสนาอิสลาม]] ขอประกันแบบไม่มีดอกเบี้ย (ตะกาฟุล)",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-airline-22b-hindu-veg-en",
+      "text": "Passenger 22B is [[RELIGION:Hindu]], pre-order vegetarian meal",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-visa-applicant-christian-en",
+      "text": "applicant states religion is [[RELIGION:Christian]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-bank-customer-islam-no-interest",
+      "text": "ลูกค้าแจ้งว่านับถือ[[RELIGION:อิสลาม]] ขอเปิดบัญชีแบบไม่คิดดอกเบี้ยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-spa-member-muslim-women-hours",
+      "text": "สมาชิกเป็น[[RELIGION:มุสลิม]] ขอเวลาสระว่ายน้ำแยกหญิงค่ะ"
+    },
+    {
+      "id": "r3-landlord-tenant-sikh-saturday-ceremony",
+      "text": "ผู้เช่าห้อง 508 เป็น[[RELIGION:ซิกข์]] ขอพื้นที่จัดพิธีเล็กๆ ในวันเสาร์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-dec-hr-policy-no-discrimination",
+      "text": "นโยบาย: บริษัทไม่เลือกปฏิบัติเพราะเหตุแห่ง[[~GENERAL:ศาสนา]] เพศ หรือเชื้อชาติ",
+      "boundary": "outbound",
+      "note": "policy naming no one"
+    },
+    {
+      "id": "r3-dec-hr-do-not-ask-religion",
+      "text": "แบบฟอร์มรับสมัครงานไม่ควรถามเรื่องศาสนาของผู้สมัครค่ะ",
+      "boundary": "outbound",
+      "note": "policy naming no one"
+    },
+    {
+      "id": "r3-dec-prayer-room-floor2",
+      "text": "ห้อง[[~GENERAL:ละหมาด]]อยู่ชั้น 2 ใกล้ห้องน้ำค่ะ",
+      "boundary": "outbound",
+      "note": "facility"
+    },
+    {
+      "id": "r3-dec-halal-sold-out",
+      "text": "เมนู[[~FOOD:ฮาลาล]]ขายหมดแล้วค่ะ พรุ่งนี้มีใหม่",
+      "boundary": "outbound",
+      "note": "food"
+    },
+    {
+      "id": "r3-dec-temple-address-wat-phra-kaew",
+      "text": "วัดพระแก้ว ถนนหน้าพระลาน เขตพระนคร กรุงเทพฯ 10200",
+      "boundary": "outbound",
+      "note": "temple address"
+    },
+    {
+      "id": "r3-dec-hospital-prayer-rooms",
+      "text": "โรงพยาบาลมีห้อง[[~GENERAL:สวดมนต์]]และห้องละหมาดสำหรับผู้ป่วยและญาติค่ะ",
+      "boundary": "outbound",
+      "note": "facility"
+    },
+    {
+      "id": "r3-dec-funeral-all-religions",
+      "text": "บริการจัดงานศพทุกศาสนา ทั้งพิธีพุทธ อิสลาม และคริสต์ ติดต่อทาง LINE ได้เลยค่ะ",
+      "boundary": "outbound",
+      "note": "service advert"
+    },
+    {
+      "id": "r3-dec-islamic-bank-branch",
+      "text": "ธนาคารอิสลามแห่งประเทศไทย สาขาหาดใหญ่ เปิด 8.30 น.",
+      "boundary": "outbound",
+      "note": "bank named for a religion"
+    },
+    {
+      "id": "r3-dec-faq-interfaith-marriage",
+      "text": "คำถามที่พบบ่อย: คนต่างศาสนาแต่งงานกันต้องจดทะเบียนอย่างไร",
+      "boundary": "outbound",
+      "note": "FAQ"
+    },
+    {
+      "id": "r3-dec-school-pork-free-notice",
+      "text": "ผู้ปกครองท่านใดต้องการงดเมนูหมู กรุณาแจ้งครูประจำชั้นนะคะ",
+      "boundary": "outbound",
+      "note": "food notice, no religion stated"
+    },
+    {
+      "id": "r3-dec-holiday-schedule",
+      "text": "ตารางวันหยุด: วันอาสาฬหบูชา วันเข้าพรรษา วันคริสต์มาส วันอีดิลฟิตริ",
+      "boundary": "outbound",
+      "note": "festivals"
+    },
+    {
+      "id": "r3-dec-ask-religion-for-menu",
+      "text": "นับถือศาสนาอะไรคะ จะได้จัดเมนูให้ถูกต้อง",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "r3-dec-funeral-certificate-any-religion",
+      "text": "ผู้เสียชีวิตทุกท่านต้องมีใบมรณบัตร ไม่ว่าจะนับถือศาสนาใดค่ะ",
+      "boundary": "outbound",
+      "note": "generic"
+    },
+    {
+      "id": "r3-dec-hotel-meal-options",
+      "text": "โรงแรมมีเมนูมังสวิรัติ เมนูฮาลาล และเมนู kosher ให้เลือกค่ะ",
+      "boundary": "outbound",
+      "note": "menu options"
+    }
+  ]
+}

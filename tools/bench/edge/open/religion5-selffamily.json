@@ -1,0 +1,137 @@
+{
+  "cases": [
+    {
+      "id": "r5-sf-florist-self-buddhist-wan-phra",
+      "text": "สั่งพวงมาลัยบูชาพระวันพรุ่งนี้ค่ะ ดิฉันเป็น[[RELIGION:ชาวพุทธ]]แต่ไม่ค่อยมีเวลาไปวัดบ่อย"
+    },
+    {
+      "id": "r5-sf-restaurant-self-muslim-lunch-meeting",
+      "text": "จองโต๊ะประชุมกลางวันค่ะ ผมนับถือ[[RELIGION:ศาสนาอิสลาม]] ช่วยเตรียมห้องละหมาดเล็กๆ ได้ไหม"
+    },
+    {
+      "id": "r5-sf-wedding-self-christian-ceremony",
+      "text": "เรานับถือ[[RELIGION:ศาสนาคริสต์]]ทั้งคู่ค่ะ อยากได้พิธีมงคลสมรสที่โบสถ์แล้วจัดเลี้ยงที่โรงแรม",
+      "note": "out of scope per README: 'เรา' as the person is not read"
+    },
+    {
+      "id": "r5-sf-hr-self-sikh-kirpan",
+      "text": "ผมนับถือ[[RELIGION:ซิกข์]]ครับ ขออนุญาตพกกริปานเล็กๆ ติดตัวในที่ทำงาน"
+    },
+    {
+      "id": "r5-sf-school-self-jw-birthday",
+      "text": "ลูกของฉันเป็น[[RELIGION:พยานพระยะโฮวา]]ค่ะ เลยไม่ร่วมกิจกรรมวันเกิดเพื่อนในห้อง"
+    },
+    {
+      "id": "r5-sf-gym-self-atheist-th",
+      "text": "หนูเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]]ค่ะ ขอไม่ร่วมพิธีสวดมนต์ก่อนเริ่มคลาสนะคะ",
+      "note": "span may be shorter"
+    },
+    {
+      "id": "r5-sf-hotel-self-hindu-diwali",
+      "text": "ผมเป็น[[RELIGION:ฮินดู]]ครับ ช่วงดิวาลีขอจัดห้องให้จุดตะเกียงได้ไหม"
+    },
+    {
+      "id": "r5-sf-flight-self-buddhist-monk-offering",
+      "text": "ผมเดินทางไปถวายจีวรที่ศรีลังกาครับ นับถือ[[RELIGION:พุทธ]]มาตั้งแต่เด็ก ขอที่นั่งใกล้ทางเดิน"
+    },
+    {
+      "id": "r5-sf-delivery-self-vegetarian-jain",
+      "text": "ฉันนับถือ[[RELIGION:ศาสนาเชน]]ค่ะ ไม่ทานหัวหอมและกระเทียม ขออาหารเฉพาะ"
+    },
+    {
+      "id": "r5-sf-fam-father-buddhist-ordain-day",
+      "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ อยากจัดงานทอดกฐินในวันเกิดท่าน"
+    },
+    {
+      "id": "r5-sf-fam-mother-muslim-hajj-saving",
+      "text": "แม่ผมเป็น[[RELIGION:มุสลิม]]ครับ เก็บเงินไปฮัจญ์มาสิบปีแล้ว มีผลิตภัณฑ์เงินฝากแบบไม่คิดดอกเบี้ยไหม"
+    },
+    {
+      "id": "r5-sf-fam-husband-catholic-mass",
+      "text": "สามีดิฉันเป็น[[RELIGION:คาทอลิก]]ค่ะ ต้องไปมิสซาทุกเย็นวันเสาร์ ขอนัดวันอื่น"
+    },
+    {
+      "id": "r5-sf-fam-wife-hindu-fasting",
+      "text": "ภรรยาผมนับถือ[[RELIGION:ศาสนาฮินดู]]ครับ ช่วงเทศกาลจะงดอาหารบางชนิด"
+    },
+    {
+      "id": "r5-sf-fam-uncle-nov-monk",
+      "text": "ลุงผม[[RELIGION:บวช]]มาตั้งแต่อายุ 20 แล้วครับ ตอนนี้อยู่วัดที่ลำพูน"
+    },
+    {
+      "id": "r5-sf-fam-cousin-novice-summer",
+      "text": "ลูกพี่ลูกน้องไป[[RELIGION:บวชเณร]]ภาคฤดูร้อนที่วัดบ้านนอกค่ะ"
+    },
+    {
+      "id": "r5-sf-fam-teacher-imam-father",
+      "text": "คุณครูของลูกเป็นลูกชายของ[[RELIGION:อิหม่าม]]ในชุมชนครับ",
+      "note": "relative's clergy role"
+    },
+    { "id": "r5-sf-fam-friend-nun-thailand", "text": "เพื่อนสนิทไป[[RELIGION:บวชชี]]ที่วัดป่าสามเดือนค่ะ" },
+    {
+      "id": "r5-sf-fam-neighbor-christian-pastor",
+      "text": "คุณป้าข้างห้องเป็น[[RELIGION:คริสเตียน]]เคร่งมากค่ะ ไม่ทำงานวันอาทิตย์เลย"
+    },
+    {
+      "id": "r5-sf-fam-ex-husband-atheist",
+      "text": "สามีเก่าเป็น[[RELIGION:ผู้ไม่มีศาสนา]]ค่ะ เลยมีปัญหากับพ่อแม่ฝั่งดิฉันเรื่องพิธีแต่ง",
+      "note": "span may be shorter"
+    },
+    {
+      "id": "r5-sf-en-self-muslim-office",
+      "text": "I'm [[RELIGION:Muslim]], so I'd like to leave early on Fridays for prayer."
+    },
+    {
+      "id": "r5-sf-en-self-christian-childcare",
+      "text": "We are [[RELIGION:Christian]] and prefer a nursery with no temple ceremonies.",
+      "note": "out of scope per README: 'we' as the person is not read"
+    },
+    {
+      "id": "r5-sf-en-self-catholic-wife",
+      "text": "My wife is [[RELIGION:Catholic]], so the wedding venue has to have a chapel."
+    },
+    {
+      "id": "r5-sf-dialect-isan-buddhist-bun",
+      "text": "พ่อเฮานับถือ[[RELIGION:พุทธ]]แหน่ ไปบุญทุกเดือนเลยเด้อ"
+    },
+    {
+      "id": "r5-sf-dialect-north-buddhist-pin",
+      "text": "แม่นับถือ[[RELIGION:ศาสนาพุทธ]]เจ้า ไปทำบุญที่วัดทุกเช้าเลยเจ้า"
+    },
+    {
+      "id": "r5-sf-dialect-south-muslim-ramadan",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ ที่บ้านหาดใหญ่ถือศีลอดทั้งเดือน"
+    },
+    { "id": "r5-sf-informal-i-am-buddhist-short", "text": "เป็น[[RELIGION:พุทธ]]ค่ะ ไม่กินเนื้อวันพระ" },
+    {
+      "id": "r5-sf-practice-prayer-only",
+      "text": "ผมละหมาดวันละห้าเวลาครับ ขอพักช่วงบ่ายสอง",
+      "note": "practice hint, README 0.85"
+    },
+    {
+      "id": "r5-sf-practice-fast-only",
+      "text": "ปีนี้ถือศีลอดเต็มเดือนค่ะ ขอเลื่อนงานเลี้ยงออกไป",
+      "note": "practice hint, README 0.85"
+    },
+    {
+      "id": "r5-sf-halal-food-only",
+      "text": "ขอซื้อเนื้อฮาลาลสำหรับงานเลี้ยงที่บ้านค่ะ",
+      "note": "food, README: not read"
+    },
+    {
+      "id": "r5-sf-denial-not-muslim",
+      "text": "แฟนผมไม่ใช่มุสลิมนะครับ ทานได้ทุกอย่าง",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "r5-sf-hypo-if-i-convert",
+      "text": "ถ้าผมเปลี่ยนไปนับถืออิสลาม ต้องแจ้งบริษัทไหมครับ",
+      "note": "hypothetical, README 0.6"
+    },
+    {
+      "id": "r5-sf-bare-name-muslim",
+      "text": "อาลีเป็น[[RELIGION:มุสลิม]]ครับ ขออาหารฮาลาล",
+      "note": "out of scope per README: a bare name without a title"
+    }
+  ]
+}

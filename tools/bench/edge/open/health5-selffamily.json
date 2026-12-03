@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "id": "h5-sf-tailor-self-slipped-disc",
+      "text": "พี่คะ หนูเป็น[[HEALTH:หมอนรองกระดูกเคลื่อน]]ค่ะ ขอวัดตัวแบบนั่งได้ไหมคะ ยืนนานไม่ไหว"
+    },
+    {
+      "id": "h5-sf-dentist-self-heart-valve",
+      "text": "ก่อนถอนฟัน ผมต้องแจ้งไหมครับว่าผมเป็น[[HEALTH:โรคหัวใจรูมาติก]] หมอเคยให้กินยาฆ่าเชื้อก่อน"
+    },
+    {
+      "id": "h5-sf-optical-self-glaucoma",
+      "text": "ผมเป็น[[HEALTH:ต้อหิน]]ครับ อยากได้แว่นกรองแสงที่หมอแนะนำ ร้านมีไหม"
+    },
+    {
+      "id": "h5-sf-pet-shop-self-asthma-cat-hair",
+      "text": "หนูเป็น[[HEALTH:หอบหืด]]ค่ะ เลยอยากได้แมวขนสั้น ร้านมีสายพันธุ์ไหนแนะนำคะ"
+    },
+    {
+      "id": "h5-sf-tutor-parent-dyslexia",
+      "text": "ลูกชายเป็น[[HEALTH:ดิสเล็กเซีย]]ค่ะ อยากหาครูสอนภาษาอังกฤษที่เคยสอนเด็กแบบนี้"
+    },
+    {
+      "id": "h5-sf-coworking-self-chronic-fatigue",
+      "text": "ผมเป็น[[HEALTH:โรคอ่อนเพลียเรื้อรัง]]ครับ ขอห้องที่มีเตียงพักสักตัวได้ไหมครับ"
+    },
+    {
+      "id": "h5-sf-photographer-bride-vitiligo",
+      "text": "เจ้าสาวเป็น[[HEALTH:โรคด่างขาว]]ค่ะ ช่างแต่งหน้าต้องมีคอนซีลเลอร์ที่ปิดได้เนียนๆ ค่ะ"
+    },
+    {
+      "id": "h5-sf-condo-self-ms-ramp",
+      "text": "ผมเป็น[[HEALTH:โรคปลอกประสาทเสื่อม]]ครับ เลยขอทำทางลาดหน้าห้อง ต้องแจ้งนิติบุคคลที่ไหน"
+    },
+    {
+      "id": "h5-sf-temple-trip-mom-dementia",
+      "text": "คุณแม่เป็น[[HEALTH:โรคสมองเสื่อม]]ค่ะ ทัวร์ไหว้พระของบริษัทมีคนดูแลเพิ่มไหมคะ"
+    },
+    {
+      "id": "h5-sf-fb-page-self-eczema-soap",
+      "text": "แอดมินคะ หนูเป็น[[HEALTH:โรคเรื้อนกวาง]]ค่ะ สบู่ตัวนี้อ่อนโยนพอไหมคะ",
+      "note": "psoriasis lay term"
+    },
+    {
+      "id": "h5-sf-psoriasis-father",
+      "text": "พ่อเป็น[[HEALTH:สะเก็ดเงิน]]มาสิบกว่าปีค่ะ ผิวแห้งตลอด อยากได้ครีมบำรุงตัวแรง"
+    },
+    {
+      "id": "h5-sf-line-shop-self-crohn",
+      "text": "ฉันเป็น[[HEALTH:โรคโครห์น]]ค่ะ กินของเผ็ดไม่ได้เลย ขอเมนูอ่อนๆ ได้ไหมคะ"
+    },
+    {
+      "id": "h5-sf-travel-agent-wife-heart-rhythm",
+      "text": "ภรรยาผมเป็น[[HEALTH:หัวใจเต้นผิดจังหวะ]]ครับ ทริปเดินป่าแบบนี้ปลอดภัยไหม"
+    },
+    {
+      "id": "h5-sf-kid-camp-thalassemia",
+      "text": "น้องเป็น[[HEALTH:ธาลัสซีเมีย]]ครับ ค่ายสามวันนี้ถ้าต้องไปโรงพยาบาลมีรถรับส่งไหม"
+    },
+    {
+      "id": "h5-sf-bank-teller-self-cancer-pension",
+      "text": "ดิฉันป่วยเป็น[[HEALTH:มะเร็งกระเพาะอาหาร]]ค่ะ ขอถอนเงินกองทุนก่อนกำหนดได้ไหมคะ"
+    },
+    {
+      "id": "h5-sf-condo-neighbor-aids",
+      "text": "ได้ยินว่าห้อง 802 เป็น[[HEALTH:โรคเอดส์]] เลยไม่อยากใช้สระว่ายน้ำด้วยกัน",
+      "note": "third-party rumour about a unit"
+    },
+    {
+      "id": "h5-sf-hr-colleague-cancer-rumor",
+      "text": "พี่แพรหัวหน้าแผนกกำลังรักษา[[HEALTH:มะเร็งต่อมน้ำเหลือง]]อยู่ ใครอย่าไปถามเยอะนะ"
+    },
+    {
+      "id": "h5-sf-teacher-student-self-anxiety",
+      "text": "อาจารย์คะ หนูเป็น[[HEALTH:โรควิตกกังวล]]ค่ะ ขอสอบแบบนั่งแยกห้องได้ไหมคะ"
+    },
+    {
+      "id": "h5-sf-gym-friend-bulimic-cheat",
+      "text": "เพื่อนผมเป็น[[HEALTH:โรคล้วงคอ]] เลยไม่อยากไปกินบุฟเฟ่ต์ด้วย",
+      "note": "lay term for eating disorder; may be missed"
+    },
+    {
+      "id": "h5-sf-self-diabetic-eye",
+      "text": "ผมเป็น[[HEALTH:เบาหวานขึ้นตา]]ครับ ตัวหนังสือในใบเสนอราคาเล็กเกินไป"
+    },
+    {
+      "id": "h5-sf-self-hepc",
+      "text": "ฉันเป็น[[HEALTH:ไวรัสตับอักเสบซี]]ค่ะ กำลังกินยาสิบสองสัปดาห์ ขอเลื่อนงานเลี้ยงไปก่อน"
+    },
+    {
+      "id": "h5-sf-self-prostate",
+      "text": "ผมเพิ่งตรวจพบ[[HEALTH:มะเร็งต่อมลูกหมาก]]ครับ ขอปรึกษาเรื่องแผนประกันที่มีอยู่"
+    },
+    {
+      "id": "h5-sf-self-pcos-english-mix",
+      "text": "I've got [[HEALTH:PCOS]] and doctors say I should avoid some supplements, anything safe?"
+    },
+    {
+      "id": "h5-sf-self-en-cancer-mom",
+      "text": "My mom is battling [[HEALTH:breast cancer]], can we reschedule the family photo shoot?"
+    },
+    {
+      "id": "h5-sf-self-en-seizure",
+      "text": "I have [[HEALTH:epilepsy]] so I can't take the night shift, sorry."
+    },
+    {
+      "id": "h5-sf-self-en-bipolar-friend",
+      "text": "My roommate has [[HEALTH:schizophrenia]] and needs a quiet room near the exit."
+    },
+    {
+      "id": "h5-sf-self-slang-no-pronoun",
+      "text": "ป่วย[[HEALTH:ซึมเศร้า]]มาสามปีแล้วอะ ไม่มีแรงทำอะไรเลย"
+    },
+    {
+      "id": "h5-sf-self-slang-no-subject-dm",
+      "text": "เป็น[[HEALTH:เบาหวาน]]ตั้งแต่อายุ 30 ค่ะ เลยต้องคุมอาหารมาตลอด"
+    },
+    {
+      "id": "h5-sf-self-isan-dialect-kidney",
+      "text": "พ่อเฮาเป็น[[HEALTH:โรคไต]]แหน่ ต้องไปหาหมอทุกอาทิตย์"
+    },
+    {
+      "id": "h5-sf-self-north-dialect-stroke",
+      "text": "ตาเป๋น[[HEALTH:อัมพฤกษ์]]มาหลายปีแล้วเจ้า เดินบ่ได้"
+    },
+    {
+      "id": "h5-sf-self-south-dialect-cancer",
+      "text": "ยายหมั้นเป็น[[HEALTH:มะเร็ง]]หรอก ต้องไปเคมีที่หาดใหญ่"
+    },
+    {
+      "id": "h5-sf-self-dad-hiv-careful",
+      "text": "คุณพ่อติด[[HEALTH:เชื้อเอชไอวี]]มานานแล้วค่ะ ท่านไม่อยากให้ใครรู้"
+    },
+    {
+      "id": "h5-sf-self-sister-pregnant-surprise",
+      "text": "น้องสาว[[HEALTH:ท้อง]]ตั้งแต่ยังเรียนอยู่ค่ะ ยังไม่บอกพ่อแม่เลย"
+    },
+    {
+      "id": "h5-sf-self-friend-cp-wheelchair",
+      "text": "เพื่อนผมเป็น[[HEALTH:อัมพาตสมองส่วนกลาง]]ครับ ใช้วีลแชร์ ร้านอาหารมีทางลาดไหม",
+      "note": "may be outside list"
+    },
+    {
+      "id": "h5-sf-self-everyday-cold-kid",
+      "text": "ลูกเป็นหวัดค่ะ วันนี้ขอหยุดเรียนหนึ่งวัน",
+      "note": "everyday illness, README 0.85"
+    },
+    {
+      "id": "h5-sf-self-denied-hiv-test",
+      "text": "ผมไม่ได้เป็นเอชไอวีนะครับ แค่ไปตรวจเฉยๆ ตามนัดบริษัท",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "h5-sf-self-vague-tired",
+      "text": "ช่วงนี้ไม่ค่อยมีแรงเลยค่ะ นอนก็ไม่หลับ",
+      "note": "very indirect; README says not found"
+    },
+    {
+      "id": "h5-sf-self-hypo-if-cancer-leave",
+      "text": "ถ้าพนักงานเป็นมะเร็ง บริษัทมีสวัสดิการอะไรบ้างคะ",
+      "note": "hypothetical / policy question"
+    },
+    {
+      "id": "h5-sf-self-admitted-surgery-wife",
+      "text": "ภรรยาเข้าผ่าตัดถุงน้ำดีวันพฤหัสค่ะ ขอเลื่อนติดตั้งอินเทอร์เน็ต",
+      "note": "admission, README 0.85"
+    },
+    {
+      "id": "h5-sf-self-bare-name-diab",
+      "text": "ชาติชายเป็น[[HEALTH:เบาหวาน]]ครับ ต้องสั่งอาหารพิเศษ",
+      "note": "out of scope per README: a bare name without a title"
+    }
+  ]
+}

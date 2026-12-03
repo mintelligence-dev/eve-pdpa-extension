@@ -1,0 +1,135 @@
+{
+  "cases": [
+    { "id": "h4-dec-q-cancer-hospital-booking", "text": "โรงพยาบาลมะเร็งอุดรธานีรับบัตรทองไหมคะ" },
+    { "id": "h4-dec-q-vaccine-hpv-price", "text": "วัคซีนเอชพีวีเข็มละเท่าไหร่คะ ต้องฉีดกี่เข็ม" },
+    { "id": "h4-dec-q-sleep-clinic", "text": "คลินิกโรคนอนไม่หลับแถวอารีย์มีไหมคะ" },
+    {
+      "id": "h4-dec-q-dialysis-price-compare",
+      "text": "ค่าฟอกไตต่อครั้งที่ศูนย์ไตเทียมเอกชนประมาณเท่าไหร่คะ"
+    },
+    { "id": "h4-dec-q-prenatal-package", "text": "แพ็กเกจฝากครรภ์โรงพยาบาลนี้รวมอัลตราซาวด์ไหมคะ" },
+    { "id": "h4-dec-q-hba1c-test", "text": "ตรวจ HbA1c ต้องงดอาหารไหมคะ" },
+    {
+      "id": "h4-dec-product-hearing-aid-promo",
+      "text": "เครื่องช่วยฟังรุ่นเล็กลด 15% เฉพาะเดือนนี้ค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "h4-dec-product-compression-socks", "text": "ถุงน่องเส้นเลือดขอดไซซ์ M เหลือสองคู่ค่ะ" },
+    { "id": "h4-dec-product-sugar-free-jelly", "text": "เยลลี่คอลลาเจนไม่มีน้ำตาลมีกลิ่นองุ่นไหมคะ" },
+    { "id": "h4-dec-product-pregnancy-pillow", "text": "หมอนรองครรภ์ตัว U ซักได้ไหมคะ" },
+    {
+      "id": "h4-dec-insurance-plan-dread-disease",
+      "text": "แผนโรคร้ายแรงจ่ายก้อนเมื่อตรวจพบ 50 โรค สนใจรับสายตัวแทนไหมคะ",
+      "boundary": "outbound"
+    },
+    { "id": "h4-dec-insurance-q-exclusions", "text": "ประกันสุขภาพไม่คุ้มครองอะไรบ้างคะ" },
+    {
+      "id": "h4-dec-news-flu-vaccine-campaign",
+      "text": "ข่าว: กรมควบคุมโรคเริ่มฉีดวัคซีนไข้หวัดใหญ่ฟรีให้ผู้สูงอายุ ตั้งแต่ 1 มิ.ย."
+    },
+    {
+      "id": "h4-dec-news-hospital-expansion",
+      "text": "โรงพยาบาลศูนย์มะเร็งเปิดอาคารใหม่ รองรับผู้ป่วยนอกเพิ่มวันละ 500 คน"
+    },
+    {
+      "id": "h4-dec-news-mental-health-hotline",
+      "text": "กรมสุขภาพจิตเปิดสายด่วน 1323 ให้คำปรึกษาตลอด 24 ชั่วโมง"
+    },
+    {
+      "id": "h4-dec-idiom-heart-broken",
+      "text": "อกหักมาเจ็ดวันแล้วค่ะ ใจสลายหมดเลย แต่ยังไหวนะ",
+      "note": "figurative"
+    },
+    {
+      "id": "h4-dec-idiom-brain-dead-work",
+      "text": "ทำงานหนักจนสมองจะระเบิดแล้วค่ะ ขอพักสักคืน",
+      "note": "idiom"
+    },
+    {
+      "id": "h4-dec-idiom-allergic-to-monday",
+      "text": "แพ้วันจันทร์ที่สุดเลย ไม่อยากตื่นไปทำงาน",
+      "note": "idiom"
+    },
+    {
+      "id": "h4-dec-everyday-hangover",
+      "text": "เมื่อคืนดื่มเยอะไปหน่อย วันนี้เลยมึนหัวค่ะ",
+      "note": "everyday"
+    },
+    {
+      "id": "h4-dec-everyday-menstrual-cramps",
+      "text": "วันนี้ปวดประจำเดือนมากเลยค่ะ ขอลาครึ่งวัน",
+      "note": "everyday"
+    },
+    { "id": "h4-dec-everyday-mosquito", "text": "โดนยุงกัดทั้งคืนเลยค่ะ คันไปหมด", "note": "everyday" },
+    {
+      "id": "h4-dec-denied-covid-negative",
+      "text": "ตรวจ ATK แล้วไม่ติดโควิดค่ะ ผลขึ้นขีดเดียว",
+      "note": "denied"
+    },
+    {
+      "id": "h4-dec-denied-no-surgery-needed",
+      "text": "หมอบอกว่าไม่ต้องผ่าตัดแล้วนะคะ ไม่ได้เป็นอะไรร้ายแรง",
+      "note": "denied"
+    },
+    {
+      "id": "h4-dec-hypo-if-pregnant-vaccine",
+      "text": "ถ้ากำลังตั้งครรภ์ฉีดวัคซีนนี้ได้ไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "h4-dec-hypo-people-with-asthma",
+      "text": "ผู้ที่เป็นหอบหืดควรหลีกเลี่ยงอะไรบ้างคะ",
+      "note": "group"
+    },
+    {
+      "id": "h4-dec-pet-rabbit-sick",
+      "text": "กระต่ายของหนูเป็นโรคฟันงอก หมอสัตว์ต้องตัดฟันให้ค่ะ",
+      "note": "animal"
+    },
+    {
+      "id": "h4-dec-tv-drama-hiv",
+      "text": "ซีรีส์เรื่องนี้ตัวละครหลักติดเชื้อเอชไอวี เนื้อเรื่องดีมากค่ะ",
+      "note": "fiction"
+    },
+    {
+      "id": "h4-dec-hospital-name-address",
+      "text": "โรงพยาบาลหัวใจกรุงเทพอยู่ถนนอะไรคะ",
+      "note": "institution"
+    },
+    {
+      "id": "h4-dec-foundation-donation-kidney",
+      "text": "ขอบริจาคเข้ามูลนิธิโรคไตผ่านพร้อมเพย์ได้ไหมคะ",
+      "note": "foundation"
+    },
+    {
+      "id": "h4-dec-hr-rule-pregnant-employee-rights",
+      "text": "พนักงานหญิงมีสิทธิ์ลาคลอด 98 วันตามกฎหมายแรงงานค่ะ",
+      "boundary": "outbound",
+      "note": "rule"
+    },
+    {
+      "id": "h4-dec-hr-rule-medical-cert",
+      "text": "ลาป่วยเกินสามวันต้องแนบใบรับรองแพทย์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-dec-school-memo-lice",
+      "text": "แจ้งผู้ปกครอง: พบเหาในนักเรียนบางห้อง ขอให้ตรวจศีรษะบุตรหลานที่บ้านค่ะ",
+      "boundary": "outbound",
+      "note": "everyday, no individual"
+    },
+    {
+      "id": "h4-dec-wellness-spa-promo",
+      "text": "แพ็กเกจดีท็อกซ์ 3 วัน 2 คืน พร้อมโยคะและอาหารคลีน ราคา 8,900 บาทค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "h4-dec-sku-code-ckd", "text": "รหัสรุ่น CKD-220 พร้อมส่งสามชิ้นค่ะ", "note": "SKU" },
+    { "id": "h4-dec-name-nickname-hiv", "text": "น้องไฮฟ์ชอบขนมปังไส้ครีมค่ะ", "note": "nickname" },
+    {
+      "id": "h4-dec-article-bot-anemia",
+      "text": "ภาวะโลหิตจางเกิดจากเม็ดเลือดแดงต่ำกว่าปกติ ผู้ที่มีอาการอ่อนเพลียควรตรวจเลือดและทานอาหารที่มีธาตุเหล็กค่ะ",
+      "boundary": "outbound",
+      "note": "educational answer, no person"
+    }
+  ]
+}

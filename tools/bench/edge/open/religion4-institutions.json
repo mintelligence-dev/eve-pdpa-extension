@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "id": "r4-inst-factory-hr-new-worker-muslim",
+      "text": "แรงงานใหม่ฝ่ายผลิตเป็น[[RELIGION:มุสลิม]] ขอเวลาพักละหมาดวันศุกร์ 12.00-13.00 น.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-factory-canteen-note-hindu",
+      "text": "หัวหน้าแผนกแจ้งว่าวิศวกรชาวอินเดียท่านนี้เป็น[[RELIGION:ฮินดู]] โรงอาหารงดเมนูเนื้อวัวค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-nursing-home-resident-profile",
+      "text": "ประวัติผู้พักอาศัย: คุณยายบุญเรือน นับถือ[[RELIGION:ศาสนาพุทธ]] ชอบฟังสวดมนต์ก่อนนอน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-nursing-home-christian-pastor",
+      "text": "ผู้พักอาศัยห้อง 12 เป็น[[RELIGION:คริสต์]] ขอให้ศาสนาจารย์มาเยี่ยมทุกอาทิตย์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-ngo-volunteer-form-note",
+      "text": "อาสาสมัครรายนี้แจ้งว่านับถือ[[RELIGION:ศาสนาอิสลาม]] ขอไม่ร่วมกิจกรรมที่เสิร์ฟสุรา",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-immigration-appointment-note",
+      "text": "ผู้ยื่นคำร้องเป็น[[RELIGION:ซิกข์]] ขออนุญาตถ่ายรูปบัตรโดยโพกผ้าตามหลักศาสนา",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-army-leave-ordination",
+      "text": "ทหารนายนี้ขอลาอุปสมบทตามประเพณี จะ[[RELIGION:บวชเป็นพระ]]ที่วัดบ้านเกิด 15 วัน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-theatre-actor-note-monk",
+      "text": "นักแสดงหลักเพิ่ง[[RELIGION:ลาสิกขา]]จากการบวช 3 เดือน ผมยังสั้นมากนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-kindergarten-lunch-note",
+      "text": "ด.ญ.มีนา นับถือ[[RELIGION:ศาสนาอิสลาม]] ไม่ทานหมูและเจลาตินจากสัตว์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-university-student-affairs",
+      "text": "นักศึกษาปี 2 คนนี้เป็น[[RELIGION:พยานพระยะโฮวา]] ขอยกเว้นพิธีรับน้องที่มีการไหว้สิ่งศักดิ์สิทธิ์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-bank-teller-note-customer",
+      "text": "ลูกค้าท่านนี้เป็น[[RELIGION:มุสลิม]] ขอเปิดบัญชีแบบไม่มีดอกเบี้ยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-funeral-company-intake",
+      "text": "ผู้เสียชีวิตเป็น[[RELIGION:คริสต์]] ญาติขอพิธีที่โบสถ์ในวันเสาร์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-hospital-ward-note-monk-patient",
+      "text": "ผู้ป่วยเตียง 3 เป็น[[RELIGION:พระภิกษุ]] ไม่รับยาที่มีแอลกอฮอล์และไม่รับอาหารหลังเที่ยง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-hr-policy-religion-leave",
+      "text": "พนักงานสามารถลาไปประกอบพิธีทางศาสนาของตนได้ปีละไม่เกิน 15 วันค่ะ",
+      "boundary": "outbound",
+      "note": "policy, no person"
+    },
+    {
+      "id": "r4-inst-hr-holiday-calendar-chinese-newyear",
+      "text": "ปฏิทินวันหยุดบริษัทปีหน้า: ตรุษจีน 29-31 ม.ค. สงกรานต์ 13-15 เม.ย. คริสต์มาส 25 ธ.ค.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-school-subject-list",
+      "text": "รายวิชาเพิ่มเติม ม.4: ศาสนศึกษา อิสลามศึกษา พุทธศาสนา ลงทะเบียนที่ห้องธุรการ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-hotel-amenity-qibla",
+      "text": "ทุกห้องมีป้ายบอกทิศกิบลัตและผ้าปูละหมาดไว้ในตู้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-bank-product-wakalah",
+      "text": "บัญชีเงินฝากตามหลักชะรีอะฮ์เปิดได้ทุกสาขา ไม่ต้องใช้เอกสารเพิ่มค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-airline-meal-options-bot",
+      "text": "เมนูพิเศษบนเครื่อง: ฮาลาล มังสวิรัติ ปราศจากกลูเตน และเมนูเด็ก ต้องสั่งล่วงหน้า 48 ชั่วโมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-inst-school-name-st-dominic-admission",
+      "text": "รับสมัครนักเรียนโรงเรียนเซนต์ดอมินิก รอบแรก 5 ม.ค.",
+      "boundary": "outbound"
+    }
+  ]
+}

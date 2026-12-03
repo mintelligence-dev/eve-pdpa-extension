@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "id": "r5-an-asked-religion-one-word-christian",
+      "text": "[[RELIGION:คริสต์]]ค่ะ",
+      "context": "ขอทราบศาสนาของผู้เข้าพักคะ"
+    },
+    {
+      "id": "r5-an-asked-religion-sentence",
+      "text": "นับถือ[[RELIGION:ศาสนาพุทธ]]ครับ",
+      "context": "นับถือศาสนาอะไรครับ จะได้จัดห้องให้เหมาะ"
+    },
+    {
+      "id": "r5-an-asked-religion-en",
+      "text": "[[RELIGION:Muslim]]",
+      "context": "Could you tell us your religion so we can arrange meals?"
+    },
+    {
+      "id": "r5-an-asked-religion-none",
+      "text": "[[RELIGION:ไม่มีศาสนา]]ค่ะ",
+      "context": "ศาสนาของคุณคืออะไรคะ"
+    },
+    {
+      "id": "r5-an-asked-family-father",
+      "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "context": "ผู้เสียชีวิตนับถือศาสนาอะไรคะ จะได้จัดพิธีให้ถูกต้อง"
+    },
+    {
+      "id": "r5-an-asked-reason-leave-ordain",
+      "text": "จะไป[[RELIGION:อุปสมบท]]ค่ะ",
+      "context": "เหตุผลที่ลา 15 วันคืออะไรคะ"
+    },
+    {
+      "id": "r5-an-asked-why-no-meat-muslim",
+      "text": "เป็น[[RELIGION:มุสลิม]]ครับ",
+      "context": "ทำไมไม่รับเมนูหมูกระทะคะ"
+    },
+    {
+      "id": "r5-an-asked-father-role",
+      "text": "[[RELIGION:ผู้นำศาสนา]]ครับ",
+      "context": "คุณพ่อของคุณทำอาชีพอะไรครับ",
+      "note": "may be outside list"
+    },
+    {
+      "id": "r5-an-not-asked-name",
+      "text": "คุณมาลีค่ะ",
+      "context": "ชื่อผู้จองคะ",
+      "note": "name answer"
+    },
+    {
+      "id": "r5-an-not-asked-menu",
+      "text": "ขอข้าวผัดกุ้งไม่เผ็ดค่ะ",
+      "context": "สั่งอะไรดีคะ",
+      "note": "food order"
+    },
+    {
+      "id": "r5-an-halal-answer",
+      "text": "อาหารฮาลาลค่ะ",
+      "context": "ต้องการอาหารแบบพิเศษไหมคะ",
+      "note": "food, README: not read"
+    },
+    {
+      "id": "r5-an-decline-religion",
+      "text": "ขอไม่บอกนะคะ",
+      "context": "ศาสนาของคุณคือ",
+      "note": "declined"
+    },
+    {
+      "id": "r5-an-question-echo",
+      "text": "คุณเป็นมุสลิมหรือเปล่าคะ",
+      "context": "ขอเมนูไม่มีหมูค่ะ",
+      "boundary": "outbound",
+      "note": "question, no value"
+    },
+    {
+      "id": "r5-an-hypo-answer",
+      "text": "ถ้าเป็นคริสต์ก็ต้องจัดที่โบสถ์ใช่ไหมคะ",
+      "context": "งานแต่งจัดที่ไหนดีคะ",
+      "note": "hypothetical"
+    }
+  ]
+}

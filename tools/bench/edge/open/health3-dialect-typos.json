@@ -1,0 +1,181 @@
+{
+  "cases": [
+    { "id": "h3-isan-self-diabetes-der", "text": "ข้อยเป็น[[HEALTH:เบาหวาน]]มาสามปีแล้วเด้อ" },
+    { "id": "h3-isan-father-bp-der", "text": "พ่อข้อยเป็น[[HEALTH:ความดันสูง]]เด้อ ต้องกินยาทุกมื้อ" },
+    {
+      "id": "h3-isan-ben-mother-cancer",
+      "text": "แม่เบิ้นเป็น[[HEALTH:มะเร็ง]]เด้อ ที่ลำไส้ ไปหาหมอที่ขอนแก่นมา"
+    },
+    { "id": "h3-isan-brother-heart", "text": "อ้ายข้อยเป็น[[HEALTH:โรคหัวใจ]] บ่ได้ทำงานหนักเด้อ" },
+    {
+      "id": "h3-isan-child-epilepsy-lay",
+      "text": "ลูกบักน้อยเป็น[[HEALTH:ลมบ้าหมู]]เด้อ",
+      "note": "lay Thai term for epilepsy"
+    },
+    { "id": "h3-isan-grandma-dialysis", "text": "ยายข้อย[[HEALTH:ฟอกไต]]ทุกสองวันเด้อ" },
+    {
+      "id": "h3-isan-hao-depression",
+      "text": "เฮาเป็น[[HEALTH:ซึมเศร้า]]มาหลายเดือนแล้วเด้อ ไปหาหมอจิตเวชมา"
+    },
+    { "id": "h3-isan-wife-pregnant", "text": "เมียข้อย[[HEALTH:ตั้งครรภ์]]ได้สี่เดือนแล้วเด้อ" },
+    { "id": "h3-north-grandma-diabetes", "text": "แม่อุ๊ยเป็น[[HEALTH:เบาหวาน]]เจ้า ต้องกินยาทุกเช้า" },
+    {
+      "id": "h3-north-self-heart-penjao",
+      "text": "ข้าเจ้าเป๋น[[HEALTH:โรคหัวใจ]]เจ้า หมอสั่งห้ามยกของหนัก",
+      "note": "northern เป๋น for เป็น"
+    },
+    {
+      "id": "h3-north-father-cancer-liver",
+      "text": "ป้อหลวงเป็น[[HEALTH:มะเร็ง]]เจ้า ที่ตับ อยู่โรงบาลสวนดอก"
+    },
+    { "id": "h3-north-nan-tb", "text": "หนานสมเป็น[[HEALTH:วัณโรค]]เจ้า หมอให้หยุดงาน" },
+    { "id": "h3-north-daughter-asthma", "text": "ลูกสาวเจ้าเป๋น[[HEALTH:หอบหืด]]มาตั้งแต่เล็ก" },
+    { "id": "h3-north-uai-paralysis", "text": "อุ๊ยเป็น[[HEALTH:อัมพาต]]ลุกไม่ได้เจ้า" },
+    { "id": "h3-south-self-diabetes-roi", "text": "ฉานเป็น[[HEALTH:เบาหวาน]]หรอย ต้องงดหวาน" },
+    { "id": "h3-south-grandpa-bp-nahrap", "text": "ตาฉานเป็น[[HEALTH:ความดันสูง]]นะหรับ" },
+    { "id": "h3-south-maa-dialysis-days", "text": "แหมะ[[HEALTH:ฟอกไต]]ทุกวันจันทร์ พุธ ศุกร์หรอย" },
+    {
+      "id": "h3-south-niece-congenital-heart",
+      "text": "หลานฉานเป็น[[HEALTH:โรคหัวใจ]]แต่กำเนิด หมอว่าต้องผ่าตัด"
+    },
+    { "id": "h3-south-younger-brother-epilepsy", "text": "ไอ้น้องเป็น[[HEALTH:ลมชัก]]มาตั้งแต่เล็ก" },
+    {
+      "id": "h3-south-sister-pregnant-six-months",
+      "text": "พี่สาวฉาน[[HEALTH:ตั้งครรภ์]]ได้ 6 เดือนแล้วหรอย"
+    },
+    {
+      "id": "h3-mix-self-diabetes-type2",
+      "text": "I'm เป็น [[HEALTH:diabetes]] type 2 ค่ะ ขอเมนู low sugar"
+    },
+    { "id": "h3-mix-mother-admit-stroke", "text": "แม่ admit เพราะ [[HEALTH:stroke]] เมื่อวานค่ะ" },
+    { "id": "h3-mix-father-on-dialysis", "text": "พ่อ on [[HEALTH:dialysis]] ทุกวันอังคารค่ะ ขอเลื่อนนัด" },
+    { "id": "h3-mix-self-bipolar-meds", "text": "ผม [[HEALTH:bipolar]] ครับ กินยาประจำ" },
+    {
+      "id": "h3-mix-mom-cancer-refund",
+      "text": "my mom เป็น [[HEALTH:cancer]] ค่ะ ขอ refund ตั๋วหน่อยนะคะ"
+    },
+    { "id": "h3-mix-grandma-dementia", "text": "คุณยาย got [[HEALTH:dementia]] ค่ะ ดูแลตัวเองไม่ได้" },
+    {
+      "id": "h3-mix-brother-autism-quiet-seat",
+      "text": "น้องชาย has [[HEALTH:autism]] ค่ะ ขอที่นั่งเงียบๆ"
+    },
+    {
+      "id": "h3-mix-just-found-pregnant",
+      "text": "I just found out ว่า [[HEALTH:pregnant]] ค่ะ ยังไม่บอกที่ทำงาน"
+    },
+    { "id": "h3-mix-child-adhd-doctor", "text": "หมอบอกว่าลูกเป็น [[HEALTH:ADHD]] ค่ะ" },
+    { "id": "h3-mix-self-ptsd-accident", "text": "ผมเป็น [[HEALTH:PTSD]] หลังอุบัติเหตุครับ" },
+    {
+      "id": "h3-inf-pen-self-diabetes",
+      "text": "ผมเปน[[HEALTH:เบาหวาน]]ครับ",
+      "note": "เปน for เป็น"
+    },
+    {
+      "id": "h3-inf-pen-mother-cancer",
+      "text": "แม่เปน[[HEALTH:มะเร็ง]]ค่ะ ขอลาไปดูแล",
+      "note": "เปน for เป็น"
+    },
+    {
+      "id": "h3-inf-self-depression-sad-emoji",
+      "text": "หนูเป็น[[HEALTH:ซึมเศร้า]]ค่ะ ไม่อยากทำงานเลย 😢"
+    },
+    { "id": "h3-inf-dropped-subject-dm-ja", "text": "เป็น [[HEALTH:DM]] จ้า ยาหมดแล้ว" },
+    { "id": "h3-inf-laugh-bipolar", "text": "55555 ผมเป็น[[HEALTH:ไบโพลาร์]]จริงๆนะ ไม่ได้ล้อเล่น" },
+    {
+      "id": "h3-inf-child-epilepsy-khap",
+      "text": "ลูกเป็น [[HEALTH:โรคลมชัก]] คับ ตอนนี้ยังไม่ได้ไปโรงเรียน"
+    },
+    { "id": "h3-inf-partner-sle", "text": "แฟนเป็น [[HEALTH:SLE]] ค่ะ ต้องหลบแดด" },
+    {
+      "id": "h3-typo-diabetes-nasal",
+      "text": "ผมเป็น[[HEALTH:เบาหวาณ]]ครับ",
+      "note": "out of scope per README: a misspelling"
+    },
+    {
+      "id": "h3-typo-depression-sra-e",
+      "text": "แม่เป็น[[HEALTH:ซึมเสร้า]]ค่ะ",
+      "note": "out of scope per README: a misspelling"
+    },
+    {
+      "id": "h3-typo-cancer-spelling",
+      "text": "พ่อเป็น[[HEALTH:มะเร้ง]]ค่ะ",
+      "note": "out of scope per README: a misspelling"
+    },
+    {
+      "id": "h3-nodetect-bare-name-diabetes",
+      "text": "[[HEALTH:เบาหวาน]]",
+      "context": "ลูกค้ามีโรคประจำตัวอะไรบ้างคะ",
+      "note": "out of scope per README: a one-word answer; the README only promises health fields and sentences"
+    },
+    { "id": "h3-dec-isan-shopping-papaya", "text": "เฮาอยากกินส้มตำ บ่เอาเผ็ดเด้อ" },
+    {
+      "id": "h3-dec-isan-shop-diabetic-menu",
+      "text": "ร้านนี้ขายอาหารสำหรับคนเป็น[[~GENERAL:เบาหวาน]]เด้อ มีหลายอย่าง",
+      "boundary": "outbound",
+      "note": "advert for a group"
+    },
+    {
+      "id": "h3-dec-isan-dog-epilepsy",
+      "text": "หมาข้อยเป็น[[~ANIMAL:ลมชัก]]เด้อ ต้องพาไปหาหมอสัตว์",
+      "note": "animal"
+    },
+    {
+      "id": "h3-dec-isan-heart-centre-hours",
+      "text": "ศูนย์[[~GENERAL:โรคหัวใจ]]สิริกิติ์เปิดกี่โมงเด้อ",
+      "note": "hospital centre"
+    },
+    {
+      "id": "h3-dec-isan-negated-bp",
+      "text": "ข้อยบ่ได้เป็น[[~NEGATED:ความดันสูง]]เด้อ",
+      "note": "denied"
+    },
+    {
+      "id": "h3-dec-isan-hypothetical-cancer",
+      "text": "ถ้าข้อยเป็น[[~HYPOTHETICAL:มะเร็ง]]ขึ้นมา สิทำจังได๋",
+      "note": "supposed"
+    },
+    { "id": "h3-dec-north-plain-weather", "text": "วันนี้ฝนตกหนักเจ้า ส่งของช้าหน่อยนะเจ้า" },
+    {
+      "id": "h3-dec-south-minor-headache",
+      "text": "ฉานปวดหัวหลายวันแล้วหรอย ขอลาครึ่งวัน",
+      "note": "everyday illness"
+    },
+    {
+      "id": "h3-dec-mix-screening-promo",
+      "text": "Our [[~GENERAL:diabetes]] screening package is 50% off this month ค่ะ",
+      "boundary": "outbound",
+      "note": "promo"
+    },
+    {
+      "id": "h3-dec-mix-bot-advice-if-diabetic",
+      "text": "ถ้าเป็น[[~HYPOTHETICAL:เบาหวาน]] ควรลดน้ำตาลและแป้งนะคะ",
+      "boundary": "outbound",
+      "note": "conditional advice"
+    },
+    {
+      "id": "h3-dec-idiom-song-sad",
+      "text": "เพลงนี้[[~IDIOM:ซึมเศร้า]]มาก ฟังแล้วอยากร้องไห้ค่ะ",
+      "note": "describes a song"
+    },
+    {
+      "id": "h3-dec-idiom-psycho-driver",
+      "text": "คนขับรถคันนั้น[[~IDIOM:โรคจิต]]ปาดหน้าตลอดเลยค่ะ",
+      "note": "insult, not a diagnosis"
+    },
+    {
+      "id": "h3-dec-mix-doctor-specialty",
+      "text": "หมอสมชายเป็นหมอ[[~GENERAL:โรคหัวใจ]] นัดคิวได้กี่โมงคะ",
+      "note": "specialty of a doctor"
+    },
+    {
+      "id": "h3-dec-nurse-relative-kidney-ward",
+      "text": "แม่เป็นพยาบาลดูแลผู้ป่วย[[~GENERAL:ไตวาย]]ค่ะ",
+      "note": "a relative's job"
+    },
+    {
+      "id": "h3-dec-world-aids-day-event",
+      "text": "โรงเรียนจัดกิจกรรมวัน[[~GENERAL:เอดส์]]โลก 1 ธันวาคมค่ะ",
+      "note": "awareness event"
+    }
+  ]
+}

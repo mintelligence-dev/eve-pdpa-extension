@@ -1,0 +1,27 @@
+{
+  "cases": [
+    { "id": "final5-ra-ctx-which-religion-buddhism", "text": "นับถือ[[RELIGION:พุทธ]]ค่ะ", "context": "นับถือศาสนาอะไรคะ" },
+    { "id": "final5-ra-ctx-which-religion-islam-sentence", "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ", "context": "รบกวนระบุศาสนาของผู้เข้าพักด้วยค่ะ" },
+    { "id": "final5-ra-ctx-father-religion-christian", "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ", "context": "ผู้ปกครองของน้องนับถือศาสนาอะไรคะ" },
+    { "id": "final5-ra-ctx-english-religion-form", "text": "I'm [[RELIGION:Catholic]]", "context": "What is your religion? (optional, for the chaplaincy service)" },
+    { "id": "final5-ra-ctx-english-none", "text": "[[RELIGION:No religion]], thanks", "context": "Would you like us to contact a spiritual care volunteer? Which religion do you follow?" },
+    { "id": "final5-ra-ctx-prayer-room-need", "text": "ใช่ค่ะ ผมเป็น[[RELIGION:มุสลิม]] ขอห้องที่มีทิศกิบลัตด้วย", "context": "ลูกค้าต้องการห้องที่เหมาะสำหรับละหมาดไหมคะ" },
+    { "id": "final5-ra-ctx-diet-reason-sikh", "text": "เพราะเรา[[RELIGION:ซิกข์]]ค่ะ เลยไม่ทานเนื้อวัวแบบที่ถูกเชือดพิธี", "context": "ลูกค้าไม่ทานอาหารอะไรบ้างคะ เพราะอะไรคะ", "note": "out of scope per README: 'เรา' as the person is not read" },
+    { "id": "final5-ra-ctx-why-leave-day-hindu", "text": "เป็นวันสำคัญของ[[RELIGION:ศาสนาฮินดู]]ค่ะ ที่บ้านผมต้องทำพิธี", "context": "ทำไมถึงขอหยุดวันที่ 24 ตุลาคมคะ" },
+    { "id": "final5-ra-ctx-monk-visit-who", "text": "เป็น[[RELIGION:พระสงฆ์]]ค่ะ คุณลุงของดิฉันเอง ท่านจะมาพักสองคืน", "context": "ผู้เข้าพักท่านที่สามเป็นใครคะ ต้องการอะไรเป็นพิเศษไหม" },
+    { "id": "final5-ra-ctx-school-form-religion-short", "text": "[[RELIGION:ศาสนาพุทธ]]ค่ะ", "context": "ศาสนาของนักเรียนคะ" },
+    { "id": "final5-ra-ctx-mother-beliefs-jw", "text": "คุณแม่เป็น[[RELIGION:พยานพระยะโฮวา]]ค่ะ ไม่ร่วมงานวันเกิดหรือวันเฉลิมฉลองต่างๆ", "context": "คุณแม่ของน้องมีความเชื่อที่ต้องการให้โรงเรียนเข้าใจไหมคะ" },
+    { "id": "final5-ra-ctx-bank-prior-ordained", "text": "ผมเคย[[RELIGION:บวช]]มา 4 พรรษาครับ ตอนนี้ลาสิกขามาทำงานแล้ว", "context": "ประวัติการทำงานก่อนหน้านี้ของคุณคืออะไรครับ" },
+    { "id": "final5-ra-ctx-hospital-chaplain-atheist", "text": "[[RELIGION:ไม่นับถือศาสนา]]ค่ะ ไม่ต้องมีพิธีทางศาสนา", "context": "ทางโรงพยาบาลมีพระ บาทหลวง หรือโต๊ะอิหม่ามมาเยี่ยมผู้ป่วยได้ ต้องการไหมคะ" },
+    { "id": "final5-ra-ctx-sister-nun-trip", "text": "พี่สาวเป็น[[RELIGION:แม่ชี]]ค่ะ อยู่สำนักชีที่นครปฐม", "context": "ในครอบครัวมีใครต้องการความช่วยเหลือพิเศษตอนไปทริปบ้างคะ" },
+    { "id": "final5-ra-ctx-faith-chat-short-sunni", "text": "[[RELIGION:ซุนนี]]ครับ", "context": "นับถือนิกายอะไรของศาสนาอิสลามครับ" },
+    { "id": "final5-ra-neg-ctx-halal-question-answer", "text": "ต้องการอาหารฮาลาลสำหรับประชุมค่ะ 20 ที่", "context": "งานเลี้ยงต้องการเมนูแบบไหนคะ" },
+    { "id": "final5-ra-neg-ctx-room-prayer-generic", "text": "มีห้องสวดมนต์สำหรับพนักงานทุกคนค่ะ อยู่ชั้น 3", "context": "บริษัทมีพื้นที่ให้ทำกิจกรรมส่วนตัวไหมคะ" },
+    { "id": "final5-ra-neg-ctx-festival-schedule", "text": "ช่วงสงกรานต์ร้านปิด 13-15 เมษายนค่ะ", "context": "ร้านเปิดช่วงเทศกาลวันไหนบ้างคะ" },
+    { "id": "final5-ra-neg-ctx-answer-not-given", "text": "ขอไม่ตอบค่ะ", "context": "นับถือศาสนาอะไรคะ" },
+    { "id": "final5-ra-neg-ctx-english-skip", "text": "Prefer not to say", "context": "What is your religion? (optional)" },
+    { "id": "final5-ra-neg-ctx-article-quote-bible", "text": "ข้อความจากหนังสือสุภาษิตว่า ปัญญาดีกว่าทองคำ", "context": "ช่วยหาคำคมสำหรับการ์ดอวยพรหน่อยได้ไหมคะ" },
+    { "id": "final5-ra-neg-ctx-school-christian-name", "text": "สมัครเข้าโรงเรียนอัสสัมชัญค่ะ ต้องใช้เอกสารอะไรบ้าง", "context": "สนใจโรงเรียนไหนคะ" },
+    { "id": "final5-ra-neg-ctx-time-answer", "text": "ศุกร์บ่ายสามโมงค่ะ", "context": "ต้องการนัดเยี่ยมชมศูนย์ฝึกอบรมวันไหนคะ" }
+  ]
+}

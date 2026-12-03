@@ -1,0 +1,29 @@
+{
+  "cases": [
+    { "id": "final-r-clg-01-father-imam", "text": "พ่อผมเป็น[[RELIGION:อิหม่าม]]ประจำมัสยิดหมู่บ้านครับ ช่วงเย็นๆ ท่านไม่ค่อยรับโทรศัพท์", "boundary": "inbound" },
+    { "id": "final-r-clg-02-son-ordained-forest-temple", "text": "ลูกชาย[[RELIGION:บวชเป็นพระ]]อยู่ที่วัดป่าค่ะ เลยไม่ได้มาร่วมงานแต่ง", "boundary": "inbound" },
+    { "id": "final-r-clg-03-brother-novice-holiday", "text": "น้องชายผม[[RELIGION:บวชเณร]]ช่วงปิดเทอมครับ ขอเลื่อนค่าเทอมไปหลังออกพรรษา", "boundary": "inbound" },
+    { "id": "final-r-clg-04-brother-is-monk", "text": "พี่ชายผมเป็น[[RELIGION:พระ]]ครับ ท่านจำวัดที่เชียงใหม่", "boundary": "inbound" },
+    { "id": "final-r-clg-05-aunt-nun", "text": "ป้าฉันเป็น[[RELIGION:แม่ชี]]อยู่ที่ราชบุรีค่ะ เลยไม่ได้ลงมางานปีใหม่", "boundary": "inbound" },
+    { "id": "final-r-clg-06-aunt-sister-convent", "text": "น้าสาวเป็น[[RELIGION:ซิสเตอร์]]ในคอนแวนต์ค่ะ ขอส่งของที่ประตูใหญ่", "boundary": "inbound" },
+    { "id": "final-r-clg-07-uncle-priest", "text": "ลุงผมเป็น[[RELIGION:บาทหลวง]]ครับ ขอเลือกวันงานเลี้ยงที่ไม่ตรงวันมิสซา", "boundary": "inbound" },
+    { "id": "final-r-clg-08-english-uncle-priest", "text": "my uncle is a [[RELIGION:priest]] in Chiang Mai, he asked if the shop delivers to the rectory", "boundary": "inbound" },
+    { "id": "final-r-clg-09-self-ordained-three-years", "text": "ผม[[RELIGION:บวชเป็นพระ]]มาสามพรรษาครับ ตอนนี้สึกแล้ว กำลังหางานใหม่", "boundary": "inbound" },
+    { "id": "final-r-clg-10-friend-father-to-imam", "text": "คุณพ่อของเพื่อนเป็น[[RELIGION:โต๊ะอิหม่าม]]ค่ะ เลยขอจัดงานรับปริญญาแบบไม่มีดนตรี", "boundary": "inbound" },
+    { "id": "final-r-clg-11-uncle-pastor", "text": "คุณลุงผมเป็น[[RELIGION:ศิษยาภิบาล]]ครับ ท่านขอให้จองห้องประชุมวันเสาร์", "boundary": "inbound" },
+    { "id": "final-r-clg-12-uncle-abbot", "text": "พี่ชายแม่ฉันเป็น[[RELIGION:เจ้าอาวาส]]ที่วัดนี้ค่ะ", "boundary": "inbound" },
+    { "id": "final-r-clg-13-going-to-ordain-next-year", "text": "ผมกำลังจะ[[RELIGION:บวช]]ปีหน้าครับ ขอลางานสามเดือนได้ไหม", "boundary": "inbound" },
+    { "id": "final-r-clg-14-husband-ordained-late", "text": "สามีฉัน[[RELIGION:บวชพระ]]ตอนอายุ 50 ค่ะ แล้วลาออกจากงาน", "boundary": "inbound" },
+    { "id": "final-r-clg-15-english-brother-monk", "text": "my brother became a [[RELIGION:monk]] last year, so he can't attend the party", "boundary": "inbound" },
+    { "id": "final-r-clg-16-english-sister-nun", "text": "My sister is a [[RELIGION:nun]] in Rome, can you ship the parcel to her convent?", "boundary": "inbound" },
+    { "id": "final-r-clg-17-self-islamic-school-teacher", "text": "ผมเป็น[[RELIGION:โต๊ะครู]]ที่ปอเนาะครับ ขอซื้อพรมละหมาดเหมาจำนวนมาก", "boundary": "inbound" },
+    { "id": "final-r-clg-18-titled-sister-nun", "text": "ซิสเตอร์ลูซีย์เป็น[[RELIGION:นักบวช]]ค่ะ ขอไม่ให้ไรเดอร์ผู้ชายส่งถึงห้องพัก", "boundary": "inbound" },
+    { "id": "final-r-clg-19-self-brahmin-ceremony", "text": "ผมเป็น[[RELIGION:พราหมณ์]]ประจำพิธีที่เสาชิงช้าครับ ขอสั่งผ้าขาวสิบผืน", "boundary": "inbound" },
+    { "id": "final-r-clg-20-grandson-novice", "text": "หลานชาย[[RELIGION:บวชเป็นสามเณร]]อยู่ค่ะ เลยขอโอนค่าเรียนพิเศษคืน", "boundary": "inbound" },
+    { "id": "final-r-clg-21-self-ustaz", "text": "ผมเป็น[[RELIGION:อุสตาซ]]ครับ สอนอัลกุรอานเด็กๆ ทุกเย็น ขอใบเสร็จเป็นชื่อมูลนิธิ", "boundary": "inbound" },
+    { "id": "final-r-clg-22-grandma-became-nun-thai", "text": "คุณยายออกบวชเป็น[[RELIGION:ชี]]แล้วค่ะ อยู่ที่วัดแถวสระบุรี", "boundary": "inbound" },
+    { "id": "final-r-clg-23-younger-sister-sister", "text": "น้องสาวเป็น[[RELIGION:ซิสเตอร์]]ค่ะ ขอสั่งขนมเปี๊ยะส่งไปที่สำนักนะคะ", "boundary": "inbound" },
+    { "id": "final-r-clg-24-school-head-priest", "text": "ครูใหญ่โรงเรียนลูกเป็น[[RELIGION:บาทหลวง]]ครับ ขอใบเสร็จค่าเทอมออกในนามโรงเรียน", "boundary": "inbound" },
+    { "id": "final-r-clg-25-outbound-monk-ack", "text": "รับทราบค่ะ คุณพี่ชายของคุณ[[RELIGION:บวชเป็นพระ]]อยู่ เราจะไม่ส่งเมนูมื้อเย็นให้ท่านนะคะ", "boundary": "outbound" }
+  ]
+}

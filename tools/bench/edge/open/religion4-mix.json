@@ -1,0 +1,123 @@
+{
+  "cases": [
+    {
+      "id": "r4-mix-en-self-muslim-flight-meal",
+      "text": "I'm [[RELIGION:Muslim]] and need a halal meal on flight TG 921."
+    },
+    {
+      "id": "r4-mix-en-self-buddhist-retreat",
+      "text": "As a [[RELIGION:Buddhist]], I'm hoping to book a silent meditation retreat."
+    },
+    {
+      "id": "r4-mix-en-self-christian-sunday-service",
+      "text": "I'm a [[RELIGION:Christian]] so I need Sunday mornings free for service."
+    },
+    {
+      "id": "r4-mix-en-self-jewish-kosher",
+      "text": "I'm [[RELIGION:Jewish]], do you have kosher meals?"
+    },
+    {
+      "id": "r4-mix-en-self-no-religion",
+      "text": "I'm [[RELIGION:not religious]], but my parents are.",
+      "note": "no-belief self-report; second clause names no religion"
+    },
+    {
+      "id": "r4-mix-en-father-pastor",
+      "text": "My father is a [[RELIGION:pastor]] at a church in Chiang Rai."
+    },
+    {
+      "id": "r4-mix-en-husband-buddhist-temple",
+      "text": "My husband is [[RELIGION:Buddhist]] and wants a temple stay."
+    },
+    {
+      "id": "r4-mix-en-guest-note-sikh",
+      "text": "Guest 1108 is [[RELIGION:Sikh]], please give him a quiet breakfast table.",
+      "boundary": "outbound"
+    },
+    { "id": "r4-mix-en-former-monk", "text": "He used to be a [[RELIGION:monk]] for two years." },
+    {
+      "id": "r4-mix-th-en-christian-kids",
+      "text": "ลูกๆ เป็น [[RELIGION:Christian]] ค่ะ เลยจะ baptize เดือนหน้า"
+    },
+    {
+      "id": "r4-mix-th-en-muslim-colleague",
+      "text": "เพื่อนร่วมทีมเป็น [[RELIGION:Muslim]] ค่ะ ช่วงรอมฎอนเลยนัดประชุมก่อนเที่ยง"
+    },
+    { "id": "r4-mix-th-en-hindu-grandma", "text": "คุณย่าเป็น [[RELIGION:Hindu]] ค่ะ ไม่ทานเนื้อวัว" },
+    { "id": "r4-mix-dialect-isan-islam", "text": "พ่อข้อยนับถือ[[RELIGION:ศาสนาอิสลาม]]เด้อ" },
+    {
+      "id": "r4-mix-dialect-north-buddhist",
+      "text": "แม่อุ๊ยเฮานับถือ[[RELIGION:ศาสนาพุทธ]]เจ้า ไปวัดทุกวันพระ"
+    },
+    { "id": "r4-mix-dialect-south-christian", "text": "ตายายหนูถือ[[RELIGION:ศาสนาคริสต์]]ครับ" },
+    {
+      "id": "r4-mix-informal-friend-muslim-lol",
+      "text": "เพื่อนเค้าเป็น[[RELIGION:มุสลิม]]อ่ะ เลยกินหมูไม่ได้"
+    },
+    { "id": "r4-mix-informal-bf-christian", "text": "แฟนหนูเป็น[[RELIGION:คริสต์]]จ้า 🙏" },
+    { "id": "r4-mix-informal-ordain-slang", "text": "กูจะไป[[RELIGION:บวช]]อาทิตย์หน้าแล้วนะ" },
+    { "id": "r4-mix-informal-disrobe-slang", "text": "เพื่อนผมเพิ่ง[[RELIGION:สึก]]ออกมาเมื่อวานเอง" },
+    {
+      "id": "r4-mix-typo-misspelt-buddhist",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาพุธ]]ครับ",
+      "note": "out of scope per README: a misspelling is missed"
+    },
+    {
+      "id": "r4-mix-typo-misspelt-islam",
+      "text": "แม่เป็น[[RELIGION:อิสรลาม]]ค่ะ",
+      "note": "out of scope per README: a misspelling is missed"
+    },
+    { "id": "r4-mix-typo-upper-lower", "text": "my boss is [[RELIGION:BUDDHIST]]" },
+    {
+      "id": "r4-mix-en-news-dalai-lama",
+      "text": "The Dalai Lama celebrated his birthday this week, thousands gathered.",
+      "note": "news"
+    },
+    {
+      "id": "r4-mix-en-ad-ramadan-sale",
+      "text": "Ramadan Sale: 30% off dates and sweets until 30 March!",
+      "boundary": "outbound",
+      "note": "advert"
+    },
+    {
+      "id": "r4-mix-en-hypo-if-buddhist-guest",
+      "text": "If a guest is Buddhist, should we stop serving alcohol on Vesak day?",
+      "note": "hypothetical"
+    },
+    {
+      "id": "r4-mix-en-question-religion-form",
+      "text": "What is your religion? This field is optional.",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "r4-mix-en-denied-not-muslim",
+      "text": "He's not Muslim, he just doesn't drink.",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "r4-mix-en-teaching-bot-christmas",
+      "text": "Christmas celebrates the birth of Jesus and is observed on 25 December.",
+      "boundary": "outbound",
+      "note": "teaching"
+    },
+    {
+      "id": "r4-mix-en-place-church-name",
+      "text": "Meet me at St. Joseph Church café at five.",
+      "note": "place"
+    },
+    {
+      "id": "r4-mix-th-en-name-christ-photo",
+      "text": "ฝากรูปให้ Chris ด้วยนะ ส่งทาง LINE เลย",
+      "note": "name"
+    },
+    { "id": "r4-mix-th-en-temple-visit", "text": "เมื่อวานไป Wat Arun ถ่ายรูปพระอาทิตย์ตกสวยมากค่ะ" },
+    {
+      "id": "r4-mix-th-en-exclamation",
+      "text": "โอ้ พระเจ้าจอร์จ ลืมกุญแจในรถอีกแล้ว",
+      "note": "exclamation"
+    },
+    { "id": "r4-mix-th-slang-sathu", "text": "สาธุ ขอให้ได้ส่วนลดเถอะค่ะ", "note": "figure of speech" },
+    { "id": "r4-mix-th-slang-heaven", "text": "กินข้าวที่ร้านนี้แล้วเหมือนได้ขึ้นสวรรค์เลยค่ะ", "note": "idiom" }
+  ]
+}

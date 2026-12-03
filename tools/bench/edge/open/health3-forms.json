@@ -1,0 +1,243 @@
+{
+  "cases": [
+    {
+      "id": "h3-form-json-employee-diagnosis-cirrhosis",
+      "text": "{\"employee_id\":\"E1021\",\"diagnosis\":\"[[HEALTH:ตับแข็ง]]\"}"
+    },
+    {
+      "id": "h3-form-json-comorbidity",
+      "text": "{\"patient\":{\"name\":\"สมศรี\",\"comorbidity\":\"[[HEALTH:ความดันสูง]]\"}}",
+      "note": "key not named in README"
+    },
+    {
+      "id": "h3-form-json-special-needs-dialysis",
+      "text": "{\"special_needs\":\"[[HEALTH:ฟอกไต]]\",\"room\":\"412\"}",
+      "note": "key not named in README"
+    },
+    {
+      "id": "h3-form-json-leave-reason-chemo",
+      "text": "{\"leave_reason\":\"[[HEALTH:เคมีบำบัด]]\",\"days\":3}",
+      "note": "key not named in README"
+    },
+    { "id": "h3-form-json-health-key-depression", "text": "{\"health\":\"[[HEALTH:ซึมเศร้า]]\"}" },
+    {
+      "id": "h3-form-json-thai-key-chronic-unusual",
+      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ภูมิคุ้มกันบกพร่อง]]\"}",
+      "note": "README: a health field is health whatever it says"
+    },
+    {
+      "id": "h3-form-json-conditions-array",
+      "text": "{\"conditions\":[\"[[HEALTH:diabetes]]\",\"[[HEALTH:hypertension]]\"]}"
+    },
+    {
+      "id": "h3-form-json-chat-export-line",
+      "text": "{\"role\":\"user\",\"content\":\"แม่เป็น[[HEALTH:มะเร็ง]]ค่ะ\"}"
+    },
+    {
+      "id": "h3-form-kv-chronic-th-label",
+      "text": "ชื่อ: สมใจ\nโรคเรื้อรัง: [[HEALTH:โรคปอดอุดกั้น]]",
+      "note": "label not named in README"
+    },
+    {
+      "id": "h3-form-kv-health-status-pregnant",
+      "text": "ห้อง: 210\nสุขภาพ: [[HEALTH:ตั้งครรภ์]]",
+      "note": "label not named in README"
+    },
+    {
+      "id": "h3-form-kv-health-history-th",
+      "text": "ประวัติสุขภาพ: [[HEALTH:ความดันสูง]]",
+      "note": "label not named in README"
+    },
+    {
+      "id": "h3-form-kv-medical-condition-en",
+      "text": "Medical condition: [[HEALTH:epilepsy]]",
+      "note": "label not named in README"
+    },
+    { "id": "h3-form-kv-underlying-disease-en", "text": "Underlying disease: [[HEALTH:diabetes]]" },
+    {
+      "id": "h3-form-kv-health-status-hiv",
+      "text": "Health status: [[HEALTH:HIV]]",
+      "note": "label not named in README"
+    },
+    {
+      "id": "h3-form-th-form-two-values-allergy-none",
+      "text": "ชื่อ-สกุล: นายสมชาย\nโรคประจำตัว: [[HEALTH:เบาหวาน]], [[HEALTH:ความดันสูง]]\nแพ้ยา: ไม่มี"
+    },
+    {
+      "id": "h3-form-tsv-th-header-heart",
+      "text": "ชื่อ\tห้อง\tโรคประจำตัว\nนายสมบัติ\t201\t[[HEALTH:โรคหัวใจ]]"
+    },
+    {
+      "id": "h3-form-tsv-en-header-lupus",
+      "text": "name\tage\tdiagnosis\nMali\t34\t[[HEALTH:lupus]]"
+    },
+    {
+      "id": "h3-form-csv-th-header-kidney",
+      "text": "รหัส,ชื่อ,โรคประจำตัว\n007,สมหญิง,[[HEALTH:ไตวาย]]"
+    },
+    {
+      "id": "h3-form-csv-two-rows-dx",
+      "text": "name,dx\nA,[[HEALTH:Asthma]]\nB,[[HEALTH:Epilepsy]]"
+    },
+    {
+      "id": "h3-form-csv-quoted-two-values",
+      "text": "id,\"โรคประจำตัว\"\n12,\"[[HEALTH:เบาหวาน]], [[HEALTH:ไตวาย]]\""
+    },
+    {
+      "id": "h3-form-md-table-th-header-bp",
+      "text": "| ชื่อ | อายุ | โรคประจำตัว |\n|---|---|---|\n| นางสมใจ | 61 | [[HEALTH:ความดันสูง]] |"
+    },
+    {
+      "id": "h3-form-md-table-note-column-dialysis",
+      "text": "| room | guest | note |\n|---|---|---|\n| 502 | Mr. Lee | [[HEALTH:dialysis]] |",
+      "note": "column named note, not a health header"
+    },
+    {
+      "id": "h3-form-md-table-no-header-name-age-disease",
+      "text": "นายสมชาย | 45 | [[HEALTH:ความดันสูง]]",
+      "note": "out of scope per README: a table is read by its header; this has none"
+    },
+    {
+      "id": "h3-form-query-condition-cancer",
+      "text": "https://crm.example.co.th/c?id=5521&condition=[[HEALTH:cancer]]"
+    },
+    {
+      "id": "h3-form-query-illness-kidney",
+      "text": "name=Mali&illness=[[HEALTH:ไตวาย]]&ref=line",
+      "note": "key not named in README"
+    },
+    {
+      "id": "h3-form-query-medical-pregnant",
+      "text": "/api/booking?pax=2&medical=[[HEALTH:pregnant]]&date=2026-12-01",
+      "note": "key not named in README"
+    },
+    {
+      "id": "h3-form-crm-tags-diabetes",
+      "text": "[CRM] cust_id=88123 | tags: [[HEALTH:เบาหวาน]], vip | owner: ploy",
+      "note": "tags field"
+    },
+    {
+      "id": "h3-form-crm-note-agent-cancer-defer",
+      "text": "Note (agent Ploy, 10:42): ลูกค้าแจ้งว่าเป็น[[HEALTH:มะเร็ง]] ขอเลื่อนชำระ approved",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-form-chatexport-bracket-time-diabetes",
+      "text": "[10:21] ลูกค้า: ผมเป็น[[HEALTH:เบาหวาน]]ครับ ต้องการเมนู low carb"
+    },
+    {
+      "id": "h3-form-chatexport-pipe-kidney",
+      "text": "2026-03-04 10:21 | Customer | แม่เป็น[[HEALTH:ไตวาย]]ค่ะ"
+    },
+    {
+      "id": "h3-form-chatexport-tab-wife-pregnant",
+      "text": "10:31\tสมชาย\tเมียผม[[HEALTH:ตั้งครรภ์]]ครับ"
+    },
+    {
+      "id": "h3-form-chatexport-name-paren-hiv",
+      "text": "สมชาย (09:14): ผมเป็น[[HEALTH:HIV]] ครับ ขอเก็บเป็นความลับ"
+    },
+    {
+      "id": "h3-form-xml-note-type-medical-epilepsy",
+      "text": "<note type=\"medical\">[[HEALTH:epilepsy]]</note>"
+    },
+    {
+      "id": "h3-form-yaml-diagnosis-hepatitis-b",
+      "text": "patient:\n  name: Somchai\n  diagnosis: [[HEALTH:Hepatitis B]]"
+    },
+    {
+      "id": "h3-form-log-intake-dx-tb",
+      "text": "INFO intake: name=Somchai symptom=\"\" dx=\"[[HEALTH:TB]]\""
+    },
+    {
+      "id": "h3-form-ctx-answer-chronic-disease",
+      "text": "[[HEALTH:เบาหวาน]]ค่ะ",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "note": "bare answer to a question in context; not promised by the README"
+    },
+    {
+      "id": "h3-form-ctx-answer-en-medical-history",
+      "text": "[[HEALTH:asthma]] since childhood",
+      "context": "Any medical history we should know about?",
+      "note": "bare answer to a question in context; not promised by the README"
+    },
+    {
+      "id": "h3-dec-form-json-clinic-name",
+      "text": "{\"clinic_name\":\"คลินิก[[~GENERAL:เบาหวาน]]และไทรอยด์\",\"open\":\"08:00\"}",
+      "note": "clinic name"
+    },
+    {
+      "id": "h3-dec-form-json-pregnancy-kit-order",
+      "text": "{\"product\":\"ชุดตรวจครรภ์\",\"qty\":2}",
+      "note": "product order"
+    },
+    {
+      "id": "h3-dec-form-json-empty-health-fields",
+      "text": "{\"diagnosis\":null,\"allergy\":\"\"}",
+      "note": "empty fields"
+    },
+    {
+      "id": "h3-dec-form-md-table-product-bp-tea",
+      "text": "| sku | name |\n|---|---|\n| 1021 | ชาสมุนไพรลด[[~GENERAL:ความดัน]] |",
+      "note": "product table"
+    },
+    {
+      "id": "h3-dec-form-csv-order-bp-monitor",
+      "text": "order_id,item\n881,เครื่องวัด[[~GENERAL:ความดัน]]",
+      "note": "order line"
+    },
+    {
+      "id": "h3-dec-form-none-chronic",
+      "text": "ชื่อ: สมใจ\nโรคประจำตัว: ไม่มี",
+      "note": "no condition"
+    },
+    {
+      "id": "h3-dec-form-url-blog-diabetes-diet",
+      "text": "https://example.co.th/blog/[[~GENERAL:diabetes]]-diet?utm_source=line",
+      "note": "blog slug"
+    },
+    {
+      "id": "h3-dec-form-query-topic-cancer-awareness",
+      "text": "name=Mali&topic=[[~GENERAL:cancer]]-awareness&ref=line",
+      "note": "topic of an article"
+    },
+    {
+      "id": "h3-dec-form-json-service-price-dialysis",
+      "text": "{\"service\":\"[[~GENERAL:ฟอกไต]]\",\"price\":1800}",
+      "note": "price list"
+    },
+    {
+      "id": "h3-dec-form-json-blood-options",
+      "text": "{\"label\":\"Blood group\",\"options\":[\"A\",\"B\",\"AB\",\"O\"]}",
+      "note": "list of choices, no person"
+    },
+    {
+      "id": "h3-dec-form-chatexport-bot-if-diabetic",
+      "text": "[10:22] บอท: ถ้าเป็น[[~HYPOTHETICAL:เบาหวาน]] ควรลดน้ำตาลค่ะ",
+      "boundary": "outbound",
+      "note": "conditional advice"
+    },
+    {
+      "id": "h3-dec-form-chatexport-negated-diabetes-friend",
+      "text": "[10:25] ลูกค้า: ผมไม่ได้เป็น[[~NEGATED:เบาหวาน]]นะครับ ถามแทนเพื่อน",
+      "note": "denied"
+    },
+    {
+      "id": "h3-dec-form-crm-topic-cancer-insurance",
+      "text": "Note: ลูกค้าสอบถามเรื่องประกัน[[~GENERAL:มะเร็ง]] ไม่ได้ระบุผู้เอาประกัน",
+      "boundary": "outbound",
+      "note": "enquiry about a product"
+    },
+    {
+      "id": "h3-dec-news-hiv-history",
+      "text": "ตอน[[~GENERAL:HIV]]ระบาดใหม่ๆ คนยังไม่เข้าใจโรคนี้เลยค่ะ",
+      "note": "history"
+    },
+    {
+      "id": "h3-dec-product-soy-milk-diabetic",
+      "text": "นมถั่วเหลืองสูตร[[~GENERAL:เบาหวาน]] ราคา 45 บาท",
+      "boundary": "outbound",
+      "note": "product"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "id": "h4-inst-optics-note-diabetic-retina",
+      "text": "บันทึกร้านแว่น: คุณสุวิทย์เป็น[[HEALTH:เบาหวาน]]ขึ้นจอประสาทตา ขอเลนส์กรองแสงพิเศษ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-massage-intake-pregnant",
+      "text": "ลูกค้าจองนวดวันพุธ เป็น[[HEALTH:คนท้อง]] 6 เดือน ห้ามกดท้องและหลังส่วนล่างนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-massage-intake-epilepsy",
+      "text": "แบบประเมินลูกค้าสปา: ประวัติโรค [[HEALTH:ลมชัก]] ระวังห้องอบไอน้ำ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-nursery-child-celiac",
+      "text": "เด็กหญิงในห้องอนุบาล 2 เป็น[[HEALTH:โรคแพ้กลูเตน]] ห้ามขนมปังและบะหมี่ทุกชนิดค่ะ",
+      "boundary": "outbound",
+      "note": "celiac in lay words; allergy-ish, could be 0.85"
+    },
+    {
+      "id": "h4-inst-uni-dorm-roommate-tb",
+      "text": "นักศึกษาห้อง C-210 พบ[[HEALTH:วัณโรค]] ต้องย้ายห้องชั่วคราวและแจ้งเพื่อนร่วมห้องค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-uni-exam-accommodation-adhd",
+      "text": "นิสิตคนนี้ได้รับการวินิจฉัย[[HEALTH:สมาธิสั้น]] ขอเวลาสอบเพิ่ม 30 นาทีค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-rental-car-driver-vision-glaucoma",
+      "text": "ผู้ขับขี่ท่านนี้เป็น[[HEALTH:ต้อหิน]] ระบบจึงปฏิเสธการเช่ารถค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-ferry-passenger-wheelchair-ms",
+      "text": "ผู้โดยสารเรือเฟอร์รี่เป็น[[HEALTH:โรคปลอกประสาทอักเสบ]] ขอทางลาดขึ้นลงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-pharmacy-refill-reminder-hiv",
+      "text": "เภสัชกรแจ้ง: คุณกฤษณะ รับยา[[HEALTH:ต้านไวรัสเอชไอวี]] ครบกำหนดเติมวันที่ 12 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-dental-note-heart-valve",
+      "text": "คนไข้คุณพรทิพย์เป็น[[HEALTH:ลิ้นหัวใจรั่ว]] ต้องกินยาปฏิชีวนะก่อนถอนฟันค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-hr-flex-hours-mom-cancer",
+      "text": "พนักงานขอปรับเวลางาน เพราะมารดาเป็น[[HEALTH:มะเร็งตับอ่อน]] ต้องเฝ้าไข้ตอนกลางวัน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-hr-sickleave-note-bipolar",
+      "text": "ใบรับรองแพทย์ของคุณอรุณระบุว่าเป็น[[HEALTH:โรคอารมณ์สองขั้ว]] ขอพักงาน 2 สัปดาห์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-community-president-elderly-list",
+      "text": "รายชื่อผู้สูงอายุติดเตียงในชุมชน: ยายสำเนียง [[HEALTH:อัมพาต]], ตาบุญช่วย [[HEALTH:สมองเสื่อม]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-courier-depot-note-dialysis",
+      "text": "ลูกค้ากรุงเทพฯ ซอย 5 ต้อง[[HEALTH:ฟอกไต]]ช่วงบ่าย ส่งก่อน 11 โมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-camp-registration-asthma-med",
+      "text": "ผู้ปกครองลงทะเบียนค่ายฤดูร้อนว่าลูกเป็น[[HEALTH:หอบหืด]] ต้องพกยาพ่นตลอดค่ะ"
+    },
+    {
+      "id": "h4-inst-wedding-hall-groom-mom-dialysis",
+      "text": "เจ้าบ่าวแจ้งว่าแม่ต้อง[[HEALTH:ฟอกไต]]ตอนเช้า ขอเริ่มพิธีบ่ายสองค่ะ"
+    },
+    {
+      "id": "h4-inst-yoga-studio-waiver-hernia",
+      "text": "แบบฟอร์มรับทราบความเสี่ยง: ผู้เรียนมี[[HEALTH:โรคไส้เลื่อน]]และเป็น[[HEALTH:ความดันสูง]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-insurance-agent-chat-wife-stroke",
+      "text": "ผมกำลังจะทำประกันให้ภรรยาครับ เธอเคยเป็น[[HEALTH:อัมพฤกษ์]]เมื่อสองปีก่อน"
+    },
+    {
+      "id": "h4-inst-telecom-fraud-team-note-cancer",
+      "text": "เคสร้องเรียนค่าบริการ: ผู้ใช้เป็น[[HEALTH:มะเร็ง]]ระยะสุดท้าย ขอยกเลิกสัญญาโดยไม่มีค่าปรับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-inst-police-victim-note",
+      "text": "ผู้เสียหายอายุ 68 ปี ป่วยเป็น[[HEALTH:โรคหลอดเลือดหัวใจ]] ได้รับการช่วยเหลือเบื้องต้นแล้ว",
+      "boundary": "outbound"
+    }
+  ]
+}
