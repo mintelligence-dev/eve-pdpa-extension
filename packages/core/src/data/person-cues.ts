@@ -44,13 +44,26 @@ export const PERSON_CUES: PersonCues = {
     '|customer|client|caller|passenger|member|tenant|employee|student' +
     "|friend|i'm|im|i am|i've|she's|he's" +
     '|ครู|อาจารย์|เจ้านาย|หัวหน้า|เพื่อนบ้าน|หลานสาว|หลานชาย|แขก|ป๊า|ปะป๊า|หม่าม้า|หม่ามี้|มาม้า' +
-    '|ที่บ้าน|บ้านนี้|บ้านผม|บ้านเรา|applicant|candidate|guest|boss|neighbour|neighbor|teacher',
+    '|ที่บ้าน|บ้านนี้|บ้านผม|บ้านเรา|applicant|candidate|guest|boss|neighbour|neighbor|teacher' +
+    // Dialect and casual: northern, Isan, southern; kin a child calls by.
+    '|กู|ข้า|ชั้น|ฉาน|ข้อย|ตา|อา|แหมะ|เปาะ|พ่อใหญ่|แม่ใหญ่|แม่อุ๊ย|พ่ออุ๊ย|อุ๊ย|ป้อ|แม่เฒ่า|พ่อเฒ่า' +
+    // Roles a shop, office or school writes of.
+    '|ผู้ประกันตน|ผู้ใช้บริการ|ผู้เข้าพัก|ผู้เข้าร่วม|ผู้ปกครอง|เพื่อนร่วมงาน|ลูกน้อง|ลูกจ้าง|นายจ้าง|คุณครู|ครูประจำชั้น|pt|pt.' +
+    // Formal and in-law kin; students, learners, victims.
+    '|มารดา|บิดา|คุณมารดา|คุณบิดา|บุตร|บุตรสาว|บุตรชาย|ภริยา|น้าสาว|น้าชาย|อาสาว|อาชาย|พี่สะใภ้|น้องสะใภ้|พี่เขย|น้องเขย|ลูกสะใภ้|ลูกเขย|แม่ยาย|พ่อตา|แม่สามี|พ่อสามี|นักศึกษา|ผู้เรียน|ผู้เสียหาย|ผู้ใช้|แรงงาน|คนงาน|partner|kid|our daughter|our son|รูมเมท|roommate|เพื่อนร่วมห้อง|พ่อเฮา|แม่เฮา|ลูกเฮา|ลูกๆ|พี่ๆ|น้องๆ|เพื่อนๆ' +
+    '|ผู้เสียชีวิต|ผู้วายชนม์|ผู้ตาย|ผู้ล่วงลับ|ผัว|เบิ้น|เปิ้น|ข้าเจ้า|ป้อหลวง|แม่หลวง' +
+    // English kin and roles; his and her own what follows.
+    '|her|his|aunt|uncle|grandma|grandmother|grandpa|grandfather|cousin|nephew|niece|groom|bride|insured|staff|colleague|resident|deceased|the deceased',
   // May be followed by a name: คุณสมชาย, นายสมชาย, พี่ต้น, ลุงชัย.
   // Not ป้า, น้า, ย่า, ยาย, ตา or อา: read inside ป้าย, หน้า, อย่าง, ขยาย, ตาม, อาการ
   // they would let any name-like word before a term count as someone.
-  titles: 'คุณ|น้อง|พี่|ลุง|ปู่|เจ๊|เฮีย|นาย|นาง|นางสาว|น.ส.|เด็กชาย|เด็กหญิง' + '|ด.ช.|ด.ญ.|mr.|mrs.|ms.',
+  titles:
+    'คุณ|น้อง|พี่|ลุง|ปู่|เจ๊|เฮีย|นาย|นาง|นางสาว|น.ส.|เด็กชาย|เด็กหญิง|ด.ช.|ด.ญ.|mr.|mrs.|ms.' +
+    // Kin and roles written before a name: คุณยายสมทรง, พนักงานสมศรี, Patient K.
+    '|คุณยาย|คุณตา|คุณย่า|คุณปู่|คุณลุง|คุณป้า|คุณน้า|พนักงาน|ลูกค้า|คนไข้|หนาน|บัก|mr|mrs|ms|miss|dr|dr.|khun|father|patient|employee|guest|passenger',
   // Says the person is or has it. Each category adds its own verbs.
-  state: "เป็น|เปน|มี|เคยเป็น|ยังเป็น|เพิ่งเป็น|has|have|had|i'm|i am|she's|he's",
+  state:
+    "เป็น|เปน|เป๋น|มี|เคยเป็น|ยังเป็น|เพิ่งเป็น|has|have|had|got|i'm|i am|she's|he's|my|her|his|used to be|became|become",
   // Words that may sit between a person and a term without breaking the chain.
   bridge:
     'ก็|ยัง|เคย|จะ|ได้|มี|อยู่|แล้ว|มา|ด้วย|ของ|เรื่อง|เพิ่ง|ว่า|รู้ว่า' +
@@ -58,7 +71,11 @@ export const PERSON_CUES: PersonCues = {
     '|อีก|เหมือนกัน|กำลัง|ต้อง|ให้|อายุ|ปี|:|ช่วงนี้|ล่าสุด|วันนี้|พรุ่งนี้' +
     '|เมื่อวาน|ทุกวัน|ทุกเดือน|ทุกสัปดาห์|ของเรา|ของผม|ของฉัน|ของดิฉัน' +
     '|ของหนู|แจ้งว่า|เล่าว่า|ระบุว่า|ให้ข้อมูลว่า|a|an|the|of|from|been|is' +
-    '|are|was|also|on|in|now|still|currently',
+    '|are|was|also|on|in|now|still|currently|as|เจ้า|พาหะ|เป็นพาหะ' +
+    // Words that start like a title and are not one: คุณภาพ is no person.
+    '|คุณภาพ|คุณสมบัติ|คุณค่า|คุณธรรม|คุณประโยชน์|คุณลักษณะ|คุณูปการ|นายหน้า|นายทุน' +
+    // A room, bed or seat, before its number: "แขกห้อง 1204".
+    '|ห้อง|เตียง|โต๊ะ|บ้านเลขที่|เลขที่|ที่นั่ง|room|bed|table|seat|no.|#',
   // A list: terms joined by these share what was said of the first.
   connector: 'และ|กับ|หรือ|แล้วก็|รวมถึง|,|、|/|&|and|or',
   // Polite endings: a space after one ends a sentence.
@@ -66,16 +83,20 @@ export const PERSON_CUES: PersonCues = {
   // Starts a new clause: what came before no longer applies.
   terminator: 'แต่|แต่ว่า|ส่วน|ทว่า|แม้ว่า|but',
   // Denies it, read before the term.
-  neg: 'ไม่ได้เป็น|ไม่เป็น|ไม่เคยเป็น|ไม่ใช่|ไม่มี|ไม่ได้มี|no|not|never|without',
+  neg:
+    'ไม่ได้เป็น|ไม่เป็น|ไม่เคยเป็น|ไม่ใช่|ไม่มี|ไม่ได้มี|ไม่ได้|no|not|never|without' +
+    "|don't|doesn't|didn't|isn't|wasn't|aren't|do not|does not|did not|don’t|doesn’t" +
+    '|บ่|บ่ได้|บ่ได้เป็น|บ่แม่น',
   // Denies it, read after the term.
   negAfter: 'ไม่มี|ไม่ใช่',
   // Supposes it.
   hypo: 'ถ้า|หาก|เมื่อ|ใครที่|ท่านใด|ผู้ใด|สมมติ|สมมุติ|กรณี|ในกรณีที่' + '|อยากรู้ว่า|if|whether|in case',
   // Asks it, right after the term.
-  question: 'ไหม|มั้ย|ไม๊|หรือเปล่า|รึเปล่า|หรือไม่|ป่าว|รึป่าว|ใช่ไหม|ใช่มั้ย|ใช่รึเปล่า|?|？',
+  // Not ใช่ไหม: "ภรรยาเป็นคาทอลิก ใช่ไหมคะ" confirms what was said.
+  question: 'ไหม|มั้ย|ไม๊|หรือเปล่า|รึเปล่า|หรือไม่|ป่าว|รึป่าว|?|？',
   // Speaking of anyone, not of someone.
   generic:
-    'ท่านใด|ผู้ใด|ที่เป็น|ผู้ที่|คนที่|ทุกคน|ใครที่|ผู้เป็น|คนเป็น|ใครเป็น' +
+    'ท่านใด|ผู้ใด|ที่เป็น|ที่ป่วย|ผู้ที่|คนที่|ทุกคน|ใครที่|ผู้เป็น|คนเป็น|ใครเป็น' +
     '|มีใครเป็น|ผู้มี|ประชากร|คนไทย|people with|anyone',
   // The subject is an animal, not a person.
   animal: 'แมว|หมา|สุนัข|น้องหมา|น้องแมว|ปลา|กระต่าย|สัตว์เลี้ยง|cat|dog|pet',
@@ -84,7 +105,7 @@ export const PERSON_CUES: PersonCues = {
   // A question or request anywhere in the sentence, and what counts as one
   // in the other side's last message.
   asking:
-    'ที่ไหน|ไหน|อะไร|บ้าง|เท่าไหร่|เท่าไร|ยังไง|อย่างไร|ไหม|มั้ย|ไม๊' +
+    'ที่ไหน|ไหน|อะไร|บ้าง|กี่|ทำไม|เพราะอะไร|why|เท่าไหร่|เท่าไร|เมื่อไหร่|เมื่อไร|ยังไง|อย่างไร|ไหม|มั้ย|ไม๊' +
     '|หรือเปล่า|รึเปล่า|หรือไม่|?|？|how|what|where|which|can i|should' +
     '|ขอทราบ|รบกวนแจ้ง|รบกวนขอ|กรุณาแจ้ง|กรุณาระบุ|โปรดแจ้ง|โปรดระบุ' +
     '|แจ้งด้วย|please',

@@ -1,5 +1,5 @@
 import { rank } from './engine.js'
-import type { Action, Candidate } from './types.js'
+import { type Action, type Candidate, SECTION_26 } from './types.js'
 
 /** A candidate past its threshold, with what the policy will do to it. */
 export interface Claim extends Candidate {
@@ -31,12 +31,16 @@ const SPEAKS_FIRST: readonly Action[] = ['block', 'tokenise', 'redact', 'hash', 
 
 /**
  * The claim whose action comes first in SPEAKS_FIRST speaks for a span.
- * Between equals the sentence decides — a claim that yields to the other's
- * entity gives way — then the engine's ranking, as before (D19).
+ * Between equals, section 26 data names the span: a name read over
+ * "นายเป็นคริสต์" must not report a religion as a name. Then the sentence
+ * decides — a claim that yields to the other's entity gives way — then the
+ * engine's ranking, as before (D19).
  */
 function outranks(a: Claim, b: Claim): boolean {
   const byAction = SPEAKS_FIRST.indexOf(a.action) - SPEAKS_FIRST.indexOf(b.action)
   if (byAction !== 0) return byAction < 0
+  const sensitive = Number(SECTION_26.has(b.entity)) - Number(SECTION_26.has(a.entity))
+  if (sensitive !== 0) return sensitive < 0
   if (a.yieldsTo === b.entity) return false
   if (b.yieldsTo === a.entity) return true
   return rank(a, b) < 0

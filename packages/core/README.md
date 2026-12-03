@@ -174,7 +174,7 @@ A blocked message always returns `text: ''`, so forgetting to check `outcome` do
 
 ## Health data (PDPA section 26)
 
-On by default: the guard reads it with its word list (~17 KB of core). Pass `dictionaries: []` to turn it off, or your own list to replace it (`HEALTH_LEXICON` is exported from `@eve-pdpa-extension/core/data` to build on). A guard given its own `detectors` reads no word list unless `dictionaries` is passed too:
+On by default: the guard reads it with its word list (~30 KB of core). Pass `dictionaries: []` to turn it off, or your own list to replace it (`HEALTH_LEXICON` is exported from `@eve-pdpa-extension/core/data` to build on). A guard given its own `detectors` reads no word list unless `dictionaries` is passed too:
 
 ```ts
 import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
@@ -189,7 +189,7 @@ const { text } = guard.processSync('แม่ผมเป็นเบาหว�
 ```
 
 - **A word is not enough:** `HEALTH` is found when the sentence says a particular person has a condition — the writer ("ผมเป็นเบาหวาน", or no pronoun at all), a relative, a customer, someone named with a title, "my husband is on dialysis". "คลินิกเบาหวานเปิดกี่โมง", "สนใจประกันมะเร็ง", "คนที่เป็นเบาหวานควรกินอะไร", news, adverts and animals are not
-- **What counts:** long-term and serious illness, mental health, infections such as HIV, pregnancy, a blood group, treatments that give the condition away (chemotherapy, dialysis, insulin), in Thai, English and lay terms ("น้ำตาลขึ้น") · a disease not on the list is read after "เป็นโรค…" · the value of a health field in JSON or a form (`diagnosis`, `allergy`, `โรคประจำตัว`, `dx=`) is health whatever it says
+- **What counts:** long-term and serious illness, mental health, infections such as HIV, pregnancy, a blood group, treatments that give the condition away (chemotherapy, dialysis, insulin), in Thai, English and lay terms ("น้ำตาลขึ้น") · a disease not on the list is read after "เป็นโรค…" · the value of a health field in JSON, a form, a table, a log line or YAML (`diagnosis`, `allergy`, `โรคประจำตัว`, `medical`, `dx=`) is health whatever it says; a food-allergy or symptom field is reported at 0.85 · in a record with a name, guest, room or customer field, a field holding only a condition is that person's
 - **Under the default 0.95, reported but not hidden:** a denied or supposed condition ("ผมไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน…", 0.6) · a question ("คุณเป็นเบาหวานไหม") · everyday illness, sick leave, being admitted and allergies (0.85) · set `minConfidence` on `HEALTH` to hide more
 - **Every action works.** Before you choose one:
   - `mask` and tokenise with `display: 'mask'` show the last four characters of the word (`xxxหวาน`), which can give the condition away · use `redact`, or `display: 'redact'`
@@ -206,7 +206,7 @@ Read the same way as health data, from its own word list (`RELIGION_LEXICON`, al
 
 ```ts
 guard.processSync('ผมนับถือศาสนาพุทธครับ', { boundary: 'inbound' }).text
-// 'ผมนับถือศาสนา[ศาสนา]ครับ'
+// 'ผมนับถือ[ศาสนา]ครับ'
 ```
 
 - **A word is not enough:** `RELIGION` is found when the sentence says a particular person holds a religion or belief ("แม่เป็นมุสลิม", "ภรรยาผมเป็นคาทอลิก", "my wife is Catholic"), is clergy or ordained ("พ่อเป็นอิหม่าม", "ลูกชายบวชเป็นพระอยู่"), or answers "นับถือศาสนาอะไรคะ" · halal food, temples, mosques and churches, festivals (วันพระ, คริสต์มาส, รอมฎอน), schools and banks named for a religion, and teaching or news ("ศาสนาพุทธสอนว่า…") are not
@@ -382,9 +382,9 @@ All are `PdpaError`; check `error.code` · error messages never contain real val
 - **Phone numbers inside parcel tracking numbers are caught too**, e.g. `TH0812345678` · this is deliberate: if letters before the digits stopped detection, anyone could hide a real number by typing `x0918887777`
 - **Credit cards from an unknown issuer** get confidence 0.6, below the default 0.95 · to protect them too, set `minConfidence: 0.6` · a run written after a key that names a time (`ts:`, `timestamp=`, `message_ts:`) scores 0.2 and is never taken for a card, so a Slack timestamp that happens to pass Luhn does not block a message
 - **Numbers inside links are not read as cards or national ids** · a post or product id in `https://…`, `www.…` or `host.com/…` passes the check digit one time in ten, so it scores 0.2 and is not hidden · the value of a query key that names a card or an id (`?card=`, `?citizen_id=`, `?thai_id=`) is still read as usual · a 13-digit number named as a post, product, barcode, order or parcel is not read as an id either, unless an id cue such as "เลขบัตร" is nearer
-- **Health articles and bot answers are sometimes flagged:** text that explains conditions and names no one (a RAG bot's answers, drug leaflets, hospital and insurance pages) got a `HEALTH` finding at 0.95 in about 5–7 messages per 1,000 in our tests; ordinary chat got none in about 2,100 · for a bot that answers from health documents, run outbound messages through a second guard whose policy gives `HEALTH` the action `flag`, and decide what to hide from the finding
-- **Health data is read from a word list and the words around it**, not understood · a bare name ("สมชายเป็นเบาหวาน", no title), a misspelling, a very indirect sentence ("ช่วงนี้ไม่ค่อยสบาย"), a request with no subject ("ขอเบิกค่าฟอกไต"), tables and CSV are missed · see [Accuracy](#accuracy)
-- **Religion is read from a word list and the words around it** · a bare name, "คริส" (also a name) and "พุธ" (also Wednesday), southern Thai and romanised Thai, a one-word answer without `context`, and a kinship word with no person named ("ตา") are missed · "เจ้านาย" can be read as a title and a name by the person-name detector, which then takes the span
+- **Health articles and bot answers are sometimes flagged:** text that explains conditions and names no one (a RAG bot's answers, drug leaflets, hospital and insurance pages) got a `HEALTH` finding at 0.95 in about 3 messages per 1,000 in our tests; ordinary chat got none in about 2,100 · for a bot that answers from health documents, run outbound messages through a second guard whose policy gives `HEALTH` the action `flag`, and decide what to hide from the finding
+- **Health data is read from a word list and the words around it**, not understood · a bare name ("สมชายเป็นเบาหวาน", no title), a misspelling, a very indirect sentence ("ช่วงนี้ไม่ค่อยสบาย"), a request with no subject ("ขอเบิกค่าฟอกไต") are missed · a table or CSV is read by its header (`diagnosis`, `condition`, `โรคประจำตัว`) · see [Accuracy](#accuracy)
+- **Religion is read from a word list and the words around it** · a bare name, "คริส" (also a name) except right after "เป็น" or "นับถือ", romanised Thai, "เมีย" (it ends ธาลัสซีเมีย), a role with no verb ("ผู้ป่วยเตียง 12 พุทธ"), and a one-word answer without `context` are missed · "เจ้านาย" can be read as a title and a name by the person-name detector, which then takes the span
 - **Confidence values and cues were set by reasoning**, not yet tuned on real customer data
 
 ## Accuracy
@@ -408,15 +408,21 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 - **Passport recall is low without `context` on purpose:** a passport number needs a cue word (see above), and many replies are only the number after the bot asked for it. With the question passed as `context`, recall is 94.4%.
 - **`context` costs some precision:** after "what's your phone number?" or "your passport number?", a 9-digit job or order number in the reply is read as the value asked for (15 of the 55 such numbers in this set).
 
-**Health data and religion** are measured on a different set: sentences written by a tester who never saw the word list, kept sealed (the person tuning the detector sees counts only). Health 1 December, religion 2 December 2026:
+**Health data and religion** are measured on sentences written by a tester who never saw the word list or the code, kept sealed (the person tuning the detector sees counts only). The detectors were tuned in rounds on separate open sets; before each round the tester wrote a fresh sealed set, measured once before the round and once after. 3 December 2026, default threshold:
 
-| Type | Values | Precision | Recall |
-|---|---|---|---|
-| Health data | 211 | 95.8% | 76.3% |
-| Religion | 221 | 99.4% | 74.2% |
+| Set | Health values | Health precision | Health recall | Religion values | Religion precision | Religion recall |
+|---|---|---|---|---|---|---|
+| First sealed set | 211 | 96.8% | 86.3% | 221 | 99.5% | 86.9% |
+| Representative, round 4 | 162 | 96.4% | 82.1% | 161 | 96.0% | 90.1% |
+| Representative, round 5 | 199 | 97.6% | 80.4% | 115 | 99.0% | 89.6% |
+| Representative, round 6 | 186 | 94.4% | 72.0% | 95 | 97.7% | 88.4% |
+| Representative, round 7 (newest) | 184 | 92.4% | 72.3% | 51 | 98.0% | 98.0% |
+| Aimed at weak spots | 121 | 96.7% | 72.7% | 131 | 100% | 77.9% |
 
-- **About one in four is missed** at the default threshold, mostly sentences that tie the condition or religion to a person in a way the rules do not read · both are below the 85% target, so do not rely on them alone
-- **Religion is rarely flagged wrongly:** 1 of 120 sealed bot answers written from articles about religion, and none of about 2,300 chat and health messages
+- **Health: read the newest rows.** Each fresh set brings condition names and wordings the list has not seen; recall there is 72–80%, under the 85% target · the older sets score higher because later rounds of tuning reached their shapes too
+- **Religion meets the 85% target** on every representative set, not on the set written at its weak spots (dialect, ordination, institutions, forms)
+- **Health misses about one in four** at the default threshold: conditions not on the list (read after "เป็นโรค…" but reported at 0.85, not hidden), everyday illness (0.85 by design), and sentences that tie the condition to a person in a way the rules do not read · do not rely on it alone
+- **False flags:** on health articles and bot answers that name no one, about 3 messages per 1,000 are flagged for health and under 1 per 1,000 for religion; ordinary chat got none
 
 > **Read these numbers with care** — every message is synthetic, so they only measure the shapes we thought of.
 > Real data always has shapes nobody anticipated. **Every figure is an upper bound**, not what you will see in production,

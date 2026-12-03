@@ -36,11 +36,19 @@ export interface SensitiveLexicon {
   readonly carriers: readonly string[]
   /** Major names read only pressed against a person or a state word (ท้อง). */
   readonly pressed: string
+  /** Pressed against a state word only: "คุณคริส" is a name, "เป็นคริส" a faith. */
+  readonly pressedByState?: boolean
   readonly signs: string
   readonly abbreviations: string
   readonly decoys: string
   readonly intros: string
   readonly openStops: string
+  /**
+   * Words that narrow a term and belong to it, so they are hidden with it:
+   * `after` is read right after the term (มะเร็ง|เต้านม, ไตวาย|เรื้อรัง),
+   * `before` right before it with a space (breast cancer).
+   */
+  readonly parts?: { readonly after: string; readonly before: string }
   readonly cues: {
     readonly who: string
     readonly titles: string
@@ -72,6 +80,8 @@ export interface SensitiveLexicon {
   readonly keys: string
   readonly minorKeys: string
   readonly none: string
+  /** A short answer that says "none" and is itself the data: no religion. */
+  readonly nothing?: string
   readonly blood: string
 }
 
@@ -161,6 +171,8 @@ interface Compiled {
   /** The cue words spelt backwards, to cut text into words from its end. */
   readonly cuesBack: Node<number>
   readonly openStops: Node<number>
+  readonly after: Node<number>
+  readonly before: ReadonlySet<string>
   readonly news: readonly string[]
   readonly asking: readonly string[]
   readonly defines: readonly string[]
@@ -168,6 +180,7 @@ interface Compiled {
   readonly keys: readonly string[]
   readonly minorKeys: readonly string[]
   readonly none: ReadonlySet<string>
+  readonly nothing: ReadonlySet<string>
   readonly abbreviations: ReadonlySet<string>
   readonly pressed: ReadonlySet<string>
 }
@@ -178,15 +191,21 @@ const isAsciiWord = (ch: string | undefined): boolean =>
   isAsciiLetter(ch) || (ch !== undefined && ch >= '0' && ch <= '9')
 const isThai = (ch: string | undefined): boolean => ch !== undefined && ch >= 'ก' && ch <= '๎'
 const isSpace = (ch: string | undefined): boolean => ch === ' ' || ch === '\t'
-const lower = (ch: string): string => (ch >= 'A' && ch <= 'Z' ? ch.toLowerCase() : ch)
+/**
+ * Letters customers swap read alike: ASCII case, ็ and ้ (มะเร้ง), ณ and น
+ * (เบาหวาณ), ศ ษ and ส (ซึมเสร้า). One character for one, so offsets hold.
+ */
+const FOLD: Record<string, string> = { '้': '็', ณ: 'น', ศ: 'ส', ษ: 'ส' }
+const lower = (ch: string): string => (ch >= 'A' && ch <= 'Z' ? ch.toLowerCase() : (FOLD[ch] ?? ch))
 
 function insert<T>(root: Node<T>, word: string, value: T, merge?: (a: T, b: T) => T): void {
   let node = root
   for (const ch of word.toLowerCase()) {
-    let child = node.next.get(ch)
+    const key = lower(ch)
+    let child = node.next.get(key)
     if (child === undefined) {
       child = { next: new Map() }
-      node.next.set(ch, child)
+      node.next.set(key, child)
     }
     node = child
   }
@@ -277,12 +296,16 @@ function compile(lexicon: SensitiveLexicon): Compiled {
 
   const openStops: Node<number> = { next: new Map() }
   for (const w of split(lexicon.openStops)) insert(openStops, w, 1)
+  const after: Node<number> = { next: new Map() }
+  for (const w of split(lexicon.parts?.after ?? '')) insert(after, w, 1)
 
   const result: Compiled = {
     terms,
     cues,
     cuesBack,
     openStops,
+    after,
+    before: new Set(split(lexicon.parts?.before ?? '')),
     news: split(lexicon.news),
     asking: split(lexicon.asking),
     defines: split(lexicon.defines ?? ''),
@@ -290,6 +313,7 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     keys: split(lexicon.keys),
     minorKeys: split(lexicon.minorKeys),
     none: new Set(split(lexicon.none)),
+    nothing: new Set(split(lexicon.nothing ?? '')),
     abbreviations: new Set(split(lexicon.abbreviations)),
     pressed: new Set(split(lexicon.pressed)),
   }
@@ -413,6 +437,11 @@ function isHardStop(text: string, i: number): boolean {
     return true
   // "1. เบาหวาน 2. ความดัน" numbers a list; it does not end a sentence.
   if (ch === '.' && /\d/.test(text[i - 1] ?? '') && !/\d/.test(text[i - 2] ?? '')) return false
+  // A Thai abbreviation: "รพ.", "จ.", "ม.".
+  if (ch === '.' && /(?:^|[^ก-๙])[ก-ฮ]{1,2}$/.test(text.slice(Math.max(0, i - 3), i))) return false
+  // An initial: "Patient K. is…", "employee K. Siri".
+  if (ch === '.' && /[A-Z]/.test(text[i - 1] ?? '') && !/[A-Za-z]/.test(text[i - 2] ?? ''))
+    return false
   return ch === '.' && (i + 1 >= text.length || /\s/.test(text[i + 1] as string))
 }
 
@@ -438,6 +467,7 @@ function readBack(
   e: Evidence,
   carries: boolean,
   asks: boolean,
+  asking = false,
 ): void {
   let lo = Math.max(0, anchor - BACK)
   let atStart = lo === 0
@@ -453,6 +483,8 @@ function readBack(
   let earliest = 0
   let onlyBridges = true
   let nearest = true
+  const last = tokens.filter((x) => x.bits !== SPACE).at(-1)
+  const owned = last !== undefined && /^(?:my|her|his|our)$/i.test(text.slice(last.start, last.end))
   for (let t = tokens.length - 1; t >= 0; t--) {
     const tok = tokens[t] as Token
     if (tok.bits === SPACE) {
@@ -466,11 +498,26 @@ function readBack(
     if (tok.bits === 0) {
       // A list number, or a small number inside a phrase: "1. เบาหวาน", "type 2".
       if (/^\d{1,2}[.)]?$/.test(text.slice(tok.start, tok.end))) continue
+      // A room, bed, seat or house number after a person or a place word
+      // names one person: "แขกห้อง 1204 เป็น…", "Passenger 22B is…".
+      const prior = tokens[t - 1]?.bits === SPACE ? tokens[t - 2] : tokens[t - 1]
+      if (
+        /^[A-Za-z]{0,2}-?\d{1,5}[A-Za-z]?$/.test(text.slice(tok.start, tok.end)) &&
+        prior !== undefined &&
+        prior.bits > 0 &&
+        (prior.bits & (WHO | BRIDGE)) !== 0
+      )
+        continue
       // A name after a title, with or without a surname: คุณสมชาย, นายสมชาย ใจดี.
       let k = t
       if (isName(text, tokens[k]) && tokens[k - 1]?.bits === SPACE && isName(text, tokens[k - 2]))
         k -= 2
-      const before = tokens[k - 1]
+      // "employee K. Siri": a space may part a title from an English name.
+      const b =
+        tokens[k - 1]?.bits === SPACE && isAsciiLetter(text[(tokens[k] as Token).start])
+          ? k - 2
+          : k - 1
+      const before = tokens[b]
       if (
         isName(text, tokens[k]) &&
         before !== undefined &&
@@ -480,7 +527,7 @@ function readBack(
         e.who = true
         earliest = before.bits
         onlyBridges = false
-        t = k - 1
+        t = b
         continue
       }
       // Emoji and symbols stand between sentences: "🥺 เป็นไบโพลาร์".
@@ -519,18 +566,27 @@ function readBack(
     if ((b & HYPO) !== 0) e.hypo = true
     // "สวัสดีทุกคน เพิ่งรู้ว่าตัวเองมี…": anyone, only when no one nearer was named.
     if ((b & GENERIC) !== 0 && !e.who) e.generic = true
-    if ((b & SERVICE) !== 0) e.service = true
+    // "for my high cholesterol": an owner right before the term makes it
+    // theirs; "สำหรับคุณแม่ตั้งครรภ์" is for anyone who is.
+    if ((b & SERVICE) !== 0 && !owned) e.service = true
     if ((b & VISIT) !== 0) e.visit = true
     if ((b & ANIMAL) !== 0) e.animal = true
     if (nearest && (b & PLACE) !== 0 && (b & (STATE | WHO)) === 0) e.place = true
     nearest = false
-    earliest = b
+    // "วันนี้ต้องไปคีโม": small words may come before the one that opens it.
+    if ((b & ~BRIDGE) !== 0 || earliest === 0) earliest = b
     if ((b & ~BRIDGE) !== 0) onlyBridges = false
     if (t === 0) reachedStart = atStart
   }
   if (tokens.length === 0) reachedStart = atStart
   // A sentence that starts with "is", "if" or "not" speaks of the writer.
-  if (reachedStart && !e.who && (earliest & (STATE | REPORT | NEG | HYPO | VISIT)) !== 0)
+  // Not when it asks: "แล้วต้องไปหาจิตแพทย์เมื่อไหร่ครับ" may be for anyone.
+  if (
+    reachedStart &&
+    !e.who &&
+    (earliest & (STATE | REPORT | NEG | HYPO | VISIT)) !== 0 &&
+    !(asking && (earliest & (NEG | HYPO)) === 0)
+  )
     e.who = true
   // "ฟอกไตสัปดาห์ละ 3 ครั้งค่ะ", "กรุ๊ปเลือด: A": a term that says "has it"
   // itself, opening the sentence, is the writer's own — unless the sentence
@@ -538,10 +594,69 @@ function readBack(
   if (reachedStart && !e.who && carries && onlyBridges && !asks) e.who = true
 }
 
+/** A Thai name, or a capitalised English one or an initial: "Paul", "K.". */
+/** A "ผู้…" or "นัก…" word, read by looseBack: a person only beside "is" or "has". */
+const DOER = 1 << 30
+
+/** The sentence holding `at`, up to `at`. */
+function sentenceBefore(text: string, at: number): string {
+  let from = at
+  while (from > 0 && at - from < BACK * 2 && !isHardStop(text, from - 1)) from--
+  return text.slice(from, at)
+}
+
+/** What, anywhere before a term in its sentence, speaks against reading it as someone's. */
+const LOOSE_AGAINST = NEG | HYPO | GENERIC | PLACE | SERVICE | ANIMAL | QUESTION | STOP
+
+/**
+ * Every cue word between the start of the sentence and `anchor`, unknown text
+ * skipped: the bits of all of them together.
+ */
+function looseBack(back: Node<number>, text: string, anchor: number): number {
+  let from = anchor
+  while (from > 0 && anchor - from < BACK * 2 && !isHardStop(text, from - 1)) from--
+  let bits = 0
+  const tokens = tokeniseBack(back, text, from, anchor)
+  for (let t = tokens.length - 1; t >= 0; t--) {
+    const tok = tokens[t] as Token
+    // A polite ending and a space close the sentence before.
+    if (tok.bits > 0 && (tok.bits & END) !== 0 && tokens[t + 1]?.bits === SPACE) break
+    // "ผู้ยื่นคำร้องเป็นซิกข์", "นักแสดงหลักเพิ่งลาสิกขา": the one who does
+    // something, opening the clause. Not the sick or the old in general.
+    if (
+      tok.bits === 0 &&
+      (t === 0 || tokens[t - 1]?.bits === SPACE) &&
+      tok.end - tok.start >= 5 &&
+      /^(?:ผู้|นัก)/.test(text.slice(tok.start, tok.end)) &&
+      !/^(?:ผู้ป่วย|ผู้สูงอายุ|ผู้หญิง|ผู้ชาย|ผู้ใหญ่|ผู้คน|ผู้ที่|ผู้มี|ผู้ใด|ผู้นับถือ|ผู้เป็น|นักวิจัย|นักวิทยาศาสตร์)/.test(
+        text.slice(tok.start, tok.start + 12),
+      )
+    )
+      bits |= DOER
+    if (tok.bits <= 0) continue
+    // A person word must stand whole: "ตา" in "ตามคำแนะนำ" is no one. A
+    // longer one only needs to start a word: "คุณพ่อประจำวัด".
+    const starts = tokens[t - 1]?.bits !== 0
+    // A title is followed by a name: "ของคุณสุกัญญา".
+    const whole =
+      starts && (tokens[t + 1]?.bits !== 0 || tok.end - tok.start >= 4 || (tok.bits & TITLE) !== 0)
+    bits |= whole ? tok.bits : tok.bits & ~(WHO | TITLE)
+    // A bed, room or seat with its number is the person in it: "เตียง 12".
+    if (
+      /^(?:ห้อง|เตียง|โต๊ะ|ที่นั่ง|room|bed|table|seat)$/i.test(text.slice(tok.start, tok.end)) &&
+      /^\s*[A-Za-z]{0,2}-?\d{1,5}[A-Za-z]?(?![\d])/.test(text.slice(tok.end, tok.end + 8))
+    )
+      bits |= WHO
+  }
+  return bits
+}
+
 function isName(text: string, tok: Token | undefined): boolean {
   if (tok === undefined || tok.bits !== 0) return false
   const name = text.slice(tok.start, tok.end)
-  return name.length <= NAME_MAX && [...name].every(isThai)
+  // "พนักงานที่ตั้งครรภ์": a word that opens a clause is no name.
+  if (/^(?:ที่|ซึ่ง|ผู้|ทุก|ทั้ง|หลาย|บาง)/.test(name)) return false
+  return (name.length <= NAME_MAX && [...name].every(isThai)) || /^[A-Z][a-z]{0,15}\.?$/.test(name)
 }
 
 /** Read forward from `end`: a question or a "none" right after the term. */
@@ -566,6 +681,17 @@ function readAhead(cues: Node<number>, text: string, end: number, e: Evidence): 
     // After a space, only a question or "none" right there is about the term:
     // "เบาหวาน ไหมคะ" asks, "ลูปัส ทำได้ไหมคะ" asks about something else.
     if (tokens[t - 1]?.bits === SPACE && (b & (QUESTION | NEG_AFTER)) === 0) return
+    // "การลาอุปสมบทของคุณสมศักดิ์": whose it is, said after it.
+    if (t === 0 && text.startsWith('ของ', tok.start)) {
+      const next = tokens[t + 1]?.bits === SPACE ? tokens[t + 2] : tokens[t + 1]
+      // A named person, not a role: "ข้อมูล HIV ของผู้สมัคร" is a policy.
+      if (next !== undefined && next.bits > 0 && (next.bits & TITLE) !== 0) {
+        e.who = true
+        // Read on past the owner: "ผลตรวจเอชไอวีของคุณเป็นลบ".
+        t = tokens.indexOf(next)
+        continue
+      }
+    }
     if (t === 0 && (b & SLANG) !== 0) e.slang = true
     // "ฉีดอินซูลินให้แมว"
     if ((b & ANIMAL) !== 0) {
@@ -621,24 +747,26 @@ const fresh = (): Evidence => ({
 })
 
 const BLOOD_GROUP =
-  /^([\s:：]*(?:(?:คือ|เป็น|is)\s*)?)((?:ab|a|b|o|เอบี|เอ|บี|โอ)(?:\s?(?:rh)?\s?[+\-−]|\s?(?:บวก|ลบ))?)/i
+  /^([\s:：]*(?:(?:ของ)?(?:ผม|ฉัน|ดิฉัน|หนู|เรา)\s*)?(?:(?:คือ|เป็น|is)\s*)?)((?:ab|a|b|o|เอบี|เอ|บี|โอ)(?:\s?(?:rh)?\s?(?:[+\-−]|บวก|ลบ|positive|negative))?)/i
 
 /** A field and its value: JSON, a form line or query string, an XML element. */
 /** Field shapes, each with how many characters follow the value in a match. */
 const FIELDS: readonly [RegExp, (key: string) => number][] = [
   [/"([^"\n]{1,40})"\s*:\s*"([^"\n]{1,64})"/g, () => 1],
   [
-    /(?:^|[\n;&|,{])[ \t]*([A-Za-zก-๙][A-Za-zก-๙_ .\-]{0,29}?)[ \t]*[=:：][ \t]*([^\s;&|,<>"'][^\n;&|,<>"']{0,63})/g,
+    /(?:^|[\n;&|,{?])[ \t]*([A-Za-zก-๙][A-Za-zก-๙0-9_ .\-]{0,29}?)(?:[ \t]*(?:\([^)\n]{1,20}\)[ \t]*)?(?:[=:：]|\.{3,})|[ \t]+[-–](?=[ \t]))[ \t]*([^\s;&|,<>"'.][^\n;&|,<>"']{0,63})/g,
     () => 0,
   ],
   [/<([A-Za-z_]{1,30})>([^<\n]{1,64})<\/\1>/g, (key) => key.length + 3],
   // {'religion': 'Hindu'}, as Python prints a dict.
   [/'([^'\n]{1,40})'\s*:\s*'([^'\n]{1,64})'/g, () => 1],
-  // religion: "Christian"
+  // religion: "Christian", or in a log line: dx="TB"
   [
-    /(?:^|[\n;&|,{])[ \t]*([A-Za-zก-๙][A-Za-zก-๙_ .\-]{0,29}?)[ \t]*[=:：][ \t]*["']([^"'\n]{1,64})["']/g,
+    /(?:^|[\n;&|,{\s])[ \t]*([A-Za-zก-๙][A-Za-zก-๙_ .\-]{0,29}?)[ \t]*[=:：][ \t]*["']([^"'\n]{1,64})["']/g,
     () => 1,
   ],
+  // A log line: "INFO profile.updated user=5541 religion=พุทธ".
+  [/(?:^|\s)([A-Za-z_]{2,30})=([^\s;&|,<>"'=][^\s;&|,<>"']{0,63})/g, () => 0],
   // <input name="religion" value="พุทธ">
   [/name=["']([^"'\n]{1,40})["'][^>\n]{0,40}?value=["']([^"'\n]{1,64})["']/g, () => 1],
 ]
@@ -651,53 +779,125 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
     entities: [entity],
     detect(input: NormalisedText, ctx: DetectContext): Candidate[] {
       const L = compile(lexicon)
-      const text = input.text
+      const text = joinBroken(L, input.text)
       const out: Candidate[] = []
       const asked =
         ctx.previous !== undefined &&
-        L.asked.some((w) => ctx.previous?.includes(w)) &&
+        // "นับถือศาสนาอะไร", or "เป็นมุสลิมหรือเปล่า": a question naming one.
+        (L.asked.some((w) => ctx.previous?.includes(w)) || names(L, ctx.previous)) &&
         // An article that names a condition did not ask about the reader's.
-        L.asking.some((w) => ctx.previous?.includes(w)) &&
+        (L.asking.some((w) => ctx.previous?.includes(w)) || /คะ\s*$/.test(ctx.previous)) &&
+        isAnswer(text, ctx.previous)
+      // Asked why, or for a history: "เหตุผลที่ขอที่นั่งคะ" — "ข้อสะโพกเสื่อมค่ะ".
+      const answering =
+        ctx.previous !== undefined &&
+        /เหตุผล|สาเหตุ|ทำไม|เพราะอะไร|ประวัติ|อาการ|why|reason|history/.test(ctx.previous) &&
         isAnswer(text, ctx.previous)
 
       // A field named for health holds health, whatever its value.
       const keyed: [number, number][] = []
+      const fields: [string, number, string][] = []
       for (const [re, tail] of FIELDS) {
-        if (!/["=:：<]/.test(text)) break
+        if (!/["=:：<]| [-–] |\.{3}/.test(text)) break
         re.lastIndex = 0
         for (let m = re.exec(text); m !== null; m = re.exec(text)) {
-          const key = (m[1] as string).toLowerCase().replace(/[\s_\-.]/g, '')
-          // "dx" is a whole key; "idx" is not a diagnosis.
-          if (
-            !L.keys.some((k) => (k.length < 4 && /^[a-z]+$/.test(k) ? key === k : key.includes(k)))
-          )
-            continue
-          const value = (m[2] as string).trimEnd()
-          const start = m.index + m[0].length - (m[2] as string).length - tail(m[1] as string)
-          const end = start + value.length
-          if (keyed.some(([s]) => s === start)) continue
-          keyed.push([start, end])
-          const none = L.none.has(value.trim().toLowerCase())
-          out.push(
-            none
-              ? {
-                  entity,
-                  start,
-                  end,
-                  confidence: QUALIFIED_CEILING / 100,
-                  detector: id,
-                  qualifier: 'negated',
-                }
-              : {
-                  entity,
-                  start,
-                  end,
-                  confidence: L.minorKeys.some((k) => key.includes(k)) ? MINOR_CEILING / 100 : 1,
-                  detector: id,
-                },
-          )
+          const value = m[2] as string
+          fields.push([
+            m[1] as string,
+            m.index + m[0].length - value.length - tail(m[1] as string),
+            value,
+          ])
         }
       }
+      if (/[,|\t]/.test(text) && text.includes('\n') && !/^\s*[{[]/.test(text))
+        fields.push(...columns(text))
+      if (text.includes('<') || text.includes('[') || /:[ \t]*\n[ \t]+-/.test(text))
+        fields.push(...shapes(text))
+      for (const [name, start, raw] of fields) {
+        const key = name.toLowerCase().replace(/[\s_\-.]/g, '')
+        // "dx" is a whole key; "idx" is not a diagnosis. So is "=condition":
+        // "termsandconditions" is no health field.
+        const whole = (k: string): boolean => k[0] === '=' || (k.length < 4 && /^[a-z]+$/.test(k))
+        // "religion_options: Buddhism | Islam" lists choices, not an answer.
+        // "health_insurance", "แพ็กเกจตรวจสุขภาพ": a product, not a person's health.
+        if (
+          CHOICES.test(key) ||
+          /insur|plan|package|price|fee|cost|url|mode|check|config|ประกัน|แพ็ก|แพค|ราคา|ค่า|โปรแกรม/.test(
+            key,
+          )
+        )
+          continue
+        if (!L.keys.some((k) => (whole(k) ? key === k.replace('=', '') : key.includes(k)))) continue
+        // "Medical conditions: high cholesterol, sleep apnoea": the list is the value.
+        let value = raw.trimEnd()
+        const more = /^(?:,[ \t]*[^\s,;&|<>"'][^\n,;&|<>"']*)+/.exec(
+          text.slice(start + value.length),
+        )
+        if (more !== null && !/[=:：]/.test(more[0])) value = (value + more[0]).trimEnd()
+        const end = start + value.length
+        // "โรคประจำตัว: ________": a blank form, not an answer.
+        // A blank, or a setting: "DIAGNOSTIC_MODE=off", "HEALTHCHECK_URL=https://…".
+        if (
+          /^[\s_.]*$|^_{2,}|^(?:https?:|on|off|true|false|yes|no|enabled|disabled|\d+)$/i.test(
+            value,
+          ) ||
+          /^https?:/i.test(value) ||
+          keyed.some(([s]) => s === start)
+        )
+          continue
+        const minorKey = L.minorKeys.some((k) => key.includes(k))
+        // A symptom field is reported; a condition named in it is read as usual.
+        if (!minorKey) keyed.push([start, end])
+        const none = L.none.has(value.trim().toLowerCase())
+        out.push(
+          none
+            ? {
+                entity,
+                start,
+                end,
+                confidence: QUALIFIED_CEILING / 100,
+                detector: id,
+                qualifier: 'negated',
+              }
+            : {
+                entity,
+                start,
+                end,
+                confidence: minorKey ? MINOR_CEILING / 100 : 1,
+                detector: id,
+              },
+        )
+      }
+      // A record about a person (a name, guest, room or customer field): a
+      // field that holds only listed terms is theirs, "tags: เบาหวาน, vip".
+      if (fields.some(([name]) => PERSON_KEY.test(name.toLowerCase().replace(/[\s_\-.]/g, ''))))
+        for (const [name, start, raw] of fields) {
+          if (keyed.some(([s]) => s === start) || CHOICES.test(name.toLowerCase())) continue
+          for (const part of raw.matchAll(/(?:(?!และ|กับ| and | with |\/|,).)+/g)) {
+            const value = part[0].trim().replace(/^(?:ภาวะ|อาการ)/, '')
+            const at = start + (part.index ?? 0) + part[0].indexOf(value)
+            const m = longest(L.terms, value, 0)
+            if (
+              value === '' ||
+              m === undefined ||
+              m[1] !== value.length ||
+              m[0].kind === DECOY ||
+              m[0].kind === INTRO ||
+              m[0].kind === BLOOD
+            )
+              continue
+            keyed.push([at, at + value.length])
+            // Everyday illness says less here too: "ลาป่วย", "ปวดหัว".
+            const minor = m[0].kind === MINOR || m[0].kind === SIGN
+            out.push({
+              entity,
+              start: at,
+              end: at + value.length,
+              confidence: minor ? MINOR_CEILING / 100 : 1,
+              detector: id,
+            })
+          }
+        }
       const inKeyed = (at: number): boolean => keyed.some(([s, e]) => at >= s && at < e)
 
       const raws: Raw[] = []
@@ -726,7 +926,13 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           const g = BLOOD_GROUP.exec(text.slice(end, end + 16))
           const groupStart = end + (g?.[1]?.length ?? 0)
           const groupEnd = groupStart + (g?.[2]?.length ?? 0)
-          if (g !== null && !isThai(text[groupEnd]) && !isAsciiLetter(text[groupEnd])) {
+          // A polite ending may follow: "หมู่เลือดโอครับ".
+          const after = text.slice(groupEnd)
+          if (
+            g !== null &&
+            ((!isThai(text[groupEnd]) && !isAsciiLetter(text[groupEnd])) ||
+              /^(?:ครับ|ค่ะ|คะ|คับ|จ้า|นะ)/.test(after))
+          ) {
             raws.push({
               start: groupStart,
               end: groupEnd,
@@ -745,22 +951,54 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         }
         if (
           L.pressed.has(text.slice(i, end).toLowerCase()) &&
-          !pressedAgainst(L.cuesBack, text, i)
+          !pressedAgainst(
+            L.cuesBack,
+            text,
+            i,
+            lexicon.pressedByState === true ? STATE : WHO | STATE | BRIDGE,
+          )
+        ) {
+          i = end
+          continue
+        }
+        // "คุณพุทธ", "นายอิสลาม": right after a title, a term is a name.
+        if (
+          term.kind === MAJOR &&
+          /(?:คุณ|นาย|นาง|นางสาว|น\.ส\.)$/.test(text.slice(Math.max(0, i - 8), i)) &&
+          !/ขอบคุณ$/.test(text.slice(Math.max(0, i - 8), i))
         ) {
           i = end
           continue
         }
         const carries = term.kind === SIGN || term.kind === CARRIER
+        const [start, to] = widen(L, text, i, end)
         raws.push({
-          start: i,
-          end,
+          start,
+          end: to,
           kind: carries && term.kind === CARRIER ? MAJOR : term.kind,
           anchor: i,
           forced: carries,
           e: fresh(),
           ...(term.name === undefined ? {} : { name: term.name }),
         })
-        i = end
+        i = to
+      }
+
+      // "นับถือศาสนาอะไรคะ" — "ไม่มีค่ะ": none is the answer, and the data.
+      if (asked && raws.length === 0 && L.nothing.size > 0) {
+        const ending = longestBack(L.cuesBack, text, text.trimEnd().length, 0)
+        const to =
+          ending !== undefined && (ending[0] & END) !== 0 ? ending[1] : text.trimEnd().length
+        const from = text.length - text.trimStart().length
+        if (L.nothing.has(text.slice(from, to).trim().toLowerCase()))
+          raws.push({
+            start: from,
+            end: from + text.slice(from, to).trim().length,
+            kind: MAJOR,
+            anchor: from,
+            forced: true,
+            e: fresh(),
+          })
       }
 
       // The answer to "what blood group?" may be the group alone.
@@ -770,7 +1008,11 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         lexicon.blood !== '' &&
         /กรุ๊ปเลือด|หมู่เลือด|blood/.test(ctx.previous ?? '')
       ) {
-        const g = /^\s*(ab|a|b|o|เอบี|เอ|บี|โอ)(?:\s?[+\-−])?(?![A-Za-zก-๎]|\s*[A-Za-z])/i.exec(text)
+        // "หมู่เอ Rh บวกค่ะ", "B positive, thanks".
+        const g =
+          /^\s*(?:(?:หมู่|กรุ๊ป|group)\s*)?(ab|a|b|o|เอบี|เอ|บี|โอ)(?:\s?(?:rh)?\s?(?:[+\-−]|บวก|ลบ|positive|negative))?(?![A-Za-zก-๎]|\s*[A-Za-z](?!hanks))/i.exec(
+            text,
+          )
         if (g !== null) {
           const start = g[0].length - g[0].trimStart().length
           raws.push({
@@ -788,8 +1030,43 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         // A reply going out (a bot's answer, an article) explains a treatment;
         // only the person writing in says "ฟอกไตสัปดาห์ละ 3 ครั้งค่ะ" of themselves.
         const forAnyone = r.forced && (ctx.boundary === 'outbound' || asksAfter(L, text, r.end))
-        readBack(L.cuesBack, text, r.anchor, r.e, r.forced, forAnyone)
+        readBack(
+          L.cuesBack,
+          text,
+          r.anchor,
+          r.e,
+          r.forced || (answering && !asksAfter(L, text, r.end)),
+          forAnyone,
+          asksAfter(L, text, r.end),
+        )
+        // "ผู้ประกันตนรายนี้ขอเบิกค่าฟอกไต": the person opens the clause, and the
+        // term says "has it" itself. A bare name there may be anything:
+        // "ผมเป็นครูสอนวิชาพุทธศาสนา".
+        if (!r.e.who && (r.forced || r.e.state) && opensWithSomeone(L.cues, text, r.anchor))
+          r.e.who = true
         readAhead(L.cues, text, r.end, r.e)
+        // "ถ้าวันหนึ่งหมอวินิจฉัยว่าเป็นโรคหัวใจ…": "if" opening the sentence
+        // holds for all of it.
+        if (/^\s*(?:ถ้า|หาก|สมมติ|สมมุติ|if\b)/i.test(sentenceBefore(text, r.anchor))) r.e.hypo = true
+        // "พนักงานสมศรี ฝ่ายขาย นับถือศาสนาอิสลาม": words the list does not
+        // know broke the chain between the person and "holds it", but the
+        // sentence names a person, and nothing in it speaks against that.
+        if (!r.e.who && !r.e.generic && !r.e.neg && !r.e.hypo && !r.e.question) {
+          const bits = looseBack(L.cuesBack, text, r.anchor)
+          if (
+            // The person may stand further back; "has it" must touch the term:
+            // "ผมเป็นครูสอนวิชาพุทธศาสนา" teaches it.
+            ((bits & (WHO | TITLE)) !== 0 || ((bits & DOER) !== 0 && r.e.state)) &&
+            (r.e.state || r.forced) &&
+            // "ผู้โดยสารที่ตั้งครรภ์…": those who, in a rule, are anyone.
+            !text.startsWith('ที่', r.anchor - 3) &&
+            (bits & LOOSE_AGAINST) === 0 &&
+            !asksAfter(L, text, r.end)
+          ) {
+            r.e.who = true
+            r.e.state = true
+          }
+        }
         if (r.forced) r.e.state = true
       }
       // "หนูเป็นโรคไต วันนี้ต้องไปฟอกไต": a treatment later in the same
@@ -802,6 +1079,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           !r.e.who &&
           prev.e.who &&
           !prev.e.generic &&
+          !prev.e.animal &&
           !stopBetween(text, prev.end, r.start)
         )
           r.e.who = true
@@ -825,6 +1103,10 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
             shared.hypo ||= e.hypo
             shared.question ||= e.question
             shared.generic ||= e.generic
+            // "พิธีพุทธ อิสลาม และคริสต์": the place named first holds for all.
+            shared.place ||= e.place
+            shared.service ||= e.service
+            shared.animal ||= e.animal
           }
           for (let k = a; k <= b; k++) {
             const e = (raws[k] as Raw).e
@@ -834,6 +1116,9 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
             e.hypo = shared.hypo
             e.question = shared.question
             e.generic = shared.generic
+            e.place = shared.place
+            e.service = shared.service
+            e.animal = shared.animal
           }
         }
         a = b + 1
@@ -841,7 +1126,8 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
 
       for (const r of raws) {
         if (inKeyed(r.start)) continue
-        const c = score(L, text, r, asked)
+        // "เบาหวานชนิดที่ 2 กับ 1 ต่างกันยังไงคะ" asks back; it answers nothing.
+        const c = score(L, text, r, asked && !asksAfter(L, text, r.end))
         if (c !== undefined)
           out.push({
             entity,
@@ -857,21 +1143,184 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
   }
 }
 
+/** Take in the words that narrow a term: มะเร็งเต้านม, breast cancer. */
+function widen(L: Compiled, text: string, start: number, end: number): [number, number] {
+  // A part that is the front of the next term is left to it: โรคหัวใจ|ไตวาย.
+  for (
+    let m = longest(L.after, text, end);
+    m !== undefined && (longest(L.terms, text, end)?.[1] ?? 0) <= m[1];
+    m = longest(L.after, text, end)
+  )
+    end = m[1]
+  // "เป็นโรคลมชัก": the word โรค is hidden with the name it opens.
+  if (text.startsWith('โรค', start - 3) && !text.startsWith('โรค', start)) start -= 3
+  const word = /([A-Za-z]+) $/.exec(text.slice(Math.max(0, start - 16), start))
+  if (word !== null && L.before.has((word[1] as string).toLowerCase()))
+    start -= (word[0] as string).length
+  return [start, end]
+}
+
+/** A field that lists choices, not an answer: `religion_options`, `<option>`. */
+const CHOICES = /option|choice|offer|available|ตัวเลือก/
+
+/** A field that says the record is about a person, and not a product. */
+const PERSON_KEY =
+  /^(?!.*(?:product|item|sku|brand|file|page|สินค้า))(?:hn|pax|pt|emp|.*(?:name|ชื่อ|patient|guest|customer|cust|client|employee|staff|member|passenger|tenant|room|ห้อง|ผู้ป่วย|คนไข้|ลูกค้า|พนักงาน|สมาชิก|leave).*)$/
+
+/**
+ * Fields the line patterns miss: an element with attributes
+ * (`<note type="medical">`), a JSON array of values, a chosen option.
+ * A key may be any attribute value: "medical" names the field as well.
+ */
+function shapes(text: string): [string, number, string][] {
+  const out: [string, number, string][] = []
+  for (const m of text.matchAll(/<([A-Za-z_]{1,30})\s([^>\n]{1,60})>([^<\n]{1,64})<\/\1>/g)) {
+    const at = (m.index ?? 0) + m[0].indexOf('>') + 1
+    const value = m[3] as string
+    // A link's path names a page, not a field: <a href="/health">.
+    if (/^a$/i.test(m[1] as string)) continue
+    out.push([m[1] as string, at, value])
+    for (const a of (m[2] as string).matchAll(/=["']([^"'\n/]{1,40})["']/g))
+      out.push([a[1] as string, at, value])
+  }
+  // YAML: "chronic_conditions:" then "- เบาหวาน" lines.
+  for (const m of text.matchAll(
+    /^([ \t]*)([A-Za-zก-๙][\wก-๙ ]{0,30}):[ \t]*\n((?:\1[ \t]+-[ \t]+[^\n]+\n?)+)/gm,
+  )) {
+    let at = (m.index ?? 0) + m[0].length - (m[3] as string).length
+    for (const line of (m[3] as string).split('\n')) {
+      const item = /^([ \t]+-[ \t]+)(.*?)\s*$/.exec(line)
+      if (item !== null)
+        out.push([m[2] as string, at + (item[1] as string).length, item[2] as string])
+      at += line.length + 1
+    }
+  }
+  for (const m of text.matchAll(/"([^"\n]{1,40})"\s*:\s*\[([^\]\n]{1,200})\]/g)) {
+    const inner = (m.index ?? 0) + m[0].indexOf('[') + 1
+    for (const v of (m[2] as string).matchAll(/"([^"\n]{1,64})"/g))
+      out.push([m[1] as string, inner + (v.index ?? 0) + 1, v[1] as string])
+  }
+  for (const m of text.matchAll(
+    /<select[^>\n]*name=["']([^"'\n]{1,40})["'][^]*?<option[^>\n]*\sselected[^>\n]*>([^<\n]{1,64})</g,
+  ))
+    out.push([
+      m[1] as string,
+      (m.index ?? 0) + m[0].length - 1 - (m[2] as string).length,
+      m[2] as string,
+    ])
+  return out
+}
+
+/**
+ * A table — CSV, tab-separated or markdown — as fields: each cell under a
+ * header, as [header, start, value]. A row with a different number of cells
+ * ends the table.
+ */
+function columns(text: string): [string, number, string][] {
+  const out: [string, number, string][] = []
+  let header: string[] | undefined
+  let sep = ''
+  let at = 0
+  for (const line of text.split('\n')) {
+    const from = at
+    at += line.length + 1
+    const s =
+      header === undefined ? (/\|.*\|/.test(line) ? '|' : line.includes('\t') ? '\t' : ',') : sep
+    const cells: [number, string][] = []
+    let c = from
+    // A quoted CSV cell may hold the separator: 12,"เบาหวาน, ไตวาย".
+    for (const cell of s === ','
+      ? (line.match(/\s*"[^"]*"\s*|[^,]+|(?<=,|^)(?=,|$)/g) ?? [])
+      : line.split(s)) {
+      const lead = cell.length - cell.trimStart().length
+      const quoted = /^\s*".*"\s*$/.test(cell)
+      cells.push([c + lead + (quoted ? 1 : 0), cell.trim().replace(/^"(.*)"$/, '$1')])
+      c += cell.length + 1
+    }
+    // "| a | b |": the empty cells outside the bars are not columns.
+    if (s === '|') {
+      if (cells[0]?.[1] === '') cells.shift()
+      if (cells[cells.length - 1]?.[1] === '') cells.pop()
+    }
+    if (cells.length < 2) {
+      header = undefined
+      continue
+    }
+    if (header === undefined || cells.length !== header.length) {
+      header = cells.map(([, v]) => v)
+      sep = s
+      continue
+    }
+    if (cells.every(([, v]) => /^:?-+:?$/.test(v))) continue
+    cells.forEach(([start, v], k) => out.push([header?.[k] as string, start, v]))
+  }
+  return out
+}
+
+/**
+ * The clause holding `at` opens with a person: after a sentence end, a
+ * polite ending and a space, or a label's colon. "Opens" is the first word;
+ * a person named later in the clause may be anyone.
+ */
+function opensWithSomeone(cues: Node<number>, text: string, at: number): boolean {
+  let from = at
+  while (from > 0 && at - from < 80 && !isHardStop(text, from - 1) && text[from - 1] !== ':') from--
+  const tokens = tokenise(cues, text, from, at)
+  let first: Token | undefined
+  let whole = false
+  for (let t = 0; t < tokens.length; t++) {
+    const tok = tokens[t] as Token
+    if (tok.bits === SPACE) continue
+    if (first === undefined) {
+      first = tok
+      // A whole word: "ตา" opens "ตามหลัก…" and "อา" "อากาศ…", so the word
+      // must end at a space or another known word.
+      const next = tokens[t + 1]
+      whole = next === undefined || next.bits !== 0
+    }
+    // A polite ending and a space: a new clause starts after it.
+    if (tok.bits > 0 && (tok.bits & END) !== 0 && tokens[t + 1]?.bits === SPACE) first = undefined
+    // "but", "because": what follows is not the opening's.
+    if (tok.bits > 0 && (tok.bits & (STOP | GENERIC | HYPO | NEG)) !== 0) return false
+  }
+  return whole && first !== undefined && first.bits > 0 && (first.bits & WHO) !== 0
+}
+
+/** Some listed term stands in `text`. */
+function names(L: Compiled, text: string): boolean {
+  for (let i = 0; i < text.length; i++) {
+    const m = longest(L.terms, text, i)
+    if (m !== undefined && m[0].kind !== DECOY && m[0].kind !== INTRO && m[0].kind !== BLOOD)
+      return true
+  }
+  return false
+}
+
+/**
+ * "ผมนับถือ\nศาสนาอิสลาม": a line that ends on "is" or "believes in" goes on
+ * in the next one. Such a break is read as a space; offsets do not move.
+ */
+function joinBroken(L: Compiled, text: string): string {
+  if (!text.includes('\n')) return text
+  let out = text
+  for (let k = text.indexOf('\n'); k !== -1; k = text.indexOf('\n', k + 1)) {
+    const w = longestBack(L.cuesBack, text, k, Math.max(0, k - 16))
+    if (w !== undefined && (w[0] & STATE) !== 0 && (w[0] & END) === 0 && isThai(text[k + 1]))
+      out = `${out.slice(0, k)} ${out.slice(k + 1)}`
+  }
+  return out
+}
+
 function stopBetween(text: string, from: number, to: number): boolean {
   for (let k = from; k < to; k++) if (isHardStop(text, k)) return true
   return false
 }
 
 /** The word right before `at` is a person or a state word: หนูท้อง, กำลังท้อง. */
-function pressedAgainst(back: Node<number>, text: string, at: number): boolean {
+function pressedAgainst(back: Node<number>, text: string, at: number, by: number): boolean {
   const tokens = tokeniseBack(back, text, Math.max(0, at - 12), at)
   const last = tokens[tokens.length - 1]
-  return (
-    last !== undefined &&
-    last.bits > 0 &&
-    (last.bits & (WHO | STATE | BRIDGE)) !== 0 &&
-    last.end === at
-  )
+  return last !== undefined && last.bits > 0 && (last.bits & by) !== 0 && last.end === at
 }
 
 /** Two terms with only "and", a comma or a space between them. */
@@ -895,22 +1344,25 @@ function readIntro(L: Compiled, text: string, at: number, end: number, raws: Raw
   let j = end
   while (j < text.length && /[\s:：\-]/.test(text[j] as string)) j++
   if (text.startsWith('ว่า', j)) j += 3
-  // "เป็นโรคไต": the term may begin with the intro's own โรค.
-  for (const from of text.slice(at, end).endsWith('โรค') ? [end - 3, j] : [j]) {
+  // "เป็นโรคไต", "นับถือศาสนาพุธ": the term may begin inside the intro.
+  const inside: number[] = []
+  for (let k = at + 1; k < end; k++) if ((longest(L.terms, text, k)?.[1] ?? 0) > end) inside.push(k)
+  for (const from of [...inside, j]) {
     const m = longest(L.terms, text, from)
     if (m === undefined) continue
     if (m[0].kind === DECOY) return m[1]
     if (m[0].kind !== INTRO && m[0].kind !== BLOOD) {
+      const [start, to] = widen(L, text, from, m[1])
       raws.push({
-        start: from,
-        end: m[1],
+        start,
+        end: to,
         kind: m[0].kind,
         anchor: end,
         forced: true,
         e: fresh(),
         ...(m[0].name === undefined ? {} : { name: m[0].name }),
       })
-      return m[1]
+      return to
     }
   }
   if (longest(L.openStops, text, j) !== undefined) return j
@@ -924,8 +1376,18 @@ function readIntro(L: Compiled, text: string, at: number, end: number, raws: Raw
   }
   const thai = [...text.slice(j, k)].filter(isThai).length
   if (thai < 2) return Math.max(end, k)
-  raws.push({ start: j, end: k, kind: -1, anchor: end, forced: true, e: fresh() })
-  return k
+  // "เป็นโรคอ่อนเพลียเรื้อรัง": what narrows it is hidden with it.
+  const [, to] = widen(L, text, j, k)
+  raws.push({
+    // "เป็นโรคปลอกประสาทอักเสบ": โรค is hidden with the name.
+    start: text.startsWith('โรค', j - 3) ? j - 3 : j,
+    end: to,
+    kind: -1,
+    anchor: end,
+    forced: true,
+    e: fresh(),
+  })
+  return to
 }
 
 function score(

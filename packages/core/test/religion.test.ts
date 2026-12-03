@@ -34,13 +34,13 @@ function table(cases: readonly Case[], boundary?: Boundary): void {
 
 describe('someone holds it: hidden at the default 0.95', () => {
   table([
-    ['ผมนับถือศาสนาพุทธครับ', ['พุทธ:1']],
+    ['ผมนับถือศาสนาพุทธครับ', ['ศาสนาพุทธ:1']],
     ['แม่เป็นมุสลิมค่ะ ขอเมนูฮาลาล', ['มุสลิม:1']],
     ['ลูกค้าเป็นคริสเตียน ไม่สะดวกวันอาทิตย์', ['คริสเตียน:1']],
     ['ภรรยาผมเป็นคาทอลิกครับ', ['คาทอลิก:1']],
     ['ดิฉันเป็นคนพุทธค่ะ', ['พุทธ:1']],
     ['เพื่อนผมเป็นชาวซิกข์', ['ชาวซิกข์:1']],
-    ['สมาชิกท่านนี้นับถือศาสนาอิสลาม', ['อิสลาม:1']],
+    ['สมาชิกท่านนี้นับถือศาสนาอิสลาม', ['ศาสนาอิสลาม:1']],
     ['ผมเปลี่ยนมานับถือคริสต์ได้ 2 ปีแล้ว', ['คริสต์:1']],
     ['ลูกค้ามุสลิมสั่งข้าวหมกไก่ 2 กล่อง', ['มุสลิม:1']],
     ['ผมเป็นพุทธแต่ภรรยาเป็นคริสต์', ['พุทธ:1', 'คริสต์:1']],
@@ -85,7 +85,7 @@ describe('denied or supposed: reported, never hidden at 0.95', () => {
   table([
     ['ผมไม่ใช่มุสลิมนะ', ['มุสลิม:0.6/n']],
     // Not "holds none": a denial of one religion.
-    ['ผมไม่ได้นับถือศาสนาพุทธครับ', ['พุทธ:0.6/n']],
+    ['ผมไม่ได้นับถือศาสนาพุทธครับ', ['ศาสนาพุทธ:0.6/n']],
     ['ถ้าเป็นมุสลิมทานได้ไหมคะ', ['มุสลิม:0.6/h']],
   ])
 })
@@ -159,13 +159,65 @@ describe('replies going out', () => {
   )
 })
 
+describe('round 2: context, spellings, tables, restating', () => {
+  table([
+    // Holding none, as the answer to a question about it.
+    ['ไม่มีค่ะ', ['ไม่มี:1'], 'นับถือศาสนาอะไรคะ'],
+    ['ไม่มีค่ะ', []],
+    // A yes/no question that names one asked about it.
+    ['มุสลิมค่ะ', ['มุสลิม:1'], 'ลูกค้าเป็นมุสลิมหรือเปล่าคะ'],
+    // A line broken after "believes in".
+    ['ผมนับถือ\nศาสนาอิสลามครับ', ['ศาสนาอิสลาม:1']],
+    ['นับถือศาสนาพุธครับ', ['ศาสนาพุธ:1']],
+    // "คริส" only right after a state word: also a name.
+    ['หนูเป็นคริสค่ะ', ['คริส:1']],
+    ['คุณคริสสั่งของค่ะ', []],
+    ['ของขวัญวันคริสมาส', []],
+    ['id,religion\n1,Buddhist', ['Buddhist:1']],
+    // Dialect.
+    ['กูเป็นพุทธ', ['พุทธ:1']],
+    ['ผมเปลี่ยนจากอิสลามมานับถือพุทธค่ะ', ['อิสลาม:1', 'พุทธ:1']],
+    // "We" is left out: "พวกเราชาวพุทธ…" opens sermons.
+    ['เรานับถือศาสนาพุทธค่ะ', ['ศาสนาพุทธ:0.75']],
+  ])
+  table(
+    [
+      // A reply restating what the customer said, and a confirming tag.
+      ['Noted: you are Buddhist, so we will prepare a vegetarian set.', ['Buddhist:1']],
+      ['ภรรยาของคุณเป็นคาทอลิก ใช่ไหมคะ', ['คาทอลิก:1']],
+    ],
+    'outbound',
+  )
+})
+
+describe('round 3: dialect, ordination, institutions, forms', () => {
+  table([
+    ['ข้อยบ่มีศาสนาเด้อ', ['บ่มีศาสนา:1']],
+    ['แม่อุ๊ยเป๋นคริสต์เจ้า', ['คริสต์:1']],
+    ['Passenger 22B is Hindu', ['Hindu:1']],
+    ['my aunt is a nun', ['nun:1']],
+    // Ordained or about to be; "บวชเป็น" leaves the name to what follows.
+    ['พี่ชายจะบวชวันเสาร์นี้ค่ะ', ['บวช:1']],
+    ['ลูกสาวบวชเป็นภิกษุณีค่ะ', ['ภิกษุณี:1']],
+    ['บริษัทอนุญาตให้ลาบวชได้ครั้งเดียว', ['ลาบวช:0.75']],
+    // Labels: a bilingual one, dot leaders, a chosen option; a list of choices is no answer.
+    ['ศาสนา (Religion): อิสลาม', ['อิสลาม:1']],
+    ['Religion .......... Buddhist', ['Buddhist:1']],
+    [
+      '<select name="religion"><option>คริสต์</option><option selected>พุทธ</option></select>',
+      ['พุทธ:1', 'คริสต์:0.5'],
+    ],
+    ['{"religions_offered":["Buddhism","Islam"]}', ['Buddhism:0.5', 'Islam:0.5']],
+  ])
+})
+
 describe('in a guard', () => {
   const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
 
   it('is read by default, with its own label', () => {
     const guard = createGuard({ policy, onAudit: () => {} })
     expect(guard.processSync('ผมนับถือศาสนาพุทธครับ', { boundary: 'inbound' }).text).toBe(
-      'ผมนับถือศาสนา[ศาสนา]ครับ',
+      'ผมนับถือ[ศาสนา]ครับ',
     )
   })
 

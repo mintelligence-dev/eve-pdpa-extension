@@ -24,14 +24,14 @@ export const RELIGION_LEXICON: SensitiveLexicon = {
   // Clergy and those ordained belong to their religion.
   major: [
     'พุทธ|ศาสนาพุทธ|พุทธศาสนา|พระพุทธศาสนา|ชาวพุทธ|พุทธศาสนิกชน|พุทธศาสนิก|พุทธมามกะ|ศาสนาพุธ|buddhist|buddhism' +
-      '|พระสงฆ์|ภิกษุ|ภิกษุณี|สามเณร|แม่ชี|monk',
+      '|พระสงฆ์|ภิกษุ|ภิกษุณี|สามเณร|เณร|แม่ชี|เจ้าอาวาส|monk|novice monk',
     'อิสลาม|ศาสนาอิสลาม|มุสลิม|มุสลิมะห์|ชาวมุสลิม|อิสลามิกชน|มุสลีม|มุสริม|มัสลิม|อิสสลาม|ชีอะห์|ชีอะฮ์|ซุนนี|ซุนนีย์' +
-      '|muslim|moslem|islam|islamic|shia|shiite|sunni|อิหม่าม|โต๊ะอิหม่าม|โต๊ะครู|ฮัจญี|ฮัจยี|imam',
-    'คริสต์|ศาสนาคริสต์|คริสเตียน|ชาวคริสต์|คริสตชน|คาทอลิก|คาธอลิก|แคทอลิก|คริสเตี้ยน|คริสตัง|โปรเตสแตนต์|ออร์โธดอกซ์|christian|catholic|protestant|orthodox' +
-      '|บาทหลวง|ศิษยาภิบาล|ศาสนาจารย์|ซิสเตอร์|มิชชันนารี|priest|pastor|nun',
+      '|muslim|moslem|islam|islamic|shia|shiite|sunni|อิหม่าม|โต๊ะอิหม่าม|โต๊ะครู|ฮัจญี|ฮัจยี|ฮัจญะห์|ฮัจยะห์|บิหลั่น|คอเต็บ|imam|hajji',
+    'คริสต์|คริส|ศาสนาคริสต์|คริสเตียน|ชาวคริสต์|คริสตชน|คาทอลิก|คาธอลิก|แคทอลิก|คริสเตี้ยน|คริสตัง|โปรเตสแตนต์|ออร์โธดอกซ์|christian|catholic|protestant|orthodox' +
+      '|บาทหลวง|ศิษยาภิบาล|ศาสนาจารย์|ซิสเตอร์|มิชชันนารี|priest|pastor|nun|reverend',
     'ฮินดู|ศาสนาฮินดู|ชาวฮินดู|พราหมณ์|hindu|hinduism',
     'ซิกข์|ศาสนาซิกข์|ชาวซิกข์|sikh',
-    'ยิว|ศาสนายิว|ชาวยิว|ยูดาห์|jewish|judaism',
+    'ยิว|ศาสนายิว|ชาวยิว|ยูดาห์|jewish|judaism|rabbi',
     'เต๋า|ลัทธิเต๋า|ขงจื๊อ|ลัทธิขงจื๊อ|ชินโต|บาไฮ|พยานพระยะโฮวา|มอรมอน|มอร์มอน|taoist|confucian|shinto|bahai|mormon' +
       "|jehovah's witness|jehovah's witnesses|jehovah witness",
   ],
@@ -41,12 +41,16 @@ export const RELIGION_LEXICON: SensitiveLexicon = {
     // "ไม่นับถือศาสนา" alone is left out: it starts "ไม่นับถือศาสนาพุทธ", a denial.
     'ไม่มีศาสนา|ไม่นับถือศาสนาใด|ไม่นับถือศาสนาใดๆ|ไม่ได้นับถือศาสนาใด|ไม่ได้นับถือศาสนาอะไร|ไม่นับถือศาสนาอะไร' +
       '|ไม่นับถือศาสนาค่ะ|ไม่นับถือศาสนาครับ|ไม่ได้นับถือศาสนาค่ะ|ไม่ได้นับถือศาสนาครับ|อเทวนิยม|ผู้ไม่นับถือศาสนา' +
-      '|atheist|agnostic|no religion|not religious|non-religious',
+      '|บ่มีศาสนา|บ่นับถือศาสนา|atheist|agnostic|no religion|not religious|non-religious',
     // Ordained, now: a Buddhist. เป็นพระ is fenced by the decoys below (เป็นพระคุณ, เป็นพระเอก).
-    'บวชเป็นพระ|บวชพระ|บวชอยู่|ห่มผ้าเหลือง|จำพรรษา|เป็นพระ|บวชเป็นสามเณร|บวชเณร|บวชชี|บวชเป็นแม่ชี|ออกบวชเป็นแม่ชี|ออกบวชเป็นพระ|ออกบวชเป็นชี',
+    'บวชเป็นพระ|บวชพระ|บวชอยู่|ห่มผ้าเหลือง|จำพรรษา|เป็นพระ|บวชเป็นสามเณร|บวชเณร|บวชชี|บวชเป็นแม่ชี|ออกบวชเป็นแม่ชี|ออกบวชเป็นพระ|ออกบวชเป็นชี' +
+      // Ordained, about to be, or once: leaving the robes is a Buddhist's too.
+      '|บวช|ลาบวช|อุปสมบท|ลาอุปสมบท|บวชเป็นเณร|ลาสิกขา|สึกออกมา|เพิ่งสึก',
   ],
 
-  pressed: '',
+  // "คริส" is also a name (Chris): read only right after เป็น, นับถือ.
+  pressed: 'คริส',
+  pressedByState: true,
 
   minor: [],
 
@@ -60,11 +64,11 @@ export const RELIGION_LEXICON: SensitiveLexicon = {
   // Longer words that start like a name and are not one. The longest match wins.
   decoys:
     'พุทธมณฑล|พุทธศักราช|พุทธชาด|พุทธรักษา|พุทธชินราช|พุทธบูชา|พุทธคุณ|พุทธศิลป์|พุทธประวัติ|พุทธรูป|พุทธิ|พุทธา|พุทธพร|พุทธินันท์' +
-    '|คริสต์มาส|คริสต์ศักราช|คริสต์ศตวรรษ|christmas' +
+    '|คริสต์มาส|คริสมาส|คริสมัส|คริสต์มัส|คริสต์ศักราช|คริสต์ศตวรรษ|christmas' +
     '|ยิวยิตสู|jiu-jitsu|jiujitsu' +
     '|ธนาคารอิสลาม|สหกรณ์อิสลาม|ศูนย์อิสลาม|อาหารอิสลาม|อาหารมุสลิม|ร้านมุสลิม|ร้านอาหารมุสลิม|ข้าวหมกไก่มุสลิม' +
     '|โรงเรียนคริสเตียน|มหาวิทยาลัยคริสเตียน|christian dior' +
-    '|เป็นพระคุณ|เป็นพระเอก|เป็นพระรอง|เป็นพระราช|เป็นพระบรม|เป็นพระมหา|เป็นพระองค์|เป็นพระเจ้า|เป็นพระประธาน|เป็นพระจันทร์|เป็นพระอาทิตย์',
+    '|บวชเป็น|เป็นพระคุณ|เป็นพระเอก|เป็นพระรอง|เป็นพระราช|เป็นพระบรม|เป็นพระมหา|เป็นพระองค์|เป็นพระเจ้า|เป็นพระประธาน|เป็นพระจันทร์|เป็นพระอาทิตย์',
 
   // "Believes in …": what follows is read as a belief even when it is not listed.
   intros: 'นับถือศาสนา|เข้ารีตศาสนา',
@@ -72,16 +76,17 @@ export const RELIGION_LEXICON: SensitiveLexicon = {
   openStops: 'อะไร|ไหน|ใด|นี้|นั้น|ไหม|มั้ย|หรือ|เดียวกัน|ประจำชาติ',
 
   cues: {
-    who: PERSON_CUES.who,
+    // A reply restating what the customer said: "you are Buddhist".
+    who: PERSON_CUES.who + "|you are|you're|you’re",
     titles: PERSON_CUES.titles,
     state:
       PERSON_CUES.state +
       '|นับถือ|ถือ|เป็นชาว|เป็นคน|เป็นศาสนิก|เข้ารีต|เข้าศาสนา|เปลี่ยนมาเป็น|มาเป็น|ศรัทธา|ออกบวช|บวช' +
-      '|converted to|practising|practicing|follow|follows|hold|holds',
+      '|converted to|practising|practicing|follow|follows|hold|holds|is|are|was|ordained|ordained as',
     // A label: "ศาสนา: พุทธ" on a form line, "my religion is …".
     // Converting is always someone's: "เพิ่งเปลี่ยนศาสนามาเป็นพุทธ".
     report:
-      'ทะเบียนระบุว่า|บัตรระบุว่า|ศาสนา|religion|เปลี่ยนศาสนา|เปลี่ยนจาก|เปลี่ยนไปนับถือ|เปลี่ยนมานับถือ|converted to',
+      'ทะเบียนระบุว่า|บัตรระบุว่า|ศาสนา|religion|as a|as an|เปลี่ยนศาสนา|เปลี่ยนจาก|เปลี่ยนไปนับถือ|เปลี่ยนมานับถือ|converted to',
     bridge: PERSON_CUES.bridge + '|ลัทธิ|นิกาย|ชาว|คน|ใหม่|เคร่ง|เคร่งครัด|ตั้งแต่เกิด|มาตั้งแต่เกิด|faith',
     connector: PERSON_CUES.connector,
     end: PERSON_CUES.end,
@@ -111,11 +116,14 @@ export const RELIGION_LEXICON: SensitiveLexicon = {
   asked: 'ศาสนา|นับถือ|religion|religious|faith',
 
   // A field whose value is a religion, in JSON or a form.
-  keys: 'religion|religious|faith|ศาสนา',
+  keys: 'religion|religious|faith|belief|ศาสนา|ความเชื่อ',
   minorKeys: '',
 
   // A value that says nothing. "ไม่มี" is left out: holding no religion is a belief.
   none: '-|n/a|na|null|nil|ไม่ระบุ|ไม่ต้องการระบุ|prefer not to say',
+
+  // An answer to "what religion?" that says none.
+  nothing: 'ไม่มี|ไม่มีศาสนา|ไม่นับถือ|ไม่ได้นับถือ|none|no religion',
 
   blood: '',
 }
