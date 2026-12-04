@@ -1,0 +1,232 @@
+{
+  "cases": [
+    {
+      "id": "d2-dec-centre-rehab-service",
+      "text": "[[~SERVICE:ศูนย์ฟื้นฟูสมรรถภาพคนพิการ]]จังหวัดเชียงใหม่เปิดรับสมัครอบรมอาชีพ ทุกวันจันทร์ถึงศุกร์ค่ะ"
+    },
+    {
+      "id": "d2-dec-toilet-floor-one",
+      "text": "[[~PLACE:ห้องน้ำคนพิการ]]อยู่ชั้น 1 ข้างลิฟต์ค่ะ"
+    },
+    {
+      "id": "d2-dec-parking-full",
+      "text": "[[~PLACE:ที่จอดรถสำหรับผู้พิการ]]เต็มแล้วค่ะ จอดชั้น B2 ได้เลย"
+    },
+    {
+      "id": "d2-dec-stat-2-2-million",
+      "text": "สถิติผู้พิการในประเทศไทยปี 2568 มีประมาณ 2.2 ล้านคน ส่วนใหญ่อยู่ต่างจังหวัด"
+    },
+    {
+      "id": "d2-dec-news-blind-singer",
+      "text": "ข่าว: ชายตาบอดชนะการประกวดร้องเพลงระดับประเทศ ได้รับเสียงปรบมือจากกรรมการทั้งห้อง",
+      "note": "news about an unnamed man; README says news is not read"
+    },
+    {
+      "id": "d2-dec-idiom-bai-huay",
+      "text": "อย่าทำเป็น[[~IDIOM:ใบ้หวย]]นะ วันนี้ซื้อเลขอะไรดี"
+    },
+    {
+      "id": "d2-dec-idiom-blind-elephant",
+      "text": "เขาเห็นแต่ส่วนของตัวเอง เหมือน[[~IDIOM:ตาบอดคลำช้าง]] ทุกคนเลยเถียงกันไม่จบ"
+    },
+    {
+      "id": "d2-dec-idiom-stunned-mute",
+      "text": "พอโดนถามเรื่องเงิน ก็[[~IDIOM:อึ้งเป็นใบ้]]ไปเลยค่ะ"
+    },
+    {
+      "id": "d2-dec-idiom-en-blind-eye",
+      "text": "I can't turn a blind eye to this refund issue, please escalate it."
+    },
+    {
+      "id": "d2-dec-for-sale-cane-elderly",
+      "text": "ขายไม้เท้าสำหรับผู้สูงอายุ ปรับระดับได้ 3 ขั้น ราคา 590 บาท สนใจทักแชทค่ะ"
+    },
+    {
+      "id": "d2-dec-for-sale-wheelchair",
+      "text": "รถเข็นวีลแชร์พับได้ น้ำหนักเบา ส่งฟรีทั่วประเทศ สนใจทักแชทค่ะ"
+    },
+    {
+      "id": "d2-dec-for-sale-hearing-aid",
+      "text": "เครื่องช่วยฟังรุ่นใหม่ ลด 20% ถึงสิ้นเดือนนี้ค่ะ"
+    },
+    {
+      "id": "d2-dec-animal-dog-blind",
+      "text": "หมาตัวนี้ตาบอดแล้วค่ะ พาไปหาหมอสัตว์มา หมอบอกว่าเป็นต้อกระจก",
+      "note": "animal"
+    },
+    {
+      "id": "d2-dec-animal-cat-deaf",
+      "text": "แมวของหนูหูหนวกค่ะ แมวขาวตาสองสีมักเป็นแบบนี้ ต้องใช้กระดิ่งไหมคะ",
+      "note": "animal"
+    },
+    {
+      "id": "d2-dec-colour-blind-customer",
+      "text": "ลูกค้าตาบอดสี แยกสีเขียวกับแดงไม่ได้ ต้องการป้ายแบบมีตัวหนังสือกำกับ",
+      "note": "README: colour blindness is not read"
+    },
+    {
+      "id": "d2-dec-colour-blind-generic",
+      "text": "สีม่วงกับสีน้ำเงินแยกยากสำหรับคนตาบอดสีค่ะ เลยเลือกสีเหลืองแทน"
+    },
+    {
+      "id": "d2-dec-ramp-back-building",
+      "text": "[[~PLACE:ทางลาดสำหรับรถเข็น]]อยู่ด้านหลังอาคารค่ะ"
+    },
+    {
+      "id": "d2-dec-blind-school-where",
+      "text": "[[~PLACE:โรงเรียนสอนคนตาบอด]]ตั้งอยู่ที่ไหนคะ จะพาไปดูงาน"
+    },
+    {
+      "id": "d2-dec-charity-autism",
+      "text": "[[~CHARITY:มูลนิธิช่วยเหลือเด็กออทิสติก]]รับบริจาคทุกวัน ติดต่อฝ่ายรับบริจาคได้ค่ะ"
+    },
+    {
+      "id": "d2-dec-donate-deaf-association",
+      "text": "สนใจบริจาคให้[[~CHARITY:สมาคมคนหูหนวกแห่งประเทศไทย]]ค่ะ ต้องทำยังไงคะ"
+    },
+    {
+      "id": "d2-dec-hotel-accessible-rooms",
+      "text": "โรงแรมมีห้องพักสำหรับผู้พิการ 2 ห้อง ชั้น 1 ค่ะ"
+    },
+    {
+      "id": "d2-dec-sign-language-class-service",
+      "text": "ชั้นเรียนภาษามือสำหรับมือใหม่ เปิดสอนทุกเสาร์ ราคา 1,200 บาท",
+      "note": "a class on offer, not a person's use of it; ambiguous per README, not must-find"
+    },
+    {
+      "id": "d2-dec-card-where-apply",
+      "text": "บัตรคนพิการสมัครได้ที่ไหนคะ ต้องใช้เอกสารอะไรบ้าง",
+      "note": "generic question"
+    },
+    {
+      "id": "d2-dec-supposed-allowance",
+      "text": "ถ้าเป็นคนพิการ จะได้เบี้ยยังชีพเท่าไหร่คะ",
+      "note": "supposed: 0.6"
+    },
+    {
+      "id": "d2-dec-denied-self-sprain",
+      "text": "ผมไม่ได้พิการนะครับ แค่ขาแพลง เลยเดินช้านิดหน่อย",
+      "note": "denied: 0.6"
+    },
+    {
+      "id": "d2-dec-denied-not-deaf-noisy",
+      "text": "หนูไม่ใช่คนหูหนวกนะคะ แค่ไม่ได้ยินเพราะเสียงดัง",
+      "note": "denied: 0.6"
+    },
+    {
+      "id": "d2-dec-cane-knee-pain-use",
+      "text": "พ่อใช้ไม้เท้าเดินเวลาปวดเข่าค่ะ ขอบันไดที่มีราวจับ",
+      "note": "using a cane: 0.85 per README, not hidden"
+    },
+    {
+      "id": "d2-dec-hearing-aid-temple-use",
+      "text": "ยายใส่เครื่องช่วยฟังตอนไปงานบุญค่ะ",
+      "note": "using a hearing aid: 0.85"
+    },
+    {
+      "id": "d2-dec-crutches-sprain-two-weeks",
+      "text": "ผมต้องใช้ไม้ค้ำยันสองสัปดาห์เพราะขาแพลง เลยขอเลื่อนนัดค่ะ",
+      "note": "crutches: 0.85"
+    },
+    {
+      "id": "d2-dec-wheelchair-use-mother-0-85",
+      "text": "แม่นั่งวีลแชร์ค่ะ ขอทางเข้าที่ไม่มีบันได",
+      "note": "README's own example: 0.85"
+    },
+    {
+      "id": "d2-dec-health-asthma-daughter",
+      "text": "ลูกสาวเป็น[[HEALTH:หอบหืด]]ค่ะ ขอห้องที่ไม่มีพรม"
+    },
+    {
+      "id": "d2-dec-health-stroke-father-last-year",
+      "text": "พ่อเป็น[[HEALTH:โรคหลอดเลือดสมอง]]เมื่อปีที่แล้ว ตอนนี้ฟื้นตัวดีมากค่ะ"
+    },
+    {
+      "id": "d2-dec-health-depression-partner",
+      "text": "แฟนเป็น[[HEALTH:ซึมเศร้า]]ค่ะ ช่วงนี้ขอเลื่อนส่งงานหน่อย"
+    },
+    {
+      "id": "d2-dec-health-adhd-son-restless",
+      "text": "ลูกชายเป็น[[HEALTH:ADHD]] ซนมากค่ะ ขอห้องเรียนที่มีครูสองคน"
+    },
+    {
+      "id": "d2-dec-health-glaucoma-sister-drops",
+      "text": "น้องเป็น[[HEALTH:ต้อหิน]]ค่ะ ต้องหยอดตาทุกคืน ขอตู้เย็นในห้องพัก"
+    },
+    {
+      "id": "d2-dec-stat-diabetes-4-8-million",
+      "text": "รายงานสุขภาพ: ผู้ป่วยโรคเบาหวาน 4.8 ล้านคนทั่วประเทศ เพิ่มขึ้นทุกปี"
+    },
+    {
+      "id": "d2-dec-en-blind-spot-feature",
+      "text": "Blind spot monitoring is included in the premium package, order no. 48210."
+    },
+    {
+      "id": "d2-dec-idiom-deaf-blind-ignore-boss",
+      "text": "หัวหน้าทำหูหนวกตาบอดไม่รับรู้เรื่องที่ลูกน้องเดือดร้อน ทั้งที่แจ้งไปหลายรอบแล้ว",
+      "note": "idiom of ignoring"
+    },
+    {
+      "id": "d2-dec-idiom-ear-nearly-deaf-loud",
+      "text": "คอนเสิร์ตเมื่อวานเสียงดังจนหูแทบหนวก แต่สนุกมากค่ะ"
+    },
+    {
+      "id": "d2-dec-prosthesis-inquiry-price",
+      "text": "ขาเทียมสำหรับเด็กโต ราคาเท่าไหร่คะ มีขายที่ร้านนี้ไหม",
+      "note": "product inquiry naming no one"
+    },
+    {
+      "id": "d2-dec-course-special-ed-teachers",
+      "text": "คอร์สสอนเด็กพิเศษสำหรับครูอนุบาล เปิดสอนเดือนหน้า ค่าลงทะเบียน 3,500 บาท"
+    },
+    {
+      "id": "d2-dec-braille-lift-buttons",
+      "text": "ตัวอักษรเบรลล์ติดอยู่ข้างปุ่มลิฟต์ทุกชั้นค่ะ"
+    },
+    {
+      "id": "d2-dec-crossing-sound-signal",
+      "text": "สัญญาณไฟข้ามถนนมีเสียงเตือนสำหรับผู้พิการทางสายตา ติดตั้งแล้ว 12 แห่ง"
+    },
+    {
+      "id": "d2-dec-law-section-33-quota",
+      "text": "ตามมาตรา 33 บริษัทต้องจ้างคนพิการ 1 คนต่อลูกจ้าง 100 คน ถ้าไม่จ้างต้องจ่ายเข้ากองทุน"
+    },
+    {
+      "id": "d2-dec-train-discount-seniors-disabled",
+      "text": "ส่วนลดตั๋วรถไฟสำหรับผู้สูงอายุและคนพิการ ลด 50% ทุกขบวน"
+    },
+    {
+      "id": "d2-dec-figurative-night-driving-blind",
+      "text": "ฝนตกหนักมาก ขับกลับบ้านตาบอดสนิทเลยค่ะ มองไม่เห็นเส้นถนนเลย",
+      "note": "figurative, temporary; not a disability"
+    },
+    {
+      "id": "d2-dec-en-news-deaf-athlete",
+      "text": "News: a deaf swimmer broke the national record at the Games in Bangkok on Sunday.",
+      "note": "news about an unnamed athlete"
+    },
+    {
+      "id": "d2-dec-en-accessible-shuttle",
+      "text": "Our accessible shuttle for disabled guests leaves the lobby at 8:00 and 14:00 every day."
+    },
+    {
+      "id": "d2-dec-en-question-do-you-have-disabled-rooms",
+      "text": "Do you have rooms for disabled guests on the ground floor, and is the shower step-free?"
+    },
+    {
+      "id": "d2-dec-en-hypothetical-if-my-dad-were-blind",
+      "text": "If my dad were blind, would the audio guide still be free?",
+      "note": "supposed: 0.6"
+    },
+    {
+      "id": "d2-dec-slogan-no-eyes-no-ears",
+      "text": "ร้านเราไม่ตาบอดไม่หูหนวก ใครมาก็ต้อนรับเท่ากันหมดค่ะ",
+      "note": "idiomatic slogan"
+    },
+    {
+      "id": "d2-dec-hospital-ward-stroke-sign",
+      "text": "หอผู้ป่วยอัมพาตและฟื้นฟู อยู่ชั้น 5 อาคาร B เปิดเยี่ยมเวลา 16.00-18.00 ค่ะ",
+      "note": "ward name, names no one"
+    }
+  ]
+}

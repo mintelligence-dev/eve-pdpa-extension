@@ -1,0 +1,213 @@
+{
+  "cases": [
+    {
+      "id": "dis2-out-confirm-father-blind",
+      "text": "ขอบคุณที่แจ้งค่ะ ทางโรงแรมบันทึกว่าคุณพ่อของคุณลูกค้า[[DISABILITY:ตาบอด]]แล้ว จะมีพนักงานคอยช่วยเหลือนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-confirm-interpreter-booking",
+      "text": "ยืนยันล่าม[[DISABILITY:ภาษามือ]]สำหรับการนัดของคุณวันที่ 14 ธ.ค. เวลา 10:00 น. เรียบร้อยแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-brother-autism-quiet-room",
+      "text": "รับทราบค่ะ น้องชายของคุณเป็น[[DISABILITY:ออทิสติก]] เราจะจัดห้องที่เงียบให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-generic-ramp-lift",
+      "text": "สถานีรถไฟฟ้ามีลิฟต์และทางลาดสำหรับคนพิการทุกสถานีค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-generic-card-discount-rule",
+      "text": "ผู้ถือบัตรคนพิการลดค่าโดยสาร 50% ทุกเส้นทางค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-repeat-daughter-blind-seat",
+      "text": "ขอทวนนะคะ ลูกสาวของคุณ[[DISABILITY:ตาบอด]] และต้องการที่นั่งริมทางเดินใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-question-special-help",
+      "text": "คุณหรือผู้ร่วมเดินทางมีความพิการหรือต้องการความช่วยเหลือพิเศษไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-conditional-flash-alarm",
+      "text": "หากผู้เข้าพักหูหนวกหรือหูตึง โรงแรมมีไฟกระพริบแจ้งเตือนเมื่อมีคนเคาะประตูค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-summary-guest-paraplegic",
+      "text": "สรุปคำขอ: ผู้เข้าพัก 2 ท่าน ท่านหนึ่ง[[DISABILITY:อัมพาตครึ่งล่าง]] ขอห้องชั้น 1 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-staff-note-room-deaf",
+      "text": "แจ้งทีมหน้างาน: แขกห้อง 502 [[DISABILITY:หูหนวก]] กรุณาเคาะประตูและส่งข้อความแทนการโทร",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-brother-prosthesis-chair",
+      "text": "ทราบแล้วค่ะ พี่ชายของคุณใส่[[DISABILITY:ขาเทียม]] เราจะเตรียมเก้าอี้ไว้ให้ระหว่างรอคิวนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-generic-dyslexia-support",
+      "text": "ศูนย์การเรียนของเรามีสื่อพิเศษสำหรับเด็กที่เรียนรู้ช้าและผู้ที่เป็นดิสเล็กเซียค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-grandfather-white-cane-ack",
+      "text": "ขอบคุณค่ะ เราบันทึกว่าคุณตาใช้[[DISABILITY:ไม้เท้าขาว]] จะให้พนักงานรอรับที่ประตูนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-allowance-rule-generic",
+      "text": "ผู้พิการสามารถยื่นขอเบี้ยยังชีพได้ที่ อบต. หรือเทศบาลในพื้นที่ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-record-father-diabetes-deaf",
+      "text": "บันทึกข้อมูลแล้วค่ะ คุณพ่อเป็น[[HEALTH:เบาหวาน]]และ[[DISABILITY:หูหนวก]] จะแจ้งหมอก่อนเข้าห้องตรวจนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-school-notice-dyslexia",
+      "text": "เรียนผู้ปกครอง บุตรของท่านเป็น[[DISABILITY:ดิสเล็กเซีย]] โรงเรียนจะจัดสอบแยกห้องและเพิ่มเวลาให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-wheelchair-booked-device-only",
+      "text": "ผู้โดยสารนั่งวีลแชร์ จองบริการรถเข็นที่สนามบินให้แล้วนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-reassure-uncle-blind",
+      "text": "ไม่ต้องกังวลนะคะ เราจะดูแลคุณลุงที่[[DISABILITY:ตาบอด]]อย่างดีตลอดการเดินทาง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-out-sibling-deaf-interpreter-prep",
+      "text": "ได้ค่ะ เนื่องจากน้องของคุณ[[DISABILITY:หูหนวก]] ทางเราจะเตรียมเอกสารสรุปเป็นตัวอักษรให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis2-ctx-answer-companion-mother-blind",
+      "text": "มีค่ะ แม่[[DISABILITY:ตาบอด]]ค่ะ",
+      "context": "มีผู้ร่วมเดินทางที่ต้องการความช่วยเหลือพิเศษไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-learner-autism",
+      "text": "ลูกเป็น[[DISABILITY:ออทิสติก]]ครับ",
+      "context": "ผู้เรียนมีความต้องการพิเศษอะไรไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-bare-deaf",
+      "text": "[[DISABILITY:หูหนวก]]ครับ",
+      "context": "ขอทราบความพิการของผู้เข้าร่วมด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-card-kind-visual",
+      "text": "[[DISABILITY:พิการทางการเห็น]]ค่ะ",
+      "context": "ประเภทความพิการตามบัตรคืออะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-none-special",
+      "text": "ไม่มีค่ะ",
+      "context": "ต้องการอะไรเป็นพิเศษไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-no-disability",
+      "text": "ไม่มีครับ",
+      "context": "คุณมีความพิการไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-why-ground-floor",
+      "text": "แม่เดินไม่ได้ค่ะ [[DISABILITY:พิการ]]",
+      "context": "ทำไมต้องขอนั่งชั้นล่างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-special-help-text-only",
+      "text": "ผม[[DISABILITY:หูหนวก]]ครับ ช่วยส่งข้อความแทนเสียงด้วย",
+      "context": "อยากให้เราช่วยอะไรเป็นพิเศษคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-guardian-phone-downs",
+      "text": "[[PHONE:0934456677]] ค่ะ ลูกเป็น[[DISABILITY:ดาวน์ซินโดรม]]",
+      "context": "ขอเบอร์ผู้ปกครองด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-student-health-only",
+      "text": "เป็น[[HEALTH:เบาหวาน]]ค่ะ",
+      "context": "นักเรียนมีโรคประจำตัวหรือความพิการไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-cannot-call-deaf",
+      "text": "โทรไม่ได้ค่ะ [[DISABILITY:หูหนวก]]",
+      "context": "สะดวกให้โทรกลับไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-wheelchair-yes",
+      "text": "ใช้ค่ะ",
+      "context": "ผู้โดยสารใช้วีลแชร์ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-id-number-only",
+      "text": "[[TH_NATIONAL_ID:5120100789013]]",
+      "context": "ขอเลขบัตรประชาชนของผู้ใช้สิทธิ์ด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-mother-help-lead",
+      "text": "แม่[[DISABILITY:ตาบอด]] ต้องมีคนจูงค่ะ",
+      "context": "คุณแม่ต้องการความช่วยเหลือแบบไหนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-tax-card-holder",
+      "text": "ผมมี[[DISABILITY:บัตรคนพิการ]]ครับ",
+      "context": "ขอทราบเงื่อนไขการใช้สิทธิ์ลดหย่อนค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-who-uses-right-brother",
+      "text": "น้องชายค่ะ เขา[[DISABILITY:พิการ]]",
+      "context": "ใครเป็นผู้ใช้สิทธิ์คะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-lift-father-paralysed",
+      "text": "ขอห้องติดลิฟต์ค่ะ พ่อเป็น[[DISABILITY:อัมพาต]]",
+      "context": "ห้องที่ต้องการมีอะไรพิเศษไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-english-dad-blind",
+      "text": "My dad is [[DISABILITY:blind]]",
+      "context": "Any special assistance needed?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-ctx-answer-denial-after-thanks",
+      "text": "ผมไม่ได้พิการนะครับ แค่แขนเข้าเฝือกชั่วคราว",
+      "context": "ขอบคุณที่ติดต่อมาค่ะ",
+      "boundary": "inbound"
+    }
+  ]
+}

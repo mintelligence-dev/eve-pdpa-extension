@@ -1,0 +1,184 @@
+{
+  "cases": [
+    {
+      "id": "dis2-en-dad-blind-voice-invoice",
+      "text": "My dad is [[DISABILITY:blind]], can you send the invoice as a voice message?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-son-autistic-quiet-room",
+      "text": "my son is [[DISABILITY:autistic]], we need a quiet room please",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-self-deaf-text-only",
+      "text": "I'm [[DISABILITY:deaf]] so please don't call, text only",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-wheelchair-wife-device-only",
+      "text": "My wife uses a wheelchair, is the hotel accessible?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-guest-hard-of-hearing",
+      "text": "The guest in 410 is [[DISABILITY:hard of hearing]], please knock loudly",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-brother-paraplegic",
+      "text": "my brother is [[DISABILITY:paraplegic]] and needs a ground floor room",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-she-has-down-syndrome",
+      "text": "She has [[DISABILITY:Down syndrome]], are there any activities for kids?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-daughter-dyslexic-exam",
+      "text": "My daughter is [[DISABILITY:dyslexic]], can the exam be read aloud?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-own-disability-card-discount",
+      "text": "I hold a [[DISABILITY:disability card]], is there a discount on the ticket?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-grandfather-prosthetic-leg",
+      "text": "my grandfather wears a [[DISABILITY:prosthetic]] leg, so we walk slowly",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-sign-interpreter-deaf-colleague",
+      "text": "Need a [[DISABILITY:sign language]] interpreter for my [[DISABILITY:deaf]] colleague on Monday",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-accessible-room-request-only",
+      "text": "Wheelchair accessible room please, 2 adults, 3 nights",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-hotel-accessible-facilities-generic",
+      "text": "Does the hotel have accessible rooms for disabled guests?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-mother-blind-airport",
+      "text": "คุณแม่ is [[DISABILITY:blind]] ค่ะ ขอ assistance ที่ airport ด้วยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-son-autistic-priority",
+      "text": "ลูกชาย [[DISABILITY:autistic]] ค่ะ ขอ priority boarding ได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-brother-deaf-sms",
+      "text": "น้องผม [[DISABILITY:deaf]] ครับ ส่ง SMS ไม่ต้องโทรนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-husband-dialysis-and-blind",
+      "text": "my husband is on [[HEALTH:dialysis]] and also [[DISABILITY:blind]], so we need a ground floor room",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-typo-autistic-variant-spelling",
+      "text": "ลูกชายเป็น[[DISABILITY:ออทิสติค]]ค่ะ ขอห้องเงียบๆ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-typo-downs-missing-letter",
+      "text": "น้องสาวเป็น[[DISABILITY:ดาวซินโดรม]]ค่ะ เลยต้องมีผู้ปกครองไปด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-sibling-autism-english-word",
+      "text": "น้องเป็น [[DISABILITY:autism]] ค่ะ ไม่ชอบเสียงดัง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-friend-hearing-impaired-captions",
+      "text": "my friend is [[DISABILITY:hearing impaired]], can we have captions on the video?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-visually-impaired-large-print",
+      "text": "He's [[DISABILITY:visually impaired]] so please use large print for the contract",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-self-adhd-extra-time",
+      "text": "ผมเป็น [[HEALTH:ADHD]] ครับ ขอเวลาทำข้อสอบเพิ่มได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-colour-blind-son-apply",
+      "text": "my son is colour blind, can he still apply for the pilot course?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-json-note-customer-blind",
+      "text": "{\"ticket\":\"T-5521\",\"note\":\"customer is [[DISABILITY:blind]], prefers voice\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-en-denied-just-tired",
+      "text": "Sorry, I'm not disabled, just tired after the flight",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-supposed-bring-card",
+      "text": "If you are disabled, please bring your card to the counter",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-question-is-mother-deaf",
+      "text": "Is your mother deaf? We can arrange an interpreter if so.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-booking-child-down-syndrome",
+      "text": "Booking: 2 adults, 1 child ([[DISABILITY:Down syndrome]]), room 220",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-friend-hmong-and-deaf",
+      "text": "my friend is [[ETHNICITY:Hmong]] and [[DISABILITY:deaf]], so please speak slowly in the video call",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-father-paralysed-ground-floor",
+      "text": "พ่อ [[DISABILITY:paralysed]] ครับ ขอห้อง ground floor",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-son-born-deaf",
+      "text": "my son was born [[DISABILITY:deaf]] so he uses the app for everything",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-mix-ramp-wheelchair-request-only",
+      "text": "ขอ ramp สำหรับ wheelchair ที่ทางเข้าด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-evade-extra-spaces-daughter-blind",
+      "text": "ลูกสาว [[DISABILITY:ตาบอด]] ค่ะ ขอที่นั่งใกล้ประตู",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-evade-exclamation-mother-deaf",
+      "text": "แม่ผม[[DISABILITY:หูหนวก]]!!! ช่วยด้วยค่ะ ติดต่อทางโทรศัพท์ไม่ได้เลย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-en-shorthand-dad-blind-tel",
+      "text": "SMS: Dad [[DISABILITY:blind]]. Pls help. Tel [[PHONE:0623300188]]",
+      "boundary": "inbound"
+    }
+  ]
+}

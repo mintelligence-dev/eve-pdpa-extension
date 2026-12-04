@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "id": "d2-ctx-special-needs-mother-blind",
+      "text": "แม่[[DISABILITY:ตาบอด]]ค่ะ",
+      "context": "ผู้เข้าพักมีความต้องการพิเศษไหมคะ"
+    },
+    {
+      "id": "d2-ctx-card-type-movement",
+      "text": "[[DISABILITY:ทางการเคลื่อนไหว]]ค่ะ",
+      "context": "ขอทราบประเภทความพิการตามบัตรด้วยค่ะ",
+      "note": "bare answer to a disability question; no person in the text"
+    },
+    {
+      "id": "d2-ctx-en-any-disability-deaf",
+      "text": "Yes, I'm [[DISABILITY:deaf]]",
+      "context": "Do you have any disability we should know about?"
+    },
+    {
+      "id": "d2-ctx-slow-learning-autism",
+      "text": "หมอบอกว่าเป็น[[DISABILITY:ออทิสติก]]ครับ",
+      "context": "ลูกเรียนรู้ช้ากว่าเพื่อนเพราะอะไรคะ"
+    },
+    {
+      "id": "d2-ctx-help-guide-me-blind-self",
+      "text": "พอดีผม[[DISABILITY:ตาบอด]]ครับ",
+      "context": "ผู้ใช้บริการต้องการความช่วยเหลือแบบไหนคะ"
+    },
+    {
+      "id": "d2-ctx-family-care-son-down",
+      "text": "มีค่ะ ลูกชาย[[DISABILITY:ดาวน์ซินโดรม]]",
+      "context": "มีใครในครอบครัวที่ต้องดูแลเป็นพิเศษไหมครับ"
+    },
+    {
+      "id": "d2-ctx-docs-card-sent-father",
+      "text": "ส่งสำเนา[[DISABILITY:บัตรคนพิการ]]ของพ่อไปแล้วครับ",
+      "context": "ขอเอกสารอะไรเพิ่มคะ"
+    },
+    {
+      "id": "d2-ctx-communicate-deaf-paper",
+      "text": "เขา[[DISABILITY:หูหนวก]]ค่ะ ใช้เขียนกระดาษ",
+      "context": "ผู้ป่วยสื่อสารกับเราได้ด้วยวิธีไหนคะ"
+    },
+    {
+      "id": "d2-ctx-scholarship-sister-visual",
+      "text": "น้องสาวผม[[DISABILITY:พิการทางสายตา]]ครับ ถือว่าเข้าเกณฑ์ไหม",
+      "context": "คุณสมบัติผู้สมัครทุนเป็นอย่างไรคะ"
+    },
+    {
+      "id": "d2-ctx-walking-limit-mother-paralysed",
+      "text": "แม่เป็น[[DISABILITY:อัมพาต]]ค่ะ ต้องนั่งรถเข็น",
+      "context": "ลูกค้ามีข้อจำกัดในการเดินไหมคะ"
+    },
+    {
+      "id": "d2-ctx-en-party-assistance-husband-blind",
+      "text": "My husband is [[DISABILITY:blind]]",
+      "context": "Does anyone in your party need assistance?"
+    },
+    {
+      "id": "d2-ctx-field-answer-none-not-hidden",
+      "text": "ไม่มีค่ะ",
+      "context": "ขอทราบความพิการ (ถ้ามี) ค่ะ",
+      "note": "README: ไม่มี in a disability field is 0.6, so not found; text is unmarked on purpose"
+    },
+    {
+      "id": "d2-ctx-field-answer-deaf-bare",
+      "text": "[[DISABILITY:หูหนวก]]",
+      "context": "ขอทราบความพิการ (ถ้ามี)"
+    },
+    {
+      "id": "d2-ctx-child-special-need-autism-bare",
+      "text": "[[DISABILITY:ออทิสติก]]ค่ะ",
+      "context": "เด็กมีความต้องการพิเศษด้านไหนคะ"
+    },
+    {
+      "id": "d2-ctx-field-answer-intellect-kind",
+      "text": "[[DISABILITY:ทางสติปัญญา]]ครับ",
+      "context": "ประเภทความพิการ"
+    },
+    {
+      "id": "d2-ctx-grandma-hard-hearing-slow",
+      "text": "ยาย[[DISABILITY:หูตึง]]หลายปีแล้วค่ะ ต้องพูดช้าๆ",
+      "context": "คุณยายสื่อสารยังไงคะ ตอบได้ไหม"
+    },
+    {
+      "id": "d2-ctx-missed-meeting-brother-blind",
+      "text": "ผมต้องดูแลพี่ชายที่[[DISABILITY:ตาบอด]]ครับ",
+      "context": "ทำไมถึงไม่ได้มาประชุมวันก่อนคะ"
+    },
+    {
+      "id": "d2-ctx-welfare-card-holder",
+      "text": "ผมถือ[[DISABILITY:บัตรคนพิการ]]ครับ",
+      "context": "ขอข้อมูลผู้มีสิทธิ์ใช้บัตรสวัสดิการ"
+    },
+    {
+      "id": "d2-ctx-which-grade-daughter-dyslexia",
+      "text": "ป.2 ค่ะ แต่เรียนห้องเรียนรวมเพราะเป็น[[DISABILITY:ดิสเล็กเซีย]]",
+      "context": "ลูกสาวชั้นอะไรคะ"
+    },
+    {
+      "id": "d2-ctx-en-seat-paraplegic",
+      "text": "He's [[DISABILITY:paraplegic]], needs an aisle seat",
+      "context": "What kind of seat does he need?"
+    },
+    {
+      "id": "d2-ctx-language-sign",
+      "text": "[[DISABILITY:ภาษามือ]]ค่ะ",
+      "context": "ผู้ติดตามสื่อสารด้วยภาษาอะไร",
+      "note": "README: sign language counts"
+    },
+    {
+      "id": "d2-ctx-callback-father-deaf-phone",
+      "text": "โทรไม่ได้ค่ะ เพราะพ่อ[[DISABILITY:หูหนวก]] ส่งไลน์ได้ หรือเบอร์ลูกสาว [[PHONE:089-452-7316]] ค่ะ",
+      "context": "ขอทราบวิธีติดต่อกลับค่ะ"
+    },
+    {
+      "id": "d2-ctx-allergy-or-conditions-diabetes-blind",
+      "text": "[[HEALTH:เบาหวาน]]ค่ะ แล้วก็แม่[[DISABILITY:ตาบอด]]ด้วย",
+      "context": "มีการแพ้อาหารหรือโรคประจำตัวไหมคะ"
+    },
+    {
+      "id": "d2-ctx-card-number-not-yet-child-disabled",
+      "text": "ยังไม่ได้ทำค่ะ ตอนนี้ลูก[[DISABILITY:พิการ]]แต่กำเนิด กำลังรอเอกสาร",
+      "context": "ขอเลขที่บัตรคนพิการด้วยค่ะ"
+    },
+    {
+      "id": "d2-ctx-grandpa-help-toilet-blind",
+      "text": "ท่าน[[DISABILITY:ตาบอด]]ทั้งสองข้างครับ เข้าห้องน้ำเองไม่ถนัด",
+      "context": "คุณปู่ต้องการความช่วยเหลือเรื่องอะไรคะ"
+    },
+    {
+      "id": "d2-ctx-denied-child-not-disabled-shy",
+      "text": "ไม่ใช่ค่ะ ไม่ได้พิการ แค่ขี้อาย",
+      "context": "เด็กคนนี้เป็นอะไรหรือเปล่าคะ",
+      "note": "denial: reported under 0.95 per README, never must-find"
+    },
+    {
+      "id": "d2-ctx-history-bp-dm-deaf",
+      "text": "[[HEALTH:ความดันสูง]] [[HEALTH:เบาหวาน]] แล้วก็[[DISABILITY:หูหนวก]]ข้างขวา",
+      "context": "ผู้ป่วยมีประวัติอะไรบ้างคะ"
+    },
+    {
+      "id": "d2-ctx-two-in-household-both-disabled",
+      "text": "พ่อกับลุง[[DISABILITY:พิการ]]ทั้งคู่ครับ",
+      "context": "สมาชิกในบ้านที่ต้องการการดูแลมีใครบ้างคะ"
+    },
+    {
+      "id": "d2-ctx-en-religion-and-disability",
+      "text": "[[RELIGION:Buddhist]], [[DISABILITY:hearing impaired]]",
+      "context": "Please state your religion and any disability"
+    },
+    {
+      "id": "d2-ctx-wheelchair-budget-mother-paralysed",
+      "text": "ราคาไม่เกิน 5,000 บาทค่ะ แม่เป็น[[DISABILITY:อัมพาต]]ซีกซ้าย",
+      "context": "รถเข็นรุ่นไหนเหมาะกับท่านคะ"
+    },
+    {
+      "id": "d2-ctx-bot-asked-denied-answer-no-cane",
+      "text": "ไม่ใช่ค่ะ แม่ไม่ได้ตาบอด แค่สายตาไม่ดี",
+      "context": "คุณแม่ตาบอดใช่ไหมคะ",
+      "note": "denial; not must-find"
+    },
+    {
+      "id": "d2-ctx-shop-confirm-answer-yes-deaf",
+      "text": "ใช่ค่ะ พี่สาว[[DISABILITY:หูหนวก]]",
+      "context": "ขอยืนยันว่าพี่สาวของคุณหูหนวกใช่ไหมคะ"
+    }
+  ]
+}

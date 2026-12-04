@@ -1,0 +1,175 @@
+{
+  "cases": [
+    {
+      "id": "dis-decoy-toilet-for-disabled",
+      "text": "[[~SERVICE:ห้องน้ำสำหรับคนพิการ]]อยู่ชั้นไหนคะ"
+    },
+    {
+      "id": "dis-decoy-parking-for-disabled",
+      "text": "มี[[~SERVICE:ที่จอดรถคนพิการ]]ไหมครับ"
+    },
+    {
+      "id": "dis-decoy-ramp-side-of-building",
+      "text": "[[~SERVICE:ทางลาดสำหรับรถเข็น]]อยู่ด้านข้างอาคารค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-decoy-school-for-blind-donation",
+      "text": "[[~PLACE:โรงเรียนสอนคนตาบอด]]อยู่ที่ไหนคะ จะไปบริจาคหนังสือ"
+    },
+    {
+      "id": "dis-decoy-foundation-book-donation",
+      "text": "[[~CHARITY:มูลนิธิคนพิการ]]รับบริจาคหนังสือเก่าไหมคะ"
+    },
+    {
+      "id": "dis-decoy-shuttle-service",
+      "text": "ขอสอบถามเรื่อง[[~SERVICE:บริการรถรับส่งคนพิการ]]ค่ะ"
+    },
+    {
+      "id": "dis-decoy-hotel-accessible-room",
+      "text": "มี[[~SERVICE:ห้องพักสำหรับผู้พิการ]]ไหมคะ"
+    },
+    {
+      "id": "dis-decoy-center-province-hours",
+      "text": "[[~PLACE:ศูนย์บริการคนพิการจังหวัดเชียงใหม่]]เปิดกี่โมงคะ"
+    },
+    {
+      "id": "dis-decoy-article-35-employers",
+      "text": "บริษัทที่จ้างงาน[[~SERVICE:คนพิการตามมาตรา 35]]มีที่ไหนบ้างคะ",
+      "note": "asking about employers, no person"
+    },
+    {
+      "id": "dis-decoy-massage-by-visually-impaired",
+      "text": "ร้านนวดแผนไทย[[~SERVICE:โดยผู้พิการทางสายตา]]อยู่แถวไหนคะ"
+    },
+    {
+      "id": "dis-decoy-deaf-cafe-branch",
+      "text": "[[~PLACE:Deaf Cafe]] เปิดสาขาใหม่ที่สยามแล้วนะคะ"
+    },
+    {
+      "id": "dis-decoy-sign-language-course",
+      "text": "สมัครคอร์สเรียน[[~COURSE:ภาษามือ]]วันเสาร์ได้ไหมคะ",
+      "note": "learning sign language, not the writer's own use"
+    },
+    {
+      "id": "dis-decoy-dog-blind",
+      "text": "หมาที่บ้าน[[~ANIMAL:ตาบอด]]ค่ะ ต้องใช้ยาหยอดตาอะไรไหมคะ"
+    },
+    {
+      "id": "dis-decoy-cat-deaf",
+      "text": "แมวของผม[[~ANIMAL:หูหนวก]]ตั้งแต่เกิดครับ จะพาเดินทางบนเครื่องได้ไหม"
+    },
+    {
+      "id": "dis-decoy-idiom-lottery-tip",
+      "text": "เมื่อวานโดน[[~IDIOM:ใบ้หวย]]อีกแล้ว ซื้อเลขตามที่เขาให้มา ไม่ถูกเลย"
+    },
+    {
+      "id": "dis-decoy-idiom-blind-man-elephant",
+      "text": "อย่าด่วนสรุปนะ เดี๋ยวจะเป็นแบบ[[~IDIOM:ตาบอดคลำช้าง]]"
+    },
+    {
+      "id": "dis-decoy-idiom-speechless",
+      "text": "ได้ยินราคาแล้ว[[~IDIOM:อึ้งเป็นใบ้]]ไปเลยค่ะ"
+    },
+    {
+      "id": "dis-decoy-idiom-deaf-wind",
+      "text": "แอดมินคะ ทักไปสามรอบแล้ว อย่า[[~IDIOM:ทำหูทวนลม]]นะคะ"
+    },
+    {
+      "id": "dis-decoy-idiom-do-not-pretend",
+      "text": "อย่า[[~IDIOM:ทำเป็นตาบอดหูหนวก]]สิครับ ใบแจ้งหนี้ส่งไปตั้งแต่เดือนก่อน"
+    },
+    {
+      "id": "dis-decoy-colour-blind-th-self",
+      "text": "ผม[[~COLOUR:ตาบอดสี]]ครับ แยกเขียวกับแดงไม่ออก ปุ่มในแอปมีตัวหนังสือด้วยไหม",
+      "note": "colour blindness is not a disability here"
+    },
+    {
+      "id": "dis-decoy-colour-blind-driving-licence",
+      "text": "คน[[~COLOUR:ตาบอดสี]]ทำใบขับขี่ได้ไหมคะ"
+    },
+    {
+      "id": "dis-decoy-colour-blind-english",
+      "text": "My brother is [[~COLOUR:colour blind]], so please pick a design with labels."
+    },
+    {
+      "id": "dis-decoy-slur-admin-slow",
+      "text": "ไอ้[[~SLUR:ง่อย]] แอดมินตอบช้าชะมัด",
+      "note": "insult, says nothing about a person's disability"
+    },
+    {
+      "id": "dis-decoy-slur-stupid",
+      "text": "ไอ้[[~SLUR:ปัญญาอ่อน]]เอ๊ย ทำไมส่งของผิดอีกแล้ว"
+    },
+    {
+      "id": "dis-decoy-news-statistics",
+      "text": "[[~NEWS:สถิติคนพิการในไทยมี 2.2 ล้านคน]] ตามรายงานล่าสุด"
+    },
+    {
+      "id": "dis-decoy-news-paralympic",
+      "text": "[[~NEWS:นักกีฬาพาราลิมปิกไทยคว้าเหรียญทอง]]ในการแข่งขันที่กรุงปารีสเมื่อคืนนี้"
+    },
+    {
+      "id": "dis-decoy-news-international-day",
+      "text": "นายกฯ เปิดงาน[[~NEWS:วันคนพิการสากล]]ที่ทำเนียบรัฐบาล"
+    },
+    {
+      "id": "dis-decoy-documentary-autism",
+      "text": "[[~NEWS:สารคดีเรื่องเด็กออทิสติก]]ออกอากาศคืนนี้ 3 ทุ่ม"
+    },
+    {
+      "id": "dis-decoy-teaching-general-statement",
+      "text": "[[~TEACHING:คนที่หูหนวกสามารถเรียนภาษามือได้ตั้งแต่เด็ก]] ตามที่งานวิจัยระบุ"
+    },
+    {
+      "id": "dis-health-stroke-cause",
+      "text": "แม่เป็น[[HEALTH:เส้นเลือดในสมองตีบ]]ค่ะ ตอนนี้ยังอยู่ ICU"
+    },
+    {
+      "id": "dis-health-glaucoma",
+      "text": "ตาพ่อเป็น[[HEALTH:ต้อหิน]]ค่ะ ต้องหยอดยาทุกวัน"
+    },
+    {
+      "id": "dis-health-cataract",
+      "text": "คุณยายเป็น[[HEALTH:ต้อกระจก]]ค่ะ นัดผ่าตัดเดือนหน้า"
+    },
+    {
+      "id": "dis-health-depression-self",
+      "text": "ผมเป็น[[HEALTH:โรคซึมเศร้า]]ครับ ขอเลื่อนสัมภาษณ์"
+    },
+    {
+      "id": "dis-health-adhd-child",
+      "text": "ลูกเป็น[[HEALTH:สมาธิสั้น]]ค่ะ กินยาทุกเช้า"
+    },
+    {
+      "id": "dis-health-epilepsy-child",
+      "text": "หลานเป็น[[HEALTH:โรคลมชัก]]ครับ ต้องมียาติดตัวตลอด"
+    },
+    {
+      "id": "dis-health-parkinson-father",
+      "text": "พ่อเป็น[[HEALTH:พาร์กินสัน]]ค่ะ มือสั่นมาก"
+    },
+    {
+      "id": "dis-health-then-disability-same-sentence",
+      "text": "แม่เป็น[[HEALTH:ต้อหิน]]มาสิบปี ตอนนี้[[DISABILITY:ตาบอด]]แล้วค่ะ"
+    },
+    {
+      "id": "dis-health-autism-with-epilepsy",
+      "text": "ลูกเป็น[[DISABILITY:ออทิสติก]]และ[[HEALTH:ลมชัก]]ค่ะ"
+    },
+    {
+      "id": "dis-health-glasses-myopia-everyday",
+      "text": "ผมสายตาสั้น 500 ใส่แว่นครับ ขอเลนส์กันแสงสีฟ้า",
+      "note": "an ordinary sight issue, not a disability"
+    },
+    {
+      "id": "dis-health-broken-leg-temporary",
+      "text": "ผมขาหักเดินไม่ได้ชั่วคราวค่ะ ขอเลื่อนส่งงานหนึ่งเดือน",
+      "note": "temporary injury"
+    },
+    {
+      "id": "dis-health-red-eye-everyday",
+      "text": "ลูกตาแดงอยู่บ้านสองวันค่ะ ขอลาให้ลูกด้วยนะคะ"
+    }
+  ]
+}

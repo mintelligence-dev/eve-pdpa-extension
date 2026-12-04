@@ -1,0 +1,134 @@
+{
+  "cases": [
+    {
+      "id": "dis-card-self-have",
+      "text": "ผมมี[[DISABILITY:บัตรคนพิการ]]ค่ะ ขอใช้สิทธิ์ลดราคาตั๋ว",
+      "note": "README example"
+    },
+    {
+      "id": "dis-card-mother-have",
+      "text": "คุณแม่มี[[DISABILITY:บัตรประจำตัวคนพิการ]]ครับ ลดค่าโดยสารได้ไหม"
+    },
+    {
+      "id": "dis-card-en",
+      "text": "I hold a [[DISABILITY:disability card]], does the discount apply?"
+    },
+    {
+      "id": "dis-card-en-id",
+      "text": "my father has a [[DISABILITY:disabled person ID card]] from the district office"
+    },
+    { "id": "dis-card-benefit-monthly", "text": "แม่รับ[[DISABILITY:เบี้ยความพิการ]]เดือนละ 800 บาทค่ะ" },
+    { "id": "dis-card-benefit-yang", "text": "พ่อได้[[DISABILITY:เบี้ยคนพิการ]]จาก อบต. ตั้งแต่ปีที่แล้วครับ" },
+    { "id": "dis-card-register-self", "text": "ผมจด[[DISABILITY:ทะเบียนคนพิการ]]ไว้ที่ พม. แล้วครับ" },
+    { "id": "dis-card-show-at-counter", "text": "เดี๋ยวจะแสดง[[DISABILITY:บัตรผู้พิการ]]ที่เคาน์เตอร์นะคะ" },
+    { "id": "dis-card-no-prefix", "text": "ใช้[[DISABILITY:บัตรคนพิการ]]ของลูกสาวซื้อตั๋วได้เลยไหมคะ" },
+    { "id": "dis-card-fund-loan", "text": "ผมเป็น[[DISABILITY:คนพิการ]]ค่ะ อยากขอกู้กองทุนส่งเสริมอาชีพ" },
+    { "id": "dis-card-family-flag", "text": "ในครอบครัวมี[[DISABILITY:ผู้พิการ]] 1 คนค่ะ คือแม่" },
+    {
+      "id": "dis-card-sticker-en",
+      "text": "I have a [[DISABILITY:disabled parking permit]] for my own car"
+    },
+    { "id": "dis-card-tax-deduct", "text": "ขอลดหย่อนภาษีค่าเลี้ยงดูบิดาที่เป็น[[DISABILITY:คนพิการ]]ค่ะ" },
+    {
+      "id": "dis-prosth-leg-self",
+      "text": "ผมใส่[[DISABILITY:ขาเทียม]]มาห้าปีแล้วครับ",
+      "note": "README: prosthesis"
+    },
+    { "id": "dis-prosth-leg-mother", "text": "แม่ใส่[[DISABILITY:ขาเทียม]]ข้างขวาค่ะ" },
+    { "id": "dis-prosth-arm", "text": "สามีใส่[[DISABILITY:แขนเทียม]]ครับ ขอที่นั่งที่มีราวจับ" },
+    {
+      "id": "dis-prosth-hand-en",
+      "text": "I wear a [[DISABILITY:prosthetic leg]] and need to pass security slowly"
+    },
+    { "id": "dis-prosth-hand-en2", "text": "my husband has a [[DISABILITY:prosthetic arm]]" },
+    { "id": "dis-prosth-eye", "text": "คุณพ่อใส่[[DISABILITY:ตาเทียม]]ข้างซ้ายค่ะ" },
+    { "id": "dis-prosth-stump", "text": "ลูกชายต้องไปเปลี่ยน[[DISABILITY:ขาเทียม]]ทุกสองปีค่ะ ขอคิวช่วงเช้า" },
+    {
+      "id": "dis-cane-self",
+      "text": "ผมใช้[[DISABILITY:ไม้เท้าขาว]]ครับ ขอพนักงานพาไปที่เกต",
+      "note": "README: white cane"
+    },
+    {
+      "id": "dis-cane-en",
+      "text": "I travel with a [[DISABILITY:white cane]], can staff meet me at arrivals?"
+    },
+    {
+      "id": "dis-cane-guide-dog",
+      "text": "แม่[[DISABILITY:ตาบอด]]ต้องพาสุนัขนำทางมาด้วยค่ะ ร้านอนุญาตไหม"
+    },
+    {
+      "id": "dis-sign-self",
+      "text": "ผมสื่อสารด้วย[[DISABILITY:ภาษามือ]]ครับ ช่วยหาล่ามให้หน่อย",
+      "note": "README: sign language"
+    },
+    { "id": "dis-sign-daughter", "text": "ลูกสาวใช้[[DISABILITY:ภาษามือไทย]]คุยกับเพื่อนค่ะ" },
+    {
+      "id": "dis-sign-en",
+      "text": "my brother uses [[DISABILITY:sign language]] so we need an interpreter"
+    },
+    {
+      "id": "dis-sign-interp-request",
+      "text": "ขอ[[DISABILITY:ล่ามภาษามือ]]สำหรับแม่ด้วยค่ะ แม่[[DISABILITY:หูหนวก]]"
+    },
+    {
+      "id": "dis-elder-grandma-hearing",
+      "text": "คุณยาย[[DISABILITY:หูตึง]]เพราะอายุเยอะค่ะ ต้องตะโกนคุยด้วย"
+    },
+    {
+      "id": "dis-elder-grandpa-hearing-en",
+      "text": "my grandpa is [[DISABILITY:hard of hearing]], he is 84"
+    },
+    { "id": "dis-elder-aunt-hearing-loss", "text": "ป้าผม[[DISABILITY:สูญเสียการได้ยิน]]ครับ" },
+    {
+      "id": "dis-elder-hearing-loss-en",
+      "text": "my mother has [[DISABILITY:hearing loss]] in both ears"
+    },
+    { "id": "dis-elder-bedbound", "text": "ย่าอายุ 90 [[DISABILITY:พิการ]]ติดเตียงมาสามปีค่ะ" },
+    {
+      "id": "dis-child-baby-deaf-born",
+      "text": "หลานเกิดมา[[DISABILITY:หูหนวก]]ค่ะ กำลังรอผ่าตัดประสาทหูเทียม"
+    },
+    { "id": "dis-child-school-autism", "text": "เด็กชายคนนี้เป็น[[DISABILITY:ออทิสติก]]ครับ ครูพิเศษดูแลอยู่" },
+    {
+      "id": "dis-child-toddler-downs",
+      "text": "ลูกอายุ 3 ขวบเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ ขอห้องอุ่นเครื่องนม"
+    },
+    {
+      "id": "dis-child-kid-autistic-en",
+      "text": "my 5 year old son is [[DISABILITY:autistic]], a quiet table would help"
+    },
+    { "id": "dis-child-twin-cp", "text": "ฝาแฝดคนน้องเป็น[[DISABILITY:สมองพิการ]]ค่ะ คนพี่ปกติ" },
+    {
+      "id": "dis-use-wheelchair-mother",
+      "text": "แม่นั่งวีลแชร์ค่ะ ขอห้องที่ประตูกว้างหน่อย",
+      "note": "device use: reported under 0.95, must not be hidden"
+    },
+    {
+      "id": "dis-use-wheelchair-en",
+      "text": "my father uses a wheelchair, is there a step at the entrance?",
+      "note": "device use"
+    },
+    { "id": "dis-use-cane-grandma", "text": "ยายใช้ไม้เท้าเดินค่ะ ขอที่นั่งใกล้ประตู", "note": "device use" },
+    {
+      "id": "dis-use-crutches-me",
+      "text": "ผมใช้ไม้ค้ำยันมาสองเดือนแล้วครับ ขอเลื่อนนัด",
+      "note": "device use"
+    },
+    {
+      "id": "dis-use-hearing-aid-dad",
+      "text": "พ่อใส่เครื่องช่วยฟังอยู่ค่ะ พูดปกติได้เลย",
+      "note": "device use"
+    },
+    {
+      "id": "dis-use-hearing-aid-en",
+      "text": "she wears a hearing aid in her left ear",
+      "note": "device use"
+    },
+    { "id": "dis-use-walker-grandpa", "text": "คุณตาต้องใช้วอล์กเกอร์ช่วยเดินครับ", "note": "device use" },
+    {
+      "id": "dis-use-wheelchair-temp",
+      "text": "ผมขาหักเลยนั่งวีลแชร์ชั่วคราวครับ อีกเดือนก็หาย",
+      "note": "device use, temporary"
+    }
+  ]
+}

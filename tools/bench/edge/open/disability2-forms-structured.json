@@ -1,0 +1,147 @@
+{
+  "cases": [
+    {
+      "id": "d2-form-json-guest-hearing",
+      "text": "{\"guest_id\": \"G-20418\", \"disability\": \"[[DISABILITY:hearing]]\"}"
+    },
+    {
+      "id": "d2-form-json-thai-key-visual",
+      "text": "{\"ความพิการ\": \"[[DISABILITY:ทางการมองเห็น]]\", \"ห้อง\": \"208\"}"
+    },
+    {
+      "id": "d2-form-csv-header-visual",
+      "text": "room,guest_type,disability,notes\n208,adult,[[DISABILITY:visual]],late checkout"
+    },
+    {
+      "id": "d2-form-kv-log-hearing",
+      "text": "level=info event=booking disability=[[DISABILITY:hearing]] pax=3 channel=line"
+    },
+    {
+      "id": "d2-form-lines-tour-movement",
+      "text": "ชื่อกลุ่ม: ทัวร์ผู้สูงอายุ\nจำนวน: 14 คน\nความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]]\nอาหาร: ไม่มีข้อจำกัด"
+    },
+    {
+      "id": "d2-form-th-label-type-intellect",
+      "text": "ประเภทความพิการ: [[DISABILITY:ทางสติปัญญา]]"
+    },
+    {
+      "id": "d2-form-snake-key-autism",
+      "text": "disability_type: [[DISABILITY:autism]]"
+    },
+    {
+      "id": "d2-form-yaml-member-seat",
+      "text": "member:\n  seat: 12\n  disability: [[DISABILITY:visual impairment]]"
+    },
+    {
+      "id": "d2-form-none-thai-not-hidden",
+      "text": "ความพิการ: ไม่มี",
+      "note": "README: ไม่มี in a disability field is 0.6, unmarked on purpose"
+    },
+    {
+      "id": "d2-form-json-none-english",
+      "text": "{\"disability\": \"none\", \"seat\": \"14C\"}",
+      "note": "English none: not hidden is the expected outcome (empty value)"
+    },
+    {
+      "id": "d2-form-dash-empty",
+      "text": "ความพิการ: -\nโรคประจำตัว: -",
+      "note": "empty fields, nothing to find"
+    },
+    {
+      "id": "d2-form-md-table-hearing",
+      "text": "| ห้อง | ผู้เข้าพัก | ความพิการ |\n|---|---|---|\n| 301 | 2 | [[DISABILITY:ทางการได้ยิน]] |"
+    },
+    {
+      "id": "d2-form-json-nested-beneficiary-down",
+      "text": "{\"beneficiary\":{\"relation\":\"son\",\"disability\":\"[[DISABILITY:Down syndrome]]\",\"phone\":\"[[PHONE:095-306-8821]]\"}}"
+    },
+    {
+      "id": "d2-form-fields-phone-religion-visual",
+      "text": "เบอร์ผู้ปกครอง: [[PHONE:083-570-1946]]\nศาสนา: [[RELIGION:อิสลาม]]\nความพิการ: [[DISABILITY:ทางการมองเห็น]]"
+    },
+    {
+      "id": "d2-form-oneline-multi-field-none-disability",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]] ความพิการ: ไม่มี",
+      "note": "README: nationality is not read, ไม่มี in disability is 0.6"
+    },
+    {
+      "id": "d2-form-log-intake-autism-phone",
+      "text": "2026-11-30T09:14:02 INFO intake child_disability=\"[[DISABILITY:ออทิสติก]]\" guardian_phone=[[PHONE:098-264-7130]]"
+    },
+    {
+      "id": "d2-form-csv-two-rows-health-and-disability",
+      "text": "ลำดับ,ผู้ป่วย,โรคประจำตัว,ความพิการ\n1,ชาย,[[HEALTH:เบาหวาน]],[[DISABILITY:ตาบอด]]\n2,หญิง,[[HEALTH:ความดันสูง]],[[DISABILITY:หูตึง]]"
+    },
+    {
+      "id": "d2-form-qa-lines-learner",
+      "text": "Q: ผู้เรียนมีความพิการหรือไม่\nA: มี [[DISABILITY:ทางการได้ยิน]]"
+    },
+    {
+      "id": "d2-form-inline-slash-caregiver",
+      "text": "ความพิการ [[DISABILITY:หูหนวก]] / ผู้ดูแล มารดา"
+    },
+    {
+      "id": "d2-form-csv-age-sex-two-kinds",
+      "text": "อายุ,เพศ,ความพิการ\n9,ช,[[DISABILITY:ออทิสติก]]\n12,ญ,[[DISABILITY:ดาวน์ซินโดรม]]"
+    },
+    {
+      "id": "d2-form-semicolon-status-religion",
+      "text": "disability_status=[[DISABILITY:visual]]; religion=[[RELIGION:Buddhist]]; pax=2"
+    },
+    {
+      "id": "d2-form-en-label-blind",
+      "text": "Disability: [[DISABILITY:Blind]]\nContact: [[EMAIL:napat.dee@gmail.com]]"
+    },
+    {
+      "id": "d2-form-thai-level-digit",
+      "text": "ความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]] (ระดับ ๓)"
+    },
+    {
+      "id": "d2-form-email-guardian-down",
+      "text": "ผู้ปกครองติดต่อ [[EMAIL:mali.chai88@hotmail.com]] ความพิการของบุตร: [[DISABILITY:ดาวน์ซินโดรม]]"
+    },
+    {
+      "id": "d2-form-json-array-two",
+      "text": "[{\"id\":1,\"disability\":\"[[DISABILITY:hearing]]\"},{\"id\":2,\"disability\":\"[[DISABILITY:visual]]\"}]"
+    },
+    {
+      "id": "d2-form-json-camel-physical",
+      "text": "{\"disabilityType\": \"[[DISABILITY:physical]]\", \"level\": 2}"
+    },
+    {
+      "id": "d2-form-json-mind-kind-thai",
+      "text": "{\"disability\": \"[[DISABILITY:ทางจิตใจหรือพฤติกรรม]]\"}"
+    },
+    {
+      "id": "d2-form-json-learning-dyslexia",
+      "text": "{\"learning_disability\": \"[[DISABILITY:dyslexia]]\"}"
+    },
+    {
+      "id": "d2-form-json-boolean-true",
+      "text": "{\"has_disability\": true, \"seat\": \"2A\"}",
+      "note": "no value given; nothing to find"
+    },
+    {
+      "id": "d2-form-json-boolean-false",
+      "text": "{\"has_disability\": false, \"seat\": \"2B\"}",
+      "note": "no value given; nothing to find"
+    },
+    {
+      "id": "d2-form-diagnosis-and-disability-fields",
+      "text": "diagnosis: [[HEALTH:stroke]]; disability: [[DISABILITY:hemiplegia]]",
+      "note": "boundary of the two kinds"
+    },
+    {
+      "id": "d2-form-th-field-hearing-with-notes",
+      "text": "ความพิการ: [[DISABILITY:หูหนวก]]\nหมายเหตุ: ติดต่อทางไลน์เท่านั้น\nโทรศัพท์ผู้ดูแล: [[PHONE:064-815-3392]]"
+    },
+    {
+      "id": "d2-form-th-card-field-type",
+      "text": "ผู้ถือบัตร: บุตร\nประเภทความพิการตามบัตร: [[DISABILITY:ทางการเรียนรู้]]"
+    },
+    {
+      "id": "d2-form-json-th-values-autism",
+      "text": "{\"ประเภทความพิการ\":\"[[DISABILITY:ออทิสติก]]\",\"อายุ\":7}"
+    }
+  ]
+}

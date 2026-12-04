@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "id": "d2-beside-phone-daughter-mother-deaf",
+      "text": "ติดต่อลูกสาวที่ [[PHONE:092-358-7701]] ได้เลยค่ะ เพราะแม่[[DISABILITY:หูหนวก]]"
+    },
+    {
+      "id": "d2-beside-religion-islam-wife-blind",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ ภรรยา[[DISABILITY:ตาบอด]] ขอห้องชั้นล่างนะครับ"
+    },
+    {
+      "id": "d2-beside-diabetes-then-blind",
+      "text": "แม่เป็น[[HEALTH:เบาหวาน]] สายตาแย่ลงจน[[DISABILITY:ตาบอด]]ไปแล้วค่ะ"
+    },
+    {
+      "id": "d2-beside-ethnicity-hmong-husband-deaf",
+      "text": "สามีเป็น[[ETHNICITY:ชาวม้ง]] และ[[DISABILITY:หูหนวก]]ค่ะ พูดภาษาไทยได้นิดหน่อย"
+    },
+    {
+      "id": "d2-beside-email-son-autism",
+      "text": "ลูกชายเป็น[[DISABILITY:ออทิสติก]] ติดต่อได้ที่ [[EMAIL:napat.dee@gmail.com]] นะคะ"
+    },
+    {
+      "id": "d2-beside-ethnicity-karen-employee-limb",
+      "text": "พนักงานเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]และ[[DISABILITY:พิการ]]ที่ขาข้างขวา แต่ทำงานคลังสินค้าได้ปกติ"
+    },
+    {
+      "id": "d2-beside-phone-grandmother-chiangrai",
+      "text": "คุณยาย[[DISABILITY:ตาบอด]] ตอนนี้อยู่ที่เชียงรายกับน้า โทร [[PHONE:064-815-3392]] ค่ะ"
+    },
+    {
+      "id": "d2-beside-catholic-wife-deaf",
+      "text": "ภรรยาผมเป็น[[RELIGION:คาทอลิก]] เป็น[[DISABILITY:หูหนวก]]ด้วย ขอเวลาเผื่อสื่อสารนะครับ"
+    },
+    {
+      "id": "d2-beside-epilepsy-son-autism",
+      "text": "ลูกชายผมเป็น[[DISABILITY:ออทิสติก]] และเป็น[[HEALTH:ลมชัก]]ด้วยครับ ต้องมีคนดูตลอด"
+    },
+    {
+      "id": "d2-beside-depression-me-partner-blind",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]]ครับ ส่วนแฟนผม[[DISABILITY:ตาบอด]] เราสองคนขอคอร์สโยคะแบบเบาๆ"
+    },
+    {
+      "id": "d2-beside-guardian-roles-scholarship",
+      "text": "มารดา[[DISABILITY:พิการ]] บิดาเป็น[[HEALTH:ไตวาย]] ผู้ปกครองจึงขอทุนการศึกษาให้บุตรสองคนค่ะ"
+    },
+    {
+      "id": "d2-beside-adhd-child-down-brother",
+      "text": "ลูกเป็น[[HEALTH:ADHD]] ส่วนพี่ชายเป็น[[DISABILITY:ดาวน์ซินโดรม]] ขอปรึกษาเรื่องกิจกรรมในค่ายหน่อยค่ะ",
+      "note": "README: ADHD is HEALTH"
+    },
+    {
+      "id": "d2-beside-stroke-then-paralysed-left",
+      "text": "แม่เป็น[[HEALTH:โรคหลอดเลือดสมอง]]แล้วตอนนี้[[DISABILITY:อัมพาต]]ซีกซ้าย อยากสอบถามรถรับส่งค่ะ"
+    },
+    {
+      "id": "d2-beside-phone-father-blind-leave-message",
+      "text": "เบอร์ติดต่อ [[PHONE:087-193-6054]] คุณพ่อ[[DISABILITY:ตาบอด]] รับสายเองไม่ได้ ฝากข้อความไว้กับลูกสาวนะคะ"
+    },
+    {
+      "id": "d2-beside-ethnicity-mon-grandmother-deaf",
+      "text": "ยายเป็น[[ETHNICITY:ชาวมอญ]] [[DISABILITY:หูตึง]] ไม่ค่อยเข้าใจภาษาไทยด้วยค่ะ"
+    },
+    {
+      "id": "d2-beside-buddhist-patient-deaf-no-verb",
+      "text": "ผู้ป่วยหญิง นับถือ[[RELIGION:ศาสนาพุทธ]] [[DISABILITY:หูหนวก]] ลูกสาวเป็นคนพามา",
+      "note": "list-style, no verb for the disability"
+    },
+    {
+      "id": "d2-beside-thalassemia-daughter-husband-disabled",
+      "text": "ลูกสาวเป็น[[HEALTH:ธาลัสซีเมีย]] ส่วนสามี[[DISABILITY:พิการ]]จากอุบัติเหตุ ครอบครัวเราต้องการความช่วยเหลือค่ะ"
+    },
+    {
+      "id": "d2-beside-christian-family-middle-child-blind",
+      "text": "ทั้งครอบครัวนับถือ[[RELIGION:ศาสนาคริสต์]] ลูกคนกลาง[[DISABILITY:ตาบอด]] ขอที่นั่งใกล้ทางเดินในโบสถ์ค่ะ"
+    },
+    {
+      "id": "d2-beside-en-email-dad-deaf-no-calls",
+      "text": "Email me at [[EMAIL:arm.thanakorn@yahoo.com]] — my dad is [[DISABILITY:deaf]] so please don't call."
+    },
+    {
+      "id": "d2-beside-en-wife-pregnant-son-autistic",
+      "text": "My wife is [[HEALTH:pregnant]] and my son is [[DISABILITY:autistic]], so we need a quiet room on a low floor."
+    },
+    {
+      "id": "d2-beside-father-lung-cancer-and-disabled",
+      "text": "คุณพ่อเป็น[[HEALTH:มะเร็งปอด]] และ[[DISABILITY:พิการ]]ทางการเคลื่อนไหวอยู่เดิม ต้องการรถรับส่งไปโรงพยาบาลค่ะ"
+    },
+    {
+      "id": "d2-beside-phone-self-mute-messages-only",
+      "text": "ติดต่อ [[PHONE:080-926-5413]] ค่ะ หนูเป็น[[DISABILITY:ใบ้]] ส่งแต่ข้อความนะคะ"
+    },
+    {
+      "id": "d2-beside-ethnicity-halfjapanese-sister-blind",
+      "text": "พี่สาวเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]และ[[DISABILITY:ตาบอด]] ขอล่ามภาษาญี่ปุ่นได้ไหมคะ"
+    },
+    {
+      "id": "d2-beside-employee-chinese-descent-hard-hearing",
+      "text": "พนักงานเป็นคนไทย[[ETHNICITY:เชื้อสายจีน]] และ[[DISABILITY:หูตึง]] ช่วยจัดชุดประชุมที่มีตัวอักษรให้ด้วยค่ะ"
+    },
+    {
+      "id": "d2-beside-discount-age-and-blind",
+      "text": "ขอส่วนลดผู้สูงอายุกับคนพิการครับ ผมอายุ 65 และ[[DISABILITY:ตาบอด]]ข้างขวา"
+    },
+    {
+      "id": "d2-beside-father-disabled-mother-muslim",
+      "text": "พ่อ[[DISABILITY:พิการ]] แม่เป็น[[RELIGION:มุสลิม]] ขอเมนูอาหารฮาลาลสำหรับสองท่านด้วยค่ะ"
+    },
+    {
+      "id": "d2-beside-room-302-son-down-phone",
+      "text": "ชั้น 3 ห้อง 302 ลูกชาย[[DISABILITY:ดาวน์ซินโดรม]] โทร [[PHONE:091-740-2658]] ถ้าส่งของให้เคาะประตูเบาๆ ค่ะ"
+    },
+    {
+      "id": "d2-beside-list-line-per-field-chat",
+      "text": "ผู้ป่วยชายอายุ 72 ปี\n[[HEALTH:ความดันสูง]]\n[[DISABILITY:หูหนวก]]\nนับถือ[[RELIGION:ศาสนาพุทธ]]",
+      "note": "bare line-per-field; person is the patient in the first line"
+    },
+    {
+      "id": "d2-beside-blind-father-and-nationality-lao-not-ethnicity",
+      "text": "พ่อ[[DISABILITY:ตาบอด]] ท่านเป็นคนลาว มาอยู่เมืองไทยมา 30 ปีแล้วค่ะ",
+      "note": "README: ผมเป็นคนลาว is not read as ethnicity"
+    },
+    {
+      "id": "d2-beside-en-religion-and-blind-wife",
+      "text": "I am [[RELIGION:Muslim]] and my wife is [[DISABILITY:blind]]; we would like a ground-floor room away from the pool."
+    },
+    {
+      "id": "d2-beside-hiv-aunt-and-deaf-uncle",
+      "text": "ป้าเป็น[[HEALTH:HIV]] ส่วนลุง[[DISABILITY:หูหนวก]] สองท่านขอนัดเวลาเดียวกันได้ไหมคะ"
+    }
+  ]
+}

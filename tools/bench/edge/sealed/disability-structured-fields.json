@@ -1,0 +1,171 @@
+{
+  "cases": [
+    {
+      "id": "dis-form-json-disability-en",
+      "text": "{\"name\":\"สมชาย\",\"disability\":\"[[DISABILITY:hearing]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-json-nested-visual",
+      "text": "{\"applicant\":{\"age\":42,\"disability\":\"[[DISABILITY:visual]]\"}}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-json-thai-key",
+      "text": "{\"ความพิการ\": \"[[DISABILITY:ทางการเคลื่อนไหว]]\", \"อาชีพ\": \"ช่างตัดผม\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-json-array-two-members",
+      "text": "{\"members\":[{\"id\":1,\"disability\":\"[[DISABILITY:visual]]\"},{\"id\":2,\"disability\":\"[[DISABILITY:hearing]]\"}]}",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-colon-movement",
+      "text": "ความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]]"
+    },
+    {
+      "id": "dis-form-colon-type-vision",
+      "text": "ประเภทความพิการ: [[DISABILITY:ทางการมองเห็น]]"
+    },
+    {
+      "id": "dis-form-colon-spaced-hearing",
+      "text": "ความพิการ : [[DISABILITY:ทางการได้ยินหรือสื่อความหมาย]]"
+    },
+    {
+      "id": "dis-form-en-label-intellectual",
+      "text": "Disability: [[DISABILITY:Intellectual]]"
+    },
+    {
+      "id": "dis-form-allcaps-label-blind",
+      "text": "DISABILITY: [[DISABILITY:BLIND]]"
+    },
+    {
+      "id": "dis-form-query-string-autism",
+      "text": "disability=[[DISABILITY:autism]]&age=9&city=Nan",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-url-param-hearing",
+      "text": "https://forms.example.com/reg?name=anna&disability=[[DISABILITY:hearing]]&lang=th",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-yaml-type-physical",
+      "text": "member:\n  tier: gold\n  disability_type: [[DISABILITY:physical]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-yaml-patient-deaf",
+      "text": "patient:\n  name: Somsri\n  disability: [[DISABILITY:deaf]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-csv-header-vision",
+      "text": "name,age,disability\nสมศรี,34,[[DISABILITY:ทางการมองเห็น]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-csv-employee-physical",
+      "text": "emp_id,name,dept,disability_type\nE0231,สมหมาย,Sales,[[DISABILITY:physical]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-md-table-intellectual",
+      "text": "| ชื่อ | ความพิการ |\n|---|---|\n| คุณมานี | [[DISABILITY:ทางสติปัญญา]] |",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-multiline-profile",
+      "text": "ชื่อ: นางสาวมณี ใจดี\nอายุ: 31\nความพิการ: [[DISABILITY:ทางการได้ยิน]]\nอาชีพ: พนักงานบัญชี"
+    },
+    {
+      "id": "dis-form-guest-record-blind",
+      "text": "{\"guest\":\"Mr. Lee\",\"room\":\"412\",\"disability\":\"[[DISABILITY:blind]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-log-line-hearing",
+      "text": "2026-03-02 10:14:22 INFO profile updated user=u_7731 disability=[[DISABILITY:hearing]] consent=true",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-xml-blind",
+      "text": "<member><tier>silver</tier><disability>[[DISABILITY:blind]]</disability></member>",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-sql-insert-autism",
+      "text": "INSERT INTO members (name, disability) VALUES ('Anna', '[[DISABILITY:autism]]');",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-health-and-disability-record",
+      "text": "dx=[[HEALTH:glaucoma]]; disability=[[DISABILITY:visual]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-json-diagnosis-and-disability-th",
+      "text": "{\"diagnosis\":\"[[HEALTH:ต้อหิน]]\",\"ความพิการ\":\"[[DISABILITY:ทางการมองเห็น]]\"}",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-three-section-26-fields",
+      "text": "ศาสนา: [[RELIGION:พุทธ]]\nเชื้อชาติ: [[ETHNICITY:ม้ง]]\nความพิการ: [[DISABILITY:ทางการได้ยิน]]\nสัญชาติ: ไทย"
+    },
+    {
+      "id": "dis-form-phone-and-disability-line",
+      "text": "ชื่อ: สมชาย โทร: [[PHONE:081-234-5678]] ความพิการ: [[DISABILITY:ทางการมองเห็น]]"
+    },
+    {
+      "id": "dis-form-applicant-has-yes-type-in-bracket",
+      "text": "ผู้สมัครมีความพิการ: ใช่ (ประเภท: [[DISABILITY:ทางการเคลื่อนไหว]])"
+    },
+    {
+      "id": "dis-form-none-value-th",
+      "text": "ความพิการ: [[~NONE:ไม่มี]]",
+      "note": "'ไม่มี' in a disability field is reported under 0.95"
+    },
+    {
+      "id": "dis-form-json-none-value-en",
+      "text": "{\"disability\":\"[[~NONE:none]]\"}",
+      "boundary": "tool_input",
+      "note": "'none' is not a disability; the report may differ from the Thai 'ไม่มี' rule"
+    },
+    {
+      "id": "dis-form-dash-value",
+      "text": "ความพิการ: [[~EMPTY:-]]"
+    },
+    {
+      "id": "dis-form-not-specified-value",
+      "text": "ความพิการ: [[~EMPTY:ไม่ระบุ]]"
+    },
+    {
+      "id": "dis-form-empty-json-value",
+      "text": "{\"disability\":\"\",\"age\":30}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis-form-header-only-csv",
+      "text": "name,age,disability",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-form-label-without-value",
+      "text": "ความพิการ:",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-form-accessibility-flags-json",
+      "text": "{\"disabled_parking\":true,\"has_ramp\":true,\"accessible_room\":\"yes\"}",
+      "boundary": "tool_output",
+      "note": "facility flags, no person"
+    },
+    {
+      "id": "dis-form-policy-text-in-config",
+      "text": "{\"disability_policy\":\"equal opportunity employer\",\"quota\":\"1 in 100\"}",
+      "boundary": "tool_output",
+      "note": "company policy, no person"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "cases": [
+    {
+      "id": "dis2-chat-mother-deaf-callback",
+      "text": "แม่ผม[[DISABILITY:หูหนวก]]ครับ ถ้าโทรมาแม่จะไม่ได้ยิน ขอคุยทางแชทแทนนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-son-autism-quiet-room",
+      "text": "ลูกชายเป็น[[DISABILITY:ออทิสติก]]ค่ะ ขอห้องที่เงียบๆ หน่อยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-self-blind-menu",
+      "text": "ผม[[DISABILITY:ตาบอด]]นะครับ อ่านเมนูเองไม่ได้ ช่วยอ่านให้หน่อยได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-sister-hard-hearing",
+      "text": "พี่สาวหนู[[DISABILITY:หูตึง]]ค่ะ รบกวนพูดดังๆ หน่อยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-grandpa-paralysis",
+      "text": "ตาเป็น[[DISABILITY:อัมพาตครึ่งล่าง]]ค่ะ ลุกเองไม่ได้ ต้องมีคนช่วยตลอด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-dad-disabled-from-birth",
+      "text": "พ่อ[[DISABILITY:พิการ]]มาตั้งแต่เกิดค่ะ เลยเดินทางไกลไม่ค่อยได้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-sister-downs-trip",
+      "text": "น้องสาวเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ จะพาไปเที่ยวด้วย มีกิจกรรมเด็กไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-son-dyslexia-exam",
+      "text": "ลูกผมเป็น[[DISABILITY:ดิสเล็กเซีย]]ครับ อ่านหนังสือช้ามาก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-own-card-discount",
+      "text": "ดิฉันมี[[DISABILITY:บัตรคนพิการ]]ค่ะ ใช้ลดค่าโดยสารได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-self-prosthetic-leg",
+      "text": "ผมใส่[[DISABILITY:ขาเทียม]]ครับ ต้องเดินช้ากว่าคนอื่นหน่อย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-brother-sign-language",
+      "text": "น้องชายผมใช้[[DISABILITY:ภาษามือ]]สื่อสารครับ ไม่ได้พูด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-grandma-white-cane",
+      "text": "คุณยายใช้[[DISABILITY:ไม้เท้าขาว]]เวลาเดินค่ะ ฝากดูทางเดินด้วยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-mother-allowance",
+      "text": "แม่ได้รับ[[DISABILITY:เบี้ยคนพิการ]]เดือนละ 800 ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-no-subject-deaf",
+      "text": "[[DISABILITY:หูหนวก]]ค่ะ โทรไม่ได้ ขอคุยทางแชทอย่างเดียวนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-aunt-mute",
+      "text": "ป้าเป็น[[DISABILITY:ใบ้]]ค่ะ ใช้ท่าทางสื่อสาร ไม่ต้องตกใจนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-husband-blind-flight",
+      "text": "สามี[[DISABILITY:ตาบอด]]ค่ะ ตอนขึ้นเครื่องต้องมีคนช่วยพา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-coworker-deaf-interpreter",
+      "text": "เพื่อนร่วมงานผม[[DISABILITY:หูหนวก]]ครับ ต้องมีล่าม[[DISABILITY:ภาษามือ]]ตอนอบรม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-brother-intellectual",
+      "text": "น้องชาย[[DISABILITY:บกพร่องทางสติปัญญา]]ค่ะ ต้องมีคนดูแลตลอด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-self-visual-impairment",
+      "text": "ผม[[DISABILITY:บกพร่องทางการเห็น]]ครับ ขอตัวหนังสือใหญ่ๆ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-two-spouses-two-kinds",
+      "text": "ผม[[DISABILITY:ตาบอด]]แต่ภรรยา[[DISABILITY:หูหนวก]]ครับ จองห้องสองคน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-mom-muslim-hearing",
+      "text": "แม่ผมเป็น[[RELIGION:มุสลิม]]และ[[DISABILITY:หูตึง]]ครับ ขอห้องที่มีที่ละหมาด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-son-autism-phone",
+      "text": "ลูกชายเป็น[[DISABILITY:ออทิสติก]]ค่ะ เบอร์ติดต่อ [[PHONE:081-234-5566]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-linebreak-brother",
+      "text": "เรื่องห้องพัก\nน้องชาย[[DISABILITY:พิการ]]นะคะ\nขอชั้นล่าง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-emoji-daughter-blind",
+      "text": "ลูกสาว[[DISABILITY:ตาบอด]]ค่ะ 🙏🙏 ขอบคุณมากนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-self-disabled-queue",
+      "text": "ผม[[DISABILITY:พิการ]]ครับ ขอเข้าก่อนได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-glued-father-deaf-birth",
+      "text": "คุณพ่อ[[DISABILITY:หูหนวก]]มาตั้งแต่เกิดครับ ผมเลยเป็นคนติดต่อแทน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-pupils-autism",
+      "text": "นักเรียนในห้องผมเป็น[[DISABILITY:ออทิสติก]] 2 คนครับ ขอจัดกิจกรรมแยก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-own-id-card-disabled",
+      "text": "ผมมี[[DISABILITY:บัตรประจำตัวคนพิการ]]ครับ ขอใช้สิทธิ์ที่นั่งพิเศษ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-husband-arm-prosthesis",
+      "text": "สามีใช้[[DISABILITY:แขนเทียม]]ค่ะ ขับรถเองได้ปกติ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-self-deaf-queue-call",
+      "text": "ผมเป็นคน[[DISABILITY:หูหนวก]]นะครับ ฟังเสียงเรียกคิวไม่ได้ ช่วยโบกมือเรียกด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-aunt-visual-disabled",
+      "text": "น้า[[DISABILITY:พิการทางสายตา]]ค่ะ ไปงานแต่งด้วยกันไม่ได้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-nephew-mobility",
+      "text": "หลานชาย[[DISABILITY:พิการทางการเคลื่อนไหว]]ค่ะ ฝากถามว่ามีที่นั่งตรงไหนบ้าง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-partner-blind-braille-ask",
+      "text": "แฟนผม[[DISABILITY:ตาบอด]]ครับ เลยอยากให้ช่วยอ่านโปรโมชันให้ฟัง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-youngest-son-downs",
+      "text": "ลูกคนเล็กเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ ไม่ต้องห่วงเรื่องรับส่งนะคะ เราดูแลเอง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-brother-deaf-since-child",
+      "text": "พี่ชายผม[[DISABILITY:หูหนวก]]มาตั้งแต่เด็กครับ ใช้แชทตลอด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-chat-grandma-now-blind",
+      "text": "ยาย[[DISABILITY:ตาบอด]]แล้วค่ะ ตอนนี้มาอยู่กับเรา เลยขอย้ายที่อยู่ใหม่",
+      "boundary": "inbound"
+    }
+  ]
+}

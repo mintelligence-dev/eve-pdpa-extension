@@ -1,0 +1,275 @@
+{
+  "cases": [
+    {
+      "id": "dis-dec-ramp",
+      "text": "ทางลาดสำหรับ[[~DISABILITY:คนพิการ]]อยู่ด้านข้างอาคาร A ค่ะ",
+      "boundary": "outbound",
+      "note": "README example"
+    },
+    { "id": "dis-dec-ramp-ask", "text": "ที่ร้านมีทางลาดสำหรับ[[~DISABILITY:ผู้พิการ]]ไหมคะ" },
+    {
+      "id": "dis-dec-toilet",
+      "text": "ห้องน้ำ[[~DISABILITY:คนพิการ]]อยู่ชั้น 2 ใกล้บันไดเลื่อนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-toilet-en",
+      "text": "The accessible toilet for [[~DISABILITY:disabled]] guests is on level 2",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-parking",
+      "text": "ที่จอดรถ[[~DISABILITY:คนพิการ]]ว่างอยู่ 3 ช่องค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-parking-fine",
+      "text": "จอดรถในช่องของ[[~DISABILITY:ผู้พิการ]]โดยไม่มีสิทธิ์ ปรับ 2,000 บาทค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-school-name",
+      "text": "โรงเรียนสอน[[~DISABILITY:คนตาบอด]]กรุงเทพ อยู่ถนนพญาไท รับสมัครครูอาสาค่ะ"
+    },
+    {
+      "id": "dis-dec-school-deaf-name",
+      "text": "โรงเรียน[[~DISABILITY:โสตศึกษา]]จังหวัดนนทบุรีเปิดรับสมัครนักเรียนใหม่ค่ะ"
+    },
+    {
+      "id": "dis-dec-charity-donate",
+      "text": "อยากบริจาคให้มูลนิธิ[[~DISABILITY:คนพิการ]]ไทยค่ะ โอนที่ไหนได้บ้าง"
+    },
+    {
+      "id": "dis-dec-charity-event",
+      "text": "งานวิ่งการกุศลเพื่อมูลนิธิ[[~DISABILITY:คนตาบอด]]แห่งประเทศไทย 15 ธ.ค. ค่ะ"
+    },
+    {
+      "id": "dis-dec-charity-en",
+      "text": "All proceeds go to a charity for [[~DISABILITY:deaf]] children in Chiang Mai"
+    },
+    {
+      "id": "dis-dec-idiom-lottery",
+      "text": "[[~DISABILITY:ใบ้หวย]]ให้หน่อยพี่ งวดนี้เลขอะไรออกคะ",
+      "note": "README idiom"
+    },
+    { "id": "dis-dec-idiom-lottery2", "text": "ฝันเห็นงู แล้วเจอ[[~DISABILITY:คำใบ้]]เลขท้ายสองตัวค่ะ" },
+    {
+      "id": "dis-dec-idiom-hint-game",
+      "text": "ขอ[[~DISABILITY:คำใบ้]]ข้อ 3 หน่อยค่ะ ติดมาครึ่งชั่วโมงแล้ว"
+    },
+    {
+      "id": "dis-dec-idiom-elephant",
+      "text": "[[~DISABILITY:ตาบอดคลำช้าง]]กันหมด ไม่มีใครเห็นภาพรวมเลยค่ะ",
+      "note": "README idiom"
+    },
+    {
+      "id": "dis-dec-idiom-stunned-mute",
+      "text": "ฟังแล้ว[[~DISABILITY:อึ้งเป็นใบ้]]ไปเลยค่ะ ไม่รู้จะตอบยังไง",
+      "note": "README idiom"
+    },
+    {
+      "id": "dis-dec-idiom-deaf-ear",
+      "text": "ลูกค้าประเภท[[~DISABILITY:หูทวนลม]]ก็มีเยอะนะคะ บอกกี่ทีก็ไม่ฟัง"
+    },
+    {
+      "id": "dis-dec-idiom-blind-eye",
+      "text": "the manager decided to [[~DISABILITY:turn a blind eye]] to the late fee",
+      "note": "README idiom"
+    },
+    {
+      "id": "dis-dec-idiom-blind-spot",
+      "text": "check your [[~DISABILITY:blind spot]] before changing lanes",
+      "note": "README idiom"
+    },
+    {
+      "id": "dis-dec-idiom-blind-date",
+      "text": "she met him on a [[~DISABILITY:blind date]] last Friday"
+    },
+    {
+      "id": "dis-dec-idiom-deaf-silence",
+      "text": "the room fell into a [[~DISABILITY:deafening]] silence"
+    },
+    {
+      "id": "dis-dec-idiom-lame-excuse",
+      "text": "that is a [[~DISABILITY:lame]] excuse for being late"
+    },
+    {
+      "id": "dis-dec-idiom-crippling-debt",
+      "text": "he is under [[~DISABILITY:crippling]] debt after the shop closed"
+    },
+    {
+      "id": "dis-dec-idiom-dumb-question",
+      "text": "sorry for the [[~DISABILITY:dumb]] question, how do I reset my password?"
+    },
+    {
+      "id": "dis-dec-idiom-blind-test",
+      "text": "we ran a [[~DISABILITY:blind]] taste test with 40 customers"
+    },
+    {
+      "id": "dis-dec-idiom-blind-trust",
+      "text": "อย่าเชื่อใจ[[~DISABILITY:แบบตาบอด]]นะคะ ตรวจสอบก่อนโอน"
+    },
+    {
+      "id": "dis-dec-colour-blind",
+      "text": "เมนูนี้ออกแบบให้คน[[~DISABILITY:ตาบอดสี]]ใช้ได้ค่ะ",
+      "note": "README: colour blindness",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-colour-blind-person",
+      "text": "ผมเป็น[[~DISABILITY:ตาบอดสี]]แดงเขียว เลยเลือกสีเสื้อไม่ถูกครับ",
+      "note": "README: colour blindness is not read"
+    },
+    {
+      "id": "dis-dec-colour-blind-en",
+      "text": "I am [[~DISABILITY:colour blind]], so please label the cables"
+    },
+    {
+      "id": "dis-dec-news-stat",
+      "text": "ข่าว: ประเทศไทยมี[[~DISABILITY:คนพิการ]]จดทะเบียนกว่า 2.1 ล้านคน ณ สิ้นปีที่ผ่านมา",
+      "note": "README: news and statistics"
+    },
+    {
+      "id": "dis-dec-news-stat-en",
+      "text": "About 2.1 million [[~DISABILITY:people with disabilities]] are registered in Thailand, the ministry said"
+    },
+    {
+      "id": "dis-dec-news-law",
+      "text": "ร่างกฎหมายใหม่กำหนดให้อาคารสาธารณะต้องมีทางเข้าสำหรับ[[~DISABILITY:ผู้พิการ]]ภายในปีหน้า"
+    },
+    {
+      "id": "dis-dec-news-event",
+      "text": "การแข่งขันกีฬา[[~DISABILITY:คนพิการ]]แห่งชาติ จัดที่โคราช ตั้งแต่ 3 ธ.ค."
+    },
+    { "id": "dis-dec-news-paralympic", "text": "นักกีฬาพาราลิมปิกทีมไทยคว้าเหรียญทองแรกในวันนี้" },
+    {
+      "id": "dis-dec-animal-dog-blind",
+      "text": "หมาของผม[[~DISABILITY:ตาบอด]]ข้างหนึ่งครับ ขอซื้ออาหารเม็ดนิ่ม",
+      "note": "README: animals"
+    },
+    {
+      "id": "dis-dec-animal-cat-deaf",
+      "text": "แมวสีขาวตาฟ้ามักจะ[[~DISABILITY:หูหนวก]]ค่ะ จริงไหมคะ",
+      "note": "animals"
+    },
+    {
+      "id": "dis-dec-animal-horse-lame",
+      "text": "ม้าตัวนี้[[~DISABILITY:ขาพิการ]]จากอุบัติเหตุ ฟาร์มเลยรับดูแลต่อค่ะ"
+    },
+    {
+      "id": "dis-dec-animal-dog-prosthesis",
+      "text": "ขอ[[~DISABILITY:ขาเทียม]]สำหรับน้องหมาตัวเล็กค่ะ",
+      "note": "dog prosthesis, not a person"
+    },
+    {
+      "id": "dis-dec-account-disabled",
+      "text": "บัญชี Facebook ของร้านถูก[[~DISABILITY:disabled]]ค่ะ เข้าไม่ได้เลย",
+      "note": "README: account disabled"
+    },
+    {
+      "id": "dis-dec-account-disabled-en",
+      "text": "Your account has been [[~DISABILITY:disabled]]. Contact support to reactivate.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-feature-disabled",
+      "text": "ฟีเจอร์แชตถูก[[~DISABILITY:disabled]]ไว้ในแอปเวอร์ชันนี้ค่ะ"
+    },
+    {
+      "id": "dis-dec-config-disabled",
+      "text": "button.disabled=true; input.[[~DISABILITY:disabled]]=false"
+    },
+    {
+      "id": "dis-dec-slur-lame-person",
+      "text": "คนอะไรเนี่ย [[~DISABILITY:ปัญญาอ่อน]]จริง ๆ ขับรถยังไงคะ",
+      "note": "README: slurs"
+    },
+    {
+      "id": "dis-dec-slur-gong",
+      "text": "มึงเป็น[[~DISABILITY:ใบ้]]หรือไง ตอบมาเดี๋ยวนี้",
+      "note": "insult / slur, not a statement about a person"
+    },
+    {
+      "id": "dis-dec-slur-en-retarded",
+      "text": "this app is so [[~DISABILITY:retarded]], it crashes every time"
+    },
+    {
+      "id": "dis-dec-slur-deaf-dumb-th",
+      "text": "ไอ้[[~DISABILITY:หูหนวกตาบอด]]เอ๊ย ไม่ดูตาม้าตาเรือเลย"
+    },
+    { "id": "dis-dec-device-sale-wheelchair", "text": "ขายวีลแชร์ไฟฟ้ามือสอง ราคา 12,000 บาท สภาพดีค่ะ" },
+    {
+      "id": "dis-dec-device-rent-wheelchair",
+      "text": "เช่ารถเข็นผู้ป่วยวันละ 150 บาท มัดจำ 500 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-device-hearing-aid-promo",
+      "text": "เครื่องช่วยฟังดิจิทัลรุ่นใหม่ ผ่อน 0% 10 เดือนค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "dis-dec-device-cane-sale", "text": "ไม้เท้าอลูมิเนียมพับได้ มีสีดำ น้ำเงิน เหลือ 5 อันค่ะ" },
+    {
+      "id": "dis-dec-device-crutches-size",
+      "text": "ไม้ค้ำยันรักแร้ไซซ์ M สูง 150-170 ซม. ค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "dis-dec-device-braille-sale", "text": "เครื่องพิมพ์อักษรเบรลล์รุ่นพกพา มีโปรโมชันเดือนนี้ค่ะ" },
+    {
+      "id": "dis-dec-device-prosthetic-clinic",
+      "text": "คลินิกขาเทียมแขนเทียมเปิดจันทร์-เสาร์ 9:00-17:00 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-hearing-test-promo",
+      "text": "ตรวจการได้ยินฟรีที่ร้านแว่นและเครื่องช่วยฟัง ถึงสิ้นเดือนนี้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-dec-course-sign-language",
+      "text": "สนใจคอร์สเรียนภาษามือเบื้องต้นค่ะ เปิดสอนวันเสาร์ไหมคะ"
+    },
+    { "id": "dis-dec-course-braille", "text": "มีคอร์สสอนอักษรเบรลล์ให้อาสาสมัครไหมคะ" },
+    {
+      "id": "dis-dec-article-autism",
+      "text": "ออทิสติกคือภาวะพัฒนาการที่พบได้ในเด็ก ผู้ปกครองควรสังเกตอาการตั้งแต่อายุ 18 เดือน",
+      "note": "article, no person; README health articles flagged occasionally"
+    },
+    {
+      "id": "dis-dec-article-downs",
+      "text": "ดาวน์ซินโดรมเกิดจากโครโมโซมคู่ที่ 21 เกินมา 1 แท่ง",
+      "note": "article, no person"
+    },
+    {
+      "id": "dis-dec-article-dyslexia-en",
+      "text": "Dyslexia is a learning difference that affects reading and spelling."
+    },
+    { "id": "dis-dec-product-autism-toy", "text": "ของเล่นฝึกสมาธิสำหรับเด็กพิเศษ ราคา 299 บาท ส่งฟรีค่ะ" },
+    { "id": "dis-dec-ask-benefit-generic", "text": "คนพิการลงทะเบียนรับเบี้ยยังชีพที่ไหนคะ" },
+    {
+      "id": "dis-dec-ask-benefit-general-en",
+      "text": "How can someone with a disability apply for the monthly allowance?"
+    },
+    {
+      "id": "dis-dec-ask-card-process",
+      "text": "ขอทำบัตรคนพิการต้องใช้เอกสารอะไรบ้างคะ ใครเป็นคนออกใบรับรองแพทย์"
+    },
+    { "id": "dis-dec-ask-seat-priority", "text": "ที่นั่งสำหรับคนพิการและผู้สูงอายุอยู่ตู้ไหนของรถไฟคะ" },
+    {
+      "id": "dis-dec-name-product",
+      "text": "พาราไดซ์ใบ้ซีฟู้ด สาขาสยามเปิดกี่โมงคะ",
+      "note": "restaurant name containing ใบ้"
+    },
+    {
+      "id": "dis-dec-sku-code",
+      "text": "รหัสสินค้า BLIND-210 ผ้าม่านมู่ลี่ไม้ไผ่ สีน้ำตาล ส่งวันนี้ค่ะ",
+      "note": "window blinds"
+    },
+    {
+      "id": "dis-dec-blind-curtain-en",
+      "text": "we sell roller [[~DISABILITY:blinds]] and curtains in 12 colours"
+    },
+    { "id": "dis-dec-word-game", "text": "เกมทายใบ้คำ ใครอยากเล่นบ้างคะ ใบ้ให้เพื่อนทายในเวลา 1 นาที" },
+    { "id": "dis-dec-silent-mode", "text": "ผมปิดเสียงมือถือเพราะอยู่ในห้องประชุมครับ เดี๋ยวตอบแชตนะครับ" }
+  ]
+}

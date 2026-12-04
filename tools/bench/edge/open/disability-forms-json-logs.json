@@ -1,0 +1,138 @@
+{
+  "cases": [
+    {
+      "id": "dis-form-th-field-move",
+      "text": "ความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]]",
+      "note": "README example"
+    },
+    { "id": "dis-form-th-field-see", "text": "ความพิการ: [[DISABILITY:ทางการเห็น]]" },
+    {
+      "id": "dis-form-th-field-hear",
+      "text": "ประเภทความพิการ: [[DISABILITY:ทางการได้ยินหรือสื่อความหมาย]]"
+    },
+    { "id": "dis-form-th-field-mind", "text": "ประเภทความพิการ : [[DISABILITY:ทางจิตใจหรือพฤติกรรม]]" },
+    { "id": "dis-form-th-field-intel", "text": "ความพิการ=[[DISABILITY:ทางสติปัญญา]]" },
+    { "id": "dis-form-th-field-learn", "text": "ความพิการ: [[DISABILITY:ทางการเรียนรู้]]" },
+    { "id": "dis-form-th-field-autism", "text": "ความพิการ: [[DISABILITY:ออทิสติก]]" },
+    { "id": "dis-form-th-field-short", "text": "พิการ: [[DISABILITY:ทางสายตา]]" },
+    {
+      "id": "dis-form-th-field-cardno",
+      "text": "บัตรคนพิการ: [[DISABILITY:มี]]",
+      "note": "card field with yes"
+    },
+    {
+      "id": "dis-form-th-multiline",
+      "text": "ห้อง: 502\nแขก: 2 ท่าน\nความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]]\nโทร: [[PHONE:089-123-4567]]"
+    },
+    {
+      "id": "dis-form-th-multiline-crlf",
+      "text": "เลขที่จอง: BK20931\r\nความพิการ: [[DISABILITY:ทางการได้ยิน]]\r\nอีเมล: [[EMAIL:visit.booking@example.com]]"
+    },
+    {
+      "id": "dis-form-th-multifield-line",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]] ความพิการ: [[DISABILITY:ทางการเห็น]]",
+      "note": "README: multi-field line read field by field"
+    },
+    {
+      "id": "dis-form-json-en-hearing",
+      "text": "{\"guest\":\"room-14\",\"disability\":\"[[DISABILITY:hearing]]\"}",
+      "note": "README example"
+    },
+    {
+      "id": "dis-form-json-en-vision",
+      "text": "{\"disability\": \"[[DISABILITY:visual impairment]]\", \"seat\": \"12A\"}"
+    },
+    {
+      "id": "dis-form-json-en-mobility",
+      "text": "{\"id\":9931,\"disability\":\"[[DISABILITY:mobility]]\",\"assist\":true}"
+    },
+    {
+      "id": "dis-form-json-th-key",
+      "text": "{\"ความพิการ\":\"[[DISABILITY:ทางการได้ยิน]]\",\"ห้อง\":\"310\"}"
+    },
+    {
+      "id": "dis-form-json-type-key",
+      "text": "{\"disability_type\":\"[[DISABILITY:intellectual]]\",\"grade\":\"P2\"}"
+    },
+    {
+      "id": "dis-form-json-nested",
+      "text": "{\"customer\":{\"phone\":\"[[PHONE:081-765-4321]]\",\"profile\":{\"disability\":\"[[DISABILITY:autism]]\"}}}"
+    },
+    {
+      "id": "dis-form-json-bool-only",
+      "text": "{\"has_disability_card\":true,\"seat\":\"3B\"}",
+      "note": "boolean, no value to hide; should not be found"
+    },
+    {
+      "id": "dis-form-json-none",
+      "text": "{\"disability\":\"none\",\"seat\":\"3B\"}",
+      "note": "'none' in field; may be reported under 0.95 but not hidden"
+    },
+    { "id": "dis-form-kv-equals", "text": "disability=[[DISABILITY:deaf]]; room=410; nights=2" },
+    { "id": "dis-form-kv-colon-en", "text": "Disability: [[DISABILITY:Blind]]" },
+    {
+      "id": "dis-form-kv-special-needs-en",
+      "text": "Special needs: wheelchair user, [[DISABILITY:hearing impaired]]",
+      "note": "wheelchair is device use, hearing impaired is a disability"
+    },
+    {
+      "id": "dis-form-csv-header",
+      "text": "room,guest_count,disability,phone\n501,2,[[DISABILITY:hearing]],[[PHONE:092-345-6718]]\n502,1,,[[PHONE:089-123-4567]]"
+    },
+    {
+      "id": "dis-form-csv-th-header",
+      "text": "ลำดับ,โทร,ความพิการ\n1,[[PHONE:081-765-4321]],[[DISABILITY:ทางการเห็น]]\n2,[[PHONE:092-345-6718]],[[DISABILITY:ทางการเคลื่อนไหว]]"
+    },
+    {
+      "id": "dis-form-csv-tab",
+      "text": "room\tdisability\n301\t[[DISABILITY:ออทิสติก]]\n302\t[[DISABILITY:ดาวน์ซินโดรม]]"
+    },
+    {
+      "id": "dis-form-markdown-table",
+      "text": "| ห้อง | ความพิการ |\n|---|---|\n| 201 | [[DISABILITY:หูหนวก]] |"
+    },
+    {
+      "id": "dis-form-yaml",
+      "text": "guest:\n  room: 12\n  disability: [[DISABILITY:blind]]\n  meal: vegetarian"
+    },
+    {
+      "id": "dis-log-line-info",
+      "text": "2026-11-30T10:21:04Z INFO booking=99213 disability=[[DISABILITY:deaf]] assist=interpreter"
+    },
+    {
+      "id": "dis-log-line-th",
+      "text": "[INFO] ลูกค้าแจ้ง ความพิการ=[[DISABILITY:ทางการเห็น]] ขอเจ้าหน้าที่นำทาง ticket=44821"
+    },
+    {
+      "id": "dis-log-note-crm",
+      "text": "CRM note: ลูกค้ามีลูก[[DISABILITY:ออทิสติก]] ชอบโทรเวลา 10:00 ห้ามโทรหลัง 18:00"
+    },
+    {
+      "id": "dis-log-agent-summary",
+      "text": "สรุปเคส: ผู้ใช้บริการ[[DISABILITY:หูหนวก]] ติดต่อผ่านแชตเท่านั้น ปิดเคสแล้ว"
+    },
+    {
+      "id": "dis-log-assist-code",
+      "text": "SSR=WCHR note=pax [[DISABILITY:paraplegic]] seat 14C",
+      "note": "airline PNR style; WCHR code itself not must-find"
+    },
+    {
+      "id": "dis-log-url-param",
+      "text": "https://example.co.th/book?room=2&disability=[[DISABILITY:blind]]&nights=2"
+    },
+    {
+      "id": "dis-log-html-select",
+      "text": "<option value=\"hearing\" selected>[[DISABILITY:ทางการได้ยิน]]</option>",
+      "note": "selected option of a disability dropdown"
+    },
+    {
+      "id": "dis-form-quoted-reply",
+      "text": "> ผู้ใช้: ลูกสาว[[DISABILITY:ตาบอด]]ค่ะ\n> ผู้ดูแล: รับทราบค่ะ"
+    },
+    {
+      "id": "dis-form-survey-checkbox-unchecked",
+      "text": "[ ] ผู้พิการ  [x] ผู้สูงอายุ  [ ] หญิงตั้งครรภ์",
+      "note": "unchecked: not a person's disability"
+    }
+  ]
+}
