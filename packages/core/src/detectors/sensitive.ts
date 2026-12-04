@@ -184,9 +184,11 @@ interface Compiled {
   readonly lead: Node<number>
   readonly countedAfter: RegExp | undefined
   readonly countedBefore: RegExp | undefined
-  readonly news: readonly string[]
+  /** Any news word, as one pattern: read once for every term. */
+  readonly news: RegExp
   readonly asking: readonly string[]
-  readonly defines: readonly string[]
+  /** Any asking or defining word, as one pattern. */
+  readonly asks: RegExp
   readonly asked: readonly string[]
   readonly keys: readonly string[]
   readonly minorKeys: readonly string[]
@@ -206,8 +208,19 @@ const isSpace = (ch: string | undefined): boolean => ch === ' ' || ch === '\t'
  * Letters customers swap read alike: ASCII case, ็ and ้ (มะเร้ง), ณ and น
  * (เบาหวาณ), ศ ษ and ส (ซึมเสร้า). One character for one, so offsets hold.
  */
-const FOLD: Record<string, string> = { '้': '็', ณ: 'น', ศ: 'ส', ษ: 'ส' }
-const lower = (ch: string): string => (ch >= 'A' && ch <= 'Z' ? ch.toLowerCase() : (FOLD[ch] ?? ch))
+// A switch, not an object lookup: this runs for every character the tries read.
+const lower = (ch: string): string => {
+  switch (ch) {
+    case '้':
+      return '็'
+    case 'ณ':
+      return 'น'
+    case 'ศ':
+    case 'ษ':
+      return 'ส'
+  }
+  return ch >= 'A' && ch <= 'Z' ? ch.toLowerCase() : ch
+}
 
 function insert<T>(root: Node<T>, word: string, value: T, merge?: (a: T, b: T) => T): void {
   let node = root
@@ -252,6 +265,12 @@ function longest<T>(
 }
 
 const split = (list: string): string[] => list.split('|').filter((w) => w !== '')
+
+/** One pattern matching any of `words` as written; none matches nothing. */
+const anyOf = (words: readonly string[]): RegExp =>
+  words.length === 0
+    ? /(?!)/
+    : new RegExp(words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'))
 
 const compiled = new WeakMap<SensitiveLexicon, Compiled>()
 
@@ -324,9 +343,9 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     lead,
     countedAfter: counted ? new RegExp(`^ ?(?:${counted}) ?${number}`, 'i') : undefined,
     countedBefore: counted ? new RegExp(`(?:${counted}) ?${number} $`, 'i') : undefined,
-    news: split(lexicon.news),
+    news: anyOf(split(lexicon.news)),
     asking: split(lexicon.asking),
-    defines: split(lexicon.defines ?? ''),
+    asks: anyOf([...split(lexicon.asking), ...split(lexicon.defines ?? '')]),
     asked: split(lexicon.asked),
     keys: split(lexicon.keys),
     minorKeys: split(lexicon.minorKeys),
@@ -1047,16 +1066,9 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       for (const r of raws) {
         // A reply going out (a bot's answer, an article) explains a treatment;
         // only the person writing in says "ฟอกไตสัปดาห์ละ 3 ครั้งค่ะ" of themselves.
-        const forAnyone = r.forced && (ctx.boundary === 'outbound' || asksAfter(L, text, r.end))
-        readBack(
-          L.cuesBack,
-          text,
-          r.anchor,
-          r.e,
-          r.forced || (answering && !asksAfter(L, text, r.end)),
-          forAnyone,
-          asksAfter(L, text, r.end),
-        )
+        const asks = asksAfter(L, text, r.end)
+        const forAnyone = r.forced && (ctx.boundary === 'outbound' || asks)
+        readBack(L.cuesBack, text, r.anchor, r.e, r.forced || (answering && !asks), forAnyone, asks)
         // "ผู้ประกันตนรายนี้ขอเบิกค่าฟอกไต": the person opens the clause, and the
         // term says "has it" itself. A bare name there may be anything:
         // "ผมเป็นครูสอนวิชาพุทธศาสนา".
@@ -1069,17 +1081,23 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         // "พนักงานสมศรี ฝ่ายขาย นับถือศาสนาอิสลาม": words the list does not
         // know broke the chain between the person and "holds it", but the
         // sentence names a person, and nothing in it speaks against that.
-        if (!r.e.who && !r.e.generic && !r.e.neg && !r.e.hypo && !r.e.question) {
+        // The person may stand further back; "has it" must touch the term:
+        // "ผมเป็นครูสอนวิชาพุทธศาสนา" teaches it.
+        if (
+          !r.e.who &&
+          (r.e.state || r.forced) &&
+          !r.e.generic &&
+          !r.e.neg &&
+          !r.e.hypo &&
+          !r.e.question
+        ) {
           const bits = looseBack(L.cuesBack, text, r.anchor)
           if (
-            // The person may stand further back; "has it" must touch the term:
-            // "ผมเป็นครูสอนวิชาพุทธศาสนา" teaches it.
             ((bits & (WHO | TITLE)) !== 0 || ((bits & DOER) !== 0 && r.e.state)) &&
-            (r.e.state || r.forced) &&
             // "ผู้โดยสารที่ตั้งครรภ์…": those who, in a rule, are anyone.
             !text.startsWith('ที่', r.anchor - 3) &&
             (bits & LOOSE_AGAINST) === 0 &&
-            !asksAfter(L, text, r.end)
+            !asks
           ) {
             r.e.who = true
             r.e.state = true
@@ -1482,7 +1500,7 @@ function asksAfter(L: Compiled, text: string, end: number): boolean {
   const polite = /(ครับ|ค่ะ|ค่า|คับ|จ้า|จ้ะ|ฮะ)\s/.exec(rest)
   if (polite !== null) rest = rest.slice(0, polite.index)
   rest = rest.toLowerCase()
-  return [...L.asking, ...L.defines].some((w) => rest.includes(w))
+  return L.asks.test(rest)
 }
 
 /** News, statistics or advice in the same sentence: "ผู้ป่วยโควิด 500 ราย". */
@@ -1492,5 +1510,5 @@ function aboutNews(L: Compiled, text: string, r: Raw): boolean {
   let to = r.end
   while (to < text.length && to - r.end < 60 && !isHardStop(text, to)) to++
   const sentence = text.slice(from, to)
-  return L.news.some((w) => sentence.includes(w)) || /\d\s*ราย(?![ก-๎])/.test(sentence)
+  return L.news.test(sentence) || /\d\s*ราย(?![ก-๎])/.test(sentence)
 }
