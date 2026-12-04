@@ -1,34 +1,164 @@
 {
   "cases": [
-    { "id": "final-h-neg-31-denied-diabetes-low-sugar", "text": "ผมไม่ได้เป็นเบาหวานนะครับ แค่อยากได้ขนมน้ำตาลน้อยๆ", "boundary": "inbound", "note": "denied condition, 0.6 per README, not hidden at default" },
-    { "id": "final-h-neg-32-hypothetical-cancer-payout", "text": "ถ้าเป็นมะเร็งขึ้นมา ประกันตัวนี้จะจ่ายเท่าไหร่คะ", "boundary": "inbound", "note": "supposed condition, 0.6 per README" },
-    { "id": "final-h-neg-33-question-heart-outbound", "text": "คุณเป็นโรคหัวใจหรือเปล่าคะ จะได้จัดที่นั่งให้เหมาะสม", "boundary": "outbound", "note": "question, under threshold per README" },
-    { "id": "final-h-neg-34-headache-fever-delay", "text": "วันนี้ปวดหัวตัวร้อนนิดหน่อย ขอเลื่อนส่งของนะคะ", "boundary": "inbound", "note": "everyday illness, 0.85 per README" },
-    { "id": "final-h-neg-35-common-cold-hoarse", "text": "เป็นหวัดค่ะ เสียงเลยแหบ ขอโทษที่ตอบช้านะคะ", "boundary": "inbound", "note": "everyday illness, 0.85 per README" },
-    { "id": "final-h-neg-36-sick-leave-diarrhea", "text": "ลาป่วยวันนี้ครับ ท้องเสียหนักมาก ฝากพี่รับเรื่องลูกค้าแทน", "boundary": "inbound", "note": "sick leave, 0.85 per README" },
-    { "id": "final-h-neg-37-shrimp-allergy-order", "text": "ผมแพ้กุ้งครับ ช่วยไม่ใส่กุ้งในผัดไทยได้ไหม", "boundary": "inbound", "note": "food allergy, 0.85 per README" },
-    { "id": "final-h-neg-38-peanut-allergy-menu", "text": "แพ้ถั่วลิสงค่ะ ขอเมนูที่ไม่มีถั่วทุกชนิดนะคะ", "boundary": "inbound", "note": "food allergy, 0.85 per README" },
-    { "id": "final-h-neg-39-admitted-yesterday", "text": "แอดมิทที่ รพ. เมื่อวานค่ะ ตอนนี้กลับบ้านแล้ว ขอโทษที่หายไป", "boundary": "inbound", "note": "being admitted, 0.85 per README" },
-    { "id": "final-h-neg-40-vitamin-advert", "text": "กินวิตามินตัวนี้ช่วยลดความเสี่ยงโรคหัวใจและเบาหวานได้ สั่งเลยวันนี้ลด 30%", "boundary": "outbound" },
-    { "id": "final-h-neg-41-soup-recipe-bp", "text": "ซุปฟักทองสูตรนี้เหมาะกับคนคุมความดัน ทำง่ายใน 20 นาทีค่ะ", "boundary": "outbound" },
-    { "id": "final-h-neg-42-online-course-alzheimer", "text": "คอร์สออนไลน์ การดูแลผู้ป่วยอัลไซเมอร์สำหรับครอบครัว เปิดรับสมัครแล้ววันนี้", "boundary": "outbound" },
-    { "id": "final-h-neg-43-fear-of-needles", "text": "ตอนเด็กๆ ผมกลัวเข็มฉีดยามากเลยครับ ตอนนี้ก็ยังกลัวอยู่", "boundary": "inbound" },
-    { "id": "final-h-neg-44-quote-depression-share", "text": "คำคมวันนี้ 'ซึมเศร้าไม่ใช่ความอ่อนแอ' แชร์ต่อให้กำลังใจทุกคนนะคะ", "boundary": "outbound" },
-    { "id": "final-h-neg-45-drama-heroine-cancer", "text": "ละครเรื่องใหม่นางเอกเป็นมะเร็ง ร้องไห้ทั้งตอนเลยค่ะ", "boundary": "inbound", "note": "fictional character" },
-    { "id": "final-h-neg-46-sad-song-playlist", "text": "ขอลิงก์เพลย์ลิสต์เพลงซึมเศร้าฟังตอนฝนตกหน่อยค่ะ", "boundary": "inbound" },
-    { "id": "final-h-neg-47-menu-for-groups", "text": "พี่ๆ มีเมนูสำหรับคนทานมังสวิรัติและเมนูหวานน้อยไหมครับ", "boundary": "inbound" },
-    { "id": "final-h-neg-48-medical-cert-admin", "text": "ใบรับรองแพทย์ต้องใช้ตัวจริงหรือถ่ายเอกสารก็ได้คะ", "boundary": "inbound" },
-    { "id": "final-h-neg-49-annual-checkup-schedule", "text": "ตารางตรวจสุขภาพพนักงานประจำปี วันที่ 15 ธ.ค. ที่ห้องประชุมชั้น 3 งดอาหารหลังเที่ยงคืน", "boundary": "outbound" },
-    { "id": "final-h-neg-50-dentist-appointment", "text": "นัดหมอฟันพรุ่งนี้บ่ายสอง ใครจะไปด้วยไหมครับ", "boundary": "inbound" },
-    { "id": "final-h-neg-51-aids-day-campaign", "text": "วันเอดส์โลกนี้ร้านร่วมรณรงค์ แจกถุงยางอนามัยฟรีให้ผู้มาใช้บริการ", "boundary": "outbound" },
-    { "id": "final-h-neg-52-blood-drive-hr", "text": "สัปดาห์หน้าบริษัทมีกิจกรรมบริจาคเลือด ลงชื่อได้ที่ HR ภายในวันพุธ", "boundary": "outbound" },
-    { "id": "final-h-neg-53-idiom-headache-stock", "text": "ปวดหัวกับระบบสต็อกมากเลยครับ ช่วยรีเซ็ตให้หน่อย", "boundary": "inbound" },
-    { "id": "final-h-neg-54-idiom-shock-bill", "text": "ตกใจแทบช็อกเลยตอนเห็นยอดบิลค่าไฟเดือนนี้", "boundary": "inbound" },
-    { "id": "final-h-neg-55-idiom-heartbroken-branch", "text": "ใจสลายเลยที่ร้านปิดสาขาสยาม ไม่มีที่นัดเพื่อนแล้ว", "boundary": "inbound" },
-    { "id": "final-h-neg-56-idiom-stressed-work", "text": "เครียดจะบ้าแล้ว งานเยอะมาก ขอลดโควต้าหน่อยได้ไหมครับ", "boundary": "inbound" },
-    { "id": "final-h-neg-57-idiom-nervous-layoff", "text": "กลัวตกงานจนมือสั่นเลยพี่ ช่วยบอกที ว่าสัญญาต่ออีกไหม", "boundary": "inbound" },
-    { "id": "final-h-neg-58-fitness-class-ad", "text": "คลาสออกกำลังกายสำหรับผู้สูงอายุ ทุกเช้าวันอังคาร พฤหัส ที่สวนสุขภาพ ฟรี", "boundary": "outbound" },
-    { "id": "final-h-neg-59-pharmacy-hours", "text": "ร้านขายยาหน้าปากซอยปิดกี่โมงครับ จะแวะซื้อพลาสเตอร์", "boundary": "inbound" },
-    { "id": "final-h-neg-60-seminar-mental-health-day", "text": "ขอเชิญร่วมงานวันสุขภาพจิตโลก สัมมนาฟรีที่หอประชุมใหญ่ เวลา 13.00 น.", "boundary": "outbound" }
+    {
+      "id": "final-h-neg-31-denied-diabetes-low-sugar",
+      "text": "ผมไม่ได้เป็นเบาหวานนะครับ แค่อยากได้ขนมน้ำตาลน้อยๆ",
+      "boundary": "inbound",
+      "note": "denied condition, 0.6 per README, not hidden at default"
+    },
+    {
+      "id": "final-h-neg-32-hypothetical-cancer-payout",
+      "text": "ถ้าเป็นมะเร็งขึ้นมา ประกันตัวนี้จะจ่ายเท่าไหร่คะ",
+      "boundary": "inbound",
+      "note": "supposed condition, 0.6 per README"
+    },
+    {
+      "id": "final-h-neg-33-question-heart-outbound",
+      "text": "คุณเป็นโรคหัวใจหรือเปล่าคะ จะได้จัดที่นั่งให้เหมาะสม",
+      "boundary": "outbound",
+      "note": "question, under threshold per README"
+    },
+    {
+      "id": "final-h-neg-34-headache-fever-delay",
+      "text": "วันนี้ปวดหัวตัวร้อนนิดหน่อย ขอเลื่อนส่งของนะคะ",
+      "boundary": "inbound",
+      "note": "everyday illness, 0.85 per README"
+    },
+    {
+      "id": "final-h-neg-35-common-cold-hoarse",
+      "text": "เป็นหวัดค่ะ เสียงเลยแหบ ขอโทษที่ตอบช้านะคะ",
+      "boundary": "inbound",
+      "note": "everyday illness, 0.85 per README"
+    },
+    {
+      "id": "final-h-neg-36-sick-leave-diarrhea",
+      "text": "ลาป่วยวันนี้ครับ ท้องเสียหนักมาก ฝากพี่รับเรื่องลูกค้าแทน",
+      "boundary": "inbound",
+      "note": "sick leave, 0.85 per README"
+    },
+    {
+      "id": "final-h-neg-37-shrimp-allergy-order",
+      "text": "ผมแพ้กุ้งครับ ช่วยไม่ใส่กุ้งในผัดไทยได้ไหม",
+      "boundary": "inbound",
+      "note": "food allergy, 0.85 per README"
+    },
+    {
+      "id": "final-h-neg-38-peanut-allergy-menu",
+      "text": "แพ้ถั่วลิสงค่ะ ขอเมนูที่ไม่มีถั่วทุกชนิดนะคะ",
+      "boundary": "inbound",
+      "note": "food allergy, 0.85 per README"
+    },
+    {
+      "id": "final-h-neg-39-admitted-yesterday",
+      "text": "แอดมิทที่ รพ. เมื่อวานค่ะ ตอนนี้กลับบ้านแล้ว ขอโทษที่หายไป",
+      "boundary": "inbound",
+      "note": "being admitted, 0.85 per README"
+    },
+    {
+      "id": "final-h-neg-40-vitamin-advert",
+      "text": "กินวิตามินตัวนี้ช่วยลดความเสี่ยงโรคหัวใจและเบาหวานได้ สั่งเลยวันนี้ลด 30%",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-41-soup-recipe-bp",
+      "text": "ซุปฟักทองสูตรนี้เหมาะกับคนคุมความดัน ทำง่ายใน 20 นาทีค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-42-online-course-alzheimer",
+      "text": "คอร์สออนไลน์ การดูแลผู้ป่วยอัลไซเมอร์สำหรับครอบครัว เปิดรับสมัครแล้ววันนี้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-43-fear-of-needles",
+      "text": "ตอนเด็กๆ ผมกลัวเข็มฉีดยามากเลยครับ ตอนนี้ก็ยังกลัวอยู่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-44-quote-depression-share",
+      "text": "คำคมวันนี้ 'ซึมเศร้าไม่ใช่ความอ่อนแอ' แชร์ต่อให้กำลังใจทุกคนนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-45-drama-heroine-cancer",
+      "text": "ละครเรื่องใหม่นางเอกเป็นมะเร็ง ร้องไห้ทั้งตอนเลยค่ะ",
+      "boundary": "inbound",
+      "note": "fictional character"
+    },
+    {
+      "id": "final-h-neg-46-sad-song-playlist",
+      "text": "ขอลิงก์เพลย์ลิสต์เพลงซึมเศร้าฟังตอนฝนตกหน่อยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-47-menu-for-groups",
+      "text": "พี่ๆ มีเมนูสำหรับคนทานมังสวิรัติและเมนูหวานน้อยไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-48-medical-cert-admin",
+      "text": "ใบรับรองแพทย์ต้องใช้ตัวจริงหรือถ่ายเอกสารก็ได้คะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-49-annual-checkup-schedule",
+      "text": "ตารางตรวจสุขภาพพนักงานประจำปี วันที่ 15 ธ.ค. ที่ห้องประชุมชั้น 3 งดอาหารหลังเที่ยงคืน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-50-dentist-appointment",
+      "text": "นัดหมอฟันพรุ่งนี้บ่ายสอง ใครจะไปด้วยไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-51-aids-day-campaign",
+      "text": "วันเอดส์โลกนี้ร้านร่วมรณรงค์ แจกถุงยางอนามัยฟรีให้ผู้มาใช้บริการ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-52-blood-drive-hr",
+      "text": "สัปดาห์หน้าบริษัทมีกิจกรรมบริจาคเลือด ลงชื่อได้ที่ HR ภายในวันพุธ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-53-idiom-headache-stock",
+      "text": "ปวดหัวกับระบบสต็อกมากเลยครับ ช่วยรีเซ็ตให้หน่อย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-54-idiom-shock-bill",
+      "text": "ตกใจแทบช็อกเลยตอนเห็นยอดบิลค่าไฟเดือนนี้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-55-idiom-heartbroken-branch",
+      "text": "ใจสลายเลยที่ร้านปิดสาขาสยาม ไม่มีที่นัดเพื่อนแล้ว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-56-idiom-stressed-work",
+      "text": "เครียดจะบ้าแล้ว งานเยอะมาก ขอลดโควต้าหน่อยได้ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-57-idiom-nervous-layoff",
+      "text": "กลัวตกงานจนมือสั่นเลยพี่ ช่วยบอกที ว่าสัญญาต่ออีกไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-58-fitness-class-ad",
+      "text": "คลาสออกกำลังกายสำหรับผู้สูงอายุ ทุกเช้าวันอังคาร พฤหัส ที่สวนสุขภาพ ฟรี",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-59-pharmacy-hours",
+      "text": "ร้านขายยาหน้าปากซอยปิดกี่โมงครับ จะแวะซื้อพลาสเตอร์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-60-seminar-mental-health-day",
+      "text": "ขอเชิญร่วมงานวันสุขภาพจิตโลก สัมมนาฟรีที่หอประชุมใหญ่ เวลา 13.00 น.",
+      "boundary": "outbound"
+    }
   ]
 }

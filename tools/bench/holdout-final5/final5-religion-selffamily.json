@@ -1,33 +1,117 @@
 {
   "cases": [
-    { "id": "final5-rs-self-protestant-sunday-leave", "text": "ผมเป็น[[RELIGION:โปรเตสแตนต์]]ครับ ขอลาเช้าวันอาทิตย์ไปนมัสการที่โบสถ์ได้ไหม" },
-    { "id": "final5-rs-self-sikh-turban-helmet", "text": "หนูนับถือ[[RELIGION:ศาสนาซิกข์]]ค่ะ ขอใส่ผ้าโพกหัวแทนหมวกนิรภัยได้ไหมคะ" },
-    { "id": "final5-rs-sister-shia-ashura", "text": "พี่สาวเป็น[[RELIGION:ชีอะห์]]ค่ะ ช่วงอาชูรอจะไม่ร่วมงานเลี้ยง" },
-    { "id": "final5-rs-neighbour-jewish-sabbath", "text": "เพื่อนบ้านนับถือ[[RELIGION:ศาสนายิว]]ครับ เย็นวันศุกร์ถึงเย็นวันเสาร์ไม่รับสายเลย" },
-    { "id": "final5-rs-wife-buddhist-self-christian-wedding", "text": "ภรรยาผมเป็น[[RELIGION:ชาวพุทธ]]ครับ แต่ตัวผมนับถือ[[RELIGION:ศาสนาคริสต์]] เลยอยากจัดพิธีสองแบบ" },
-    { "id": "final5-rs-gf-muslim-restaurant-pick", "text": "แฟนหนูเป็น[[RELIGION:มุสลิม]]ค่ะ เลยอยากหาร้านที่ไม่มีหมูในครัวเลย" },
-    { "id": "final5-rs-aunt-nun-convent", "text": "ป้าผมเป็น[[RELIGION:ซิสเตอร์]]อยู่คอนแวนต์ที่เชียงใหม่ครับ จะไปเยี่ยมช่วงปีใหม่" },
-    { "id": "final5-rs-uncle-monk-thirty-rains", "text": "หลวงลุงผม[[RELIGION:บวช]]มา 30 พรรษาแล้วครับ ตอนนี้อยู่วัดป่า" },
-    { "id": "final5-rs-brother-novice-summer", "text": "น้องชายเพิ่ง[[RELIGION:บวชเณร]]ค่ะ ช่วงปิดเทอม คงไม่ได้ไปเที่ยวกับครอบครัว" },
-    { "id": "final5-rs-uncle-priest-mass-schedule", "text": "ลุงเป็น[[RELIGION:บาทหลวง]]ค่ะ ขอจัดคิวงานเลี้ยงหลังมิสซาเย็น" },
-    { "id": "final5-rs-self-no-religion-class", "text": "ผม[[RELIGION:ไม่มีศาสนา]]ครับ ขอยกเว้นกิจกรรมสวดมนต์ตอนเช้าได้ไหม" },
-    { "id": "final5-rs-en-wife-hindu-temple-trip", "text": "My wife is [[RELIGION:Hindu]], so we'd like a vegetarian-only menu during Navratri." },
-    { "id": "final5-rs-en-self-jewish-kosher", "text": "I'm [[RELIGION:Jewish]] and keep kosher, is there a sealed meal option on this flight?" },
-    { "id": "final5-rs-en-mom-adventist-saturday", "text": "My mom is [[RELIGION:Seventh-day Adventist]], she can't attend appointments on Saturdays." },
-    { "id": "final5-rs-husband-mormon-coffee", "text": "สามีเป็น[[RELIGION:มอร์มอน]]ค่ะ เลยไม่ดื่มกาแฟกับชา ขอเมนูเครื่องดื่มอื่นด้วย" },
-    { "id": "final5-rs-grandpa-taoist-incense", "text": "ปู่ผมนับถือ[[RELIGION:ลัทธิเต๋า]]ครับ ท่านอยากให้จัดห้องมีที่จุดธูปหน้าหิ้ง" },
-    { "id": "final5-rs-granny-brahmin-hindu", "text": "คุณยายนับถือ[[RELIGION:ศาสนาพราหมณ์-ฮินดู]]ค่ะ ท่านไปทำพิธีที่เทวสถานทุกวันพฤหัส" },
-    { "id": "final5-rs-daughter-converted-christian", "text": "ลูกสาวผมเข้ารีต[[RELIGION:ศาสนาคริสต์]]เมื่อปีที่แล้วครับ ตอนนี้ไม่ร่วมไหว้บรรพบุรุษกับญาติ" },
-    { "id": "final5-rs-self-converted-islam", "text": "ผมเพิ่งเปลี่ยนมานับถือ[[RELIGION:อิสลาม]]ครับ ยังต้องเรียนรู้เรื่องการละหมาดอีกเยอะ" },
-    { "id": "final5-rs-friend-atheist-mix", "text": "เพื่อนสนิทผมเป็น[[RELIGION:atheist]]ครับ เลยไม่อยากให้ใช้ห้องที่มีหิ้งพระ" },
-    { "id": "final5-rs-neighbour-imam-mosque-village", "text": "คุณลุงสมศักดิ์เป็น[[RELIGION:อิหม่าม]]ประจำหมู่บ้านค่ะ ใครมีเรื่องศาสนาก็ไปหาท่าน" },
-    { "id": "final5-rs-teacher-bahai", "text": "คุณครูอรุณนับถือ[[RELIGION:ศาสนาบาไฮ]]ค่ะ ท่านมีวันหยุดทางศาสนาที่ไม่ตรงกับปฏิทินโรงเรียน" },
-    { "id": "final5-rs-self-christian-weekly-church", "text": "หนูไปโบสถ์ทุกอาทิตย์ค่ะ หนูเป็น[[RELIGION:คริสเตียน]]ตั้งแต่เกิด ขอไม่ลงงานเช้าวันอาทิตย์นะคะ" },
-    { "id": "final5-rs-self-mahayana", "text": "ฉันนับถือ[[RELIGION:พุทธมหายาน]]ค่ะ กินเจตลอดช่วงเทศกาล ขอร้านที่เป็นเจแท้" },
-    { "id": "final5-rs-adoptive-father-monk", "text": "พ่อบุญธรรมของผมเป็น[[RELIGION:พระสงฆ์]]ครับ ท่านอุปการะผมมาตั้งแต่เด็ก" },
-    { "id": "final5-rs-neg-generic-buddhist-wanphra", "text": "คนที่นับถือศาสนาพุทธควรทำบุญตักบาตรวันพระไหมคะ มีขั้นตอนยังไง" },
-    { "id": "final5-rs-neg-denial-not-muslim-halal", "text": "ผมไม่ใช่มุสลิมครับ ไม่ต้องเตรียมอาหารฮาลาลก็ได้" },
-    { "id": "final5-rs-neg-halal-restaurant-silom", "text": "ร้านอาหารฮาลาลแถวสีลมมีที่ไหนบ้างคะ อยากพาลูกค้าไปเลี้ยง" },
+    {
+      "id": "final5-rs-self-protestant-sunday-leave",
+      "text": "ผมเป็น[[RELIGION:โปรเตสแตนต์]]ครับ ขอลาเช้าวันอาทิตย์ไปนมัสการที่โบสถ์ได้ไหม"
+    },
+    {
+      "id": "final5-rs-self-sikh-turban-helmet",
+      "text": "หนูนับถือ[[RELIGION:ศาสนาซิกข์]]ค่ะ ขอใส่ผ้าโพกหัวแทนหมวกนิรภัยได้ไหมคะ"
+    },
+    {
+      "id": "final5-rs-sister-shia-ashura",
+      "text": "พี่สาวเป็น[[RELIGION:ชีอะห์]]ค่ะ ช่วงอาชูรอจะไม่ร่วมงานเลี้ยง"
+    },
+    {
+      "id": "final5-rs-neighbour-jewish-sabbath",
+      "text": "เพื่อนบ้านนับถือ[[RELIGION:ศาสนายิว]]ครับ เย็นวันศุกร์ถึงเย็นวันเสาร์ไม่รับสายเลย"
+    },
+    {
+      "id": "final5-rs-wife-buddhist-self-christian-wedding",
+      "text": "ภรรยาผมเป็น[[RELIGION:ชาวพุทธ]]ครับ แต่ตัวผมนับถือ[[RELIGION:ศาสนาคริสต์]] เลยอยากจัดพิธีสองแบบ"
+    },
+    {
+      "id": "final5-rs-gf-muslim-restaurant-pick",
+      "text": "แฟนหนูเป็น[[RELIGION:มุสลิม]]ค่ะ เลยอยากหาร้านที่ไม่มีหมูในครัวเลย"
+    },
+    {
+      "id": "final5-rs-aunt-nun-convent",
+      "text": "ป้าผมเป็น[[RELIGION:ซิสเตอร์]]อยู่คอนแวนต์ที่เชียงใหม่ครับ จะไปเยี่ยมช่วงปีใหม่"
+    },
+    {
+      "id": "final5-rs-uncle-monk-thirty-rains",
+      "text": "หลวงลุงผม[[RELIGION:บวช]]มา 30 พรรษาแล้วครับ ตอนนี้อยู่วัดป่า"
+    },
+    {
+      "id": "final5-rs-brother-novice-summer",
+      "text": "น้องชายเพิ่ง[[RELIGION:บวชเณร]]ค่ะ ช่วงปิดเทอม คงไม่ได้ไปเที่ยวกับครอบครัว"
+    },
+    {
+      "id": "final5-rs-uncle-priest-mass-schedule",
+      "text": "ลุงเป็น[[RELIGION:บาทหลวง]]ค่ะ ขอจัดคิวงานเลี้ยงหลังมิสซาเย็น"
+    },
+    {
+      "id": "final5-rs-self-no-religion-class",
+      "text": "ผม[[RELIGION:ไม่มีศาสนา]]ครับ ขอยกเว้นกิจกรรมสวดมนต์ตอนเช้าได้ไหม"
+    },
+    {
+      "id": "final5-rs-en-wife-hindu-temple-trip",
+      "text": "My wife is [[RELIGION:Hindu]], so we'd like a vegetarian-only menu during Navratri."
+    },
+    {
+      "id": "final5-rs-en-self-jewish-kosher",
+      "text": "I'm [[RELIGION:Jewish]] and keep kosher, is there a sealed meal option on this flight?"
+    },
+    {
+      "id": "final5-rs-en-mom-adventist-saturday",
+      "text": "My mom is [[RELIGION:Seventh-day Adventist]], she can't attend appointments on Saturdays."
+    },
+    {
+      "id": "final5-rs-husband-mormon-coffee",
+      "text": "สามีเป็น[[RELIGION:มอร์มอน]]ค่ะ เลยไม่ดื่มกาแฟกับชา ขอเมนูเครื่องดื่มอื่นด้วย"
+    },
+    {
+      "id": "final5-rs-grandpa-taoist-incense",
+      "text": "ปู่ผมนับถือ[[RELIGION:ลัทธิเต๋า]]ครับ ท่านอยากให้จัดห้องมีที่จุดธูปหน้าหิ้ง"
+    },
+    {
+      "id": "final5-rs-granny-brahmin-hindu",
+      "text": "คุณยายนับถือ[[RELIGION:ศาสนาพราหมณ์-ฮินดู]]ค่ะ ท่านไปทำพิธีที่เทวสถานทุกวันพฤหัส"
+    },
+    {
+      "id": "final5-rs-daughter-converted-christian",
+      "text": "ลูกสาวผมเข้ารีต[[RELIGION:ศาสนาคริสต์]]เมื่อปีที่แล้วครับ ตอนนี้ไม่ร่วมไหว้บรรพบุรุษกับญาติ"
+    },
+    {
+      "id": "final5-rs-self-converted-islam",
+      "text": "ผมเพิ่งเปลี่ยนมานับถือ[[RELIGION:อิสลาม]]ครับ ยังต้องเรียนรู้เรื่องการละหมาดอีกเยอะ"
+    },
+    {
+      "id": "final5-rs-friend-atheist-mix",
+      "text": "เพื่อนสนิทผมเป็น[[RELIGION:atheist]]ครับ เลยไม่อยากให้ใช้ห้องที่มีหิ้งพระ"
+    },
+    {
+      "id": "final5-rs-neighbour-imam-mosque-village",
+      "text": "คุณลุงสมศักดิ์เป็น[[RELIGION:อิหม่าม]]ประจำหมู่บ้านค่ะ ใครมีเรื่องศาสนาก็ไปหาท่าน"
+    },
+    {
+      "id": "final5-rs-teacher-bahai",
+      "text": "คุณครูอรุณนับถือ[[RELIGION:ศาสนาบาไฮ]]ค่ะ ท่านมีวันหยุดทางศาสนาที่ไม่ตรงกับปฏิทินโรงเรียน"
+    },
+    {
+      "id": "final5-rs-self-christian-weekly-church",
+      "text": "หนูไปโบสถ์ทุกอาทิตย์ค่ะ หนูเป็น[[RELIGION:คริสเตียน]]ตั้งแต่เกิด ขอไม่ลงงานเช้าวันอาทิตย์นะคะ"
+    },
+    {
+      "id": "final5-rs-self-mahayana",
+      "text": "ฉันนับถือ[[RELIGION:พุทธมหายาน]]ค่ะ กินเจตลอดช่วงเทศกาล ขอร้านที่เป็นเจแท้"
+    },
+    {
+      "id": "final5-rs-adoptive-father-monk",
+      "text": "พ่อบุญธรรมของผมเป็น[[RELIGION:พระสงฆ์]]ครับ ท่านอุปการะผมมาตั้งแต่เด็ก"
+    },
+    {
+      "id": "final5-rs-neg-generic-buddhist-wanphra",
+      "text": "คนที่นับถือศาสนาพุทธควรทำบุญตักบาตรวันพระไหมคะ มีขั้นตอนยังไง"
+    },
+    {
+      "id": "final5-rs-neg-denial-not-muslim-halal",
+      "text": "ผมไม่ใช่มุสลิมครับ ไม่ต้องเตรียมอาหารฮาลาลก็ได้"
+    },
+    {
+      "id": "final5-rs-neg-halal-restaurant-silom",
+      "text": "ร้านอาหารฮาลาลแถวสีลมมีที่ไหนบ้างคะ อยากพาลูกค้าไปเลี้ยง"
+    },
     { "id": "final5-rs-neg-temple-hours", "text": "วัดโพธิ์เปิดกี่โมงครับ ค่าเข้าชมคนไทยฟรีไหม" },
     { "id": "final5-rs-neg-christmas-sale", "text": "เทศกาลคริสต์มาสปีนี้ร้านมีโปรลดราคาอะไรบ้างคะ" }
   ]

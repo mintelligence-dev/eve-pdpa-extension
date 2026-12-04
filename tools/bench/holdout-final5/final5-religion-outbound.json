@@ -1,30 +1,134 @@
 {
   "cases": [
-    { "id": "final5-ro-bot-ack-wife-muslim-meal", "boundary": "outbound", "text": "รับทราบค่ะ ภรรยาคุณเป็น[[RELIGION:มุสลิม]] ทางเราจะจัดอาหารฮาลาลและห้องที่มีทิศกิบลัตให้นะคะ" },
-    { "id": "final5-ro-staff-note-guest-buddhist-monk", "boundary": "outbound", "text": "โน้ตรีเซพชัน: แขกห้อง 508 เป็น[[RELIGION:พระสงฆ์]] ห้ามจัดห้องติดสระและงดเครื่องดื่มแอลกอฮอล์ในมินิบาร์" },
-    { "id": "final5-ro-hr-note-employee-sabbath", "boundary": "outbound", "text": "หมายเหตุฝ่ายบุคคล: พนักงานคนนี้นับถือ[[RELIGION:ศาสนายิว]] ไม่จัดกะวันเสาร์" },
-    { "id": "final5-ro-school-office-note-student-jw", "boundary": "outbound", "text": "แจ้งครูประจำชั้น: ผู้ปกครองของนักเรียนเลขที่ 22 เป็น[[RELIGION:พยานพระยะโฮวา]] ไม่ร่วมกิจกรรมวันเกิดและงานลอยกระทง" },
-    { "id": "final5-ro-bot-reply-hindu-festival-flowers", "boundary": "outbound", "text": "ขอบคุณที่แจ้งค่ะ เนื่องจากคุณนับถือ[[RELIGION:ศาสนาฮินดู]] เราจะเตรียมดอกดาวเรืองสำหรับเทศกาลดิวาลีไว้ให้นะคะ" },
-    { "id": "final5-ro-en-staff-note-passenger-kosher", "boundary": "outbound", "text": "Note for cabin crew: passenger in 22A is [[RELIGION:Jewish]] and ordered a kosher meal." },
-    { "id": "final5-ro-en-bot-your-mom-catholic", "boundary": "outbound", "text": "Thank you for telling us your mom is [[RELIGION:Catholic]]. We will check if the Sunday mass time fits the tour schedule." },
-    { "id": "final5-ro-cs-agent-note-customer-christian-refuse-lottery", "boundary": "outbound", "text": "บันทึกแอดมิน: ลูกค้าเป็น[[RELIGION:คริสเตียน]]เคร่งครัด ไม่ต้องเสนอสลากหรือกิจกรรมพนัน" },
-    { "id": "final5-ro-hospital-note-patient-imam", "boundary": "outbound", "text": "แจ้งทีมพยาบาล: ผู้ป่วยเตียง 14 เป็น[[RELIGION:อิหม่าม]] ขอให้จัดเวลาละหมาดและแยกพื้นที่ให้ด้วย" },
-    { "id": "final5-ro-bank-staff-note-customer-nun", "boundary": "outbound", "text": "สาขาโปรดทราบ: ลูกค้ารายนี้เป็น[[RELIGION:แม่ชี]] ไม่ใช้ลายเซ็นแบบเต็มชื่อเดิม ให้ใช้ฉายาในเอกสาร" },
-    { "id": "final5-ro-tour-leader-brief-group-muslim", "boundary": "outbound", "text": "บรีฟหัวหน้าทัวร์: สมาชิก 6 ท่านเป็น[[RELIGION:มุสลิม]] เลือกร้านฮาลาลและจอดรถให้ละหมาดบ่ายสองครั้ง" },
-    { "id": "final5-ro-daycare-note-toddler-family-sikh", "boundary": "outbound", "text": "ฝ่ายศูนย์เด็กเล็ก: ครอบครัวน้องเป็น[[RELIGION:ซิกข์]] ไม่ตัดผมเด็ก ห้ามแนะนำให้ไปร้านตัดผม" },
-    { "id": "final5-ro-hr-offer-letter-note-atheist-oath", "boundary": "outbound", "text": "ฝ่ายบุคคลแจ้ง: พนักงานใหม่เป็น[[RELIGION:ผู้ไม่นับถือศาสนา]] ขออนุญาตไม่ร่วมพิธีสวดมนต์เช้าวันจันทร์" },
-    { "id": "final5-ro-hotel-housekeeping-note-guest-buddhist-altar", "boundary": "outbound", "text": "แม่บ้านโปรดทราบ: แขกห้อง 612 นับถือ[[RELIGION:พุทธ]] มีหิ้งพระส่วนตัว ห้ามย้ายของบนหิ้ง" },
-    { "id": "final5-ro-bot-confirm-son-ordained", "boundary": "outbound", "text": "ยินดีด้วยนะคะที่ลูกชายคุณ[[RELIGION:บวช]]ครั้งนี้ ทางเราจะให้ส่วนลดชุดไทยสำหรับงานอุปสมบทค่ะ" },
-    { "id": "final5-ro-neg-bot-explain-halal-meaning", "boundary": "outbound", "text": "คำว่า ฮาลาล แปลว่า สิ่งที่ได้รับอนุญาตตามหลักศาสนาอิสลาม ใช้กับอาหาร เครื่องดื่ม และผลิตภัณฑ์ต่างๆ" },
-    { "id": "final5-ro-neg-bot-temple-visit-rules", "boundary": "outbound", "text": "การเข้าชมวัด ขอให้แต่งกายสุภาพ ไม่สวมกางเกงขาสั้นและเสื้อแขนกุด ถอดรองเท้าก่อนเข้าอาคาร" },
-    { "id": "final5-ro-neg-bot-festival-store-hours", "boundary": "outbound", "text": "ช่วงวันคริสต์มาสและปีใหม่ร้านเปิดตามปกติ 10:00-21:00 น. ยกเว้นวันที่ 25 ธ.ค. ปิดเวลา 18:00 น." },
-    { "id": "final5-ro-neg-bot-article-buddhism-teaching", "boundary": "outbound", "text": "ศาสนาพุทธสอนเรื่องอริยสัจ 4 คือ ทุกข์ สมุทัย นิโรธ มรรค เป็นหลักคำสอนสำคัญที่ใช้ดับทุกข์" },
-    { "id": "final5-ro-neg-bot-islamic-bank-product", "boundary": "outbound", "text": "ธนาคารอิสลามแห่งประเทศไทยมีบัญชีออมทรัพย์ที่ไม่มีดอกเบี้ย สอบถามที่สาขาใกล้บ้านได้ค่ะ" },
-    { "id": "final5-ro-neg-bot-news-pope-visit", "boundary": "outbound", "text": "สมเด็จพระสันตะปาปาเสด็จเยือนประเทศไทยอย่างเป็นทางการ มีผู้ร่วมต้อนรับหลายหมื่นคนที่สนามกีฬา" },
-    { "id": "final5-ro-neg-bot-school-name-saint", "boundary": "outbound", "text": "โรงเรียนเซนต์โยเซฟคอนเวนต์เปิดรับสมัครนักเรียนใหม่ ตั้งแต่วันที่ 1 ธ.ค. เป็นต้นไป" },
-    { "id": "final5-ro-neg-bot-ask-religion-form", "boundary": "outbound", "text": "หากต้องการอาหารตามหลักศาสนาหรือห้องละหมาด กรุณาแจ้งเจ้าหน้าที่ล่วงหน้า 3 วันนะคะ" },
-    { "id": "final5-ro-neg-bot-ramadan-promo", "boundary": "outbound", "text": "โปรโมชันรอมฎอน ซื้อเสื้อผ้าครบ 1,500 บาท รับฟรีผ้าคลุมศีรษะ 1 ผืน ถึงวันที่ 30 มี.ค." },
-    { "id": "final5-ro-neg-bot-meditation-course", "boundary": "outbound", "text": "คอร์สปฏิบัติธรรมสุดสัปดาห์ที่วัดสวนโมกข์ เปิดรับสมัครแล้ว ทุกศาสนาเข้าร่วมได้" },
-    { "id": "final5-ro-neg-bot-denial-not-buddhist-form", "boundary": "outbound", "text": "ขออภัยค่ะ ระบบไม่เก็บข้อมูลศาสนาของลูกค้า หากกรอกในช่องหมายเหตุ ทางเราจะลบให้ทันที" }
+    {
+      "id": "final5-ro-bot-ack-wife-muslim-meal",
+      "boundary": "outbound",
+      "text": "รับทราบค่ะ ภรรยาคุณเป็น[[RELIGION:มุสลิม]] ทางเราจะจัดอาหารฮาลาลและห้องที่มีทิศกิบลัตให้นะคะ"
+    },
+    {
+      "id": "final5-ro-staff-note-guest-buddhist-monk",
+      "boundary": "outbound",
+      "text": "โน้ตรีเซพชัน: แขกห้อง 508 เป็น[[RELIGION:พระสงฆ์]] ห้ามจัดห้องติดสระและงดเครื่องดื่มแอลกอฮอล์ในมินิบาร์"
+    },
+    {
+      "id": "final5-ro-hr-note-employee-sabbath",
+      "boundary": "outbound",
+      "text": "หมายเหตุฝ่ายบุคคล: พนักงานคนนี้นับถือ[[RELIGION:ศาสนายิว]] ไม่จัดกะวันเสาร์"
+    },
+    {
+      "id": "final5-ro-school-office-note-student-jw",
+      "boundary": "outbound",
+      "text": "แจ้งครูประจำชั้น: ผู้ปกครองของนักเรียนเลขที่ 22 เป็น[[RELIGION:พยานพระยะโฮวา]] ไม่ร่วมกิจกรรมวันเกิดและงานลอยกระทง"
+    },
+    {
+      "id": "final5-ro-bot-reply-hindu-festival-flowers",
+      "boundary": "outbound",
+      "text": "ขอบคุณที่แจ้งค่ะ เนื่องจากคุณนับถือ[[RELIGION:ศาสนาฮินดู]] เราจะเตรียมดอกดาวเรืองสำหรับเทศกาลดิวาลีไว้ให้นะคะ"
+    },
+    {
+      "id": "final5-ro-en-staff-note-passenger-kosher",
+      "boundary": "outbound",
+      "text": "Note for cabin crew: passenger in 22A is [[RELIGION:Jewish]] and ordered a kosher meal."
+    },
+    {
+      "id": "final5-ro-en-bot-your-mom-catholic",
+      "boundary": "outbound",
+      "text": "Thank you for telling us your mom is [[RELIGION:Catholic]]. We will check if the Sunday mass time fits the tour schedule."
+    },
+    {
+      "id": "final5-ro-cs-agent-note-customer-christian-refuse-lottery",
+      "boundary": "outbound",
+      "text": "บันทึกแอดมิน: ลูกค้าเป็น[[RELIGION:คริสเตียน]]เคร่งครัด ไม่ต้องเสนอสลากหรือกิจกรรมพนัน"
+    },
+    {
+      "id": "final5-ro-hospital-note-patient-imam",
+      "boundary": "outbound",
+      "text": "แจ้งทีมพยาบาล: ผู้ป่วยเตียง 14 เป็น[[RELIGION:อิหม่าม]] ขอให้จัดเวลาละหมาดและแยกพื้นที่ให้ด้วย"
+    },
+    {
+      "id": "final5-ro-bank-staff-note-customer-nun",
+      "boundary": "outbound",
+      "text": "สาขาโปรดทราบ: ลูกค้ารายนี้เป็น[[RELIGION:แม่ชี]] ไม่ใช้ลายเซ็นแบบเต็มชื่อเดิม ให้ใช้ฉายาในเอกสาร"
+    },
+    {
+      "id": "final5-ro-tour-leader-brief-group-muslim",
+      "boundary": "outbound",
+      "text": "บรีฟหัวหน้าทัวร์: สมาชิก 6 ท่านเป็น[[RELIGION:มุสลิม]] เลือกร้านฮาลาลและจอดรถให้ละหมาดบ่ายสองครั้ง"
+    },
+    {
+      "id": "final5-ro-daycare-note-toddler-family-sikh",
+      "boundary": "outbound",
+      "text": "ฝ่ายศูนย์เด็กเล็ก: ครอบครัวน้องเป็น[[RELIGION:ซิกข์]] ไม่ตัดผมเด็ก ห้ามแนะนำให้ไปร้านตัดผม"
+    },
+    {
+      "id": "final5-ro-hr-offer-letter-note-atheist-oath",
+      "boundary": "outbound",
+      "text": "ฝ่ายบุคคลแจ้ง: พนักงานใหม่เป็น[[RELIGION:ผู้ไม่นับถือศาสนา]] ขออนุญาตไม่ร่วมพิธีสวดมนต์เช้าวันจันทร์"
+    },
+    {
+      "id": "final5-ro-hotel-housekeeping-note-guest-buddhist-altar",
+      "boundary": "outbound",
+      "text": "แม่บ้านโปรดทราบ: แขกห้อง 612 นับถือ[[RELIGION:พุทธ]] มีหิ้งพระส่วนตัว ห้ามย้ายของบนหิ้ง"
+    },
+    {
+      "id": "final5-ro-bot-confirm-son-ordained",
+      "boundary": "outbound",
+      "text": "ยินดีด้วยนะคะที่ลูกชายคุณ[[RELIGION:บวช]]ครั้งนี้ ทางเราจะให้ส่วนลดชุดไทยสำหรับงานอุปสมบทค่ะ"
+    },
+    {
+      "id": "final5-ro-neg-bot-explain-halal-meaning",
+      "boundary": "outbound",
+      "text": "คำว่า ฮาลาล แปลว่า สิ่งที่ได้รับอนุญาตตามหลักศาสนาอิสลาม ใช้กับอาหาร เครื่องดื่ม และผลิตภัณฑ์ต่างๆ"
+    },
+    {
+      "id": "final5-ro-neg-bot-temple-visit-rules",
+      "boundary": "outbound",
+      "text": "การเข้าชมวัด ขอให้แต่งกายสุภาพ ไม่สวมกางเกงขาสั้นและเสื้อแขนกุด ถอดรองเท้าก่อนเข้าอาคาร"
+    },
+    {
+      "id": "final5-ro-neg-bot-festival-store-hours",
+      "boundary": "outbound",
+      "text": "ช่วงวันคริสต์มาสและปีใหม่ร้านเปิดตามปกติ 10:00-21:00 น. ยกเว้นวันที่ 25 ธ.ค. ปิดเวลา 18:00 น."
+    },
+    {
+      "id": "final5-ro-neg-bot-article-buddhism-teaching",
+      "boundary": "outbound",
+      "text": "ศาสนาพุทธสอนเรื่องอริยสัจ 4 คือ ทุกข์ สมุทัย นิโรธ มรรค เป็นหลักคำสอนสำคัญที่ใช้ดับทุกข์"
+    },
+    {
+      "id": "final5-ro-neg-bot-islamic-bank-product",
+      "boundary": "outbound",
+      "text": "ธนาคารอิสลามแห่งประเทศไทยมีบัญชีออมทรัพย์ที่ไม่มีดอกเบี้ย สอบถามที่สาขาใกล้บ้านได้ค่ะ"
+    },
+    {
+      "id": "final5-ro-neg-bot-news-pope-visit",
+      "boundary": "outbound",
+      "text": "สมเด็จพระสันตะปาปาเสด็จเยือนประเทศไทยอย่างเป็นทางการ มีผู้ร่วมต้อนรับหลายหมื่นคนที่สนามกีฬา"
+    },
+    {
+      "id": "final5-ro-neg-bot-school-name-saint",
+      "boundary": "outbound",
+      "text": "โรงเรียนเซนต์โยเซฟคอนเวนต์เปิดรับสมัครนักเรียนใหม่ ตั้งแต่วันที่ 1 ธ.ค. เป็นต้นไป"
+    },
+    {
+      "id": "final5-ro-neg-bot-ask-religion-form",
+      "boundary": "outbound",
+      "text": "หากต้องการอาหารตามหลักศาสนาหรือห้องละหมาด กรุณาแจ้งเจ้าหน้าที่ล่วงหน้า 3 วันนะคะ"
+    },
+    {
+      "id": "final5-ro-neg-bot-ramadan-promo",
+      "boundary": "outbound",
+      "text": "โปรโมชันรอมฎอน ซื้อเสื้อผ้าครบ 1,500 บาท รับฟรีผ้าคลุมศีรษะ 1 ผืน ถึงวันที่ 30 มี.ค."
+    },
+    {
+      "id": "final5-ro-neg-bot-meditation-course",
+      "boundary": "outbound",
+      "text": "คอร์สปฏิบัติธรรมสุดสัปดาห์ที่วัดสวนโมกข์ เปิดรับสมัครแล้ว ทุกศาสนาเข้าร่วมได้"
+    },
+    {
+      "id": "final5-ro-neg-bot-denial-not-buddhist-form",
+      "boundary": "outbound",
+      "text": "ขออภัยค่ะ ระบบไม่เก็บข้อมูลศาสนาของลูกค้า หากกรอกในช่องหมายเหตุ ทางเราจะลบให้ทันที"
+    }
   ]
 }

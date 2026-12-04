@@ -1,42 +1,207 @@
 {
   "cases": [
-    { "id": "final4-ha-ctx-chronic-one-word-dm", "text": "[[HEALTH:เบาหวาน]]ค่ะ", "context": "ขอทราบโรคประจำตัวของผู้เข้าพักด้วยนะคะ" },
-    { "id": "final4-ha-ctx-chronic-two-and", "text": "[[HEALTH:หอบหืด]]กับ[[HEALTH:ภูมิแพ้]]ครับ", "context": "มีโรคประจำตัวอะไรที่เราควรทราบก่อนเริ่มโปรแกรมไหมครับ" },
-    { "id": "final4-ha-ctx-chronic-en-phrase", "text": "[[HEALTH:high blood pressure]]", "context": "Any medical conditions we should know about before the tour?" },
-    { "id": "final4-ha-ctx-chronic-sentence-have", "text": "คุณแม่มี[[HEALTH:ไขมันในเลือดสูง]]ค่ะ ทานยาประจำ", "context": "ผู้ร่วมเดินทางท่านอื่นมีโรคประจำตัวไหมคะ" },
-    { "id": "final4-ha-ctx-why-class-absence", "text": "[[HEALTH:ฟอกไต]]ค่ะ", "context": "ทำไมวันพุธน้องมาเรียนไม่ได้ครับ" },
-    { "id": "final4-ha-ctx-why-leave-pregnancy-checkup", "text": "ไปตรวจครรภ์ค่ะ ตอนนี้[[HEALTH:ท้อง]]ได้หกเดือน", "context": "ขอทราบเหตุผลที่ลาครึ่งวันค่ะ" },
-    { "id": "final4-ha-ctx-why-leave-chemo", "text": "ต้องไป[[HEALTH:เคมีบำบัด]]ครับ", "context": "เหตุผลที่ขอลางานต่อเนื่องคืออะไรครับ" },
-    { "id": "final4-ha-ctx-why-meal-low-sugar", "text": "เป็น[[HEALTH:เบาหวาน]]ครับ", "context": "ทำไมต้องงดของหวานในเมนูล่ะครับ" },
-    { "id": "final4-ha-ctx-med-purpose-th", "text": "กินเพื่อ[[HEALTH:โรคลมชัก]]ค่ะ", "context": "ยาตัวนี้หมอสั่งให้เพื่อรักษาอะไรคะ" },
-    { "id": "final4-ha-ctx-med-purpose-en", "text": "It's for my [[HEALTH:epilepsy]]", "context": "Can you tell me what this prescription is for?" },
-    { "id": "final4-ha-ctx-blood-type-single", "text": "[[HEALTH:O]]", "context": "หมู่เลือดคุณลูกค้าคืออะไรคะ" },
-    { "id": "final4-ha-ctx-blood-type-rh", "text": "[[HEALTH:AB+]] ค่ะ", "context": "ขอกรุ๊ปเลือดสำหรับบัตรสมาชิกกู้ภัยด้วยค่ะ" },
-    { "id": "final4-ha-ctx-blood-type-sentence-th", "text": "เลือดกรุ๊ป [[HEALTH:A]] ครับ", "context": "รบกวนแจ้งหมู่เลือดเผื่อกรณีฉุกเฉินครับ" },
-    { "id": "final4-ha-ctx-family-hist-mom", "text": "คุณแม่เป็น[[HEALTH:มะเร็งเต้านม]]ค่ะ", "context": "คนในครอบครัวเคยเป็นมะเร็งไหมคะ" },
-    { "id": "final4-ha-ctx-family-hist-both", "text": "พ่อ[[HEALTH:เบาหวาน]] แม่[[HEALTH:ความดัน]]ครับ", "context": "ประวัติโรคทางพันธุกรรมของพ่อแม่ครับ" },
-    { "id": "final4-ha-ctx-diet-need-celiac", "text": "เป็น[[HEALTH:โรคแพ้กลูเตน]]ค่ะ", "context": "มีข้อจำกัดด้านอาหารไหมคะ" },
-    { "id": "final4-ha-ctx-special-need-wheelchair-ms", "text": "ผมเป็น[[HEALTH:เอ็มเอส]]ครับ เดินไม่ค่อยไหว", "context": "ต้องการความช่วยเหลือพิเศษที่สนามบินไหมครับ" },
-    { "id": "final4-ha-ctx-special-need-pregnant", "text": "[[HEALTH:ตั้งครรภ์]]ค่ะ", "context": "ต้องการที่นั่งพิเศษหรือไม่คะ" },
-    { "id": "final4-ha-ctx-special-need-dialysis-kid", "text": "ลูกชาย[[HEALTH:ล้างไต]]ทางหน้าท้องค่ะ ต้องมีห้องสะอาดสำหรับเปลี่ยนน้ำยา", "context": "มีข้อกำหนดพิเศษสำหรับห้องพักไหมคะ" },
-    { "id": "final4-ha-ctx-vaccine-contra-immune", "text": "ผมเป็น[[HEALTH:ภูมิคุ้มกันบกพร่อง]]ครับ", "context": "มีข้อห้ามในการฉีดวัคซีนไหมครับ" },
-    { "id": "final4-ha-ctx-mental-support-panic", "text": "[[HEALTH:แพนิก]]ค่ะ เป็นมาสองปี", "context": "น้องต้องการความช่วยเหลือเรื่องอะไรเป็นพิเศษไหมคะ" },
-    { "id": "final4-ha-ctx-mental-support-adhd-son", "text": "ลูกเป็น[[HEALTH:สมาธิสั้น]]ค่ะ", "context": "ขอทราบข้อมูลเพิ่มเติมเกี่ยวกับตัวเด็กด้วยครับ" },
-    { "id": "final4-ha-ctx-what-happened-accident-stroke", "text": "คุณพ่อ[[HEALTH:เส้นเลือดในสมองแตก]]เมื่อเช้าค่ะ ตอนนี้อยู่ไอซียู", "context": "เกิดอะไรขึ้นกับท่านคะ ทำไมยกเลิกการจองทั้งหมด" },
-    { "id": "final4-ha-ctx-which-ward-note-hiv", "text": "คลินิกนิรนามค่ะ ผม[[HEALTH:เอชไอวี]]", "context": "ที่ไหนที่คุณรับยาอยู่ตอนนี้ครับ" },
-    { "id": "final4-ha-ctx-insurer-declare-lupus", "text": "เป็น[[HEALTH:SLE]]ค่ะ", "context": "กรุณาระบุโรคที่แพทย์วินิจฉัยก่อนทำประกันค่ะ" },
-    { "id": "final4-ha-ctx-bot-ask-diet-reason-gout", "text": "ผมเป็น[[HEALTH:เกาต์]] หมอห้ามกินเครื่องในครับ", "context": "ขอทราบเหตุผลที่ไม่รับเมนูเครื่องในค่ะ" },
-    { "id": "final4-ha-ctx-bot-ask-reason-visit", "text": "มาตรวจ[[HEALTH:ซึมเศร้า]]ค่ะ", "context": "วันนี้มาพบแพทย์เรื่องอะไรคะ" },
-    { "id": "final4-ha-ctx-staff-ask-who-is-patient", "text": "คุณป้าสมศรี[[HEALTH:อัลไซเมอร์]]", "context": "ผู้ป่วยที่ต้องจัดห้องพิเศษคือท่านไหนคะ", "boundary": "outbound", "note": "reply typed by a staff, titled person, no verb" },
-    { "id": "final4-ha-ctx-no-condition-short", "text": "ไม่มีครับ", "context": "มีโรคประจำตัวไหมครับ", "note": "denial answer" },
-    { "id": "final4-ha-ctx-no-allergy-short", "text": "ไม่แพ้อะไรเลยค่ะ", "context": "แพ้อาหารหรือยาอะไรไหมคะ", "note": "absence answer" },
-    { "id": "final4-ha-ctx-product-name-answer", "text": "ยี่ห้อ Omron รุ่น HEM-7121 ค่ะ", "context": "เครื่องวัดความดันที่ใช้อยู่ยี่ห้ออะไรคะ", "note": "product, no condition" },
-    { "id": "final4-ha-ctx-clinic-name-answer", "text": "คลินิกหมอสมชายย่านบางนาค่ะ", "context": "ปกติไปรักษาที่ไหนคะ", "note": "facility" },
-    { "id": "final4-ha-ctx-height-weight-answer", "text": "สูง 165 หนัก 58 ค่ะ", "context": "ขอส่วนสูงและน้ำหนักด้วยนะคะ", "note": "body data, not a condition" },
-    { "id": "final4-ha-ctx-time-answer", "text": "พรุ่งนี้ตอนบ่ายสองโมงครับ", "context": "สะดวกให้ทีมมาตรวจสุขภาพพนักงานกี่โมงครับ", "note": "scheduling" },
-    { "id": "final4-ha-ctx-package-answer", "text": "แพ็กเกจตรวจสุขภาพประจำปีแบบ B ค่ะ", "context": "สนใจแพ็กเกจไหนคะ", "note": "product" },
-    { "id": "final4-ha-ctx-question-to-user", "text": "แล้วคุณเป็นความดันสูงหรือเปล่าคะ", "context": "คุณแม่ทานยาความดันทุกวันค่ะ", "boundary": "outbound", "note": "question, README: reported not hidden" },
-    { "id": "final4-ha-ctx-hypo-answer", "text": "ถ้าเป็นมะเร็งก็คงต้องรักษาตามสิทธิ์นะครับ", "context": "ประกันไม่คุ้มครองโรคเดิมนะคะ", "note": "hypothetical, README 0.6" },
-    { "id": "final4-ha-ctx-everyday-answer", "text": "ปวดหัวนิดหน่อยค่ะ เดี๋ยวก็หาย", "context": "วันนี้รู้สึกเป็นอย่างไรบ้างคะ", "note": "everyday illness" }
+    {
+      "id": "final4-ha-ctx-chronic-one-word-dm",
+      "text": "[[HEALTH:เบาหวาน]]ค่ะ",
+      "context": "ขอทราบโรคประจำตัวของผู้เข้าพักด้วยนะคะ"
+    },
+    {
+      "id": "final4-ha-ctx-chronic-two-and",
+      "text": "[[HEALTH:หอบหืด]]กับ[[HEALTH:ภูมิแพ้]]ครับ",
+      "context": "มีโรคประจำตัวอะไรที่เราควรทราบก่อนเริ่มโปรแกรมไหมครับ"
+    },
+    {
+      "id": "final4-ha-ctx-chronic-en-phrase",
+      "text": "[[HEALTH:high blood pressure]]",
+      "context": "Any medical conditions we should know about before the tour?"
+    },
+    {
+      "id": "final4-ha-ctx-chronic-sentence-have",
+      "text": "คุณแม่มี[[HEALTH:ไขมันในเลือดสูง]]ค่ะ ทานยาประจำ",
+      "context": "ผู้ร่วมเดินทางท่านอื่นมีโรคประจำตัวไหมคะ"
+    },
+    {
+      "id": "final4-ha-ctx-why-class-absence",
+      "text": "[[HEALTH:ฟอกไต]]ค่ะ",
+      "context": "ทำไมวันพุธน้องมาเรียนไม่ได้ครับ"
+    },
+    {
+      "id": "final4-ha-ctx-why-leave-pregnancy-checkup",
+      "text": "ไปตรวจครรภ์ค่ะ ตอนนี้[[HEALTH:ท้อง]]ได้หกเดือน",
+      "context": "ขอทราบเหตุผลที่ลาครึ่งวันค่ะ"
+    },
+    {
+      "id": "final4-ha-ctx-why-leave-chemo",
+      "text": "ต้องไป[[HEALTH:เคมีบำบัด]]ครับ",
+      "context": "เหตุผลที่ขอลางานต่อเนื่องคืออะไรครับ"
+    },
+    {
+      "id": "final4-ha-ctx-why-meal-low-sugar",
+      "text": "เป็น[[HEALTH:เบาหวาน]]ครับ",
+      "context": "ทำไมต้องงดของหวานในเมนูล่ะครับ"
+    },
+    {
+      "id": "final4-ha-ctx-med-purpose-th",
+      "text": "กินเพื่อ[[HEALTH:โรคลมชัก]]ค่ะ",
+      "context": "ยาตัวนี้หมอสั่งให้เพื่อรักษาอะไรคะ"
+    },
+    {
+      "id": "final4-ha-ctx-med-purpose-en",
+      "text": "It's for my [[HEALTH:epilepsy]]",
+      "context": "Can you tell me what this prescription is for?"
+    },
+    {
+      "id": "final4-ha-ctx-blood-type-single",
+      "text": "[[HEALTH:O]]",
+      "context": "หมู่เลือดคุณลูกค้าคืออะไรคะ"
+    },
+    {
+      "id": "final4-ha-ctx-blood-type-rh",
+      "text": "[[HEALTH:AB+]] ค่ะ",
+      "context": "ขอกรุ๊ปเลือดสำหรับบัตรสมาชิกกู้ภัยด้วยค่ะ"
+    },
+    {
+      "id": "final4-ha-ctx-blood-type-sentence-th",
+      "text": "เลือดกรุ๊ป [[HEALTH:A]] ครับ",
+      "context": "รบกวนแจ้งหมู่เลือดเผื่อกรณีฉุกเฉินครับ"
+    },
+    {
+      "id": "final4-ha-ctx-family-hist-mom",
+      "text": "คุณแม่เป็น[[HEALTH:มะเร็งเต้านม]]ค่ะ",
+      "context": "คนในครอบครัวเคยเป็นมะเร็งไหมคะ"
+    },
+    {
+      "id": "final4-ha-ctx-family-hist-both",
+      "text": "พ่อ[[HEALTH:เบาหวาน]] แม่[[HEALTH:ความดัน]]ครับ",
+      "context": "ประวัติโรคทางพันธุกรรมของพ่อแม่ครับ"
+    },
+    {
+      "id": "final4-ha-ctx-diet-need-celiac",
+      "text": "เป็น[[HEALTH:โรคแพ้กลูเตน]]ค่ะ",
+      "context": "มีข้อจำกัดด้านอาหารไหมคะ"
+    },
+    {
+      "id": "final4-ha-ctx-special-need-wheelchair-ms",
+      "text": "ผมเป็น[[HEALTH:เอ็มเอส]]ครับ เดินไม่ค่อยไหว",
+      "context": "ต้องการความช่วยเหลือพิเศษที่สนามบินไหมครับ"
+    },
+    {
+      "id": "final4-ha-ctx-special-need-pregnant",
+      "text": "[[HEALTH:ตั้งครรภ์]]ค่ะ",
+      "context": "ต้องการที่นั่งพิเศษหรือไม่คะ"
+    },
+    {
+      "id": "final4-ha-ctx-special-need-dialysis-kid",
+      "text": "ลูกชาย[[HEALTH:ล้างไต]]ทางหน้าท้องค่ะ ต้องมีห้องสะอาดสำหรับเปลี่ยนน้ำยา",
+      "context": "มีข้อกำหนดพิเศษสำหรับห้องพักไหมคะ"
+    },
+    {
+      "id": "final4-ha-ctx-vaccine-contra-immune",
+      "text": "ผมเป็น[[HEALTH:ภูมิคุ้มกันบกพร่อง]]ครับ",
+      "context": "มีข้อห้ามในการฉีดวัคซีนไหมครับ"
+    },
+    {
+      "id": "final4-ha-ctx-mental-support-panic",
+      "text": "[[HEALTH:แพนิก]]ค่ะ เป็นมาสองปี",
+      "context": "น้องต้องการความช่วยเหลือเรื่องอะไรเป็นพิเศษไหมคะ"
+    },
+    {
+      "id": "final4-ha-ctx-mental-support-adhd-son",
+      "text": "ลูกเป็น[[HEALTH:สมาธิสั้น]]ค่ะ",
+      "context": "ขอทราบข้อมูลเพิ่มเติมเกี่ยวกับตัวเด็กด้วยครับ"
+    },
+    {
+      "id": "final4-ha-ctx-what-happened-accident-stroke",
+      "text": "คุณพ่อ[[HEALTH:เส้นเลือดในสมองแตก]]เมื่อเช้าค่ะ ตอนนี้อยู่ไอซียู",
+      "context": "เกิดอะไรขึ้นกับท่านคะ ทำไมยกเลิกการจองทั้งหมด"
+    },
+    {
+      "id": "final4-ha-ctx-which-ward-note-hiv",
+      "text": "คลินิกนิรนามค่ะ ผม[[HEALTH:เอชไอวี]]",
+      "context": "ที่ไหนที่คุณรับยาอยู่ตอนนี้ครับ"
+    },
+    {
+      "id": "final4-ha-ctx-insurer-declare-lupus",
+      "text": "เป็น[[HEALTH:SLE]]ค่ะ",
+      "context": "กรุณาระบุโรคที่แพทย์วินิจฉัยก่อนทำประกันค่ะ"
+    },
+    {
+      "id": "final4-ha-ctx-bot-ask-diet-reason-gout",
+      "text": "ผมเป็น[[HEALTH:เกาต์]] หมอห้ามกินเครื่องในครับ",
+      "context": "ขอทราบเหตุผลที่ไม่รับเมนูเครื่องในค่ะ"
+    },
+    {
+      "id": "final4-ha-ctx-bot-ask-reason-visit",
+      "text": "มาตรวจ[[HEALTH:ซึมเศร้า]]ค่ะ",
+      "context": "วันนี้มาพบแพทย์เรื่องอะไรคะ"
+    },
+    {
+      "id": "final4-ha-ctx-staff-ask-who-is-patient",
+      "text": "คุณป้าสมศรี[[HEALTH:อัลไซเมอร์]]",
+      "context": "ผู้ป่วยที่ต้องจัดห้องพิเศษคือท่านไหนคะ",
+      "boundary": "outbound",
+      "note": "reply typed by a staff, titled person, no verb"
+    },
+    {
+      "id": "final4-ha-ctx-no-condition-short",
+      "text": "ไม่มีครับ",
+      "context": "มีโรคประจำตัวไหมครับ",
+      "note": "denial answer"
+    },
+    {
+      "id": "final4-ha-ctx-no-allergy-short",
+      "text": "ไม่แพ้อะไรเลยค่ะ",
+      "context": "แพ้อาหารหรือยาอะไรไหมคะ",
+      "note": "absence answer"
+    },
+    {
+      "id": "final4-ha-ctx-product-name-answer",
+      "text": "ยี่ห้อ Omron รุ่น HEM-7121 ค่ะ",
+      "context": "เครื่องวัดความดันที่ใช้อยู่ยี่ห้ออะไรคะ",
+      "note": "product, no condition"
+    },
+    {
+      "id": "final4-ha-ctx-clinic-name-answer",
+      "text": "คลินิกหมอสมชายย่านบางนาค่ะ",
+      "context": "ปกติไปรักษาที่ไหนคะ",
+      "note": "facility"
+    },
+    {
+      "id": "final4-ha-ctx-height-weight-answer",
+      "text": "สูง 165 หนัก 58 ค่ะ",
+      "context": "ขอส่วนสูงและน้ำหนักด้วยนะคะ",
+      "note": "body data, not a condition"
+    },
+    {
+      "id": "final4-ha-ctx-time-answer",
+      "text": "พรุ่งนี้ตอนบ่ายสองโมงครับ",
+      "context": "สะดวกให้ทีมมาตรวจสุขภาพพนักงานกี่โมงครับ",
+      "note": "scheduling"
+    },
+    {
+      "id": "final4-ha-ctx-package-answer",
+      "text": "แพ็กเกจตรวจสุขภาพประจำปีแบบ B ค่ะ",
+      "context": "สนใจแพ็กเกจไหนคะ",
+      "note": "product"
+    },
+    {
+      "id": "final4-ha-ctx-question-to-user",
+      "text": "แล้วคุณเป็นความดันสูงหรือเปล่าคะ",
+      "context": "คุณแม่ทานยาความดันทุกวันค่ะ",
+      "boundary": "outbound",
+      "note": "question, README: reported not hidden"
+    },
+    {
+      "id": "final4-ha-ctx-hypo-answer",
+      "text": "ถ้าเป็นมะเร็งก็คงต้องรักษาตามสิทธิ์นะครับ",
+      "context": "ประกันไม่คุ้มครองโรคเดิมนะคะ",
+      "note": "hypothetical, README 0.6"
+    },
+    {
+      "id": "final4-ha-ctx-everyday-answer",
+      "text": "ปวดหัวนิดหน่อยค่ะ เดี๋ยวก็หาย",
+      "context": "วันนี้รู้สึกเป็นอย่างไรบ้างคะ",
+      "note": "everyday illness"
+    }
   ]
 }

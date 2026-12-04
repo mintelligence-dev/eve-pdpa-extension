@@ -1,34 +1,157 @@
 {
   "cases": [
-    { "id": "final3-h-ans-chronic-hypertension", "text": "[[HEALTH:ความดัน]]ค่ะ", "context": "ก่อนสมัครแพ็กเกจตรวจสุขภาพ มีโรคประจำตัวหรือเปล่าคะ" },
-    { "id": "final3-h-ans-chronic-two-meds", "text": "[[HEALTH:ไทรอยด์]] กับ [[HEALTH:ไขมัน]] ครับ", "context": "รบกวนแจ้งโรคประจำตัวด้วยครับ" },
-    { "id": "final3-h-ans-chronic-heart-sentence", "text": "มี[[HEALTH:โรคหัวใจ]]ครับ ใส่ stent ไว้", "context": "คุณมีโรคประจำตัวอะไรไหมครับ" },
-    { "id": "final3-h-ans-why-leave-chemo", "text": "ต้องไป[[HEALTH:คีโม]]ค่ะ", "context": "ขอทราบเหตุผลที่ลาหยุดวันพฤหัสด้วยค่ะ" },
-    { "id": "final3-h-ans-why-absent-mom-dialysis", "text": "แม่ต้อง[[HEALTH:ฟอกไต]]ครับอาจารย์", "context": "ทำไมเมื่อวานน้องไม่มาโรงเรียนคะ" },
-    { "id": "final3-h-ans-why-flight-pregnant", "text": "[[HEALTH:ท้อง]] 8 เดือนค่ะ", "context": "ทำไมถึงขอที่นั่งแถวหน้าสุดคะ" },
-    { "id": "final3-h-ans-blood-ab", "text": "[[HEALTH:AB]] ค่ะ", "context": "ขอทราบหมู่เลือดของผู้สมัครด้วยค่ะ" },
-    { "id": "final3-h-ans-blood-thai-phrase", "text": "เลือดกรุ๊ป [[HEALTH:บี]] ค่ะ", "context": "กรุ๊ปเลือดอะไรเอ่ย จะได้ลงบัตรสมาชิกค่ะ" },
-    { "id": "final3-h-ans-blood-rh-neg", "text": "[[HEALTH:O Rh-]]", "context": "Blood group for the donation card?" },
-    { "id": "final3-h-ans-allergy-skip-surgery", "text": "แพ้ยาเพนิซิลลินค่ะ", "context": "มีประวัติแพ้ยาไหมคะ", "note": "allergy: README says reported at 0.85, not hidden, so unmarked" },
-    { "id": "final3-h-ans-family-history", "text": "คุณแม่เป็น[[HEALTH:มะเร็งเต้านม]]ค่ะ", "context": "ในครอบครัวมีประวัติโรคร้ายแรงไหมคะ" },
-    { "id": "final3-h-ans-family-history-two", "text": "พ่อ[[HEALTH:เบาหวาน]] ป้า[[HEALTH:ความดัน]]ครับ", "context": "ญาติสายตรงมีโรคประจำตัวไหมครับ" },
-    { "id": "final3-h-ans-medication-purpose", "text": "ยาตัวนี้กินเพราะเป็น[[HEALTH:ไบโพลาร์]]ครับ", "context": "ยาที่ท่านทานอยู่ใช้รักษาอะไรคะ" },
-    { "id": "final3-h-ans-surgery-history", "text": "เคยผ่าตัดไส้ติ่งค่ะ แล้วก็ปวดไมเกรนบ่อย", "context": "เคยเข้ารับการผ่าตัดหรือมีโรคอะไรคะ", "note": "everyday or one-off, not long-term; unmarked" },
-    { "id": "final3-h-ans-diagnosis-english", "text": "[[HEALTH:Type 1 diabetes]]", "context": "Any pre-existing conditions we should know about for the travel insurance?" },
-    { "id": "final3-h-ans-mental-therapy", "text": "[[HEALTH:ซึมเศร้า]]ค่ะ ไปหาจิตแพทย์ทุกเดือน", "context": "อยากรู้ว่าตอนนี้พบหมอเรื่องอะไรอยู่คะ" },
-    { "id": "final3-h-ans-reply-to-sick-leave-ask", "text": "เป็น[[HEALTH:วัณโรค]]ครับ หมอให้หยุดสองสัปดาห์", "context": "ขอทราบว่าที่ลาป่วยเป็นอะไรคะ" },
-    { "id": "final3-h-ans-restriction-diet-ckd", "text": "[[HEALTH:ไตเสื่อม]]ครับ ต้องคุมโปแตสเซียม", "context": "มีข้อจำกัดเรื่องอาหารไหมคะ" },
-    { "id": "final3-h-ans-child-condition-camp", "text": "น้องเป็น[[HEALTH:ลมชัก]]ค่ะ", "context": "ลูกของท่านมีอาการทางสุขภาพที่ครูควรทราบไหมคะ" },
-    { "id": "final3-h-ans-bp-reading-not-condition", "text": "ความดันวันนี้ 150/95 ค่ะ", "context": "วัดความดันได้เท่าไหร่คะ", "note": "a reading, but no condition stated; README: everyday measurement is not a condition" },
-    { "id": "final3-h-ans-none-sentence", "text": "ไม่มีโรคประจำตัวค่ะ แข็งแรงดี", "context": "มีโรคประจำตัวไหมคะ" },
-    { "id": "final3-h-ans-none-english", "text": "No, nothing.", "context": "Do you have any medical conditions?" },
-    { "id": "final3-h-ans-product-ask-bp", "text": "เครื่องวัดความดันที่ใช้ข้อมือ รุ่นไหนแม่นสุดคะ", "context": "สนใจสินค้ากลุ่มไหนคะ" },
-    { "id": "final3-h-ans-clinic-hours", "text": "คลินิกโรคหัวใจเปิดวันเสาร์ไหมคะ", "context": "ต้องการสอบถามเรื่องอะไรคะ" },
-    { "id": "final3-h-ans-insurance-plan-name", "text": "แผนประกันมะเร็งชนิดจ่ายครั้งเดียว มีไหมคะ", "context": "สนใจแผนไหนเป็นพิเศษคะ" },
-    { "id": "final3-h-ans-mild-cold", "text": "เป็นหวัดนิดหน่อยค่ะ", "context": "ทำไมวันนี้เสียงแหบจังคะ", "note": "everyday illness" },
-    { "id": "final3-h-ans-sick-leave-flu", "text": "เป็นไข้หวัดใหญ่ค่ะ ขอลา 3 วัน", "context": "ลาเพราะอะไรคะ", "note": "everyday illness; README says reported 0.85" },
-    { "id": "final3-h-ans-negated-cancer", "text": "ไม่ได้เป็นมะเร็งค่ะ แค่ก้อนไขมัน", "context": "ผลตรวจออกมาเป็นอย่างไรบ้างคะ", "note": "denied" },
-    { "id": "final3-h-ans-hypothetical-diabetes", "text": "ถ้าเป็นเบาหวาน ซื้อกรมธรรม์ได้ไหมคะ", "context": "มีคำถามเรื่องกรมธรรม์ไหมคะ", "note": "hypothetical" },
+    {
+      "id": "final3-h-ans-chronic-hypertension",
+      "text": "[[HEALTH:ความดัน]]ค่ะ",
+      "context": "ก่อนสมัครแพ็กเกจตรวจสุขภาพ มีโรคประจำตัวหรือเปล่าคะ"
+    },
+    {
+      "id": "final3-h-ans-chronic-two-meds",
+      "text": "[[HEALTH:ไทรอยด์]] กับ [[HEALTH:ไขมัน]] ครับ",
+      "context": "รบกวนแจ้งโรคประจำตัวด้วยครับ"
+    },
+    {
+      "id": "final3-h-ans-chronic-heart-sentence",
+      "text": "มี[[HEALTH:โรคหัวใจ]]ครับ ใส่ stent ไว้",
+      "context": "คุณมีโรคประจำตัวอะไรไหมครับ"
+    },
+    {
+      "id": "final3-h-ans-why-leave-chemo",
+      "text": "ต้องไป[[HEALTH:คีโม]]ค่ะ",
+      "context": "ขอทราบเหตุผลที่ลาหยุดวันพฤหัสด้วยค่ะ"
+    },
+    {
+      "id": "final3-h-ans-why-absent-mom-dialysis",
+      "text": "แม่ต้อง[[HEALTH:ฟอกไต]]ครับอาจารย์",
+      "context": "ทำไมเมื่อวานน้องไม่มาโรงเรียนคะ"
+    },
+    {
+      "id": "final3-h-ans-why-flight-pregnant",
+      "text": "[[HEALTH:ท้อง]] 8 เดือนค่ะ",
+      "context": "ทำไมถึงขอที่นั่งแถวหน้าสุดคะ"
+    },
+    {
+      "id": "final3-h-ans-blood-ab",
+      "text": "[[HEALTH:AB]] ค่ะ",
+      "context": "ขอทราบหมู่เลือดของผู้สมัครด้วยค่ะ"
+    },
+    {
+      "id": "final3-h-ans-blood-thai-phrase",
+      "text": "เลือดกรุ๊ป [[HEALTH:บี]] ค่ะ",
+      "context": "กรุ๊ปเลือดอะไรเอ่ย จะได้ลงบัตรสมาชิกค่ะ"
+    },
+    {
+      "id": "final3-h-ans-blood-rh-neg",
+      "text": "[[HEALTH:O Rh-]]",
+      "context": "Blood group for the donation card?"
+    },
+    {
+      "id": "final3-h-ans-allergy-skip-surgery",
+      "text": "แพ้ยาเพนิซิลลินค่ะ",
+      "context": "มีประวัติแพ้ยาไหมคะ",
+      "note": "allergy: README says reported at 0.85, not hidden, so unmarked"
+    },
+    {
+      "id": "final3-h-ans-family-history",
+      "text": "คุณแม่เป็น[[HEALTH:มะเร็งเต้านม]]ค่ะ",
+      "context": "ในครอบครัวมีประวัติโรคร้ายแรงไหมคะ"
+    },
+    {
+      "id": "final3-h-ans-family-history-two",
+      "text": "พ่อ[[HEALTH:เบาหวาน]] ป้า[[HEALTH:ความดัน]]ครับ",
+      "context": "ญาติสายตรงมีโรคประจำตัวไหมครับ"
+    },
+    {
+      "id": "final3-h-ans-medication-purpose",
+      "text": "ยาตัวนี้กินเพราะเป็น[[HEALTH:ไบโพลาร์]]ครับ",
+      "context": "ยาที่ท่านทานอยู่ใช้รักษาอะไรคะ"
+    },
+    {
+      "id": "final3-h-ans-surgery-history",
+      "text": "เคยผ่าตัดไส้ติ่งค่ะ แล้วก็ปวดไมเกรนบ่อย",
+      "context": "เคยเข้ารับการผ่าตัดหรือมีโรคอะไรคะ",
+      "note": "everyday or one-off, not long-term; unmarked"
+    },
+    {
+      "id": "final3-h-ans-diagnosis-english",
+      "text": "[[HEALTH:Type 1 diabetes]]",
+      "context": "Any pre-existing conditions we should know about for the travel insurance?"
+    },
+    {
+      "id": "final3-h-ans-mental-therapy",
+      "text": "[[HEALTH:ซึมเศร้า]]ค่ะ ไปหาจิตแพทย์ทุกเดือน",
+      "context": "อยากรู้ว่าตอนนี้พบหมอเรื่องอะไรอยู่คะ"
+    },
+    {
+      "id": "final3-h-ans-reply-to-sick-leave-ask",
+      "text": "เป็น[[HEALTH:วัณโรค]]ครับ หมอให้หยุดสองสัปดาห์",
+      "context": "ขอทราบว่าที่ลาป่วยเป็นอะไรคะ"
+    },
+    {
+      "id": "final3-h-ans-restriction-diet-ckd",
+      "text": "[[HEALTH:ไตเสื่อม]]ครับ ต้องคุมโปแตสเซียม",
+      "context": "มีข้อจำกัดเรื่องอาหารไหมคะ"
+    },
+    {
+      "id": "final3-h-ans-child-condition-camp",
+      "text": "น้องเป็น[[HEALTH:ลมชัก]]ค่ะ",
+      "context": "ลูกของท่านมีอาการทางสุขภาพที่ครูควรทราบไหมคะ"
+    },
+    {
+      "id": "final3-h-ans-bp-reading-not-condition",
+      "text": "ความดันวันนี้ 150/95 ค่ะ",
+      "context": "วัดความดันได้เท่าไหร่คะ",
+      "note": "a reading, but no condition stated; README: everyday measurement is not a condition"
+    },
+    {
+      "id": "final3-h-ans-none-sentence",
+      "text": "ไม่มีโรคประจำตัวค่ะ แข็งแรงดี",
+      "context": "มีโรคประจำตัวไหมคะ"
+    },
+    {
+      "id": "final3-h-ans-none-english",
+      "text": "No, nothing.",
+      "context": "Do you have any medical conditions?"
+    },
+    {
+      "id": "final3-h-ans-product-ask-bp",
+      "text": "เครื่องวัดความดันที่ใช้ข้อมือ รุ่นไหนแม่นสุดคะ",
+      "context": "สนใจสินค้ากลุ่มไหนคะ"
+    },
+    {
+      "id": "final3-h-ans-clinic-hours",
+      "text": "คลินิกโรคหัวใจเปิดวันเสาร์ไหมคะ",
+      "context": "ต้องการสอบถามเรื่องอะไรคะ"
+    },
+    {
+      "id": "final3-h-ans-insurance-plan-name",
+      "text": "แผนประกันมะเร็งชนิดจ่ายครั้งเดียว มีไหมคะ",
+      "context": "สนใจแผนไหนเป็นพิเศษคะ"
+    },
+    {
+      "id": "final3-h-ans-mild-cold",
+      "text": "เป็นหวัดนิดหน่อยค่ะ",
+      "context": "ทำไมวันนี้เสียงแหบจังคะ",
+      "note": "everyday illness"
+    },
+    {
+      "id": "final3-h-ans-sick-leave-flu",
+      "text": "เป็นไข้หวัดใหญ่ค่ะ ขอลา 3 วัน",
+      "context": "ลาเพราะอะไรคะ",
+      "note": "everyday illness; README says reported 0.85"
+    },
+    {
+      "id": "final3-h-ans-negated-cancer",
+      "text": "ไม่ได้เป็นมะเร็งค่ะ แค่ก้อนไขมัน",
+      "context": "ผลตรวจออกมาเป็นอย่างไรบ้างคะ",
+      "note": "denied"
+    },
+    {
+      "id": "final3-h-ans-hypothetical-diabetes",
+      "text": "ถ้าเป็นเบาหวาน ซื้อกรมธรรม์ได้ไหมคะ",
+      "context": "มีคำถามเรื่องกรมธรรม์ไหมคะ",
+      "note": "hypothetical"
+    },
     { "id": "final3-h-ans-name-only-answer", "text": "คุณวิภาค่ะ", "context": "ขอชื่อผู้ป่วยด้วยค่ะ" },
     { "id": "final3-h-ans-time-answer", "text": "พรุ่งนี้บ่ายสองค่ะ", "context": "นัดตรวจเลือดเวลาไหนดีคะ" }
   ]

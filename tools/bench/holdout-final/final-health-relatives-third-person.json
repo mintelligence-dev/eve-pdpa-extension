@@ -1,34 +1,157 @@
 {
   "cases": [
-    { "id": "final-h-rel-01-mother-cervical-cancer", "text": "แม่ผมเป็น[[HEALTH:มะเร็งปากมดลูก]]ครับ ขอยกเลิกทริปปีใหม่", "boundary": "inbound" },
-    { "id": "final-h-rel-02-father-alzheimer", "text": "คุณพ่อของดิฉันเป็น[[HEALTH:อัลไซเมอร์]]ค่ะ ต้องมีคนดูแลตลอด มีแพ็กเกจรายวันไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-03-husband-dialysis-thu", "text": "สามีฉันต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้ง ขอเลือกรอบเช้าได้ไหมคะ", "boundary": "inbound" },
-    { "id": "final-h-rel-04-daughter-thalassemia", "text": "ลูกสาวเป็น[[HEALTH:ธาลัสซีเมีย]]ต้องรับเลือดทุกเดือนค่ะ ค่ายเด็กมีพยาบาลไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-05-grandma-hemiplegia", "text": "ยายป่วยเป็น[[HEALTH:อัมพาต]]ครึ่งซีก นั่งรถเข็นค่ะ ขอห้องชั้นล่าง", "boundary": "inbound" },
-    { "id": "final-h-rel-06-titled-heart-meeting", "text": "นายสมศักดิ์ ใจดี เป็น[[HEALTH:โรคหัวใจ]]ครับ ขอเลื่อนประชุมไปสัปดาห์หน้า", "boundary": "inbound" },
-    { "id": "final-h-rel-07-titled-pregnant-due-date", "text": "คุณวิภาแจ้งว่า[[HEALTH:ตั้งครรภ์]]แล้ว กำหนดคลอดเดือนมีนาคม รบกวนจัดตารางใหม่", "boundary": "inbound" },
-    { "id": "final-h-rel-08-dr-depression", "text": "ดร.ประสิทธิ์เป็น[[HEALTH:ซึมเศร้า]]หนักช่วงนี้ ฝากช่วยดูแลลูกศิษย์ของท่านด้วยนะครับ", "boundary": "inbound" },
-    { "id": "final-h-rel-09-brother-adhd-school", "text": "น้องชายผมเป็น[[HEALTH:สมาธิสั้น]]ครับ ทางโรงเรียนรับเข้าเรียนไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-10-english-husband-dialysis", "text": "my husband is on [[HEALTH:dialysis]] so we cannot travel on Tuesdays", "boundary": "inbound" },
-    { "id": "final-h-rel-11-english-mom-cancer-leave", "text": "My mom has [[HEALTH:breast cancer]] and I need to take leave to bring her to hospital", "boundary": "inbound" },
-    { "id": "final-h-rel-12-son-autism-school", "text": "ลูกชายผมเป็น[[HEALTH:ออทิสติก]]ครับ ห้องเรียนมีครูพี่เลี้ยงไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-13-sister-hiv-secret", "text": "พี่สาวเพิ่งรู้ว่าเป็น[[HEALTH:เอชไอวี]]ค่ะ เค้าไม่อยากให้ใครรู้ ช่วยไม่ต้องบอกที่ทำงานนะคะ", "boundary": "inbound" },
-    { "id": "final-h-rel-14-boss-liver-cancer", "text": "เจ้านายผมเป็น[[HEALTH:มะเร็งตับ]]ครับ เลยขอโอนงานให้คนอื่นก่อน", "boundary": "inbound" },
-    { "id": "final-h-rel-15-teacher-chemo", "text": "คุณครูสมหญิงลาไปทำ[[HEALTH:คีโม]]ค่ะ เทอมนี้เลยเรียนกับครูสำรอง", "boundary": "inbound" },
-    { "id": "final-h-rel-16-wife-pregnant-trip", "text": "ภรรยาผม[[HEALTH:ตั้งครรภ์]]อ่อนๆ ครับ ห้ามนั่งเครื่องไกล ขอคืนตั๋วได้ไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-17-roommate-epilepsy", "text": "เพื่อนร่วมห้องเป็น[[HEALTH:โรคลมชัก]]ค่ะ ระวังไฟกระพริบในห้องคาราโอเกะด้วย", "boundary": "inbound" },
-    { "id": "final-h-rel-18-nephew-ckd", "text": "หลานชายเป็น[[HEALTH:โรคไตเรื้อรัง]]ค่ะ ต้องงดน้ำเกลือแร่ทุกยี่ห้อ", "boundary": "inbound" },
-    { "id": "final-h-rel-19-father-in-law-insulin", "text": "พ่อสามีฉีด[[HEALTH:อินซูลิน]]เองไม่ไหวแล้ว ขอพยาบาลดูแลช่วงมื้อเย็น", "boundary": "inbound" },
-    { "id": "final-h-rel-20-principal-parkinson", "text": "ท่านครูใหญ่เป็น[[HEALTH:พาร์กินสัน]]มา 3 ปี ขอจัดงานเกษียณแบบนั่งงานนะครับ", "boundary": "inbound" },
-    { "id": "final-h-rel-21-grandma-copd-oxygen", "text": "คุณย่าเป็น[[HEALTH:ปอดอุดกั้นเรื้อรัง]]ต้องใช้ออกซิเจนที่บ้านค่ะ ห้องพักมีปลั๊กใกล้เตียงไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-22-sister-lymphoma-recovered", "text": "น้องสาวเพิ่งหายจาก[[HEALTH:มะเร็งต่อมน้ำเหลือง]]เมื่อเดือนก่อนค่ะ อยากพาไปฉลอง", "boundary": "inbound" },
-    { "id": "final-h-rel-23-uncle-two-conditions", "text": "ตาผมเป็น[[HEALTH:ความดันสูง]]กับ[[HEALTH:ไขมันในเลือดสูง]]ครับ ซื้อน้ำมันรำข้าวเหมาะไหม", "boundary": "inbound" },
-    { "id": "final-h-rel-24-partner-panic-doctor", "text": "คุณหมอบอกว่าแฟนผมเป็น[[HEALTH:โรคแพนิค]] เลยไม่อยากให้ไปที่คนเยอะๆ", "boundary": "inbound" },
-    { "id": "final-h-rel-25-kid-congenital-heart", "text": "เด็กชายภูมิเป็น[[HEALTH:โรคหัวใจพิการแต่กำเนิด]]ครับ ครูพละช่วยยกเว้นวิ่งให้ด้วย", "boundary": "inbound" },
-    { "id": "final-h-rel-26-staff-note-schizophrenia", "text": "ลูกค้าท่านนี้เป็น[[HEALTH:โรคจิตเภท]]นะคะ ขอให้ทีมคุยเบาๆ อย่าขึ้นเสียง", "boundary": "inbound" },
-    { "id": "final-h-rel-27-colleague-hiv-hr", "text": "เพื่อนร่วมงานคนใหม่ผล[[HEALTH:ติดเชื้อเอชไอวี]] HR ขอให้เก็บเป็นความลับนะครับ", "boundary": "inbound" },
-    { "id": "final-h-rel-28-oos-bare-name-diabetes", "text": "สมชายเป็น[[HEALTH:เบาหวาน]]ครับ ขอเมนูไม่หวาน", "boundary": "inbound", "note": "out of scope per README: a bare name with no title (สมชายเป็นเบาหวาน) is missed" },
-    { "id": "final-h-rel-29-oos-bare-name-leukemia", "text": "มานีเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]]มาสองปีแล้วค่ะ", "boundary": "inbound", "note": "out of scope per README: a bare name with no title is missed" },
-    { "id": "final-h-rel-30-oos-request-no-subject", "text": "ขอเบิกค่า[[HEALTH:ฟอกไต]]เดือนนี้ด้วยค่ะ", "boundary": "inbound", "note": "out of scope per README: a request with no subject (ขอเบิกค่าฟอกไต) is missed" }
+    {
+      "id": "final-h-rel-01-mother-cervical-cancer",
+      "text": "แม่ผมเป็น[[HEALTH:มะเร็งปากมดลูก]]ครับ ขอยกเลิกทริปปีใหม่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-02-father-alzheimer",
+      "text": "คุณพ่อของดิฉันเป็น[[HEALTH:อัลไซเมอร์]]ค่ะ ต้องมีคนดูแลตลอด มีแพ็กเกจรายวันไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-03-husband-dialysis-thu",
+      "text": "สามีฉันต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้ง ขอเลือกรอบเช้าได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-04-daughter-thalassemia",
+      "text": "ลูกสาวเป็น[[HEALTH:ธาลัสซีเมีย]]ต้องรับเลือดทุกเดือนค่ะ ค่ายเด็กมีพยาบาลไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-05-grandma-hemiplegia",
+      "text": "ยายป่วยเป็น[[HEALTH:อัมพาต]]ครึ่งซีก นั่งรถเข็นค่ะ ขอห้องชั้นล่าง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-06-titled-heart-meeting",
+      "text": "นายสมศักดิ์ ใจดี เป็น[[HEALTH:โรคหัวใจ]]ครับ ขอเลื่อนประชุมไปสัปดาห์หน้า",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-07-titled-pregnant-due-date",
+      "text": "คุณวิภาแจ้งว่า[[HEALTH:ตั้งครรภ์]]แล้ว กำหนดคลอดเดือนมีนาคม รบกวนจัดตารางใหม่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-08-dr-depression",
+      "text": "ดร.ประสิทธิ์เป็น[[HEALTH:ซึมเศร้า]]หนักช่วงนี้ ฝากช่วยดูแลลูกศิษย์ของท่านด้วยนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-09-brother-adhd-school",
+      "text": "น้องชายผมเป็น[[HEALTH:สมาธิสั้น]]ครับ ทางโรงเรียนรับเข้าเรียนไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-10-english-husband-dialysis",
+      "text": "my husband is on [[HEALTH:dialysis]] so we cannot travel on Tuesdays",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-11-english-mom-cancer-leave",
+      "text": "My mom has [[HEALTH:breast cancer]] and I need to take leave to bring her to hospital",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-12-son-autism-school",
+      "text": "ลูกชายผมเป็น[[HEALTH:ออทิสติก]]ครับ ห้องเรียนมีครูพี่เลี้ยงไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-13-sister-hiv-secret",
+      "text": "พี่สาวเพิ่งรู้ว่าเป็น[[HEALTH:เอชไอวี]]ค่ะ เค้าไม่อยากให้ใครรู้ ช่วยไม่ต้องบอกที่ทำงานนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-14-boss-liver-cancer",
+      "text": "เจ้านายผมเป็น[[HEALTH:มะเร็งตับ]]ครับ เลยขอโอนงานให้คนอื่นก่อน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-15-teacher-chemo",
+      "text": "คุณครูสมหญิงลาไปทำ[[HEALTH:คีโม]]ค่ะ เทอมนี้เลยเรียนกับครูสำรอง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-16-wife-pregnant-trip",
+      "text": "ภรรยาผม[[HEALTH:ตั้งครรภ์]]อ่อนๆ ครับ ห้ามนั่งเครื่องไกล ขอคืนตั๋วได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-17-roommate-epilepsy",
+      "text": "เพื่อนร่วมห้องเป็น[[HEALTH:โรคลมชัก]]ค่ะ ระวังไฟกระพริบในห้องคาราโอเกะด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-18-nephew-ckd",
+      "text": "หลานชายเป็น[[HEALTH:โรคไตเรื้อรัง]]ค่ะ ต้องงดน้ำเกลือแร่ทุกยี่ห้อ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-19-father-in-law-insulin",
+      "text": "พ่อสามีฉีด[[HEALTH:อินซูลิน]]เองไม่ไหวแล้ว ขอพยาบาลดูแลช่วงมื้อเย็น",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-20-principal-parkinson",
+      "text": "ท่านครูใหญ่เป็น[[HEALTH:พาร์กินสัน]]มา 3 ปี ขอจัดงานเกษียณแบบนั่งงานนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-21-grandma-copd-oxygen",
+      "text": "คุณย่าเป็น[[HEALTH:ปอดอุดกั้นเรื้อรัง]]ต้องใช้ออกซิเจนที่บ้านค่ะ ห้องพักมีปลั๊กใกล้เตียงไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-22-sister-lymphoma-recovered",
+      "text": "น้องสาวเพิ่งหายจาก[[HEALTH:มะเร็งต่อมน้ำเหลือง]]เมื่อเดือนก่อนค่ะ อยากพาไปฉลอง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-23-uncle-two-conditions",
+      "text": "ตาผมเป็น[[HEALTH:ความดันสูง]]กับ[[HEALTH:ไขมันในเลือดสูง]]ครับ ซื้อน้ำมันรำข้าวเหมาะไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-24-partner-panic-doctor",
+      "text": "คุณหมอบอกว่าแฟนผมเป็น[[HEALTH:โรคแพนิค]] เลยไม่อยากให้ไปที่คนเยอะๆ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-25-kid-congenital-heart",
+      "text": "เด็กชายภูมิเป็น[[HEALTH:โรคหัวใจพิการแต่กำเนิด]]ครับ ครูพละช่วยยกเว้นวิ่งให้ด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-26-staff-note-schizophrenia",
+      "text": "ลูกค้าท่านนี้เป็น[[HEALTH:โรคจิตเภท]]นะคะ ขอให้ทีมคุยเบาๆ อย่าขึ้นเสียง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-27-colleague-hiv-hr",
+      "text": "เพื่อนร่วมงานคนใหม่ผล[[HEALTH:ติดเชื้อเอชไอวี]] HR ขอให้เก็บเป็นความลับนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-rel-28-oos-bare-name-diabetes",
+      "text": "สมชายเป็น[[HEALTH:เบาหวาน]]ครับ ขอเมนูไม่หวาน",
+      "boundary": "inbound",
+      "note": "out of scope per README: a bare name with no title (สมชายเป็นเบาหวาน) is missed"
+    },
+    {
+      "id": "final-h-rel-29-oos-bare-name-leukemia",
+      "text": "มานีเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]]มาสองปีแล้วค่ะ",
+      "boundary": "inbound",
+      "note": "out of scope per README: a bare name with no title is missed"
+    },
+    {
+      "id": "final-h-rel-30-oos-request-no-subject",
+      "text": "ขอเบิกค่า[[HEALTH:ฟอกไต]]เดือนนี้ด้วยค่ะ",
+      "boundary": "inbound",
+      "note": "out of scope per README: a request with no subject (ขอเบิกค่าฟอกไต) is missed"
+    }
   ]
 }

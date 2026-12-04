@@ -1,24 +1,107 @@
 {
   "cases": [
-    { "id": "final-r-dia-01-north-buddhist-wan-phra", "text": "ป๋มนับถือศาสนา[[RELIGION:พุทธ]]เจ้า วันพระต้องไปวัดตอนเช้า ขอเลื่อนนัดตอนบ่ายได้ก่อ", "boundary": "inbound" },
-    { "id": "final-r-dia-02-isan-christian-festival", "text": "ข้อยเป็น[[RELIGION:คริสต์]]เด้อ บ่ได้ไปงานบุญบั้งไฟกับพี่น้อง", "boundary": "inbound" },
-    { "id": "final-r-dia-03-south-muslim", "text": "ฉานเป็น[[RELIGION:มุสลิม]]หรอย ไม่กินหมูเด้อ", "boundary": "inbound", "note": "out of scope per README: southern Thai is missed" },
-    { "id": "final-r-dia-04-romanised-thai", "text": "pom nap tue sat-sa-na [[RELIGION:phut]] krub", "boundary": "inbound", "note": "out of scope per README: romanised Thai is missed" },
-    { "id": "final-r-dia-05-mix-vegan-lent", "text": "ขอ vegan set ค่ะ เพราะ I'm [[RELIGION:Buddhist]] ช่วงเข้าพรรษา", "boundary": "inbound" },
-    { "id": "final-r-dia-06-hr-new-employee-muslim", "text": "พนักงานใหม่เป็น[[RELIGION:มุสลิม]] ต้องจัดห้องละหมาด ช่วยเตรียมให้ด้วยครับ", "boundary": "inbound" },
-    { "id": "final-r-dia-07-school-two-sikh-students", "text": "นักเรียนห้อง 3/2 สองคนนี้เป็น[[RELIGION:ซิกข์]] ขออนุญาตใส่ผ้าโพกศีรษะในชั้นเรียน", "boundary": "inbound" },
-    { "id": "final-r-dia-08-hospital-bed-jehovah", "text": "ผู้ป่วยเตียง 7 เป็น[[RELIGION:พยานพระยะโฮวา]] ปฏิเสธการให้เลือด", "boundary": "inbound" },
-    { "id": "final-r-dia-09-hotel-guest-jewish-sabbath", "text": "แขกห้อง 501 เป็น[[RELIGION:ยิว]] ไม่ใช้ลิฟต์ในวันสะบาโต ช่วยจัดห้องชั้นต่ำ", "boundary": "inbound" },
-    { "id": "final-r-dia-10-delivery-muslim-noon-prayer", "text": "ลูกค้าบ้านนี้เป็น[[RELIGION:มุสลิม]] อย่าส่งของช่วงละหมาดเที่ยงนะคะ", "boundary": "inbound" },
-    { "id": "final-r-dia-11-gov-certificate-imam", "text": "ผู้ขอหนังสือรับรอง นายซาลาม ยูโซ๊ะ เป็น[[RELIGION:อิหม่าม]]ที่มัสยิดกลางประจำอำเภอ", "boundary": "inbound" },
-    { "id": "final-r-dia-12-insurance-takaful", "text": "ผู้เอาประกันขอแบบประกันตะกาฟุลค่ะ เพราะเป็น[[RELIGION:มุสลิม]] ไม่รับดอกเบี้ย", "boundary": "inbound" },
-    { "id": "final-r-dia-13-bank-sharia-loan", "text": "ลูกค้าขอสินเชื่อตามหลักชะรีอะห์ เนื่องจากนับถือศาสนา[[RELIGION:อิสลาม]]ครับ", "boundary": "inbound" },
-    { "id": "final-r-dia-14-hr-leave-baptism", "text": "ขอลาพิเศษไปรับศีลที่โบสถ์ ผมเป็น[[RELIGION:คริสเตียน]]ครับ", "boundary": "inbound" },
-    { "id": "final-r-dia-15-outbound-ack-buddhist-veg", "text": "ขอบคุณที่แจ้งว่าคุณนับถือศาสนา[[RELIGION:พุทธ]]นะคะ ทางเรามีเมนูเจให้เลือกค่ะ", "boundary": "outbound" },
-    { "id": "final-r-dia-16-outbound-father-muslim-no-pork", "text": "ทราบแล้วค่ะ คุณพ่อของคุณเป็น[[RELIGION:มุสลิม]] เราจะไม่เสิร์ฟหมูในมื้อนั้นนะคะ", "boundary": "outbound" },
-    { "id": "final-r-dia-17-tour-hindu-guests", "text": "ทัวร์นี้มีลูกทัวร์ที่เป็น[[RELIGION:ฮินดู]] 3 ท่าน เตรียมอาหารมังสวิรัติและพาไปวัดแขกด้วยครับ", "boundary": "inbound" },
-    { "id": "final-r-dia-18-wedding-planner-mixed", "text": "เจ้าสาวเป็น[[RELIGION:คริสต์]] เจ้าบ่าวเป็น[[RELIGION:พุทธ]] ต้องจัดพิธีสองแบบในวันเดียวกัน", "boundary": "inbound" },
-    { "id": "final-r-dia-19-rude-third-person-muslim", "text": "ไอ้นั่นมันเป็น[[RELIGION:มุสลิม]] อย่าไปเชิญมันกินหมูกระทะ", "boundary": "inbound" },
-    { "id": "final-r-dia-20-oos-bare-name-buddhist", "text": "สมชายเป็น[[RELIGION:พุทธ]]ครับ ขอเมนูเจ", "boundary": "inbound", "note": "out of scope per README: a bare name with no title is missed" }
+    {
+      "id": "final-r-dia-01-north-buddhist-wan-phra",
+      "text": "ป๋มนับถือศาสนา[[RELIGION:พุทธ]]เจ้า วันพระต้องไปวัดตอนเช้า ขอเลื่อนนัดตอนบ่ายได้ก่อ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-02-isan-christian-festival",
+      "text": "ข้อยเป็น[[RELIGION:คริสต์]]เด้อ บ่ได้ไปงานบุญบั้งไฟกับพี่น้อง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-03-south-muslim",
+      "text": "ฉานเป็น[[RELIGION:มุสลิม]]หรอย ไม่กินหมูเด้อ",
+      "boundary": "inbound",
+      "note": "out of scope per README: southern Thai is missed"
+    },
+    {
+      "id": "final-r-dia-04-romanised-thai",
+      "text": "pom nap tue sat-sa-na [[RELIGION:phut]] krub",
+      "boundary": "inbound",
+      "note": "out of scope per README: romanised Thai is missed"
+    },
+    {
+      "id": "final-r-dia-05-mix-vegan-lent",
+      "text": "ขอ vegan set ค่ะ เพราะ I'm [[RELIGION:Buddhist]] ช่วงเข้าพรรษา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-06-hr-new-employee-muslim",
+      "text": "พนักงานใหม่เป็น[[RELIGION:มุสลิม]] ต้องจัดห้องละหมาด ช่วยเตรียมให้ด้วยครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-07-school-two-sikh-students",
+      "text": "นักเรียนห้อง 3/2 สองคนนี้เป็น[[RELIGION:ซิกข์]] ขออนุญาตใส่ผ้าโพกศีรษะในชั้นเรียน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-08-hospital-bed-jehovah",
+      "text": "ผู้ป่วยเตียง 7 เป็น[[RELIGION:พยานพระยะโฮวา]] ปฏิเสธการให้เลือด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-09-hotel-guest-jewish-sabbath",
+      "text": "แขกห้อง 501 เป็น[[RELIGION:ยิว]] ไม่ใช้ลิฟต์ในวันสะบาโต ช่วยจัดห้องชั้นต่ำ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-10-delivery-muslim-noon-prayer",
+      "text": "ลูกค้าบ้านนี้เป็น[[RELIGION:มุสลิม]] อย่าส่งของช่วงละหมาดเที่ยงนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-11-gov-certificate-imam",
+      "text": "ผู้ขอหนังสือรับรอง นายซาลาม ยูโซ๊ะ เป็น[[RELIGION:อิหม่าม]]ที่มัสยิดกลางประจำอำเภอ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-12-insurance-takaful",
+      "text": "ผู้เอาประกันขอแบบประกันตะกาฟุลค่ะ เพราะเป็น[[RELIGION:มุสลิม]] ไม่รับดอกเบี้ย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-13-bank-sharia-loan",
+      "text": "ลูกค้าขอสินเชื่อตามหลักชะรีอะห์ เนื่องจากนับถือศาสนา[[RELIGION:อิสลาม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-14-hr-leave-baptism",
+      "text": "ขอลาพิเศษไปรับศีลที่โบสถ์ ผมเป็น[[RELIGION:คริสเตียน]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-15-outbound-ack-buddhist-veg",
+      "text": "ขอบคุณที่แจ้งว่าคุณนับถือศาสนา[[RELIGION:พุทธ]]นะคะ ทางเรามีเมนูเจให้เลือกค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-dia-16-outbound-father-muslim-no-pork",
+      "text": "ทราบแล้วค่ะ คุณพ่อของคุณเป็น[[RELIGION:มุสลิม]] เราจะไม่เสิร์ฟหมูในมื้อนั้นนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-dia-17-tour-hindu-guests",
+      "text": "ทัวร์นี้มีลูกทัวร์ที่เป็น[[RELIGION:ฮินดู]] 3 ท่าน เตรียมอาหารมังสวิรัติและพาไปวัดแขกด้วยครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-18-wedding-planner-mixed",
+      "text": "เจ้าสาวเป็น[[RELIGION:คริสต์]] เจ้าบ่าวเป็น[[RELIGION:พุทธ]] ต้องจัดพิธีสองแบบในวันเดียวกัน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-19-rude-third-person-muslim",
+      "text": "ไอ้นั่นมันเป็น[[RELIGION:มุสลิม]] อย่าไปเชิญมันกินหมูกระทะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-dia-20-oos-bare-name-buddhist",
+      "text": "สมชายเป็น[[RELIGION:พุทธ]]ครับ ขอเมนูเจ",
+      "boundary": "inbound",
+      "note": "out of scope per README: a bare name with no title is missed"
+    }
   ]
 }

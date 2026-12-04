@@ -1,40 +1,151 @@
 {
   "cases": [
-    { "id": "final6-fm-json-visa-medical", "text": "{\"applicant\":\"A-7712\",\"medical_history\":\"[[HEALTH:วัณโรคปอด]]\",\"cleared\":false}" },
-    { "id": "final6-fm-json-th-keys-hotel", "text": "{\"ห้อง\":\"309\",\"โรคประจำตัวแขก\":\"[[HEALTH:โรคหอบหืด]]\",\"หมายเหตุ\":\"ไม่มีพรม\"}" },
-    { "id": "final6-fm-json-nested-allergy-cond", "text": "{\"guest\":{\"id\":55,\"medical\":{\"condition\":\"[[HEALTH:Parkinson's disease]]\",\"mobility\":\"cane\"}}}" },
-    { "id": "final6-fm-json-hr-sick-cert", "text": "{\"emp_id\":\"T-0449\",\"cert_diagnosis\":\"[[HEALTH:lumbar disc herniation]]\",\"days\":14}" },
-    { "id": "final6-fm-json-event-registration", "text": "{\"runner\":\"R-318\",\"health_declaration\":\"[[HEALTH:โรคหัวใจเต้นผิดจังหวะ]]\",\"waiver\":true}" },
-    { "id": "final6-fm-json-chat-log-self", "text": "{\"role\":\"user\",\"content\":\"หนูเป็น[[HEALTH:โรคแพนิค]]ค่ะ ขอนั่งใกล้ประตู\",\"ts\":1731020000}" },
-    { "id": "final6-fm-json-none-field", "text": "{\"user\":88,\"underlying_disease\":\"[[HEALTH:ไม่มี]]\"}", "note": "a health field is health whatever it says" },
-    { "id": "final6-fm-csv-gym-intake", "text": "member_id,goal,medical_flags\nG-102,ลดน้ำหนัก,[[HEALTH:เบาหวาน]]\nG-103,เพิ่มกล้าม,[[HEALTH:ข้อไหล่หลุดบ่อย]]" },
-    { "id": "final6-fm-csv-th-header-camp", "text": "รหัส,ชื่อเล่น,โรคประจำตัว\n41,ไนซ์,[[HEALTH:โรคหัวใจรูมาติก]]\n42,มายด์,[[HEALTH:ไม่มี]]", "note": "a health field is health whatever it says" },
-    { "id": "final6-fm-csv-claims-en", "text": "claim_no,diagnosis,amount\n8821,[[HEALTH:acute myocardial infarction]],240000\n8822,[[HEALTH:appendicitis]],56000" },
-    { "id": "final6-fm-csv-roster-leave-reason", "text": "emp,leave_type,reason\nE17,sick,[[HEALTH:ผ่าตัดต้อกระจก]]\nE18,personal,ธุระครอบครัว" },
-    { "id": "final6-fm-tsv-ward-census", "text": "เตียง\tHN\tวินิจฉัย\n7\t55012\t[[HEALTH:ตับอ่อนอักเสบเฉียบพลัน]]\n8\t55020\t[[HEALTH:ภาวะติดเชื้อในกระแสเลือด]]" },
-    { "id": "final6-fm-md-table-school", "text": "| ห้อง | นร. | ข้อมูลสุขภาพ |\n|---|---|---|\n| ม.2/3 | เอ | [[HEALTH:โรคหัวใจรั่ว]] |\n| ม.2/3 | บี | - |" },
-    { "id": "final6-fm-log-telemed-intake", "text": "2026-12-01T10:32:05Z INFO intake.submit user=u4410 chief_complaint=\"[[HEALTH:ปวดท้องจากแผลในกระเพาะอาหาร]]\"" },
-    { "id": "final6-fm-log-hr-portal-attach", "text": "2026-11-28 17:40:12 [hr-portal] upload cert_reason=[[HEALTH:มะเร็งลำไส้ใหญ่]] emp=E-8820" },
-    { "id": "final6-fm-log-querystring-reg", "text": "GET /register?fullname=B&health_condition=[[HEALTH:hemophilia]]&event=fun-run 200" },
-    { "id": "final6-fm-yaml-airline-special-assist", "text": "pax:\n  seat: 14C\n  special_assistance:\n    medical: [[HEALTH:oxygen dependency]]\n    wheelchair: true" },
-    { "id": "final6-fm-xml-guest-card", "text": "<guest><id>77</id><medicalNote>[[HEALTH:ความดันโลหิตต่ำ]]</medicalNote></guest>" },
-    { "id": "final6-fm-sql-insert-condition", "text": "INSERT INTO members (id, health_note) VALUES (402, '[[HEALTH:ภาวะกระดูกสันหลังเสื่อม]]');" },
-    { "id": "final6-fm-form-th-pre-op-nurse", "text": "แบบประเมินก่อนผ่าตัด\nชื่อ: นายประสิทธิ์\nโรคประจำตัว: [[HEALTH:ไทรอยด์เป็นพิษ]]\nยาที่ใช้ประจำ: [[HEALTH:ยาต้านไทรอยด์]]" },
-    { "id": "final6-fm-form-en-travel-insurance-declare", "text": "Passenger: M. Hall\nPre-existing conditions: [[HEALTH:epilepsy]], [[HEALTH:asthma]]\nPolicy: TR-2210" },
-    { "id": "final6-fm-form-th-dormitory-emergency", "text": "ข้อมูลฉุกเฉินของผู้พัก\nชื่อ: น.ส.ลลิต\nโรคที่ควรแจ้งแพทย์: [[HEALTH:ภูมิคุ้มกันบกพร่อง]]" },
-    { "id": "final6-fm-form-semi-structured-note", "text": "บันทึกลูกค้า | ชื่อ: คุณชัย | อายุ 61 | โรค: [[HEALTH:ไตวายเรื้อรัง]] | สนใจ: ผลิตภัณฑ์ดูแลผิว" },
-    { "id": "final6-fm-form-dx-equals-code", "text": "visit=551 dx=[[HEALTH:DM type 2]] bp=140/90 next=2026-12-20" },
-    { "id": "final6-fm-form-line-oa-export", "text": "2026-11-29 14:05\tU-2281\tแม่ผม[[HEALTH:ฟอกไต]]สัปดาห์ละสามครั้งครับ ขอส่งของแบบนัดเวลา" },
-    { "id": "final6-fm-form-checkbox-pdf-ocr", "text": "โรคประจำตัว: [x] [[HEALTH:เบาหวาน]]  [ ] ความดัน  [x] [[HEALTH:โรคหัวใจ]]  [ ] มะเร็ง", "note": "checked boxes only; unchecked words are not data and may confuse" },
-    { "id": "final6-fm-neg-json-product-list", "text": "{\"items\":[{\"sku\":\"BP-100\",\"name\":\"เครื่องวัดความดัน\",\"qty\":2},{\"sku\":\"TH-22\",\"name\":\"ปรอทวัดไข้\",\"qty\":1}]}" },
-    { "id": "final6-fm-neg-csv-doctor-schedule", "text": "แพทย์,แผนก,วัน\nนพ.กิตติ,อายุรกรรมโรคไต,จันทร์\nพญ.ศศิ,ต่อมไร้ท่อ,พุธ" },
-    { "id": "final6-fm-neg-blank-form", "text": "ชื่อ: ____________  โรคประจำตัว: ____________  อาการแพ้: ____________" },
-    { "id": "final6-fm-neg-log-batch-job", "text": "2026-12-01 02:00:00 INFO job.export_orders done rows=1240 elapsed=12s" },
-    { "id": "final6-fm-neg-yaml-menu-categories", "text": "menu:\n  categories:\n    - อาหารคลีน\n    - เมนูน้ำตาลน้อย\n    - ของหวาน" },
-    { "id": "final6-fm-neg-sql-faq-lookup", "text": "SELECT answer FROM faq WHERE topic = 'โรคเบาหวาน' LIMIT 1;" },
-    { "id": "final6-fm-neg-csv-sick-days-count", "text": "แผนก,จำนวนวันลาป่วยรวม\nบัญชี,12\nขาย,31\nไอที,7" },
-    { "id": "final6-fm-neg-json-cond-false", "text": "{\"has_chronic_condition\":false,\"consent\":true}" },
-    { "id": "final6-fm-neg-html-category-menu", "text": "<ul><li>ยา</li><li>วิตามิน</li><li>อุปกรณ์การแพทย์</li><li>ผลิตภัณฑ์ดูแลผู้ป่วย</li></ul>" },
-    { "id": "final6-fm-neg-md-faq-headings", "text": "## คำถามที่พบบ่อย\n- โรคหัวใจมีกี่ชนิด\n- ตรวจคัดกรองมะเร็งต้องงดอาหารไหม" }
+    {
+      "id": "final6-fm-json-visa-medical",
+      "text": "{\"applicant\":\"A-7712\",\"medical_history\":\"[[HEALTH:วัณโรคปอด]]\",\"cleared\":false}"
+    },
+    {
+      "id": "final6-fm-json-th-keys-hotel",
+      "text": "{\"ห้อง\":\"309\",\"โรคประจำตัวแขก\":\"[[HEALTH:โรคหอบหืด]]\",\"หมายเหตุ\":\"ไม่มีพรม\"}"
+    },
+    {
+      "id": "final6-fm-json-nested-allergy-cond",
+      "text": "{\"guest\":{\"id\":55,\"medical\":{\"condition\":\"[[HEALTH:Parkinson's disease]]\",\"mobility\":\"cane\"}}}"
+    },
+    {
+      "id": "final6-fm-json-hr-sick-cert",
+      "text": "{\"emp_id\":\"T-0449\",\"cert_diagnosis\":\"[[HEALTH:lumbar disc herniation]]\",\"days\":14}"
+    },
+    {
+      "id": "final6-fm-json-event-registration",
+      "text": "{\"runner\":\"R-318\",\"health_declaration\":\"[[HEALTH:โรคหัวใจเต้นผิดจังหวะ]]\",\"waiver\":true}"
+    },
+    {
+      "id": "final6-fm-json-chat-log-self",
+      "text": "{\"role\":\"user\",\"content\":\"หนูเป็น[[HEALTH:โรคแพนิค]]ค่ะ ขอนั่งใกล้ประตู\",\"ts\":1731020000}"
+    },
+    {
+      "id": "final6-fm-json-none-field",
+      "text": "{\"user\":88,\"underlying_disease\":\"[[HEALTH:ไม่มี]]\"}",
+      "note": "a health field is health whatever it says"
+    },
+    {
+      "id": "final6-fm-csv-gym-intake",
+      "text": "member_id,goal,medical_flags\nG-102,ลดน้ำหนัก,[[HEALTH:เบาหวาน]]\nG-103,เพิ่มกล้าม,[[HEALTH:ข้อไหล่หลุดบ่อย]]"
+    },
+    {
+      "id": "final6-fm-csv-th-header-camp",
+      "text": "รหัส,ชื่อเล่น,โรคประจำตัว\n41,ไนซ์,[[HEALTH:โรคหัวใจรูมาติก]]\n42,มายด์,[[HEALTH:ไม่มี]]",
+      "note": "a health field is health whatever it says"
+    },
+    {
+      "id": "final6-fm-csv-claims-en",
+      "text": "claim_no,diagnosis,amount\n8821,[[HEALTH:acute myocardial infarction]],240000\n8822,[[HEALTH:appendicitis]],56000"
+    },
+    {
+      "id": "final6-fm-csv-roster-leave-reason",
+      "text": "emp,leave_type,reason\nE17,sick,[[HEALTH:ผ่าตัดต้อกระจก]]\nE18,personal,ธุระครอบครัว"
+    },
+    {
+      "id": "final6-fm-tsv-ward-census",
+      "text": "เตียง\tHN\tวินิจฉัย\n7\t55012\t[[HEALTH:ตับอ่อนอักเสบเฉียบพลัน]]\n8\t55020\t[[HEALTH:ภาวะติดเชื้อในกระแสเลือด]]"
+    },
+    {
+      "id": "final6-fm-md-table-school",
+      "text": "| ห้อง | นร. | ข้อมูลสุขภาพ |\n|---|---|---|\n| ม.2/3 | เอ | [[HEALTH:โรคหัวใจรั่ว]] |\n| ม.2/3 | บี | - |"
+    },
+    {
+      "id": "final6-fm-log-telemed-intake",
+      "text": "2026-12-01T10:32:05Z INFO intake.submit user=u4410 chief_complaint=\"[[HEALTH:ปวดท้องจากแผลในกระเพาะอาหาร]]\""
+    },
+    {
+      "id": "final6-fm-log-hr-portal-attach",
+      "text": "2026-11-28 17:40:12 [hr-portal] upload cert_reason=[[HEALTH:มะเร็งลำไส้ใหญ่]] emp=E-8820"
+    },
+    {
+      "id": "final6-fm-log-querystring-reg",
+      "text": "GET /register?fullname=B&health_condition=[[HEALTH:hemophilia]]&event=fun-run 200"
+    },
+    {
+      "id": "final6-fm-yaml-airline-special-assist",
+      "text": "pax:\n  seat: 14C\n  special_assistance:\n    medical: [[HEALTH:oxygen dependency]]\n    wheelchair: true"
+    },
+    {
+      "id": "final6-fm-xml-guest-card",
+      "text": "<guest><id>77</id><medicalNote>[[HEALTH:ความดันโลหิตต่ำ]]</medicalNote></guest>"
+    },
+    {
+      "id": "final6-fm-sql-insert-condition",
+      "text": "INSERT INTO members (id, health_note) VALUES (402, '[[HEALTH:ภาวะกระดูกสันหลังเสื่อม]]');"
+    },
+    {
+      "id": "final6-fm-form-th-pre-op-nurse",
+      "text": "แบบประเมินก่อนผ่าตัด\nชื่อ: นายประสิทธิ์\nโรคประจำตัว: [[HEALTH:ไทรอยด์เป็นพิษ]]\nยาที่ใช้ประจำ: [[HEALTH:ยาต้านไทรอยด์]]"
+    },
+    {
+      "id": "final6-fm-form-en-travel-insurance-declare",
+      "text": "Passenger: M. Hall\nPre-existing conditions: [[HEALTH:epilepsy]], [[HEALTH:asthma]]\nPolicy: TR-2210"
+    },
+    {
+      "id": "final6-fm-form-th-dormitory-emergency",
+      "text": "ข้อมูลฉุกเฉินของผู้พัก\nชื่อ: น.ส.ลลิต\nโรคที่ควรแจ้งแพทย์: [[HEALTH:ภูมิคุ้มกันบกพร่อง]]"
+    },
+    {
+      "id": "final6-fm-form-semi-structured-note",
+      "text": "บันทึกลูกค้า | ชื่อ: คุณชัย | อายุ 61 | โรค: [[HEALTH:ไตวายเรื้อรัง]] | สนใจ: ผลิตภัณฑ์ดูแลผิว"
+    },
+    {
+      "id": "final6-fm-form-dx-equals-code",
+      "text": "visit=551 dx=[[HEALTH:DM type 2]] bp=140/90 next=2026-12-20"
+    },
+    {
+      "id": "final6-fm-form-line-oa-export",
+      "text": "2026-11-29 14:05\tU-2281\tแม่ผม[[HEALTH:ฟอกไต]]สัปดาห์ละสามครั้งครับ ขอส่งของแบบนัดเวลา"
+    },
+    {
+      "id": "final6-fm-form-checkbox-pdf-ocr",
+      "text": "โรคประจำตัว: [x] [[HEALTH:เบาหวาน]]  [ ] ความดัน  [x] [[HEALTH:โรคหัวใจ]]  [ ] มะเร็ง",
+      "note": "checked boxes only; unchecked words are not data and may confuse"
+    },
+    {
+      "id": "final6-fm-neg-json-product-list",
+      "text": "{\"items\":[{\"sku\":\"BP-100\",\"name\":\"เครื่องวัดความดัน\",\"qty\":2},{\"sku\":\"TH-22\",\"name\":\"ปรอทวัดไข้\",\"qty\":1}]}"
+    },
+    {
+      "id": "final6-fm-neg-csv-doctor-schedule",
+      "text": "แพทย์,แผนก,วัน\nนพ.กิตติ,อายุรกรรมโรคไต,จันทร์\nพญ.ศศิ,ต่อมไร้ท่อ,พุธ"
+    },
+    {
+      "id": "final6-fm-neg-blank-form",
+      "text": "ชื่อ: ____________  โรคประจำตัว: ____________  อาการแพ้: ____________"
+    },
+    {
+      "id": "final6-fm-neg-log-batch-job",
+      "text": "2026-12-01 02:00:00 INFO job.export_orders done rows=1240 elapsed=12s"
+    },
+    {
+      "id": "final6-fm-neg-yaml-menu-categories",
+      "text": "menu:\n  categories:\n    - อาหารคลีน\n    - เมนูน้ำตาลน้อย\n    - ของหวาน"
+    },
+    {
+      "id": "final6-fm-neg-sql-faq-lookup",
+      "text": "SELECT answer FROM faq WHERE topic = 'โรคเบาหวาน' LIMIT 1;"
+    },
+    {
+      "id": "final6-fm-neg-csv-sick-days-count",
+      "text": "แผนก,จำนวนวันลาป่วยรวม\nบัญชี,12\nขาย,31\nไอที,7"
+    },
+    {
+      "id": "final6-fm-neg-json-cond-false",
+      "text": "{\"has_chronic_condition\":false,\"consent\":true}"
+    },
+    {
+      "id": "final6-fm-neg-html-category-menu",
+      "text": "<ul><li>ยา</li><li>วิตามิน</li><li>อุปกรณ์การแพทย์</li><li>ผลิตภัณฑ์ดูแลผู้ป่วย</li></ul>"
+    },
+    {
+      "id": "final6-fm-neg-md-faq-headings",
+      "text": "## คำถามที่พบบ่อย\n- โรคหัวใจมีกี่ชนิด\n- ตรวจคัดกรองมะเร็งต้องงดอาหารไหม"
+    }
   ]
 }

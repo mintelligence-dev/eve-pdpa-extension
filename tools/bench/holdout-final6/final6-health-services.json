@@ -1,48 +1,184 @@
 {
   "cases": [
-    { "id": "final6-sv-hotel-self-sleepapnea-cpap", "text": "สวัสดีค่ะ จองห้อง 2 คืน หนูเป็น[[HEALTH:ภาวะหยุดหายใจขณะหลับ]] ต้องเสียบเครื่องตลอดคืน ขอห้องที่ปลั๊กอยู่ใกล้เตียงค่ะ" },
-    { "id": "final6-sv-airline-father-dementia", "text": "อยากเช็กอินให้คุณพ่อค่ะ ท่านเป็น[[HEALTH:สมองเสื่อม]] ต้องมีเจ้าหน้าที่ช่วยพาไปขึ้นเครื่องตั้งแต่เคาน์เตอร์ได้ไหมคะ" },
-    { "id": "final6-sv-gym-self-hernia", "text": "ผมเพิ่ง[[HEALTH:ผ่าตัดไส้เลื่อน]]มาสองเดือนครับ ขอโปรแกรมเทรนเบาๆ ก่อนได้ไหม" },
-    { "id": "final6-sv-delivery-self-chemo-cold-chain", "text": "พี่คะ ของที่สั่งเป็นยาของแม่ที่เป็น[[HEALTH:มะเร็งลำไส้]] ถ้าส่งไม่ทันเที่ยงช่วยโทรบอกด้วยนะคะ" },
-    { "id": "final6-sv-school-parent-adhd", "text": "สวัสดีค่ะคุณครู ลูกสาวดิฉันเป็น[[HEALTH:โรคสมาธิสั้น]] กินยาตอนเช้า ขอให้จัดที่นั่งหน้าห้องค่ะ" },
-    { "id": "final6-sv-bank-self-loan-cancer", "text": "ผมเป็น[[HEALTH:มะเร็งต่อมน้ำเหลือง]]ครับ ขอพักชำระเงินต้นช่วงรักษาตัวได้ไหม มีใบรับรองแพทย์" },
-    { "id": "final6-sv-ride-self-blind", "text": "ผม[[HEALTH:สายตาเลือนราง]]ครับ ขอให้คนขับโทรมาก่อนถึงหน้าบ้านนะครับ" },
-    { "id": "final6-sv-pharmacy-self-warfarin-afib", "text": "ผมเป็น[[HEALTH:หัวใจห้องบนเต้นระริก]]ครับ กินวาร์ฟารินอยู่ ขอถามว่ากินยาแก้ปวดตัวนี้ร่วมกันได้ไหม" },
-    { "id": "final6-sv-insurer-self-pre-existing", "text": "อยากทำประกันสุขภาพค่ะ แต่หนูเป็น[[HEALTH:โรคลำไส้อักเสบเรื้อรัง]]มาสามปี จะทำได้ไหมคะ" },
-    { "id": "final6-sv-hr-ask-accommodation-ms", "text": "สวัสดีค่ะฝ่ายบุคคล ดิฉันเป็น[[HEALTH:โรคปลอกประสาทอักเสบ]] ขออนุญาตทำงานที่บ้านสัปดาห์ละสองวันค่ะ" },
-    { "id": "final6-sv-restaurant-self-celiac", "text": "จองโต๊ะ 4 ที่ค่ะ ลูกชายเป็น[[HEALTH:โรคแพ้กลูเตน]] ขอให้ครัวแยกอุปกรณ์ด้วยนะคะ" },
-    { "id": "final6-sv-gov-app-elder-bedridden", "text": "ขอสมัครรับเบี้ยผู้พิการให้พ่อค่ะ ท่านเป็น[[HEALTH:อัมพาตครึ่งซีก]] ต้องใช้เอกสารอะไรบ้างคะ" },
-    { "id": "final6-sv-chat-typo-diabetes", "text": "แม่หนูเปน[[HEALTH:เบาหวานน]]ค่ะ ขอเมนูอาหารที่ไม่หวาน" , "note": "typo form of เบาหวาน; may be missed" },
-    { "id": "final6-sv-chat-typo-depress", "text": "ผมเป็นโรค[[HEALTH:ซึมเสร้า]]มาสองปีแล้วครับ อยากหาที่ปรึกษา", "note": "misspelt ซึมเศร้า; may be missed" },
-    { "id": "final6-sv-chat-informal-diabetes-shortform", "text": "แม่เป็น[[HEALTH:DM]]ค่ะ น้ำตาลสูงตลอด ขอร้านขายอาหารเสริมที่เหมาะ" },
-    { "id": "final6-sv-chat-informal-bp-shortform", "text": "ผมเป็น[[HEALTH:HT]]ครับ หมอให้เลี่ยงอาหารเค็ม" },
-    { "id": "final6-sv-chat-informal-ckd", "text": "พ่อเป็น[[HEALTH:ไตวาย]]ค่ะ ต้องไปล้างไตสัปดาห์ละ 3 วัน ขอรถรับส่งรายเดือน" },
-    { "id": "final6-sv-chat-informal-stroke-lay", "text": "คุณตา[[HEALTH:เส้นเลือดในสมองแตก]]ค่ะ เพิ่งออกจากโรงพยาบาล ขอสอบถามราคาเตียงผู้ป่วยแบบเช่า" },
-    { "id": "final6-sv-chat-informal-heart-attack", "text": "แฟนผม[[HEALTH:หัวใจวาย]]เมื่อเดือนก่อนครับ ขอให้ร้านอย่าเสนอสินค้าที่มีกาเฟอีนสูงนะครับ" },
-    { "id": "final6-sv-line-th-en-self-bp", "text": "สวัสดีค่ะ ดิฉันมี[[HEALTH:high blood pressure]]นะคะ ขออาหารไม่เค็มมาก" },
-    { "id": "final6-sv-line-th-en-mix-dad", "text": "คุณพ่อเป็น[[HEALTH:Parkinson]]ค่ะ มือสั่น ใช้ช้อนธรรมดาไม่ได้ ขอช้อนส้อมที่มีด้ามใหญ่" },
-    { "id": "final6-sv-line-en-self-diabetes-flight", "text": "I'm a [[HEALTH:type 1 diabetic]], need to carry insulin and needles in my cabin bag." },
-    { "id": "final6-sv-line-en-kid-celiac-party", "text": "Hi, my daughter has [[HEALTH:coeliac disease]]; is the birthday cake gluten free?" },
-    { "id": "final6-sv-facebook-comment-self-cancer-fund", "text": "ขอบคุณทุกกำลังใจค่ะ หนูเป็น[[HEALTH:มะเร็งรังไข่]]ระยะ 3 กำลังรอผ่าตัด ใครช่วยรับสินค้ามือสองได้ทักมานะคะ" },
-    { "id": "final6-sv-marketplace-seller-self-health", "text": "ขอเลื่อนส่งของนะคะ เพราะแอดมินร้านเป็น[[HEALTH:ไส้ติ่งอักเสบ]] ต้องผ่าตัดด่วนคืนนี้" },
-    { "id": "final6-sv-uni-student-self-dyslexia", "text": "อาจารย์คะ หนูเป็น[[HEALTH:ดิสเล็กเซีย]] ขอส่งงานเป็นไฟล์เสียงแทนรายงานตัวอักษรได้ไหมคะ" },
-    { "id": "final6-sv-travel-agent-father-in-law-pacemaker", "text": "คุณพ่อสามีใส่[[HEALTH:เครื่องกระตุ้นหัวใจ]]ค่ะ ต้องผ่านเครื่องสแกนที่สนามบินยังไงคะ" },
-    { "id": "final6-sv-vet-owner-self-asthma-cat", "text": "ผมเป็นภูมิแพ้ขั้นรุนแรงและ[[HEALTH:หอบหืด]]ครับ ถ้าจะเลี้ยงแมวต้องเตรียมตัวอย่างไร" , "note": "allergy part is out of scope per README (0.85); หอบหืด in scope" },
-    { "id": "final6-sv-colleague-third-named-leukemia", "text": "พี่แอนนาแผนกบัญชีเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]]ค่ะ พวกเรากำลังรวมเงินช่วยเหลือ ใครสะดวกโอนมาได้นะคะ" },
-    { "id": "final6-sv-two-conditions-one-msg", "text": "ผมเป็น[[HEALTH:โรคเก๊าท์]]แล้วก็[[HEALTH:ไขมันในเลือดสูง]]ครับ หมอห้ามกินเนื้อแดง ร้านมีเมนูปลาไหม" },
-    { "id": "final6-sv-mental-health-self-therapy", "text": "ผมเป็น[[HEALTH:โรคแพนิค]]และ[[HEALTH:โรควิตกกังวล]]ครับ อยากหานักจิตวิทยาที่รับเคสออนไลน์" },
-    { "id": "final6-sv-pregnancy-self-prenatal-gym", "text": "หนู[[HEALTH:ท้อง]]ได้ 12 สัปดาห์ค่ะ มีคลาสโยคะสำหรับคนท้องไหมคะ" },
-    { "id": "final6-sv-neg-clinic-q-hours-dermatology", "text": "คลินิกผิวหนังเปิดวันเสาร์ไหมคะ ถ้าเปิดต้องจองคิวล่วงหน้าหรือเปล่า" },
-    { "id": "final6-sv-neg-product-q-bp-monitor", "text": "เครื่องวัดความดันรุ่นไหนวัดแม่นที่สุดคะ งบไม่เกิน 2,000 บาท" },
-    { "id": "final6-sv-neg-ins-q-critical", "text": "ประกันโรคร้ายแรงเบี้ยรายปีของคนอายุ 35 ประมาณเท่าไรคะ" },
-    { "id": "final6-sv-neg-hypo-if-cancer", "text": "ถ้าเกิดตรวจเจอมะเร็งขึ้นมา บริษัทจะจ่ายเงินก้อนเลยหรือเปล่าครับ" },
-    { "id": "final6-sv-neg-celeb-news-stroke", "text": "ข่าวดาราเก่าล้มป่วยเป็นอัมพฤกษ์ ชาวเน็ตแห่ให้กำลังใจในโซเชียล" },
-    { "id": "final6-sv-neg-denial-not-pregnant-gym", "text": "หนูไม่ได้ท้องนะคะ แค่ใส่เสื้อหลวมๆ เลยดูเหมือนท้อง จองคลาสปั่นจักรยานได้เลยค่ะ" },
-    { "id": "final6-sv-neg-generic-people-with-gout", "text": "ผู้ป่วยเก๊าท์ควรเลี่ยงอาหารอะไรบ้างคะ ขอข้อมูลสำหรับเขียนบทความ" },
-    { "id": "final6-sv-neg-idiom-stress-boss", "text": "เจอหัวหน้าแบบนี้เครียดจนจะเป็นบ้าแล้วค่ะ ขอคูปองไปกินบุฟเฟ่ต์ปลอบใจหน่อย" },
-    { "id": "final6-sv-neg-brand-heart-brand", "text": "สั่งขนมปังแบรนด์ HeartBeat Bakery 3 ถุงค่ะ ส่งที่ออฟฟิศชั้น 6" },
-    { "id": "final6-sv-neg-pet-dog-diabetes", "text": "หมาของผมเป็นเบาหวานครับ ต้องฉีดยาวันละสองครั้ง ร้านมีอาหารเม็ดสูตรควบคุมน้ำตาลไหม" },
-    { "id": "final6-sv-neg-hospital-address", "text": "ขอที่อยู่โรงพยาบาลมะเร็งอุดรธานีหน่อยค่ะ จะนัดส่งสินค้าไปที่มูลนิธิ" },
-    { "id": "final6-sv-neg-everyday-fever-order", "text": "เมื่อวานไข้ขึ้นนิดหน่อยค่ะ เลยตอบช้า ขอโทษด้วยนะคะ ออเดอร์ยังเหมือนเดิม", "note": "everyday illness: not hidden per README" }
+    {
+      "id": "final6-sv-hotel-self-sleepapnea-cpap",
+      "text": "สวัสดีค่ะ จองห้อง 2 คืน หนูเป็น[[HEALTH:ภาวะหยุดหายใจขณะหลับ]] ต้องเสียบเครื่องตลอดคืน ขอห้องที่ปลั๊กอยู่ใกล้เตียงค่ะ"
+    },
+    {
+      "id": "final6-sv-airline-father-dementia",
+      "text": "อยากเช็กอินให้คุณพ่อค่ะ ท่านเป็น[[HEALTH:สมองเสื่อม]] ต้องมีเจ้าหน้าที่ช่วยพาไปขึ้นเครื่องตั้งแต่เคาน์เตอร์ได้ไหมคะ"
+    },
+    {
+      "id": "final6-sv-gym-self-hernia",
+      "text": "ผมเพิ่ง[[HEALTH:ผ่าตัดไส้เลื่อน]]มาสองเดือนครับ ขอโปรแกรมเทรนเบาๆ ก่อนได้ไหม"
+    },
+    {
+      "id": "final6-sv-delivery-self-chemo-cold-chain",
+      "text": "พี่คะ ของที่สั่งเป็นยาของแม่ที่เป็น[[HEALTH:มะเร็งลำไส้]] ถ้าส่งไม่ทันเที่ยงช่วยโทรบอกด้วยนะคะ"
+    },
+    {
+      "id": "final6-sv-school-parent-adhd",
+      "text": "สวัสดีค่ะคุณครู ลูกสาวดิฉันเป็น[[HEALTH:โรคสมาธิสั้น]] กินยาตอนเช้า ขอให้จัดที่นั่งหน้าห้องค่ะ"
+    },
+    {
+      "id": "final6-sv-bank-self-loan-cancer",
+      "text": "ผมเป็น[[HEALTH:มะเร็งต่อมน้ำเหลือง]]ครับ ขอพักชำระเงินต้นช่วงรักษาตัวได้ไหม มีใบรับรองแพทย์"
+    },
+    {
+      "id": "final6-sv-ride-self-blind",
+      "text": "ผม[[HEALTH:สายตาเลือนราง]]ครับ ขอให้คนขับโทรมาก่อนถึงหน้าบ้านนะครับ"
+    },
+    {
+      "id": "final6-sv-pharmacy-self-warfarin-afib",
+      "text": "ผมเป็น[[HEALTH:หัวใจห้องบนเต้นระริก]]ครับ กินวาร์ฟารินอยู่ ขอถามว่ากินยาแก้ปวดตัวนี้ร่วมกันได้ไหม"
+    },
+    {
+      "id": "final6-sv-insurer-self-pre-existing",
+      "text": "อยากทำประกันสุขภาพค่ะ แต่หนูเป็น[[HEALTH:โรคลำไส้อักเสบเรื้อรัง]]มาสามปี จะทำได้ไหมคะ"
+    },
+    {
+      "id": "final6-sv-hr-ask-accommodation-ms",
+      "text": "สวัสดีค่ะฝ่ายบุคคล ดิฉันเป็น[[HEALTH:โรคปลอกประสาทอักเสบ]] ขออนุญาตทำงานที่บ้านสัปดาห์ละสองวันค่ะ"
+    },
+    {
+      "id": "final6-sv-restaurant-self-celiac",
+      "text": "จองโต๊ะ 4 ที่ค่ะ ลูกชายเป็น[[HEALTH:โรคแพ้กลูเตน]] ขอให้ครัวแยกอุปกรณ์ด้วยนะคะ"
+    },
+    {
+      "id": "final6-sv-gov-app-elder-bedridden",
+      "text": "ขอสมัครรับเบี้ยผู้พิการให้พ่อค่ะ ท่านเป็น[[HEALTH:อัมพาตครึ่งซีก]] ต้องใช้เอกสารอะไรบ้างคะ"
+    },
+    {
+      "id": "final6-sv-chat-typo-diabetes",
+      "text": "แม่หนูเปน[[HEALTH:เบาหวานน]]ค่ะ ขอเมนูอาหารที่ไม่หวาน",
+      "note": "typo form of เบาหวาน; may be missed"
+    },
+    {
+      "id": "final6-sv-chat-typo-depress",
+      "text": "ผมเป็นโรค[[HEALTH:ซึมเสร้า]]มาสองปีแล้วครับ อยากหาที่ปรึกษา",
+      "note": "misspelt ซึมเศร้า; may be missed"
+    },
+    {
+      "id": "final6-sv-chat-informal-diabetes-shortform",
+      "text": "แม่เป็น[[HEALTH:DM]]ค่ะ น้ำตาลสูงตลอด ขอร้านขายอาหารเสริมที่เหมาะ"
+    },
+    {
+      "id": "final6-sv-chat-informal-bp-shortform",
+      "text": "ผมเป็น[[HEALTH:HT]]ครับ หมอให้เลี่ยงอาหารเค็ม"
+    },
+    {
+      "id": "final6-sv-chat-informal-ckd",
+      "text": "พ่อเป็น[[HEALTH:ไตวาย]]ค่ะ ต้องไปล้างไตสัปดาห์ละ 3 วัน ขอรถรับส่งรายเดือน"
+    },
+    {
+      "id": "final6-sv-chat-informal-stroke-lay",
+      "text": "คุณตา[[HEALTH:เส้นเลือดในสมองแตก]]ค่ะ เพิ่งออกจากโรงพยาบาล ขอสอบถามราคาเตียงผู้ป่วยแบบเช่า"
+    },
+    {
+      "id": "final6-sv-chat-informal-heart-attack",
+      "text": "แฟนผม[[HEALTH:หัวใจวาย]]เมื่อเดือนก่อนครับ ขอให้ร้านอย่าเสนอสินค้าที่มีกาเฟอีนสูงนะครับ"
+    },
+    {
+      "id": "final6-sv-line-th-en-self-bp",
+      "text": "สวัสดีค่ะ ดิฉันมี[[HEALTH:high blood pressure]]นะคะ ขออาหารไม่เค็มมาก"
+    },
+    {
+      "id": "final6-sv-line-th-en-mix-dad",
+      "text": "คุณพ่อเป็น[[HEALTH:Parkinson]]ค่ะ มือสั่น ใช้ช้อนธรรมดาไม่ได้ ขอช้อนส้อมที่มีด้ามใหญ่"
+    },
+    {
+      "id": "final6-sv-line-en-self-diabetes-flight",
+      "text": "I'm a [[HEALTH:type 1 diabetic]], need to carry insulin and needles in my cabin bag."
+    },
+    {
+      "id": "final6-sv-line-en-kid-celiac-party",
+      "text": "Hi, my daughter has [[HEALTH:coeliac disease]]; is the birthday cake gluten free?"
+    },
+    {
+      "id": "final6-sv-facebook-comment-self-cancer-fund",
+      "text": "ขอบคุณทุกกำลังใจค่ะ หนูเป็น[[HEALTH:มะเร็งรังไข่]]ระยะ 3 กำลังรอผ่าตัด ใครช่วยรับสินค้ามือสองได้ทักมานะคะ"
+    },
+    {
+      "id": "final6-sv-marketplace-seller-self-health",
+      "text": "ขอเลื่อนส่งของนะคะ เพราะแอดมินร้านเป็น[[HEALTH:ไส้ติ่งอักเสบ]] ต้องผ่าตัดด่วนคืนนี้"
+    },
+    {
+      "id": "final6-sv-uni-student-self-dyslexia",
+      "text": "อาจารย์คะ หนูเป็น[[HEALTH:ดิสเล็กเซีย]] ขอส่งงานเป็นไฟล์เสียงแทนรายงานตัวอักษรได้ไหมคะ"
+    },
+    {
+      "id": "final6-sv-travel-agent-father-in-law-pacemaker",
+      "text": "คุณพ่อสามีใส่[[HEALTH:เครื่องกระตุ้นหัวใจ]]ค่ะ ต้องผ่านเครื่องสแกนที่สนามบินยังไงคะ"
+    },
+    {
+      "id": "final6-sv-vet-owner-self-asthma-cat",
+      "text": "ผมเป็นภูมิแพ้ขั้นรุนแรงและ[[HEALTH:หอบหืด]]ครับ ถ้าจะเลี้ยงแมวต้องเตรียมตัวอย่างไร",
+      "note": "allergy part is out of scope per README (0.85); หอบหืด in scope"
+    },
+    {
+      "id": "final6-sv-colleague-third-named-leukemia",
+      "text": "พี่แอนนาแผนกบัญชีเป็น[[HEALTH:มะเร็งเม็ดเลือดขาว]]ค่ะ พวกเรากำลังรวมเงินช่วยเหลือ ใครสะดวกโอนมาได้นะคะ"
+    },
+    {
+      "id": "final6-sv-two-conditions-one-msg",
+      "text": "ผมเป็น[[HEALTH:โรคเก๊าท์]]แล้วก็[[HEALTH:ไขมันในเลือดสูง]]ครับ หมอห้ามกินเนื้อแดง ร้านมีเมนูปลาไหม"
+    },
+    {
+      "id": "final6-sv-mental-health-self-therapy",
+      "text": "ผมเป็น[[HEALTH:โรคแพนิค]]และ[[HEALTH:โรควิตกกังวล]]ครับ อยากหานักจิตวิทยาที่รับเคสออนไลน์"
+    },
+    {
+      "id": "final6-sv-pregnancy-self-prenatal-gym",
+      "text": "หนู[[HEALTH:ท้อง]]ได้ 12 สัปดาห์ค่ะ มีคลาสโยคะสำหรับคนท้องไหมคะ"
+    },
+    {
+      "id": "final6-sv-neg-clinic-q-hours-dermatology",
+      "text": "คลินิกผิวหนังเปิดวันเสาร์ไหมคะ ถ้าเปิดต้องจองคิวล่วงหน้าหรือเปล่า"
+    },
+    {
+      "id": "final6-sv-neg-product-q-bp-monitor",
+      "text": "เครื่องวัดความดันรุ่นไหนวัดแม่นที่สุดคะ งบไม่เกิน 2,000 บาท"
+    },
+    {
+      "id": "final6-sv-neg-ins-q-critical",
+      "text": "ประกันโรคร้ายแรงเบี้ยรายปีของคนอายุ 35 ประมาณเท่าไรคะ"
+    },
+    {
+      "id": "final6-sv-neg-hypo-if-cancer",
+      "text": "ถ้าเกิดตรวจเจอมะเร็งขึ้นมา บริษัทจะจ่ายเงินก้อนเลยหรือเปล่าครับ"
+    },
+    {
+      "id": "final6-sv-neg-celeb-news-stroke",
+      "text": "ข่าวดาราเก่าล้มป่วยเป็นอัมพฤกษ์ ชาวเน็ตแห่ให้กำลังใจในโซเชียล"
+    },
+    {
+      "id": "final6-sv-neg-denial-not-pregnant-gym",
+      "text": "หนูไม่ได้ท้องนะคะ แค่ใส่เสื้อหลวมๆ เลยดูเหมือนท้อง จองคลาสปั่นจักรยานได้เลยค่ะ"
+    },
+    {
+      "id": "final6-sv-neg-generic-people-with-gout",
+      "text": "ผู้ป่วยเก๊าท์ควรเลี่ยงอาหารอะไรบ้างคะ ขอข้อมูลสำหรับเขียนบทความ"
+    },
+    {
+      "id": "final6-sv-neg-idiom-stress-boss",
+      "text": "เจอหัวหน้าแบบนี้เครียดจนจะเป็นบ้าแล้วค่ะ ขอคูปองไปกินบุฟเฟ่ต์ปลอบใจหน่อย"
+    },
+    {
+      "id": "final6-sv-neg-brand-heart-brand",
+      "text": "สั่งขนมปังแบรนด์ HeartBeat Bakery 3 ถุงค่ะ ส่งที่ออฟฟิศชั้น 6"
+    },
+    {
+      "id": "final6-sv-neg-pet-dog-diabetes",
+      "text": "หมาของผมเป็นเบาหวานครับ ต้องฉีดยาวันละสองครั้ง ร้านมีอาหารเม็ดสูตรควบคุมน้ำตาลไหม"
+    },
+    {
+      "id": "final6-sv-neg-hospital-address",
+      "text": "ขอที่อยู่โรงพยาบาลมะเร็งอุดรธานีหน่อยค่ะ จะนัดส่งสินค้าไปที่มูลนิธิ"
+    },
+    {
+      "id": "final6-sv-neg-everyday-fever-order",
+      "text": "เมื่อวานไข้ขึ้นนิดหน่อยค่ะ เลยตอบช้า ขอโทษด้วยนะคะ ออเดอร์ยังเหมือนเดิม",
+      "note": "everyday illness: not hidden per README"
+    }
   ]
 }

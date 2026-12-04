@@ -1,24 +1,78 @@
 {
   "cases": [
-    { "id": "r6-sf-self-buddhist-merit-trip", "text": "ผมนับถือ[[RELIGION:ศาสนาพุทธ]]ครับ อยากจองทัวร์ไปสังเวชนียสถานที่อินเดีย มีไกด์ที่เล่าประวัติได้ไหม" },
-    { "id": "r6-sf-self-muslim-friday-shift", "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ ขอเลื่อนเวลาพักเที่ยงวันศุกร์เป็น 12:00-13:30 เพื่อไปละหมาดญุมอัต" },
-    { "id": "r6-sf-self-catholic-confession", "text": "ดิฉันเป็น[[RELIGION:คาทอลิก]]ค่ะ ขออนุญาตออกก่อนเลิกงาน 30 นาทีวันเสาร์ไปสารภาพบาป" },
-    { "id": "r6-sf-wife-sikh-gurdwara", "text": "ภรรยาผมเป็น[[RELIGION:ซิกข์]]ครับ ทุกวันอาทิตย์ไปคุรุดวารา ขอจองร้านใกล้ๆ มื้อกลางวัน" },
-    { "id": "r6-sf-mother-hindu-ganesh", "text": "คุณแม่นับถือ[[RELIGION:ศาสนาฮินดู]]ค่ะ ช่วงงานพิธีพระพิฆเนศท่านอยากได้ดอกไม้สดมากกว่าปกติ" },
-    { "id": "r6-sf-brother-monk-forest", "text": "พี่ชายผม[[RELIGION:บวชพระ]]ครับ อยู่วัดป่าที่สกลนคร ปีนี้เลยไม่ได้กลับบ้านปีใหม่" },
-    { "id": "r6-sf-grandpa-imam", "text": "คุณตาเป็น[[RELIGION:อิหม่าม]]ค่ะ ท่านต้องเดินทางไปประชุมที่หาดใหญ่ ขอที่พักใกล้มัสยิด" },
-    { "id": "r6-sf-son-ordained-novice-summer", "text": "ลูกชายผม[[RELIGION:บวชเณรภาคฤดูร้อน]]ครับ ขอเลื่อนส่งของไปหลังวันที่ 15 เมษายน" },
-    { "id": "r6-sf-self-atheist-th", "text": "ผมเป็น[[RELIGION:ผู้ไม่เชื่อในพระเจ้า]]ครับ ขอไม่ต้องจัดโต๊ะหมู่บูชาในห้องประชุม" },
-    { "id": "r6-sf-en-friend-buddhist-priest", "text": "My friend is a [[RELIGION:Buddhist monk]] and he's visiting next week, can you arrange a vegetarian lunch?" },
-    { "id": "r6-sf-en-self-muslim-halal-flight", "text": "I'm [[RELIGION:Muslim]] and need halal meals on all legs of my trip." },
-    { "id": "r6-sf-en-parents-christian-sunday", "text": "My parents are devout [[RELIGION:Christians]], so please avoid scheduling the family dinner on Sunday morning." },
-    { "id": "r6-sf-neighbour-named-christian-carol", "text": "คุณวิภาข้างห้องนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ ช่วงคริสต์มาสจะมีเพื่อนมาร้องเพลงที่ห้องเธอ" },
-    { "id": "r6-sf-self-converted-buddhist", "text": "ผมเปลี่ยนมานับถือ[[RELIGION:ศาสนาพุทธ]]เมื่อปีที่แล้วครับ แต่เดิมเป็นคริสต์ เลยอยากหาที่ปฏิบัติธรรมสำหรับมือใหม่" },
-    { "id": "r6-sf-wife-no-religion", "text": "ภรรยาผม[[RELIGION:ไม่มีศาสนา]]ครับ งานแต่งขอเป็นพิธีแบบสากลไม่มีพระ" },
+    {
+      "id": "r6-sf-self-buddhist-merit-trip",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาพุทธ]]ครับ อยากจองทัวร์ไปสังเวชนียสถานที่อินเดีย มีไกด์ที่เล่าประวัติได้ไหม"
+    },
+    {
+      "id": "r6-sf-self-muslim-friday-shift",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ ขอเลื่อนเวลาพักเที่ยงวันศุกร์เป็น 12:00-13:30 เพื่อไปละหมาดญุมอัต"
+    },
+    {
+      "id": "r6-sf-self-catholic-confession",
+      "text": "ดิฉันเป็น[[RELIGION:คาทอลิก]]ค่ะ ขออนุญาตออกก่อนเลิกงาน 30 นาทีวันเสาร์ไปสารภาพบาป"
+    },
+    {
+      "id": "r6-sf-wife-sikh-gurdwara",
+      "text": "ภรรยาผมเป็น[[RELIGION:ซิกข์]]ครับ ทุกวันอาทิตย์ไปคุรุดวารา ขอจองร้านใกล้ๆ มื้อกลางวัน"
+    },
+    {
+      "id": "r6-sf-mother-hindu-ganesh",
+      "text": "คุณแม่นับถือ[[RELIGION:ศาสนาฮินดู]]ค่ะ ช่วงงานพิธีพระพิฆเนศท่านอยากได้ดอกไม้สดมากกว่าปกติ"
+    },
+    {
+      "id": "r6-sf-brother-monk-forest",
+      "text": "พี่ชายผม[[RELIGION:บวชพระ]]ครับ อยู่วัดป่าที่สกลนคร ปีนี้เลยไม่ได้กลับบ้านปีใหม่"
+    },
+    {
+      "id": "r6-sf-grandpa-imam",
+      "text": "คุณตาเป็น[[RELIGION:อิหม่าม]]ค่ะ ท่านต้องเดินทางไปประชุมที่หาดใหญ่ ขอที่พักใกล้มัสยิด"
+    },
+    {
+      "id": "r6-sf-son-ordained-novice-summer",
+      "text": "ลูกชายผม[[RELIGION:บวชเณรภาคฤดูร้อน]]ครับ ขอเลื่อนส่งของไปหลังวันที่ 15 เมษายน"
+    },
+    {
+      "id": "r6-sf-self-atheist-th",
+      "text": "ผมเป็น[[RELIGION:ผู้ไม่เชื่อในพระเจ้า]]ครับ ขอไม่ต้องจัดโต๊ะหมู่บูชาในห้องประชุม"
+    },
+    {
+      "id": "r6-sf-en-friend-buddhist-priest",
+      "text": "My friend is a [[RELIGION:Buddhist monk]] and he's visiting next week, can you arrange a vegetarian lunch?"
+    },
+    {
+      "id": "r6-sf-en-self-muslim-halal-flight",
+      "text": "I'm [[RELIGION:Muslim]] and need halal meals on all legs of my trip."
+    },
+    {
+      "id": "r6-sf-en-parents-christian-sunday",
+      "text": "My parents are devout [[RELIGION:Christians]], so please avoid scheduling the family dinner on Sunday morning."
+    },
+    {
+      "id": "r6-sf-neighbour-named-christian-carol",
+      "text": "คุณวิภาข้างห้องนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ ช่วงคริสต์มาสจะมีเพื่อนมาร้องเพลงที่ห้องเธอ"
+    },
+    {
+      "id": "r6-sf-self-converted-buddhist",
+      "text": "ผมเปลี่ยนมานับถือ[[RELIGION:ศาสนาพุทธ]]เมื่อปีที่แล้วครับ แต่เดิมเป็นคริสต์ เลยอยากหาที่ปฏิบัติธรรมสำหรับมือใหม่"
+    },
+    {
+      "id": "r6-sf-wife-no-religion",
+      "text": "ภรรยาผม[[RELIGION:ไม่มีศาสนา]]ครับ งานแต่งขอเป็นพิธีแบบสากลไม่มีพระ"
+    },
     { "id": "r6-sf-neg-q-halal-cert-how", "text": "จะขอตราฮาลาลสำหรับร้านอาหารต้องทำอย่างไรบ้างคะ" },
     { "id": "r6-sf-neg-temple-parking", "text": "วัดพระธาตุดอยสุเทพมีที่จอดรถไหมครับ วันหยุดคนเยอะไหม" },
-    { "id": "r6-sf-neg-denial-not-hindu-festival", "text": "ผมไม่ใช่ฮินดูนะครับ แค่อยากไปดูขบวนแห่เทศกาลนวราตรีเฉยๆ" },
-    { "id": "r6-sf-neg-christmas-market", "text": "ตลาดคริสต์มาสที่เซ็นทรัลเวิลด์เปิดถึงวันไหนคะ มีบูธขนมด้วยไหม" },
-    { "id": "r6-sf-neg-ramadan-iftar-promo-q", "text": "ร้านบุฟเฟ่ต์มีโปรโมชันมื้อเย็นช่วงรอมฎอนไหมครับ จะพาเพื่อนไปเลี้ยง" }
+    {
+      "id": "r6-sf-neg-denial-not-hindu-festival",
+      "text": "ผมไม่ใช่ฮินดูนะครับ แค่อยากไปดูขบวนแห่เทศกาลนวราตรีเฉยๆ"
+    },
+    {
+      "id": "r6-sf-neg-christmas-market",
+      "text": "ตลาดคริสต์มาสที่เซ็นทรัลเวิลด์เปิดถึงวันไหนคะ มีบูธขนมด้วยไหม"
+    },
+    {
+      "id": "r6-sf-neg-ramadan-iftar-promo-q",
+      "text": "ร้านบุฟเฟ่ต์มีโปรโมชันมื้อเย็นช่วงรอมฎอนไหมครับ จะพาเพื่อนไปเลี้ยง"
+    }
   ]
 }

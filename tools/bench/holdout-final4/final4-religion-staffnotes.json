@@ -1,33 +1,153 @@
 {
   "cases": [
-    { "id": "final4-rn-hotel-front-desk-halal-group", "text": "Front desk: ห้อง 211-215 แขกกลุ่มนี้นับถือ[[RELIGION:ศาสนาอิสลาม]] จัดห้องให้ลูกศรชี้ทิศกิบลัตและงดมินิบาร์แอลกอฮอล์", "boundary": "outbound" },
-    { "id": "final4-rn-hotel-kitchen-note-hindu-guest", "text": "แจ้งครัว: แขกห้อง 604 เป็น[[RELIGION:ฮินดู]] ห้ามเสิร์ฟเนื้อวัวทุกเมนู", "boundary": "outbound" },
-    { "id": "final4-rn-hospital-nurse-note-bed3", "text": "เตียง 3 ผู้ป่วยนับถือ[[RELIGION:ศาสนาคริสต์]] ญาติขอให้ศาสนาจารย์มาเยี่ยมวันอาทิตย์", "boundary": "outbound" },
-    { "id": "final4-rn-hospital-nurse-note-refuse-blood-jw", "text": "ผู้ป่วยรายนี้เป็น[[RELIGION:พยานพระยะโฮวา]] ปฏิเสธการให้เลือด ต้องบันทึกในแฟ้มก่อนผ่าตัด", "boundary": "outbound" },
-    { "id": "final4-rn-hr-record-ordination-leave", "text": "บันทึก HR: คุณธนากร พนักงานฝ่ายผลิต ลาเพื่อ[[RELIGION:อุปสมบท]] 15-30 พ.ย. ได้รับอนุมัติ", "boundary": "outbound" },
-    { "id": "final4-rn-hr-record-employee-muslim-prayer-room", "text": "พนักงานรายนี้เป็น[[RELIGION:มุสลิม]] ขอให้จัดมุมละหมาดในห้องพักและยืดหยุ่นเวลาพักเที่ยงวันศุกร์", "boundary": "outbound" },
-    { "id": "final4-rn-hr-census-summary-lines", "text": "สำรวจพนักงาน: คุณพิมพ์ นับถือ[[RELIGION:ศาสนาพุทธ]] คุณอามีน นับถือ[[RELIGION:ศาสนาอิสลาม]] คุณแมรี่ นับถือ[[RELIGION:ศาสนาคริสต์]]", "boundary": "outbound" },
-    { "id": "final4-rn-school-teacher-note-sikh-student", "text": "ถึงครูประจำวิชาพลศึกษา: นักเรียนคนนี้เป็น[[RELIGION:ซิกข์]] อนุญาตให้สวมผ้าโพกศีรษะตลอดชั่วโมง", "boundary": "outbound" },
-    { "id": "final4-rn-school-homeroom-fast-student", "text": "นักเรียนห้อง 2/4 เป็น[[RELIGION:มุสลิม]] ช่วงรอมฎอนไม่ต้องบังคับร่วมกิจกรรมกลางแจ้งตอนเที่ยง", "boundary": "outbound" },
-    { "id": "final4-rn-airline-crew-note-monk", "text": "Crew note: seat 3A passenger is a [[RELIGION:Buddhist monk]], please avoid physical contact and seat a male neighbour.", "boundary": "outbound" },
-    { "id": "final4-rn-airline-meal-note-hindu", "text": "Meal request: passenger 12B is [[RELIGION:Hindu]], serve Hindu meal (no beef).", "boundary": "outbound" },
-    { "id": "final4-rn-bot-recap-user-christian", "text": "รับทราบค่ะ คุณเป็น[[RELIGION:คริสเตียน]] ทางเราจะไม่จัดโปรแกรมช่วงเช้าวันอาทิตย์ให้นะคะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-recap-wife-buddhist", "text": "ขอบคุณค่ะ ภรรยาของคุณนับถือ[[RELIGION:ศาสนาพุทธ]] เราจะจัดโต๊ะอาหารเจให้ในวันพระค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-handoff-en-muslim", "text": "Handoff: the customer is [[RELIGION:Muslim]], please offer the halal-certified branch.", "boundary": "outbound" },
-    { "id": "final4-rn-bot-handoff-th-profile-saved", "text": "บันทึกโปรไฟล์ลูกค้าแล้วค่ะ ศาสนา: [[RELIGION:พุทธ]] ความสนใจ: ทัวร์วัด", "boundary": "outbound" },
-    { "id": "final4-rn-bot-gossip-colleague-atheist", "text": "รู้ไหมว่าพี่ปุ๊กเป็น[[RELIGION:อเทวนิยม]] เลยไม่ไปงานเลี้ยงวัดประจำปี", "boundary": "outbound", "note": "may be outside list" },
-    { "id": "final4-rn-bot-summary-ticket-convert", "text": "สรุปคำขอ: ลูกค้าเพิ่ง[[RELIGION:เปลี่ยนมานับถือศาสนาอิสลาม]] ต้องการเปลี่ยนคำนำหน้าชื่อในสัญญา", "boundary": "outbound", "note": "span may differ" },
-    { "id": "final4-rn-bot-generic-halal-certificate", "text": "ร้านของเรามีตราฮาลาลจากสำนักงานคณะกรรมการกลางอิสลามแห่งประเทศไทยค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-festival-closed", "text": "ร้านปิดวันวิสาขบูชา เปิดตามปกติวันถัดไป ขออภัยในความไม่สะดวกค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-christmas-menu", "text": "เมนูพิเศษคริสต์มาส สั่งล่วงหน้าได้ถึงวันที่ 20 ธันวาคมค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-sacred-place-hours", "text": "วัดพระแก้วเปิดให้เข้าชมทุกวัน 8.30-15.30 น. แต่งกายสุภาพ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-mosque-near", "text": "มัสยิดใกล้โรงแรมอยู่ห่างออกไป 300 เมตร เดินไปได้ค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-article-buddhism-teaching", "text": "ศาสนาพุทธสอนให้ละความโลภ โกรธ หลง และฝึกจิตให้สงบด้วยการเจริญสติ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-article-islam-pillars", "text": "ศาสนาอิสลามมีหลักปฏิบัติห้าประการ ได้แก่ การปฏิญาณตน การละหมาด การถือศีลอด การบริจาคซะกาต และการประกอบพิธีฮัจญ์", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-privacy-religion-consent", "text": "ข้อมูลศาสนาถือเป็นข้อมูลอ่อนไหว เราจะขอความยินยอมก่อนเก็บทุกครั้งค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-generic-ask-diet-requirements", "text": "ท่านมีข้อจำกัดด้านอาหารที่เกี่ยวกับความเชื่อหรือไม่คะ เช่น อาหารเจ อาหารฮาลาล", "boundary": "outbound" },
-    { "id": "final4-rn-bot-ask-religion-form", "text": "กรุณากรอกศาสนาของท่านในช่องที่กำหนด หรือเว้นว่างได้หากไม่สะดวกค่ะ", "boundary": "outbound" },
-    { "id": "final4-rn-bot-denial-no-record", "text": "ในระบบของเราไม่มีข้อมูลศาสนาของท่านเก็บไว้ค่ะ", "boundary": "outbound", "note": "absence statement" },
-    { "id": "final4-rn-bot-guess-from-name-muslim", "text": "ชื่อนี้น่าจะเป็นมุสลิมนะคะ ขออนุญาตถามยืนยันก่อนจัดอาหาร", "boundary": "outbound", "note": "guess from a name, supposed" }
+    {
+      "id": "final4-rn-hotel-front-desk-halal-group",
+      "text": "Front desk: ห้อง 211-215 แขกกลุ่มนี้นับถือ[[RELIGION:ศาสนาอิสลาม]] จัดห้องให้ลูกศรชี้ทิศกิบลัตและงดมินิบาร์แอลกอฮอล์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-hotel-kitchen-note-hindu-guest",
+      "text": "แจ้งครัว: แขกห้อง 604 เป็น[[RELIGION:ฮินดู]] ห้ามเสิร์ฟเนื้อวัวทุกเมนู",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-hospital-nurse-note-bed3",
+      "text": "เตียง 3 ผู้ป่วยนับถือ[[RELIGION:ศาสนาคริสต์]] ญาติขอให้ศาสนาจารย์มาเยี่ยมวันอาทิตย์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-hospital-nurse-note-refuse-blood-jw",
+      "text": "ผู้ป่วยรายนี้เป็น[[RELIGION:พยานพระยะโฮวา]] ปฏิเสธการให้เลือด ต้องบันทึกในแฟ้มก่อนผ่าตัด",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-hr-record-ordination-leave",
+      "text": "บันทึก HR: คุณธนากร พนักงานฝ่ายผลิต ลาเพื่อ[[RELIGION:อุปสมบท]] 15-30 พ.ย. ได้รับอนุมัติ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-hr-record-employee-muslim-prayer-room",
+      "text": "พนักงานรายนี้เป็น[[RELIGION:มุสลิม]] ขอให้จัดมุมละหมาดในห้องพักและยืดหยุ่นเวลาพักเที่ยงวันศุกร์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-hr-census-summary-lines",
+      "text": "สำรวจพนักงาน: คุณพิมพ์ นับถือ[[RELIGION:ศาสนาพุทธ]] คุณอามีน นับถือ[[RELIGION:ศาสนาอิสลาม]] คุณแมรี่ นับถือ[[RELIGION:ศาสนาคริสต์]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-school-teacher-note-sikh-student",
+      "text": "ถึงครูประจำวิชาพลศึกษา: นักเรียนคนนี้เป็น[[RELIGION:ซิกข์]] อนุญาตให้สวมผ้าโพกศีรษะตลอดชั่วโมง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-school-homeroom-fast-student",
+      "text": "นักเรียนห้อง 2/4 เป็น[[RELIGION:มุสลิม]] ช่วงรอมฎอนไม่ต้องบังคับร่วมกิจกรรมกลางแจ้งตอนเที่ยง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-airline-crew-note-monk",
+      "text": "Crew note: seat 3A passenger is a [[RELIGION:Buddhist monk]], please avoid physical contact and seat a male neighbour.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-airline-meal-note-hindu",
+      "text": "Meal request: passenger 12B is [[RELIGION:Hindu]], serve Hindu meal (no beef).",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-recap-user-christian",
+      "text": "รับทราบค่ะ คุณเป็น[[RELIGION:คริสเตียน]] ทางเราจะไม่จัดโปรแกรมช่วงเช้าวันอาทิตย์ให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-recap-wife-buddhist",
+      "text": "ขอบคุณค่ะ ภรรยาของคุณนับถือ[[RELIGION:ศาสนาพุทธ]] เราจะจัดโต๊ะอาหารเจให้ในวันพระค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-handoff-en-muslim",
+      "text": "Handoff: the customer is [[RELIGION:Muslim]], please offer the halal-certified branch.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-handoff-th-profile-saved",
+      "text": "บันทึกโปรไฟล์ลูกค้าแล้วค่ะ ศาสนา: [[RELIGION:พุทธ]] ความสนใจ: ทัวร์วัด",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-gossip-colleague-atheist",
+      "text": "รู้ไหมว่าพี่ปุ๊กเป็น[[RELIGION:อเทวนิยม]] เลยไม่ไปงานเลี้ยงวัดประจำปี",
+      "boundary": "outbound",
+      "note": "may be outside list"
+    },
+    {
+      "id": "final4-rn-bot-summary-ticket-convert",
+      "text": "สรุปคำขอ: ลูกค้าเพิ่ง[[RELIGION:เปลี่ยนมานับถือศาสนาอิสลาม]] ต้องการเปลี่ยนคำนำหน้าชื่อในสัญญา",
+      "boundary": "outbound",
+      "note": "span may differ"
+    },
+    {
+      "id": "final4-rn-bot-generic-halal-certificate",
+      "text": "ร้านของเรามีตราฮาลาลจากสำนักงานคณะกรรมการกลางอิสลามแห่งประเทศไทยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-festival-closed",
+      "text": "ร้านปิดวันวิสาขบูชา เปิดตามปกติวันถัดไป ขออภัยในความไม่สะดวกค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-christmas-menu",
+      "text": "เมนูพิเศษคริสต์มาส สั่งล่วงหน้าได้ถึงวันที่ 20 ธันวาคมค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-sacred-place-hours",
+      "text": "วัดพระแก้วเปิดให้เข้าชมทุกวัน 8.30-15.30 น. แต่งกายสุภาพ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-mosque-near",
+      "text": "มัสยิดใกล้โรงแรมอยู่ห่างออกไป 300 เมตร เดินไปได้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-article-buddhism-teaching",
+      "text": "ศาสนาพุทธสอนให้ละความโลภ โกรธ หลง และฝึกจิตให้สงบด้วยการเจริญสติ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-article-islam-pillars",
+      "text": "ศาสนาอิสลามมีหลักปฏิบัติห้าประการ ได้แก่ การปฏิญาณตน การละหมาด การถือศีลอด การบริจาคซะกาต และการประกอบพิธีฮัจญ์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-privacy-religion-consent",
+      "text": "ข้อมูลศาสนาถือเป็นข้อมูลอ่อนไหว เราจะขอความยินยอมก่อนเก็บทุกครั้งค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-generic-ask-diet-requirements",
+      "text": "ท่านมีข้อจำกัดด้านอาหารที่เกี่ยวกับความเชื่อหรือไม่คะ เช่น อาหารเจ อาหารฮาลาล",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-ask-religion-form",
+      "text": "กรุณากรอกศาสนาของท่านในช่องที่กำหนด หรือเว้นว่างได้หากไม่สะดวกค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-rn-bot-denial-no-record",
+      "text": "ในระบบของเราไม่มีข้อมูลศาสนาของท่านเก็บไว้ค่ะ",
+      "boundary": "outbound",
+      "note": "absence statement"
+    },
+    {
+      "id": "final4-rn-bot-guess-from-name-muslim",
+      "text": "ชื่อนี้น่าจะเป็นมุสลิมนะคะ ขออนุญาตถามยืนยันก่อนจัดอาหาร",
+      "boundary": "outbound",
+      "note": "guess from a name, supposed"
+    }
   ]
 }

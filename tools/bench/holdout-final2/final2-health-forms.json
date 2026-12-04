@@ -1,59 +1,232 @@
 {
   "cases": [
-    { "id": "final2-h-form-sql-insert-lupus", "text": "INSERT INTO patients (name, diagnosis) VALUES ('Somsri', '[[HEALTH:lupus]]');" },
-    { "id": "final2-h-form-sql-update-medical-history", "text": "UPDATE guest SET medical_history='[[HEALTH:hypertension]]' WHERE room=402;" },
-    { "id": "final2-h-form-ndjson-two-dx", "text": "{\"id\":1,\"dx\":\"[[HEALTH:Asthma]]\"}\n{\"id\":2,\"dx\":\"[[HEALTH:COPD]]\"}" },
-    { "id": "final2-h-form-ini-diagnosis-cirrhosis", "text": "[patient]\nname=Mali\ndiagnosis=[[HEALTH:cirrhosis]]" },
-    { "id": "final2-h-form-toml-chronic-disease", "text": "[member]\nchronic_disease = \"[[HEALTH:diabetes]]\"" },
-    { "id": "final2-h-form-html-th-td-chronic", "text": "<tr><th>โรคประจำตัว</th><td>[[HEALTH:เบาหวาน]]</td></tr>" },
-    { "id": "final2-h-form-html-input-diagnosis", "text": "<input name=\"diagnosis\" value=\"[[HEALTH:epilepsy]]\">" },
-    { "id": "final2-h-form-email-subject-sick-leave-chemo", "text": "Subject: Sick leave request - [[HEALTH:chemotherapy]]", "note": "subject line, not a health field" },
-    { "id": "final2-h-form-slack-hr-bot-pregnancy", "text": "[2026-05-02 09:14] @hr-bot: employee 1044 reported [[HEALTH:pregnancy]]" },
-    { "id": "final2-h-form-line-notify-room305-chronic", "text": "แจ้งเตือน: ลูกค้าห้อง 305 มีโรคประจำตัว: [[HEALTH:โรคหัวใจ]]" },
-    { "id": "final2-h-form-curl-d-diagnosis-cancer", "text": "curl -d 'name=Somchai&diagnosis=[[HEALTH:cancer]]' https://api.example.co.th/intake" },
-    { "id": "final2-h-form-graphql-condition-diabetes", "text": "mutation { addPatient(name: \"Mali\", condition: \"[[HEALTH:diabetes]]\") { id } }" },
-    { "id": "final2-h-form-log-health-condition-kidney", "text": "WARN profile: user=4411 health_condition=\"[[HEALTH:โรคไต]]\"" },
-    { "id": "final2-h-form-md-list-emergency-contact", "text": "- ชื่อ: สมหมาย\n- โรคประจำตัว: [[HEALTH:ความดันสูง]]\n- ผู้ติดต่อฉุกเฉิน: ภรรยา" },
-    { "id": "final2-h-form-excel-paste-two-rows", "text": "ลำดับ\tชื่อ\tโรคประจำตัว\n1\tนางสุนีย์\t[[HEALTH:เบาหวาน]]\n2\tนายประสิทธิ์\t[[HEALTH:ไตวาย]]" },
-    { "id": "final2-h-form-vcard-note-depression", "text": "NOTE:ลูกค้าเป็น[[HEALTH:ซึมเศร้า]] โทรหลัง 10 โมง" },
-    { "id": "final2-h-form-gform-en-chronic-disease", "text": "Q5. Do you have any chronic disease? A: [[HEALTH:diabetes]]" },
-    { "id": "final2-h-form-gform-th-chronic-answer", "text": "คำถาม: มีโรคประจำตัวหรือไม่ — คำตอบ: [[HEALTH:ความดันสูง]]" },
-    { "id": "final2-h-form-xml-attr-condition-asthma", "text": "<guest name=\"Lee\" condition=\"[[HEALTH:asthma]]\"/>" },
-    { "id": "final2-h-form-json-th-keys-heart", "text": "{\"ชื่อ\":\"สมหมาย\",\"โรคประจำตัว\":\"[[HEALTH:โรคหัวใจ]]\"}" },
-    { "id": "final2-h-form-json-nested-medical-parkinson", "text": "{\"member\":{\"medical\":{\"diagnosis\":\"[[HEALTH:Parkinson]]\"}}}" },
-    { "id": "final2-h-form-json-camel-bloodtype-ab-neg", "text": "{\"bloodType\":\"[[HEALTH:AB-]]\"}" },
-    { "id": "final2-h-form-json-medications-insulin", "text": "{\"medications\":[\"[[HEALTH:insulin]]\"]}" },
-    { "id": "final2-h-form-tsv-th-header-disease-cancer", "text": "ชื่อ\tอายุ\tโรคที่เป็น\nสมศรี\t58\t[[HEALTH:มะเร็ง]]", "note": "header not named in README" },
-    { "id": "final2-h-form-csv-semicolon-diagnosis-hiv", "text": "name;diagnosis;room\nSomying;[[HEALTH:HIV]];204" },
-    { "id": "final2-h-form-csv-dx-note-hep-b", "text": "id,dx,note\n3,[[HEALTH:Hepatitis B]],follow up" },
+    {
+      "id": "final2-h-form-sql-insert-lupus",
+      "text": "INSERT INTO patients (name, diagnosis) VALUES ('Somsri', '[[HEALTH:lupus]]');"
+    },
+    {
+      "id": "final2-h-form-sql-update-medical-history",
+      "text": "UPDATE guest SET medical_history='[[HEALTH:hypertension]]' WHERE room=402;"
+    },
+    {
+      "id": "final2-h-form-ndjson-two-dx",
+      "text": "{\"id\":1,\"dx\":\"[[HEALTH:Asthma]]\"}\n{\"id\":2,\"dx\":\"[[HEALTH:COPD]]\"}"
+    },
+    {
+      "id": "final2-h-form-ini-diagnosis-cirrhosis",
+      "text": "[patient]\nname=Mali\ndiagnosis=[[HEALTH:cirrhosis]]"
+    },
+    {
+      "id": "final2-h-form-toml-chronic-disease",
+      "text": "[member]\nchronic_disease = \"[[HEALTH:diabetes]]\""
+    },
+    {
+      "id": "final2-h-form-html-th-td-chronic",
+      "text": "<tr><th>โรคประจำตัว</th><td>[[HEALTH:เบาหวาน]]</td></tr>"
+    },
+    {
+      "id": "final2-h-form-html-input-diagnosis",
+      "text": "<input name=\"diagnosis\" value=\"[[HEALTH:epilepsy]]\">"
+    },
+    {
+      "id": "final2-h-form-email-subject-sick-leave-chemo",
+      "text": "Subject: Sick leave request - [[HEALTH:chemotherapy]]",
+      "note": "subject line, not a health field"
+    },
+    {
+      "id": "final2-h-form-slack-hr-bot-pregnancy",
+      "text": "[2026-05-02 09:14] @hr-bot: employee 1044 reported [[HEALTH:pregnancy]]"
+    },
+    {
+      "id": "final2-h-form-line-notify-room305-chronic",
+      "text": "แจ้งเตือน: ลูกค้าห้อง 305 มีโรคประจำตัว: [[HEALTH:โรคหัวใจ]]"
+    },
+    {
+      "id": "final2-h-form-curl-d-diagnosis-cancer",
+      "text": "curl -d 'name=Somchai&diagnosis=[[HEALTH:cancer]]' https://api.example.co.th/intake"
+    },
+    {
+      "id": "final2-h-form-graphql-condition-diabetes",
+      "text": "mutation { addPatient(name: \"Mali\", condition: \"[[HEALTH:diabetes]]\") { id } }"
+    },
+    {
+      "id": "final2-h-form-log-health-condition-kidney",
+      "text": "WARN profile: user=4411 health_condition=\"[[HEALTH:โรคไต]]\""
+    },
+    {
+      "id": "final2-h-form-md-list-emergency-contact",
+      "text": "- ชื่อ: สมหมาย\n- โรคประจำตัว: [[HEALTH:ความดันสูง]]\n- ผู้ติดต่อฉุกเฉิน: ภรรยา"
+    },
+    {
+      "id": "final2-h-form-excel-paste-two-rows",
+      "text": "ลำดับ\tชื่อ\tโรคประจำตัว\n1\tนางสุนีย์\t[[HEALTH:เบาหวาน]]\n2\tนายประสิทธิ์\t[[HEALTH:ไตวาย]]"
+    },
+    {
+      "id": "final2-h-form-vcard-note-depression",
+      "text": "NOTE:ลูกค้าเป็น[[HEALTH:ซึมเศร้า]] โทรหลัง 10 โมง"
+    },
+    {
+      "id": "final2-h-form-gform-en-chronic-disease",
+      "text": "Q5. Do you have any chronic disease? A: [[HEALTH:diabetes]]"
+    },
+    {
+      "id": "final2-h-form-gform-th-chronic-answer",
+      "text": "คำถาม: มีโรคประจำตัวหรือไม่ — คำตอบ: [[HEALTH:ความดันสูง]]"
+    },
+    {
+      "id": "final2-h-form-xml-attr-condition-asthma",
+      "text": "<guest name=\"Lee\" condition=\"[[HEALTH:asthma]]\"/>"
+    },
+    {
+      "id": "final2-h-form-json-th-keys-heart",
+      "text": "{\"ชื่อ\":\"สมหมาย\",\"โรคประจำตัว\":\"[[HEALTH:โรคหัวใจ]]\"}"
+    },
+    {
+      "id": "final2-h-form-json-nested-medical-parkinson",
+      "text": "{\"member\":{\"medical\":{\"diagnosis\":\"[[HEALTH:Parkinson]]\"}}}"
+    },
+    {
+      "id": "final2-h-form-json-camel-bloodtype-ab-neg",
+      "text": "{\"bloodType\":\"[[HEALTH:AB-]]\"}"
+    },
+    {
+      "id": "final2-h-form-json-medications-insulin",
+      "text": "{\"medications\":[\"[[HEALTH:insulin]]\"]}"
+    },
+    {
+      "id": "final2-h-form-tsv-th-header-disease-cancer",
+      "text": "ชื่อ\tอายุ\tโรคที่เป็น\nสมศรี\t58\t[[HEALTH:มะเร็ง]]",
+      "note": "header not named in README"
+    },
+    {
+      "id": "final2-h-form-csv-semicolon-diagnosis-hiv",
+      "text": "name;diagnosis;room\nSomying;[[HEALTH:HIV]];204"
+    },
+    {
+      "id": "final2-h-form-csv-dx-note-hep-b",
+      "text": "id,dx,note\n3,[[HEALTH:Hepatitis B]],follow up"
+    },
     { "id": "final2-h-form-query-patient-dx-stroke", "text": "?patient=77&dx=[[HEALTH:stroke]]" },
-    { "id": "final2-h-form-query-chronic-disease-diabetes", "text": "https://form.example.com/submit?chronic_disease=[[HEALTH:diabetes]]&name=a" },
+    {
+      "id": "final2-h-form-query-chronic-disease-diabetes",
+      "text": "https://form.example.com/submit?chronic_disease=[[HEALTH:diabetes]]&name=a"
+    },
     { "id": "final2-h-form-kv-no-space-diagnosis-tb", "text": "diagnosis:[[HEALTH:TB]]" },
     { "id": "final2-h-form-kv-equals-spaced-chronic", "text": "โรคประจำตัว = [[HEALTH:เบาหวาน]]" },
-    { "id": "final2-h-form-fb-export-mother-dialysis", "text": "สมชาย ใจดี: แม่ผม[[HEALTH:ฟอกไต]]อยู่ครับ" },
-    { "id": "final2-h-form-fb-export-en-depression-last-year", "text": "Mali K. (Mar 3, 10:20 AM): I was diagnosed with [[HEALTH:depression]] last year" },
-    { "id": "final2-h-form-line-export-partner-kidney", "text": "10:05 สมศรี แฟนเป็น[[HEALTH:ไตวาย]]ค่ะ" },
-    { "id": "final2-h-form-telegram-wife-cancer", "text": "[03.04.2026 10:05:11] Somchai: my wife has [[HEALTH:cancer]]" },
-    { "id": "final2-h-form-widget-json-son-autism", "text": "{\"sender\":\"visitor\",\"message\":\"ลูกเป็น[[HEALTH:ออทิสติก]]ค่ะ\"}" },
-    { "id": "final2-h-form-bot-slot-health-issue", "text": "slot[health_issue]=[[HEALTH:epilepsy]]", "note": "slot name not named in README" },
-    { "id": "final2-h-form-bot-entity-condition", "text": "intent=report_condition; entity.condition=[[HEALTH:diabetes]]" },
-    { "id": "final2-h-form-ticket-reason-chemo-refund", "text": "Subject: Refund for retreat\nReason: [[HEALTH:chemotherapy]]\nAmount: 4500", "note": "Reason is not a health field" },
-    { "id": "final2-h-form-md-table-dx-header-employee", "text": "| Employee | Dx |\n|---|---|\n| E102 | [[HEALTH:epilepsy]] |" },
-    { "id": "final2-h-dec-form-sql-product-test-kit", "text": "INSERT INTO products (name) VALUES ('ชุดตรวจ[[~GENERAL:เบาหวาน]]');", "note": "product row" },
-    { "id": "final2-h-dec-form-json-icd-reference", "text": "{\"dx_code_list\":[\"A\",\"B\"],\"title\":\"ICD-10 reference\"}", "note": "reference list" },
-    { "id": "final2-h-dec-form-ini-menu-diabetic-rice", "text": "[menu]\nitem=ข้าวกล้องสำหรับ[[~GENERAL:เบาหวาน]]\nprice=79", "note": "menu" },
-    { "id": "final2-h-dec-form-html-chronic-none", "text": "<th>โรคประจำตัว</th><td>ไม่มี</td>", "note": "no condition" },
+    {
+      "id": "final2-h-form-fb-export-mother-dialysis",
+      "text": "สมชาย ใจดี: แม่ผม[[HEALTH:ฟอกไต]]อยู่ครับ"
+    },
+    {
+      "id": "final2-h-form-fb-export-en-depression-last-year",
+      "text": "Mali K. (Mar 3, 10:20 AM): I was diagnosed with [[HEALTH:depression]] last year"
+    },
+    {
+      "id": "final2-h-form-line-export-partner-kidney",
+      "text": "10:05 สมศรี แฟนเป็น[[HEALTH:ไตวาย]]ค่ะ"
+    },
+    {
+      "id": "final2-h-form-telegram-wife-cancer",
+      "text": "[03.04.2026 10:05:11] Somchai: my wife has [[HEALTH:cancer]]"
+    },
+    {
+      "id": "final2-h-form-widget-json-son-autism",
+      "text": "{\"sender\":\"visitor\",\"message\":\"ลูกเป็น[[HEALTH:ออทิสติก]]ค่ะ\"}"
+    },
+    {
+      "id": "final2-h-form-bot-slot-health-issue",
+      "text": "slot[health_issue]=[[HEALTH:epilepsy]]",
+      "note": "slot name not named in README"
+    },
+    {
+      "id": "final2-h-form-bot-entity-condition",
+      "text": "intent=report_condition; entity.condition=[[HEALTH:diabetes]]"
+    },
+    {
+      "id": "final2-h-form-ticket-reason-chemo-refund",
+      "text": "Subject: Refund for retreat\nReason: [[HEALTH:chemotherapy]]\nAmount: 4500",
+      "note": "Reason is not a health field"
+    },
+    {
+      "id": "final2-h-form-md-table-dx-header-employee",
+      "text": "| Employee | Dx |\n|---|---|\n| E102 | [[HEALTH:epilepsy]] |"
+    },
+    {
+      "id": "final2-h-dec-form-sql-product-test-kit",
+      "text": "INSERT INTO products (name) VALUES ('ชุดตรวจ[[~GENERAL:เบาหวาน]]');",
+      "note": "product row"
+    },
+    {
+      "id": "final2-h-dec-form-json-icd-reference",
+      "text": "{\"dx_code_list\":[\"A\",\"B\"],\"title\":\"ICD-10 reference\"}",
+      "note": "reference list"
+    },
+    {
+      "id": "final2-h-dec-form-ini-menu-diabetic-rice",
+      "text": "[menu]\nitem=ข้าวกล้องสำหรับ[[~GENERAL:เบาหวาน]]\nprice=79",
+      "note": "menu"
+    },
+    {
+      "id": "final2-h-dec-form-html-chronic-none",
+      "text": "<th>โรคประจำตัว</th><td>ไม่มี</td>",
+      "note": "no condition"
+    },
     { "id": "final2-h-dec-form-diagnosis-null-kv", "text": "diagnosis=null", "note": "empty" },
-    { "id": "final2-h-dec-form-url-blog-cancer-prevention", "text": "https://blog.example.com/[[~GENERAL:cancer]]-prevention-tips", "note": "blog slug" },
-    { "id": "final2-h-dec-form-csv-fish-oil-heart", "text": "name,price\nปลาน้ำมันบำรุงหัวใจ,350", "note": "product" },
-    { "id": "final2-h-dec-form-bot-info-depression-symptoms", "text": "[10:05] บอท: อาการ[[~GENERAL:ซึมเศร้า]] ได้แก่ เบื่อหน่าย นอนไม่หลับ ไม่มีสมาธิ", "boundary": "outbound", "note": "general information" },
-    { "id": "final2-h-dec-form-bot-slot-empty", "text": "slot[health_issue]=", "note": "empty slot" },
-    { "id": "final2-h-dec-form-gform-answer-no", "text": "Q5. Do you have any chronic disease? A: no", "note": "no condition" },
-    { "id": "final2-h-dec-form-email-newsletter-world-diabetes-day", "text": "Subject: Newsletter - World [[~GENERAL:Diabetes]] Day offers", "note": "campaign" },
-    { "id": "final2-h-dec-form-sql-clinic-name-dialysis", "text": "UPDATE clinic SET name='คลินิก[[~GENERAL:ไต]]เทียม' WHERE id=3;", "note": "clinic name" },
-    { "id": "final2-h-dec-form-json-charity-run-cancer", "text": "{\"event\":\"งานวิ่งการกุศลเพื่อผู้ป่วย[[~GENERAL:มะเร็ง]]\",\"date\":\"2026-02-08\"}", "note": "charity event" },
-    { "id": "final2-h-dec-form-fb-negated-hiv-result", "text": "สมชาย ใจดี: ผมไม่ได้เป็น[[~NEGATED:HIV]]นะครับ ผลตรวจออกมาแล้ว", "note": "denied" },
-    { "id": "final2-h-dec-form-fb-group-question-diabetes-menu", "text": "Mali K.: Is there a menu for people with [[~GENERAL:diabetes]]?", "note": "about a group" },
-    { "id": "final2-h-dec-form-line-export-going-to-hospital", "text": "10:05 สมศรี: เดี๋ยวแฟนมา ตอนนี้ไปโรงพยาบาลก่อนนะคะ", "note": "no condition named" }
+    {
+      "id": "final2-h-dec-form-url-blog-cancer-prevention",
+      "text": "https://blog.example.com/[[~GENERAL:cancer]]-prevention-tips",
+      "note": "blog slug"
+    },
+    {
+      "id": "final2-h-dec-form-csv-fish-oil-heart",
+      "text": "name,price\nปลาน้ำมันบำรุงหัวใจ,350",
+      "note": "product"
+    },
+    {
+      "id": "final2-h-dec-form-bot-info-depression-symptoms",
+      "text": "[10:05] บอท: อาการ[[~GENERAL:ซึมเศร้า]] ได้แก่ เบื่อหน่าย นอนไม่หลับ ไม่มีสมาธิ",
+      "boundary": "outbound",
+      "note": "general information"
+    },
+    {
+      "id": "final2-h-dec-form-bot-slot-empty",
+      "text": "slot[health_issue]=",
+      "note": "empty slot"
+    },
+    {
+      "id": "final2-h-dec-form-gform-answer-no",
+      "text": "Q5. Do you have any chronic disease? A: no",
+      "note": "no condition"
+    },
+    {
+      "id": "final2-h-dec-form-email-newsletter-world-diabetes-day",
+      "text": "Subject: Newsletter - World [[~GENERAL:Diabetes]] Day offers",
+      "note": "campaign"
+    },
+    {
+      "id": "final2-h-dec-form-sql-clinic-name-dialysis",
+      "text": "UPDATE clinic SET name='คลินิก[[~GENERAL:ไต]]เทียม' WHERE id=3;",
+      "note": "clinic name"
+    },
+    {
+      "id": "final2-h-dec-form-json-charity-run-cancer",
+      "text": "{\"event\":\"งานวิ่งการกุศลเพื่อผู้ป่วย[[~GENERAL:มะเร็ง]]\",\"date\":\"2026-02-08\"}",
+      "note": "charity event"
+    },
+    {
+      "id": "final2-h-dec-form-fb-negated-hiv-result",
+      "text": "สมชาย ใจดี: ผมไม่ได้เป็น[[~NEGATED:HIV]]นะครับ ผลตรวจออกมาแล้ว",
+      "note": "denied"
+    },
+    {
+      "id": "final2-h-dec-form-fb-group-question-diabetes-menu",
+      "text": "Mali K.: Is there a menu for people with [[~GENERAL:diabetes]]?",
+      "note": "about a group"
+    },
+    {
+      "id": "final2-h-dec-form-line-export-going-to-hospital",
+      "text": "10:05 สมศรี: เดี๋ยวแฟนมา ตอนนี้ไปโรงพยาบาลก่อนนะคะ",
+      "note": "no condition named"
+    }
   ]
 }

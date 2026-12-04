@@ -1,40 +1,163 @@
 {
   "cases": [
-    { "id": "final3-r-form-json-student-religion", "text": "{\"student_id\":\"6612\",\"name\":\"ด.ญ.แพรว\",\"religion\":\"[[RELIGION:พุทธ]]\",\"class\":\"4/2\"}" },
-    { "id": "final3-r-form-json-th-sasana-key", "text": "{\"ศาสนา\":\"[[RELIGION:อิสลาม]]\",\"สัญชาติ\":\"ไทย\"}" },
-    { "id": "final3-r-form-json-religion-none-en", "text": "{\"religion\":\"[[RELIGION:None]]\",\"gender\":\"F\"}" },
-    { "id": "final3-r-form-json-nested-profile", "text": "{\"profile\":{\"nickname\":\"มด\",\"religion\":\"[[RELIGION:Christianity]]\",\"city\":\"Chiang Mai\"}}" },
-    { "id": "final3-r-form-json-religion-empty-string", "text": "{\"religion\":\"\",\"nationality\":\"Thai\"}", "note": "empty value" },
-    { "id": "final3-r-form-line-id-card-ocr", "text": "เลขประจำตัวประชาชน ศาสนา: [[RELIGION:พุทธ]] ที่อยู่ 12 ม.4" },
-    { "id": "final3-r-form-line-hr-profile", "text": "ชื่อ: สุรีย์\nศาสนา: [[RELIGION:คริสต์]]\nตำแหน่ง: พยาบาล" },
-    { "id": "final3-r-form-line-registration-en", "text": "Name: Nattapong\nReligion: [[RELIGION:Islam]]\nRoom: 210" },
-    { "id": "final3-r-form-line-religion-paren-bilingual", "text": "Religion / ศาสนา: [[RELIGION:Buddhism]]" },
-    { "id": "final3-r-form-csv-hr-roster", "text": "emp_id,name,religion,dept\nE101,Suda,[[RELIGION:Buddhist]],HR\nE102,Ali,[[RELIGION:Muslim]],IT" },
-    { "id": "final3-r-form-csv-th-student-list", "text": "เลขที่,ชื่อ,ศาสนา\n1,ก้อง,[[RELIGION:พุทธ]]\n2,ฟาตีมะ,[[RELIGION:อิสลาม]]" },
-    { "id": "final3-r-form-tsv-patient-religion", "text": "hn\tname\treligion\n7721\tNok\t[[RELIGION:พุทธ]]" },
-    { "id": "final3-r-form-sql-update-religion", "text": "UPDATE members SET religion = '[[RELIGION:คริสต์]]' WHERE id = 55;" },
-    { "id": "final3-r-form-sql-insert-religion", "text": "INSERT INTO guests (name, religion) VALUES ('Mali', '[[RELIGION:Hindu]]');" },
-    { "id": "final3-r-form-xml-religion-tag", "text": "<guest><name>Somying</name><religion>[[RELIGION:พุทธ]]</religion></guest>" },
-    { "id": "final3-r-form-yaml-religion-line", "text": "applicant:\n  name: Pim\n  religion: [[RELIGION:Christian]]" },
-    { "id": "final3-r-form-log-crm-field", "text": "2026-07-04 10:11:05 INFO crm.update cust=9921 religion=[[RELIGION:อิสลาม]] source=line" },
-    { "id": "final3-r-form-log-bot-profile-dump", "text": "profile={name:'Beam',religion:'[[RELIGION:พุทธ]]',lang:'th'}" },
-    { "id": "final3-r-form-query-religion-param", "text": "/api/register?name=Ann&religion=[[RELIGION:christian]]&age=24" },
-    { "id": "final3-r-form-md-table-religion-col", "text": "| ชื่อ | อายุ | ศาสนา |\n|---|---|---|\n| สมเกียรติ | 40 | [[RELIGION:พุทธ]] |" },
-    { "id": "final3-r-form-html-input-value", "text": "<input name=\"religion\" value=\"[[RELIGION:มุสลิม]]\">" },
-    { "id": "final3-r-form-chat-export-timestamp", "text": "[2026-07-04 09:15] แขก: ผมเป็น[[RELIGION:ซิกข์]]ครับ" },
-    { "id": "final3-r-form-json-religion-dash-th", "text": "{\"ศาสนา\":\"-\"}", "note": "README: '-' reported at 0.6, not hidden" },
-    { "id": "final3-r-form-json-religion-not-specified", "text": "{\"religion\":\"ไม่ระบุ\"}", "note": "README: reported at 0.6, not hidden" },
-    { "id": "final3-r-form-json-religion-options", "text": "{\"religion_options\":[\"พุทธ\",\"คริสต์\",\"อิสลาม\",\"อื่นๆ\"]}", "note": "dropdown options" },
-    { "id": "final3-r-form-html-select-options", "text": "<select name=\"religion\"><option>พุทธ</option><option>คริสต์</option><option>อิสลาม</option></select>", "note": "empty form options, nothing selected" },
-    { "id": "final3-r-form-blank-template", "text": "ชื่อ: ______ ศาสนา: ______ อายุ: ____", "note": "blank form" },
-    { "id": "final3-r-form-json-menu-halal-item", "text": "{\"menu\":\"ข้าวมันไก่ฮาลาล\",\"price\":60}", "note": "product" },
-    { "id": "final3-r-form-json-event-calendar", "text": "{\"event\":\"วันวิสาขบูชา\",\"holiday\":true,\"date\":\"2026-05-31\"}", "note": "calendar" },
-    { "id": "final3-r-form-json-temple-address", "text": "{\"place\":\"วัดอรุณราชวราราม\",\"district\":\"บางกอกใหญ่\"}", "note": "temple" },
-    { "id": "final3-r-form-csv-school-names", "text": "school,province\nโรงเรียนอัสสัมชัญ,กรุงเทพฯ\nโรงเรียนเซนต์คาเบรียล,กรุงเทพฯ", "note": "school names" },
-    { "id": "final3-r-form-csv-product-amulet", "text": "sku,name,price\nAM-91,พระสมเด็จจำลอง,250", "note": "amulet product" },
-    { "id": "final3-r-form-log-intent-classifier", "text": "intent=ask_halal_menu conf=0.88 topic=food", "note": "topic only" },
-    { "id": "final3-r-form-log-ticket-subject", "text": "ticket#7781 subject: ขอเลื่อนส่งของเพราะวันพระใหญ่", "note": "festival" },
-    { "id": "final3-r-form-json-name-field-muslim-name", "text": "{\"first_name\":\"Muhammad\",\"last_name\":\"Ali\"}", "note": "README: names that hint at a religion are not read" },
-    { "id": "final3-r-form-json-department-religion-affairs", "text": "{\"dept\":\"กรมการศาสนา\",\"unit\":\"กองกลาง\"}", "note": "government dept name" }
+    {
+      "id": "final3-r-form-json-student-religion",
+      "text": "{\"student_id\":\"6612\",\"name\":\"ด.ญ.แพรว\",\"religion\":\"[[RELIGION:พุทธ]]\",\"class\":\"4/2\"}"
+    },
+    {
+      "id": "final3-r-form-json-th-sasana-key",
+      "text": "{\"ศาสนา\":\"[[RELIGION:อิสลาม]]\",\"สัญชาติ\":\"ไทย\"}"
+    },
+    {
+      "id": "final3-r-form-json-religion-none-en",
+      "text": "{\"religion\":\"[[RELIGION:None]]\",\"gender\":\"F\"}"
+    },
+    {
+      "id": "final3-r-form-json-nested-profile",
+      "text": "{\"profile\":{\"nickname\":\"มด\",\"religion\":\"[[RELIGION:Christianity]]\",\"city\":\"Chiang Mai\"}}"
+    },
+    {
+      "id": "final3-r-form-json-religion-empty-string",
+      "text": "{\"religion\":\"\",\"nationality\":\"Thai\"}",
+      "note": "empty value"
+    },
+    {
+      "id": "final3-r-form-line-id-card-ocr",
+      "text": "เลขประจำตัวประชาชน ศาสนา: [[RELIGION:พุทธ]] ที่อยู่ 12 ม.4"
+    },
+    {
+      "id": "final3-r-form-line-hr-profile",
+      "text": "ชื่อ: สุรีย์\nศาสนา: [[RELIGION:คริสต์]]\nตำแหน่ง: พยาบาล"
+    },
+    {
+      "id": "final3-r-form-line-registration-en",
+      "text": "Name: Nattapong\nReligion: [[RELIGION:Islam]]\nRoom: 210"
+    },
+    {
+      "id": "final3-r-form-line-religion-paren-bilingual",
+      "text": "Religion / ศาสนา: [[RELIGION:Buddhism]]"
+    },
+    {
+      "id": "final3-r-form-csv-hr-roster",
+      "text": "emp_id,name,religion,dept\nE101,Suda,[[RELIGION:Buddhist]],HR\nE102,Ali,[[RELIGION:Muslim]],IT"
+    },
+    {
+      "id": "final3-r-form-csv-th-student-list",
+      "text": "เลขที่,ชื่อ,ศาสนา\n1,ก้อง,[[RELIGION:พุทธ]]\n2,ฟาตีมะ,[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "final3-r-form-tsv-patient-religion",
+      "text": "hn\tname\treligion\n7721\tNok\t[[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "final3-r-form-sql-update-religion",
+      "text": "UPDATE members SET religion = '[[RELIGION:คริสต์]]' WHERE id = 55;"
+    },
+    {
+      "id": "final3-r-form-sql-insert-religion",
+      "text": "INSERT INTO guests (name, religion) VALUES ('Mali', '[[RELIGION:Hindu]]');"
+    },
+    {
+      "id": "final3-r-form-xml-religion-tag",
+      "text": "<guest><name>Somying</name><religion>[[RELIGION:พุทธ]]</religion></guest>"
+    },
+    {
+      "id": "final3-r-form-yaml-religion-line",
+      "text": "applicant:\n  name: Pim\n  religion: [[RELIGION:Christian]]"
+    },
+    {
+      "id": "final3-r-form-log-crm-field",
+      "text": "2026-07-04 10:11:05 INFO crm.update cust=9921 religion=[[RELIGION:อิสลาม]] source=line"
+    },
+    {
+      "id": "final3-r-form-log-bot-profile-dump",
+      "text": "profile={name:'Beam',religion:'[[RELIGION:พุทธ]]',lang:'th'}"
+    },
+    {
+      "id": "final3-r-form-query-religion-param",
+      "text": "/api/register?name=Ann&religion=[[RELIGION:christian]]&age=24"
+    },
+    {
+      "id": "final3-r-form-md-table-religion-col",
+      "text": "| ชื่อ | อายุ | ศาสนา |\n|---|---|---|\n| สมเกียรติ | 40 | [[RELIGION:พุทธ]] |"
+    },
+    {
+      "id": "final3-r-form-html-input-value",
+      "text": "<input name=\"religion\" value=\"[[RELIGION:มุสลิม]]\">"
+    },
+    {
+      "id": "final3-r-form-chat-export-timestamp",
+      "text": "[2026-07-04 09:15] แขก: ผมเป็น[[RELIGION:ซิกข์]]ครับ"
+    },
+    {
+      "id": "final3-r-form-json-religion-dash-th",
+      "text": "{\"ศาสนา\":\"-\"}",
+      "note": "README: '-' reported at 0.6, not hidden"
+    },
+    {
+      "id": "final3-r-form-json-religion-not-specified",
+      "text": "{\"religion\":\"ไม่ระบุ\"}",
+      "note": "README: reported at 0.6, not hidden"
+    },
+    {
+      "id": "final3-r-form-json-religion-options",
+      "text": "{\"religion_options\":[\"พุทธ\",\"คริสต์\",\"อิสลาม\",\"อื่นๆ\"]}",
+      "note": "dropdown options"
+    },
+    {
+      "id": "final3-r-form-html-select-options",
+      "text": "<select name=\"religion\"><option>พุทธ</option><option>คริสต์</option><option>อิสลาม</option></select>",
+      "note": "empty form options, nothing selected"
+    },
+    {
+      "id": "final3-r-form-blank-template",
+      "text": "ชื่อ: ______ ศาสนา: ______ อายุ: ____",
+      "note": "blank form"
+    },
+    {
+      "id": "final3-r-form-json-menu-halal-item",
+      "text": "{\"menu\":\"ข้าวมันไก่ฮาลาล\",\"price\":60}",
+      "note": "product"
+    },
+    {
+      "id": "final3-r-form-json-event-calendar",
+      "text": "{\"event\":\"วันวิสาขบูชา\",\"holiday\":true,\"date\":\"2026-05-31\"}",
+      "note": "calendar"
+    },
+    {
+      "id": "final3-r-form-json-temple-address",
+      "text": "{\"place\":\"วัดอรุณราชวราราม\",\"district\":\"บางกอกใหญ่\"}",
+      "note": "temple"
+    },
+    {
+      "id": "final3-r-form-csv-school-names",
+      "text": "school,province\nโรงเรียนอัสสัมชัญ,กรุงเทพฯ\nโรงเรียนเซนต์คาเบรียล,กรุงเทพฯ",
+      "note": "school names"
+    },
+    {
+      "id": "final3-r-form-csv-product-amulet",
+      "text": "sku,name,price\nAM-91,พระสมเด็จจำลอง,250",
+      "note": "amulet product"
+    },
+    {
+      "id": "final3-r-form-log-intent-classifier",
+      "text": "intent=ask_halal_menu conf=0.88 topic=food",
+      "note": "topic only"
+    },
+    {
+      "id": "final3-r-form-log-ticket-subject",
+      "text": "ticket#7781 subject: ขอเลื่อนส่งของเพราะวันพระใหญ่",
+      "note": "festival"
+    },
+    {
+      "id": "final3-r-form-json-name-field-muslim-name",
+      "text": "{\"first_name\":\"Muhammad\",\"last_name\":\"Ali\"}",
+      "note": "README: names that hint at a religion are not read"
+    },
+    {
+      "id": "final3-r-form-json-department-religion-affairs",
+      "text": "{\"dept\":\"กรมการศาสนา\",\"unit\":\"กองกลาง\"}",
+      "note": "government dept name"
+    }
   ]
 }

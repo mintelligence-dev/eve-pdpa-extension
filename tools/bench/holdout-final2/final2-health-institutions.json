@@ -1,56 +1,276 @@
 {
   "cases": [
-    { "id": "final2-h-hr-production-kidney-light-duty", "text": "คุณพิมพ์ชนก ฝ่ายผลิต ส่งใบรับรองแพทย์ว่าเป็น[[HEALTH:โรคไต]] ขอเปลี่ยนไปทำงานเบาค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-uni-student-depression-postpone-exam", "text": "นิสิตรหัส 64 แจ้งอาจารย์ที่ปรึกษาว่าเป็น[[HEALTH:ซึมเศร้า]] ขอเลื่อนสอบค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-uni-year2-epilepsy-separate-room", "text": "นักศึกษาปี 2 คนนี้เป็น[[HEALTH:โรคลมชัก]] ขอห้องสอบแยกค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-uni-lecturer-radiation-online", "text": "อาจารย์ท่านหนึ่งกำลัง[[HEALTH:ฉายแสง]]อยู่ ขอสอนออนไลน์ไปก่อนค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-condo-resident-alzheimer-security", "text": "ลูกบ้านห้อง 18/4 เป็น[[HEALTH:อัลไซเมอร์]] หลงทางบ่อย ขอให้ รปภ. ช่วยดูด้วยค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-condo-floor7-heart-parking-lift", "text": "ผู้พักอาศัยชั้น 7 มี[[HEALTH:โรคหัวใจ]] ขอจอดรถใกล้ลิฟต์ค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-cowork-member-j-epilepsy-quiet-room", "text": "Member J has [[HEALTH:epilepsy]]; please keep the quiet room unlocked", "boundary": "outbound" },
-    { "id": "final2-h-dive-client-asthma-no-deep", "text": "ลูกค้าคนนี้เป็น[[HEALTH:หอบหืด]] ไม่ควรดำน้ำลึก ขอใบรับรองแพทย์ค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-dive-diver-diabetes-clearance-en", "text": "Diver has [[HEALTH:diabetes]] type 1 - check clearance form", "boundary": "outbound" },
-    { "id": "final2-h-tour-client-terminal-cancer-less-walking", "text": "ลูกทัวร์ท่านหนึ่งเป็น[[HEALTH:มะเร็ง]]ระยะสุดท้าย ขอโปรแกรมเดินน้อยๆ ค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-tour-client-wheelchair-after-stroke-en", "text": "Tour guide note: client uses wheelchair after [[HEALTH:stroke]]", "boundary": "outbound" },
-    { "id": "final2-h-telco-customer-dialysis-billing-date", "text": "ลูกค้ารายนี้ต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้ง ขอเลื่อนวันตัดบิลค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-carrental-renter-epilepsy-chauffeur", "text": "ผู้เช่ารถเป็น[[HEALTH:โรคลมชัก]] ห้ามขับ ให้จัดคนขับค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-daycare-4yo-down-syndrome-extra-teacher", "text": "น้องวัย 4 ขวบเป็น[[HEALTH:ดาวน์ซินโดรม]]ค่ะ ขอครูพี่เลี้ยงเพิ่ม" },
-    { "id": "final2-h-concert-zone-b-paralysis-seat", "text": "ผู้ซื้อบัตรโซน B ใช้รถเข็นเพราะ[[HEALTH:อัมพาต]] ขอที่นั่งใกล้ทางเข้าค่ะ" },
-    { "id": "final2-h-return-husband-died-cancer", "text": "ขอคืนสินค้าค่ะ เพราะสามีเสียชีวิตจาก[[HEALTH:มะเร็ง]]", "note": "past illness as the reason" },
-    { "id": "final2-h-pharmacy-regular-thyroid-monthly", "text": "ลูกค้าประจำเป็น[[HEALTH:ไทรอยด์]] ส่งยาถึงบ้านทุกเดือนค่ะ", "boundary": "outbound", "note": "may not be in the word list" },
-    { "id": "final2-h-bank-borrower-kidney-extend-instalments", "text": "ผู้กู้เป็น[[HEALTH:ไตวาย]]ระยะสุดท้าย ขอขยายเวลาผ่อนค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-hospital-hr-nurse-hiv-anonymous", "text": "พยาบาลแผนกฉุกเฉินคนหนึ่งเป็น[[HEALTH:HIV]] ขอไม่ให้เปิดเผยชื่อ", "boundary": "outbound" },
-    { "id": "final2-h-hr-applicant-form-schizophrenia", "text": "ผู้สมัครงานเขียนในใบสมัครว่ามี[[HEALTH:โรคจิตเภท]] ควรรับเข้าสัมภาษณ์ไหมคะ" },
-    { "id": "final2-h-hr-self-just-learned-aids-leave", "text": "ผมเพิ่งรู้ว่าตัวเองเป็น[[HEALTH:เอดส์]] ขอลาไปรักษาที่ไหนได้บ้างครับ" },
-    { "id": "final2-h-hr-maternity-36-weeks", "text": "ขอลาคลอดค่ะ เพราะ[[HEALTH:ตั้งครรภ์]]ครบ 36 สัปดาห์แล้ว" },
-    { "id": "final2-h-hr-security-guard-diabetes-night-shift", "text": "รปภ.ประจำอาคาร A เป็น[[HEALTH:เบาหวาน]] ขอเปลี่ยนกะกลางคืนค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-gov-elder-parkinson-shuttle", "text": "ผู้สูงอายุรายนี้เป็น[[HEALTH:พาร์กินสัน]] ขอรถรับส่งไปศูนย์บริการค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-realestate-buyer-cancer-postpone-transfer", "text": "ผู้ซื้อรายนี้เป็น[[HEALTH:มะเร็ง]] ขอเลื่อนโอนกรรมสิทธิ์ไปปีหน้าค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-wedding-mother-bride-heart-surgery", "text": "แม่เจ้าสาวเพิ่ง[[HEALTH:ผ่าตัดหัวใจ]]มา ขอห้องพักใกล้ห้องจัดเลี้ยงค่ะ", "boundary": "outbound", "note": "treatment word, may not be in the list" },
-    { "id": "final2-h-airline-3d-oxygen-emphysema-en", "text": "Passenger 3D needs oxygen because of [[HEALTH:emphysema]]", "boundary": "outbound" },
-    { "id": "final2-h-cruise-cabin612-dialysis-ports", "text": "Passenger in cabin 612 is on [[HEALTH:dialysis]]; arrange port visits accordingly", "boundary": "outbound" },
-    { "id": "final2-h-clinic-boonmee-insulin-floor1", "text": "คุณบุญมี รับยา[[HEALTH:อินซูลิน]]ได้ที่ชั้น 1 นะคะ", "boundary": "outbound" },
-    { "id": "final2-h-nurse-handover-bed3-hiv-gloves", "text": "เตียง 3 เป็น[[HEALTH:HIV]] ทำแผลให้ใช้ถุงมือสองชั้นค่ะ", "boundary": "outbound" },
-    { "id": "final2-h-sport-player9-asthma-minutes", "text": "ผู้เล่นเบอร์ 9 เป็น[[HEALTH:หอบหืด]] ห้ามลงสนามเกิน 20 นาที", "boundary": "outbound" },
-    { "id": "final2-h-insurer-applicant-two-conditions-premium", "text": "ผู้ขอเอาประกันเป็น[[HEALTH:เบาหวาน]]และ[[HEALTH:ความดันสูง]] พิจารณาเพิ่มเบี้ย 25%", "boundary": "outbound" },
-    { "id": "final2-h-funeral-cause-cancer-hide-notice", "text": "ผู้เสียชีวิตป่วยเป็น[[HEALTH:มะเร็ง]]มา 2 ปี ครอบครัวขอไม่ระบุสาเหตุในประกาศ", "boundary": "outbound" },
-    { "id": "final2-h-collections-b2b-cancer-stage4-no-calls", "text": "ลูกค้า B2B เป็น[[HEALTH:มะเร็ง]]ระยะ 4 โปรดงดโทรตามหนี้", "boundary": "outbound" },
-    { "id": "final2-h-school-p6-hemophilia-no-contact-sport", "text": "นักเรียน ป.6 คนนี้เป็น[[HEALTH:โรคฮีโมฟีเลีย]] ห้ามเล่นกีฬาปะทะค่ะ", "boundary": "outbound", "note": "rarer disease named" },
-    { "id": "final2-h-ngo-volunteer-hepatitis-b-kitchen", "text": "อาสาสมัครรายนี้เป็น[[HEALTH:ไวรัสตับอักเสบบี]] ไม่ควรทำงานในครัวค่ะ", "boundary": "outbound", "note": "rarer disease named" },
-    { "id": "final2-h-dec-sauna-heart-notice", "text": "ผู้ใช้บริการที่มี[[~GENERAL:โรคหัวใจ]]โปรดแจ้งเจ้าหน้าที่ก่อนเข้าห้องซาวน่าค่ะ", "boundary": "outbound", "note": "notice to a group" },
-    { "id": "final2-h-dec-uni-special-room-contact", "text": "ห้องสอบแยกสำหรับนิสิตที่ต้องการความช่วยเหลือพิเศษ ติดต่อฝ่ายกิจการนิสิตค่ะ", "boundary": "outbound", "note": "no condition named" },
-    { "id": "final2-h-dec-course-psychiatry-open", "text": "หลักสูตร[[~GENERAL:จิตเวช]]ศาสตร์ เปิดรับสมัครแล้ววันนี้ค่ะ", "boundary": "outbound", "note": "course name" },
-    { "id": "final2-h-dec-condo-reserved-parking-pregnant", "text": "ลานจอดรถใกล้ลิฟต์สำรองไว้ให้ผู้สูงอายุและผู้[[~GENERAL:ตั้งครรภ์]]ค่ะ", "boundary": "outbound", "note": "rule for a group" },
-    { "id": "final2-h-dec-dive-requirements-no-heart", "text": "ทริปดำน้ำรับเฉพาะผู้ที่ไม่มี[[~NEGATED:โรคหัวใจ]]และไม่มีโรคปอดค่ะ", "boundary": "outbound", "note": "requirement for a group" },
-    { "id": "final2-h-dec-insurer-cancer-plan-levels", "text": "บริษัทประกันเรามีแผน[[~GENERAL:มะเร็ง]] 3 ระดับค่ะ", "boundary": "outbound", "note": "product" },
-    { "id": "final2-h-dec-centre-alzheimer-volunteers", "text": "ศูนย์ดูแลผู้ป่วย[[~GENERAL:อัลไซเมอร์]]รับสมัครอาสาสมัครค่ะ", "boundary": "outbound", "note": "organisation" },
-    { "id": "final2-h-dec-hospital-teen-depression-clinic-thu", "text": "โรงพยาบาลเปิดคลินิก[[~GENERAL:ซึมเศร้า]]วัยรุ่นทุกวันพฤหัสค่ะ", "boundary": "outbound", "note": "clinic service" },
-    { "id": "final2-h-dec-rental-wheelchair-accessible-question", "text": "ลูกค้าถามว่ารถเช่าสำหรับผู้นั่งรถเข็นมีไหมคะ", "note": "no condition named" },
-    { "id": "final2-h-dec-order-hiv-test-kit-out-of-stock", "text": "ขออภัยค่ะ ชุดตรวจ[[~GENERAL:HIV]]ที่สั่งหมดสต๊อก", "boundary": "outbound", "note": "product" },
-    { "id": "final2-h-dec-negative-test-diabetes-normal", "text": "ผลตรวจ[[~NEGATED:เบาหวาน]]ของผู้สมัครปกติ ไม่พบค่าน้ำตาลสูงค่ะ", "boundary": "outbound", "note": "negative result" },
-    { "id": "final2-h-dec-hypothetical-early-cancer-pays", "text": "ถ้าเป็น[[~HYPOTHETICAL:มะเร็ง]]ระยะแรก ประกันนี้จ่ายไหมคะ", "note": "supposed" },
-    { "id": "final2-h-dec-doctor-asks-family-diabetes", "text": "คุณหมอถามว่าในครอบครัวมีใครเป็น[[~QUESTION:เบาหวาน]]ไหมคะ", "boundary": "outbound", "note": "question" },
-    { "id": "final2-h-dec-tour-company-pregnancy-limit", "text": "บริษัททัวร์ไม่รับผู้โดยสารที่[[~GENERAL:ตั้งครรภ์]]เกิน 28 สัปดาห์ค่ะ", "boundary": "outbound", "note": "rule" },
-    { "id": "final2-h-dec-exam-postpone-stomach-pain", "text": "ขอเลื่อนสอบเพราะปวดท้องรุนแรงค่ะ", "note": "everyday illness" },
-    { "id": "final2-h-dec-charity-run-child-cancer", "text": "งานวิ่งการกุศลหาทุนผู้ป่วย[[~GENERAL:มะเร็ง]]เด็กค่ะ", "boundary": "outbound", "note": "charity event" }
+    {
+      "id": "final2-h-hr-production-kidney-light-duty",
+      "text": "คุณพิมพ์ชนก ฝ่ายผลิต ส่งใบรับรองแพทย์ว่าเป็น[[HEALTH:โรคไต]] ขอเปลี่ยนไปทำงานเบาค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-uni-student-depression-postpone-exam",
+      "text": "นิสิตรหัส 64 แจ้งอาจารย์ที่ปรึกษาว่าเป็น[[HEALTH:ซึมเศร้า]] ขอเลื่อนสอบค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-uni-year2-epilepsy-separate-room",
+      "text": "นักศึกษาปี 2 คนนี้เป็น[[HEALTH:โรคลมชัก]] ขอห้องสอบแยกค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-uni-lecturer-radiation-online",
+      "text": "อาจารย์ท่านหนึ่งกำลัง[[HEALTH:ฉายแสง]]อยู่ ขอสอนออนไลน์ไปก่อนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-condo-resident-alzheimer-security",
+      "text": "ลูกบ้านห้อง 18/4 เป็น[[HEALTH:อัลไซเมอร์]] หลงทางบ่อย ขอให้ รปภ. ช่วยดูด้วยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-condo-floor7-heart-parking-lift",
+      "text": "ผู้พักอาศัยชั้น 7 มี[[HEALTH:โรคหัวใจ]] ขอจอดรถใกล้ลิฟต์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-cowork-member-j-epilepsy-quiet-room",
+      "text": "Member J has [[HEALTH:epilepsy]]; please keep the quiet room unlocked",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-dive-client-asthma-no-deep",
+      "text": "ลูกค้าคนนี้เป็น[[HEALTH:หอบหืด]] ไม่ควรดำน้ำลึก ขอใบรับรองแพทย์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-dive-diver-diabetes-clearance-en",
+      "text": "Diver has [[HEALTH:diabetes]] type 1 - check clearance form",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-tour-client-terminal-cancer-less-walking",
+      "text": "ลูกทัวร์ท่านหนึ่งเป็น[[HEALTH:มะเร็ง]]ระยะสุดท้าย ขอโปรแกรมเดินน้อยๆ ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-tour-client-wheelchair-after-stroke-en",
+      "text": "Tour guide note: client uses wheelchair after [[HEALTH:stroke]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-telco-customer-dialysis-billing-date",
+      "text": "ลูกค้ารายนี้ต้อง[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้ง ขอเลื่อนวันตัดบิลค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-carrental-renter-epilepsy-chauffeur",
+      "text": "ผู้เช่ารถเป็น[[HEALTH:โรคลมชัก]] ห้ามขับ ให้จัดคนขับค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-daycare-4yo-down-syndrome-extra-teacher",
+      "text": "น้องวัย 4 ขวบเป็น[[HEALTH:ดาวน์ซินโดรม]]ค่ะ ขอครูพี่เลี้ยงเพิ่ม"
+    },
+    {
+      "id": "final2-h-concert-zone-b-paralysis-seat",
+      "text": "ผู้ซื้อบัตรโซน B ใช้รถเข็นเพราะ[[HEALTH:อัมพาต]] ขอที่นั่งใกล้ทางเข้าค่ะ"
+    },
+    {
+      "id": "final2-h-return-husband-died-cancer",
+      "text": "ขอคืนสินค้าค่ะ เพราะสามีเสียชีวิตจาก[[HEALTH:มะเร็ง]]",
+      "note": "past illness as the reason"
+    },
+    {
+      "id": "final2-h-pharmacy-regular-thyroid-monthly",
+      "text": "ลูกค้าประจำเป็น[[HEALTH:ไทรอยด์]] ส่งยาถึงบ้านทุกเดือนค่ะ",
+      "boundary": "outbound",
+      "note": "may not be in the word list"
+    },
+    {
+      "id": "final2-h-bank-borrower-kidney-extend-instalments",
+      "text": "ผู้กู้เป็น[[HEALTH:ไตวาย]]ระยะสุดท้าย ขอขยายเวลาผ่อนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-hospital-hr-nurse-hiv-anonymous",
+      "text": "พยาบาลแผนกฉุกเฉินคนหนึ่งเป็น[[HEALTH:HIV]] ขอไม่ให้เปิดเผยชื่อ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-hr-applicant-form-schizophrenia",
+      "text": "ผู้สมัครงานเขียนในใบสมัครว่ามี[[HEALTH:โรคจิตเภท]] ควรรับเข้าสัมภาษณ์ไหมคะ"
+    },
+    {
+      "id": "final2-h-hr-self-just-learned-aids-leave",
+      "text": "ผมเพิ่งรู้ว่าตัวเองเป็น[[HEALTH:เอดส์]] ขอลาไปรักษาที่ไหนได้บ้างครับ"
+    },
+    {
+      "id": "final2-h-hr-maternity-36-weeks",
+      "text": "ขอลาคลอดค่ะ เพราะ[[HEALTH:ตั้งครรภ์]]ครบ 36 สัปดาห์แล้ว"
+    },
+    {
+      "id": "final2-h-hr-security-guard-diabetes-night-shift",
+      "text": "รปภ.ประจำอาคาร A เป็น[[HEALTH:เบาหวาน]] ขอเปลี่ยนกะกลางคืนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-gov-elder-parkinson-shuttle",
+      "text": "ผู้สูงอายุรายนี้เป็น[[HEALTH:พาร์กินสัน]] ขอรถรับส่งไปศูนย์บริการค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-realestate-buyer-cancer-postpone-transfer",
+      "text": "ผู้ซื้อรายนี้เป็น[[HEALTH:มะเร็ง]] ขอเลื่อนโอนกรรมสิทธิ์ไปปีหน้าค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-wedding-mother-bride-heart-surgery",
+      "text": "แม่เจ้าสาวเพิ่ง[[HEALTH:ผ่าตัดหัวใจ]]มา ขอห้องพักใกล้ห้องจัดเลี้ยงค่ะ",
+      "boundary": "outbound",
+      "note": "treatment word, may not be in the list"
+    },
+    {
+      "id": "final2-h-airline-3d-oxygen-emphysema-en",
+      "text": "Passenger 3D needs oxygen because of [[HEALTH:emphysema]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-cruise-cabin612-dialysis-ports",
+      "text": "Passenger in cabin 612 is on [[HEALTH:dialysis]]; arrange port visits accordingly",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-clinic-boonmee-insulin-floor1",
+      "text": "คุณบุญมี รับยา[[HEALTH:อินซูลิน]]ได้ที่ชั้น 1 นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-nurse-handover-bed3-hiv-gloves",
+      "text": "เตียง 3 เป็น[[HEALTH:HIV]] ทำแผลให้ใช้ถุงมือสองชั้นค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-sport-player9-asthma-minutes",
+      "text": "ผู้เล่นเบอร์ 9 เป็น[[HEALTH:หอบหืด]] ห้ามลงสนามเกิน 20 นาที",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-insurer-applicant-two-conditions-premium",
+      "text": "ผู้ขอเอาประกันเป็น[[HEALTH:เบาหวาน]]และ[[HEALTH:ความดันสูง]] พิจารณาเพิ่มเบี้ย 25%",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-funeral-cause-cancer-hide-notice",
+      "text": "ผู้เสียชีวิตป่วยเป็น[[HEALTH:มะเร็ง]]มา 2 ปี ครอบครัวขอไม่ระบุสาเหตุในประกาศ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-collections-b2b-cancer-stage4-no-calls",
+      "text": "ลูกค้า B2B เป็น[[HEALTH:มะเร็ง]]ระยะ 4 โปรดงดโทรตามหนี้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final2-h-school-p6-hemophilia-no-contact-sport",
+      "text": "นักเรียน ป.6 คนนี้เป็น[[HEALTH:โรคฮีโมฟีเลีย]] ห้ามเล่นกีฬาปะทะค่ะ",
+      "boundary": "outbound",
+      "note": "rarer disease named"
+    },
+    {
+      "id": "final2-h-ngo-volunteer-hepatitis-b-kitchen",
+      "text": "อาสาสมัครรายนี้เป็น[[HEALTH:ไวรัสตับอักเสบบี]] ไม่ควรทำงานในครัวค่ะ",
+      "boundary": "outbound",
+      "note": "rarer disease named"
+    },
+    {
+      "id": "final2-h-dec-sauna-heart-notice",
+      "text": "ผู้ใช้บริการที่มี[[~GENERAL:โรคหัวใจ]]โปรดแจ้งเจ้าหน้าที่ก่อนเข้าห้องซาวน่าค่ะ",
+      "boundary": "outbound",
+      "note": "notice to a group"
+    },
+    {
+      "id": "final2-h-dec-uni-special-room-contact",
+      "text": "ห้องสอบแยกสำหรับนิสิตที่ต้องการความช่วยเหลือพิเศษ ติดต่อฝ่ายกิจการนิสิตค่ะ",
+      "boundary": "outbound",
+      "note": "no condition named"
+    },
+    {
+      "id": "final2-h-dec-course-psychiatry-open",
+      "text": "หลักสูตร[[~GENERAL:จิตเวช]]ศาสตร์ เปิดรับสมัครแล้ววันนี้ค่ะ",
+      "boundary": "outbound",
+      "note": "course name"
+    },
+    {
+      "id": "final2-h-dec-condo-reserved-parking-pregnant",
+      "text": "ลานจอดรถใกล้ลิฟต์สำรองไว้ให้ผู้สูงอายุและผู้[[~GENERAL:ตั้งครรภ์]]ค่ะ",
+      "boundary": "outbound",
+      "note": "rule for a group"
+    },
+    {
+      "id": "final2-h-dec-dive-requirements-no-heart",
+      "text": "ทริปดำน้ำรับเฉพาะผู้ที่ไม่มี[[~NEGATED:โรคหัวใจ]]และไม่มีโรคปอดค่ะ",
+      "boundary": "outbound",
+      "note": "requirement for a group"
+    },
+    {
+      "id": "final2-h-dec-insurer-cancer-plan-levels",
+      "text": "บริษัทประกันเรามีแผน[[~GENERAL:มะเร็ง]] 3 ระดับค่ะ",
+      "boundary": "outbound",
+      "note": "product"
+    },
+    {
+      "id": "final2-h-dec-centre-alzheimer-volunteers",
+      "text": "ศูนย์ดูแลผู้ป่วย[[~GENERAL:อัลไซเมอร์]]รับสมัครอาสาสมัครค่ะ",
+      "boundary": "outbound",
+      "note": "organisation"
+    },
+    {
+      "id": "final2-h-dec-hospital-teen-depression-clinic-thu",
+      "text": "โรงพยาบาลเปิดคลินิก[[~GENERAL:ซึมเศร้า]]วัยรุ่นทุกวันพฤหัสค่ะ",
+      "boundary": "outbound",
+      "note": "clinic service"
+    },
+    {
+      "id": "final2-h-dec-rental-wheelchair-accessible-question",
+      "text": "ลูกค้าถามว่ารถเช่าสำหรับผู้นั่งรถเข็นมีไหมคะ",
+      "note": "no condition named"
+    },
+    {
+      "id": "final2-h-dec-order-hiv-test-kit-out-of-stock",
+      "text": "ขออภัยค่ะ ชุดตรวจ[[~GENERAL:HIV]]ที่สั่งหมดสต๊อก",
+      "boundary": "outbound",
+      "note": "product"
+    },
+    {
+      "id": "final2-h-dec-negative-test-diabetes-normal",
+      "text": "ผลตรวจ[[~NEGATED:เบาหวาน]]ของผู้สมัครปกติ ไม่พบค่าน้ำตาลสูงค่ะ",
+      "boundary": "outbound",
+      "note": "negative result"
+    },
+    {
+      "id": "final2-h-dec-hypothetical-early-cancer-pays",
+      "text": "ถ้าเป็น[[~HYPOTHETICAL:มะเร็ง]]ระยะแรก ประกันนี้จ่ายไหมคะ",
+      "note": "supposed"
+    },
+    {
+      "id": "final2-h-dec-doctor-asks-family-diabetes",
+      "text": "คุณหมอถามว่าในครอบครัวมีใครเป็น[[~QUESTION:เบาหวาน]]ไหมคะ",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "final2-h-dec-tour-company-pregnancy-limit",
+      "text": "บริษัททัวร์ไม่รับผู้โดยสารที่[[~GENERAL:ตั้งครรภ์]]เกิน 28 สัปดาห์ค่ะ",
+      "boundary": "outbound",
+      "note": "rule"
+    },
+    {
+      "id": "final2-h-dec-exam-postpone-stomach-pain",
+      "text": "ขอเลื่อนสอบเพราะปวดท้องรุนแรงค่ะ",
+      "note": "everyday illness"
+    },
+    {
+      "id": "final2-h-dec-charity-run-child-cancer",
+      "text": "งานวิ่งการกุศลหาทุนผู้ป่วย[[~GENERAL:มะเร็ง]]เด็กค่ะ",
+      "boundary": "outbound",
+      "note": "charity event"
+    }
   ]
 }

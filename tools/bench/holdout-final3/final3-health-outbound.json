@@ -1,35 +1,168 @@
 {
   "cases": [
-    { "id": "final3-h-out-bot-recap-mother-cancer", "text": "รับทราบค่ะ คุณแม่ของคุณเป็น[[HEALTH:มะเร็งปากมดลูก]] ทางเราจะประสานทีมดูแลผู้ป่วยให้นะคะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-recap-self-hypertension", "text": "ขอบคุณที่แจ้งค่ะ จากที่คุณบอกว่าเป็น[[HEALTH:ความดันสูง]] เราขอแนะนำแผนอาหารโซเดียมต่ำนะคะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-escalation-note-depression", "text": "ส่งต่อเจ้าหน้าที่: ลูกค้าท่านนี้แจ้งว่า[[HEALTH:ซึมเศร้า]] กรุณาตอบด้วยความเห็นอกเห็นใจ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-summary-ticket", "text": "สรุปเคส: ผู้ใช้ขอเลื่อนชำระเงิน เนื่องจากสามีเข้ารับการ[[HEALTH:ฟอกไต]] แนบเอกสารแล้ว รอการอนุมัติค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-en-summary-hiv", "text": "Summary for agent: customer disclosed that he is [[HEALTH:HIV positive]] and requests discreet packaging.", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-confirm-allergy-form", "text": "ยืนยันข้อมูล โรคประจำตัว: [[HEALTH:หอบหืด]] ถูกต้องไหมคะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-treatment-opening", "text": "คุณแม่[[HEALTH:ฟอกไต]]วันจันทร์-พุธ-ศุกร์ ทางเราจึงจัดส่งช่วงบ่ายให้ค่ะ", "boundary": "outbound", "note": "README: outbound treatment right after a named person (คุณแม่) is still read" },
-    { "id": "final3-h-out-bot-reminder-appointment-chemo", "text": "เตือนนัด: คุณสมพงษ์ พบแพทย์เพื่อ[[HEALTH:ให้เคมีบำบัด]] พรุ่งนี้ 09.00 น. ชั้น 4 ค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-result-notification", "text": "แจ้งผลตรวจของคุณนิภา: พบ[[HEALTH:เบาหวานขณะตั้งครรภ์]] กรุณาติดต่อสูติแพทย์ค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-dietary-card", "text": "บัตรอาหารผู้ป่วยเตียง 9: เป็น[[HEALTH:โรคไตเรื้อรัง]] งดอาหารเค็มและผลไม้โพแทสเซียมสูงค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-flight-assist-pregnant", "text": "บันทึกการช่วยเหลือผู้โดยสาร: คุณอรทัย [[HEALTH:ตั้งครรภ์]] 30 สัปดาห์ ต้องการรถเข็นค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-school-line-oa-child", "text": "ครูได้รับแจ้งแล้วค่ะ น้องมินต์เป็นภูมิแพ้อากาศรุนแรง จะให้นั่งใกล้หน้าต่างนะคะ", "boundary": "outbound", "note": "allergy: README says allergies reported at 0.85, not hidden, so unmarked" },
-    { "id": "final3-h-out-bot-hotel-guest-profile", "text": "โปรไฟล์แขก: คุณเจน, preference: ห้องเงียบ, health: [[HEALTH:epilepsy]], allergy: none", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-claim-approval", "text": "อนุมัติเคลมค่ารักษา[[HEALTH:มะเร็งลำไส้]]ของผู้เอาประกัน กรมธรรม์เลขที่ ท-55021 ค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-rider-instruction", "text": "หมายเหตุถึงไรเดอร์: ลูกค้าเป็น[[HEALTH:โรคหัวใจ]] กรุณาโทรก่อนถึงหน้าบ้านและอย่ากดออดค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-ai-hallucination-guess", "text": "จากข้อความของคุณ ดูเหมือนว่าคุณอาจเป็นโรคซึมเศร้า ลองพบจิตแพทย์นะคะ", "boundary": "outbound", "note": "bot guesses a condition about the user: supposed, README 0.6, unmarked" },
-    { "id": "final3-h-out-bot-sms-lab-result", "text": "ผลตรวจเลือดของท่านพบ[[HEALTH:ไวรัสตับอักเสบบี]] โปรดพบแพทย์เพื่อรับคำแนะนำค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-bot-blood-card", "text": "ออกบัตรผู้บริจาคโลหิตให้คุณชาติชาย หมู่เลือด [[HEALTH:B Rh+]] เรียบร้อยแล้วค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-heart-clinic-hours", "text": "คลินิกโรคหัวใจเปิดจันทร์ถึงศุกร์ 8.00-16.00 น. ไม่ต้องนัดล่วงหน้าค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-diabetes-diet-tips", "text": "ผู้ที่เป็นเบาหวานควรเลือกข้าวกล้อง ลดน้ำตาล และตรวจระดับน้ำตาลสม่ำเสมอค่ะ", "boundary": "outbound", "note": "group advice, no person" },
-    { "id": "final3-h-out-gen-pregnancy-yoga-ad", "text": "คลาสโยคะสำหรับคุณแม่ตั้งครรภ์ เริ่มสัปดาห์หน้า สมัครได้ที่เคาน์เตอร์ค่ะ", "boundary": "outbound", "note": "advert" },
-    { "id": "final3-h-out-gen-privacy-notice", "text": "ข้อมูลสุขภาพของท่านเป็นข้อมูลอ่อนไหว เราจะเก็บรักษาเป็นความลับและใช้เพื่อการให้บริการเท่านั้นค่ะ", "boundary": "outbound", "note": "privacy notice" },
-    { "id": "final3-h-out-gen-ask-condition-politely", "text": "หากมีโรคประจำตัว กรุณาแจ้งให้เราทราบเพื่อความปลอดภัยในการเดินทางนะคะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-vaccine-promo", "text": "ฉีดวัคซีนไข้หวัดใหญ่ประจำปี 2026 ราคา 690 บาท จองผ่านแอปได้เลยค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-medicine-leaflet", "text": "เมตฟอร์มินใช้ควบคุมระดับน้ำตาลในเลือดสำหรับผู้ป่วยเบาหวานชนิดที่ 2 รับประทานพร้อมอาหารเพื่อลดอาการระคายเคืองกระเพาะค่ะ", "boundary": "outbound", "note": "drug leaflet text; README says such text is sometimes flagged" },
-    { "id": "final3-h-out-gen-cancer-insurance-offer", "text": "แผนประกันมะเร็งของเราจ่ายเงินก้อนทันทีเมื่อตรวจพบ สนใจให้ตัวแทนติดต่อกลับไหมคะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-not-diagnose", "text": "ขออภัยค่ะ ระบบไม่สามารถวินิจฉัยโรคได้ กรุณาพบแพทย์เพื่อรับคำแนะนำที่ถูกต้องนะคะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-emergency-1669", "text": "หากมีอาการเจ็บหน้าอก หายใจไม่ออก โทร 1669 ทันทีค่ะ", "boundary": "outbound" },
-    { "id": "final3-h-out-gen-negated-no-record", "text": "ในระบบไม่พบประวัติเบาหวานของคุณค่ะ", "boundary": "outbound", "note": "negated: no record" },
-    { "id": "final3-h-out-gen-quiz-question", "text": "คุณเป็นโรคเบาหวานหรือไม่คะ กรุณาตอบ ใช่ หรือ ไม่ใช่", "boundary": "outbound", "note": "question; README: reported not hidden" },
-    { "id": "final3-h-out-gen-holiday-greeting", "text": "ขอให้ทุกท่านสุขภาพแข็งแรง ปลอดภัยจากโรคภัยในปีใหม่นี้นะคะ", "boundary": "outbound" }
+    {
+      "id": "final3-h-out-bot-recap-mother-cancer",
+      "text": "รับทราบค่ะ คุณแม่ของคุณเป็น[[HEALTH:มะเร็งปากมดลูก]] ทางเราจะประสานทีมดูแลผู้ป่วยให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-recap-self-hypertension",
+      "text": "ขอบคุณที่แจ้งค่ะ จากที่คุณบอกว่าเป็น[[HEALTH:ความดันสูง]] เราขอแนะนำแผนอาหารโซเดียมต่ำนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-escalation-note-depression",
+      "text": "ส่งต่อเจ้าหน้าที่: ลูกค้าท่านนี้แจ้งว่า[[HEALTH:ซึมเศร้า]] กรุณาตอบด้วยความเห็นอกเห็นใจ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-summary-ticket",
+      "text": "สรุปเคส: ผู้ใช้ขอเลื่อนชำระเงิน เนื่องจากสามีเข้ารับการ[[HEALTH:ฟอกไต]] แนบเอกสารแล้ว รอการอนุมัติค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-en-summary-hiv",
+      "text": "Summary for agent: customer disclosed that he is [[HEALTH:HIV positive]] and requests discreet packaging.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-confirm-allergy-form",
+      "text": "ยืนยันข้อมูล โรคประจำตัว: [[HEALTH:หอบหืด]] ถูกต้องไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-treatment-opening",
+      "text": "คุณแม่[[HEALTH:ฟอกไต]]วันจันทร์-พุธ-ศุกร์ ทางเราจึงจัดส่งช่วงบ่ายให้ค่ะ",
+      "boundary": "outbound",
+      "note": "README: outbound treatment right after a named person (คุณแม่) is still read"
+    },
+    {
+      "id": "final3-h-out-bot-reminder-appointment-chemo",
+      "text": "เตือนนัด: คุณสมพงษ์ พบแพทย์เพื่อ[[HEALTH:ให้เคมีบำบัด]] พรุ่งนี้ 09.00 น. ชั้น 4 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-result-notification",
+      "text": "แจ้งผลตรวจของคุณนิภา: พบ[[HEALTH:เบาหวานขณะตั้งครรภ์]] กรุณาติดต่อสูติแพทย์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-dietary-card",
+      "text": "บัตรอาหารผู้ป่วยเตียง 9: เป็น[[HEALTH:โรคไตเรื้อรัง]] งดอาหารเค็มและผลไม้โพแทสเซียมสูงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-flight-assist-pregnant",
+      "text": "บันทึกการช่วยเหลือผู้โดยสาร: คุณอรทัย [[HEALTH:ตั้งครรภ์]] 30 สัปดาห์ ต้องการรถเข็นค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-school-line-oa-child",
+      "text": "ครูได้รับแจ้งแล้วค่ะ น้องมินต์เป็นภูมิแพ้อากาศรุนแรง จะให้นั่งใกล้หน้าต่างนะคะ",
+      "boundary": "outbound",
+      "note": "allergy: README says allergies reported at 0.85, not hidden, so unmarked"
+    },
+    {
+      "id": "final3-h-out-bot-hotel-guest-profile",
+      "text": "โปรไฟล์แขก: คุณเจน, preference: ห้องเงียบ, health: [[HEALTH:epilepsy]], allergy: none",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-claim-approval",
+      "text": "อนุมัติเคลมค่ารักษา[[HEALTH:มะเร็งลำไส้]]ของผู้เอาประกัน กรมธรรม์เลขที่ ท-55021 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-rider-instruction",
+      "text": "หมายเหตุถึงไรเดอร์: ลูกค้าเป็น[[HEALTH:โรคหัวใจ]] กรุณาโทรก่อนถึงหน้าบ้านและอย่ากดออดค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-ai-hallucination-guess",
+      "text": "จากข้อความของคุณ ดูเหมือนว่าคุณอาจเป็นโรคซึมเศร้า ลองพบจิตแพทย์นะคะ",
+      "boundary": "outbound",
+      "note": "bot guesses a condition about the user: supposed, README 0.6, unmarked"
+    },
+    {
+      "id": "final3-h-out-bot-sms-lab-result",
+      "text": "ผลตรวจเลือดของท่านพบ[[HEALTH:ไวรัสตับอักเสบบี]] โปรดพบแพทย์เพื่อรับคำแนะนำค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-bot-blood-card",
+      "text": "ออกบัตรผู้บริจาคโลหิตให้คุณชาติชาย หมู่เลือด [[HEALTH:B Rh+]] เรียบร้อยแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-heart-clinic-hours",
+      "text": "คลินิกโรคหัวใจเปิดจันทร์ถึงศุกร์ 8.00-16.00 น. ไม่ต้องนัดล่วงหน้าค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-diabetes-diet-tips",
+      "text": "ผู้ที่เป็นเบาหวานควรเลือกข้าวกล้อง ลดน้ำตาล และตรวจระดับน้ำตาลสม่ำเสมอค่ะ",
+      "boundary": "outbound",
+      "note": "group advice, no person"
+    },
+    {
+      "id": "final3-h-out-gen-pregnancy-yoga-ad",
+      "text": "คลาสโยคะสำหรับคุณแม่ตั้งครรภ์ เริ่มสัปดาห์หน้า สมัครได้ที่เคาน์เตอร์ค่ะ",
+      "boundary": "outbound",
+      "note": "advert"
+    },
+    {
+      "id": "final3-h-out-gen-privacy-notice",
+      "text": "ข้อมูลสุขภาพของท่านเป็นข้อมูลอ่อนไหว เราจะเก็บรักษาเป็นความลับและใช้เพื่อการให้บริการเท่านั้นค่ะ",
+      "boundary": "outbound",
+      "note": "privacy notice"
+    },
+    {
+      "id": "final3-h-out-gen-ask-condition-politely",
+      "text": "หากมีโรคประจำตัว กรุณาแจ้งให้เราทราบเพื่อความปลอดภัยในการเดินทางนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-vaccine-promo",
+      "text": "ฉีดวัคซีนไข้หวัดใหญ่ประจำปี 2026 ราคา 690 บาท จองผ่านแอปได้เลยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-medicine-leaflet",
+      "text": "เมตฟอร์มินใช้ควบคุมระดับน้ำตาลในเลือดสำหรับผู้ป่วยเบาหวานชนิดที่ 2 รับประทานพร้อมอาหารเพื่อลดอาการระคายเคืองกระเพาะค่ะ",
+      "boundary": "outbound",
+      "note": "drug leaflet text; README says such text is sometimes flagged"
+    },
+    {
+      "id": "final3-h-out-gen-cancer-insurance-offer",
+      "text": "แผนประกันมะเร็งของเราจ่ายเงินก้อนทันทีเมื่อตรวจพบ สนใจให้ตัวแทนติดต่อกลับไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-not-diagnose",
+      "text": "ขออภัยค่ะ ระบบไม่สามารถวินิจฉัยโรคได้ กรุณาพบแพทย์เพื่อรับคำแนะนำที่ถูกต้องนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-emergency-1669",
+      "text": "หากมีอาการเจ็บหน้าอก หายใจไม่ออก โทร 1669 ทันทีค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-h-out-gen-negated-no-record",
+      "text": "ในระบบไม่พบประวัติเบาหวานของคุณค่ะ",
+      "boundary": "outbound",
+      "note": "negated: no record"
+    },
+    {
+      "id": "final3-h-out-gen-quiz-question",
+      "text": "คุณเป็นโรคเบาหวานหรือไม่คะ กรุณาตอบ ใช่ หรือ ไม่ใช่",
+      "boundary": "outbound",
+      "note": "question; README: reported not hidden"
+    },
+    {
+      "id": "final3-h-out-gen-holiday-greeting",
+      "text": "ขอให้ทุกท่านสุขภาพแข็งแรง ปลอดภัยจากโรคภัยในปีใหม่นี้นะคะ",
+      "boundary": "outbound"
+    }
   ]
 }

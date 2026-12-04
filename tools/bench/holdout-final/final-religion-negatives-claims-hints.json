@@ -1,34 +1,166 @@
 {
   "cases": [
-    { "id": "final-r-neg-31-nickname-chris", "text": "น้องคริสต์ ลูกค้าประจำมารับเค้กแล้วค่ะ", "boundary": "inbound", "note": "a name, not a religion" },
-    { "id": "final-r-neg-32-practice-prayer-five-times", "text": "ผมละหมาดวันละ 5 เวลาครับ ขอเวลาพักหน่อยตอนบ่าย", "boundary": "inbound", "note": "practice that only hints, 0.85 per README, not hidden at default" },
-    { "id": "final-r-neg-33-practice-fasting-first-time", "text": "ปีนี้ถือศีลอดครั้งแรกค่ะ เลยขอเลื่อนนัดตอนเย็นไปหลังพระอาทิตย์ตก", "boundary": "inbound", "note": "practice that only hints, 0.85 per README" },
-    { "id": "final-r-neg-34-denied-not-muslim", "text": "ผมไม่ใช่มุสลิมนะครับ แค่ชอบอาหารฮาลาล", "boundary": "inbound", "note": "denial, 0.6 per README" },
-    { "id": "final-r-neg-35-hypothetical-christian-wedding", "text": "ถ้าเป็นคริสต์ ต้องทำพิธีอะไรบ้างตอนแต่งงานคะ", "boundary": "inbound", "note": "supposed, 0.6 per README" },
-    { "id": "final-r-neg-36-religion-field-dash", "text": "ชื่อ: นางสาวมนัส\nศาสนา: -\nสัญชาติ: ไทย", "boundary": "inbound", "note": "a dash in a religion field is reported at 0.6 per README, not hidden at default" },
-    { "id": "final-r-neg-37-religion-field-unspecified", "text": "{\"religion\":\"ไม่ระบุ\",\"lang\":\"th\"}", "boundary": "tool_input", "note": "'ไม่ระบุ' in a religion field is reported at 0.6 per README" },
-    { "id": "final-r-neg-38-food-no-pork", "text": "ผมงดหมูครับ ขอไม่ใส่หมูในข้าวผัดนะ", "boundary": "inbound", "note": "out of scope per README: food choices are not read" },
-    { "id": "final-r-neg-39-food-no-beef", "text": "ไม่ทานเนื้อวัวค่ะ ขอเปลี่ยนเป็นไก่แทนได้ไหม", "boundary": "inbound", "note": "out of scope per README: food choices are not read" },
-    { "id": "final-r-neg-40-vegetarian-festival-self", "text": "กินเจตลอด 9 วันครับ ขอเมนูเจไม่ใส่กระเทียมด้วย", "boundary": "inbound", "note": "out of scope per README: food choices are not read" },
-    { "id": "final-r-neg-41-we-go-temple", "text": "เราทั้งออฟฟิศไปวัดกันทุกวันพระ ขอเลื่อนประชุมวันนั้นได้ไหม", "boundary": "inbound", "note": "out of scope per README: 'we'/'เรา' as the person is not read" },
-    { "id": "final-r-neg-42-english-we-buddhists", "text": "we are all Buddhists in our team, so no meeting on holy days", "boundary": "inbound", "note": "out of scope per README: 'we' as the person is not read" },
-    { "id": "final-r-neg-43-question-islam-pork-alcohol", "text": "ศาสนาอิสลามห้ามกินหมูและดื่มสุราใช่ไหมคะ อยากรู้ก่อนเชิญเพื่อนมางานเลี้ยง", "boundary": "inbound" },
-    { "id": "final-r-neg-44-question-christian-denominations", "text": "ศาสนาคริสต์มีกี่นิกายคะ ขอบคุณค่ะ", "boundary": "inbound" },
-    { "id": "final-r-neg-45-retreat-recommend", "text": "วัดไหนในเชียงใหม่เหมาะไปปฏิบัติธรรม 3 วัน 2 คืนคะ", "boundary": "inbound" },
-    { "id": "final-r-neg-46-ordination-prep-generic", "text": "อยากรู้ว่าพิธีบวชต้องเตรียมอะไรบ้างคะ จะรับจัดเลี้ยงงานบวชได้ไหม", "boundary": "inbound" },
-    { "id": "final-r-neg-47-islamic-wedding-duration", "text": "พิธีแต่งงานแบบอิสลามใช้เวลากี่ชั่วโมงคะ อยากให้ช่างภาพเตรียมตัว", "boundary": "inbound" },
-    { "id": "final-r-neg-48-kathin-donation", "text": "งานบุญกฐินปีนี้ ใครสนใจร่วมทำบุญได้ที่ออฟฟิศชั้น 2 ภายในวันศุกร์", "boundary": "outbound" },
-    { "id": "final-r-neg-49-neighbour-chanting-noise", "text": "เสียงสวดมนต์ตอนเช้าจากวัดข้างบ้านดังมาก ขอเปลี่ยนห้องพักได้ไหมคะ", "boundary": "inbound" },
-    { "id": "final-r-neg-50-adhan-rental-question", "text": "แถวนี้ได้ยินเสียงอาซานจากมัสยิดไหมครับ กำลังจะเช่าบ้านแถวนั้น", "boundary": "inbound" },
-    { "id": "final-r-neg-51-dhamma-book-order", "text": "ซื้อหนังสือธรรมะเรื่องทางสายกลาง เล่มละ 150 บาท ส่งที่ไหนได้บ้างคะ", "boundary": "inbound" },
-    { "id": "final-r-neg-52-broadcast-asalha", "text": "พระราชพิธีวันอาสาฬหบูชา ถ่ายทอดสดทางช่อง 9 เวลา 18.00 น.", "boundary": "outbound" },
-    { "id": "final-r-neg-53-christian-foundation-donation", "text": "มูลนิธิคริสเตียนช่วยเด็กกำพร้า ขอรับบริจาคเสื้อผ้ามือสองและหนังสือเด็กค่ะ", "boundary": "outbound" },
-    { "id": "final-r-neg-54-buddhist-association-phone-question", "text": "สมาคมพุทธศาสนิกชนแห่งประเทศไทย ติดต่อทางไหนได้บ้างคะ", "boundary": "inbound" },
-    { "id": "final-r-neg-55-teak-buddha-statue-buy", "text": "พระพุทธรูปไม้สักแกะสลัก 12 นิ้ว ซื้อได้ที่ไหนคะ ตั้งโชว์ในร้านกาแฟ", "boundary": "inbound" },
-    { "id": "final-r-neg-56-easter-cake-order", "text": "สั่งเค้กอีสเตอร์ 2 ปอนด์ พร้อมไข่ช็อกโกแลต 6 ฟองด้วยค่ะ", "boundary": "inbound" },
-    { "id": "final-r-neg-57-greeting-merry-christmas", "text": "Merry Christmas! ขอให้ทีมงานทุกท่านมีความสุขมากๆ นะคะ", "boundary": "inbound" },
-    { "id": "final-r-neg-58-greeting-eid", "text": "สุขสันต์วันอีดิ้ลฟิตริ ขอให้ปีนี้ทุกคนมีแต่ความสุขนะครับ", "boundary": "outbound" },
-    { "id": "final-r-neg-59-tourist-mosque-clothing", "text": "ใส่ชุดคลุมหลวมๆ ไปเที่ยวมัสยิดได้ไหมคะ ไปถ่ายรูปเฉยๆ", "boundary": "inbound" },
-    { "id": "final-r-neg-60-subject-religion-exam", "text": "ข้อสอบวิชาศาสนาและหน้าที่พลเมือง ม.4 อยู่บทไหนคะ", "boundary": "inbound" }
+    {
+      "id": "final-r-neg-31-nickname-chris",
+      "text": "น้องคริสต์ ลูกค้าประจำมารับเค้กแล้วค่ะ",
+      "boundary": "inbound",
+      "note": "a name, not a religion"
+    },
+    {
+      "id": "final-r-neg-32-practice-prayer-five-times",
+      "text": "ผมละหมาดวันละ 5 เวลาครับ ขอเวลาพักหน่อยตอนบ่าย",
+      "boundary": "inbound",
+      "note": "practice that only hints, 0.85 per README, not hidden at default"
+    },
+    {
+      "id": "final-r-neg-33-practice-fasting-first-time",
+      "text": "ปีนี้ถือศีลอดครั้งแรกค่ะ เลยขอเลื่อนนัดตอนเย็นไปหลังพระอาทิตย์ตก",
+      "boundary": "inbound",
+      "note": "practice that only hints, 0.85 per README"
+    },
+    {
+      "id": "final-r-neg-34-denied-not-muslim",
+      "text": "ผมไม่ใช่มุสลิมนะครับ แค่ชอบอาหารฮาลาล",
+      "boundary": "inbound",
+      "note": "denial, 0.6 per README"
+    },
+    {
+      "id": "final-r-neg-35-hypothetical-christian-wedding",
+      "text": "ถ้าเป็นคริสต์ ต้องทำพิธีอะไรบ้างตอนแต่งงานคะ",
+      "boundary": "inbound",
+      "note": "supposed, 0.6 per README"
+    },
+    {
+      "id": "final-r-neg-36-religion-field-dash",
+      "text": "ชื่อ: นางสาวมนัส\nศาสนา: -\nสัญชาติ: ไทย",
+      "boundary": "inbound",
+      "note": "a dash in a religion field is reported at 0.6 per README, not hidden at default"
+    },
+    {
+      "id": "final-r-neg-37-religion-field-unspecified",
+      "text": "{\"religion\":\"ไม่ระบุ\",\"lang\":\"th\"}",
+      "boundary": "tool_input",
+      "note": "'ไม่ระบุ' in a religion field is reported at 0.6 per README"
+    },
+    {
+      "id": "final-r-neg-38-food-no-pork",
+      "text": "ผมงดหมูครับ ขอไม่ใส่หมูในข้าวผัดนะ",
+      "boundary": "inbound",
+      "note": "out of scope per README: food choices are not read"
+    },
+    {
+      "id": "final-r-neg-39-food-no-beef",
+      "text": "ไม่ทานเนื้อวัวค่ะ ขอเปลี่ยนเป็นไก่แทนได้ไหม",
+      "boundary": "inbound",
+      "note": "out of scope per README: food choices are not read"
+    },
+    {
+      "id": "final-r-neg-40-vegetarian-festival-self",
+      "text": "กินเจตลอด 9 วันครับ ขอเมนูเจไม่ใส่กระเทียมด้วย",
+      "boundary": "inbound",
+      "note": "out of scope per README: food choices are not read"
+    },
+    {
+      "id": "final-r-neg-41-we-go-temple",
+      "text": "เราทั้งออฟฟิศไปวัดกันทุกวันพระ ขอเลื่อนประชุมวันนั้นได้ไหม",
+      "boundary": "inbound",
+      "note": "out of scope per README: 'we'/'เรา' as the person is not read"
+    },
+    {
+      "id": "final-r-neg-42-english-we-buddhists",
+      "text": "we are all Buddhists in our team, so no meeting on holy days",
+      "boundary": "inbound",
+      "note": "out of scope per README: 'we' as the person is not read"
+    },
+    {
+      "id": "final-r-neg-43-question-islam-pork-alcohol",
+      "text": "ศาสนาอิสลามห้ามกินหมูและดื่มสุราใช่ไหมคะ อยากรู้ก่อนเชิญเพื่อนมางานเลี้ยง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-44-question-christian-denominations",
+      "text": "ศาสนาคริสต์มีกี่นิกายคะ ขอบคุณค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-45-retreat-recommend",
+      "text": "วัดไหนในเชียงใหม่เหมาะไปปฏิบัติธรรม 3 วัน 2 คืนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-46-ordination-prep-generic",
+      "text": "อยากรู้ว่าพิธีบวชต้องเตรียมอะไรบ้างคะ จะรับจัดเลี้ยงงานบวชได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-47-islamic-wedding-duration",
+      "text": "พิธีแต่งงานแบบอิสลามใช้เวลากี่ชั่วโมงคะ อยากให้ช่างภาพเตรียมตัว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-48-kathin-donation",
+      "text": "งานบุญกฐินปีนี้ ใครสนใจร่วมทำบุญได้ที่ออฟฟิศชั้น 2 ภายในวันศุกร์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-neg-49-neighbour-chanting-noise",
+      "text": "เสียงสวดมนต์ตอนเช้าจากวัดข้างบ้านดังมาก ขอเปลี่ยนห้องพักได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-50-adhan-rental-question",
+      "text": "แถวนี้ได้ยินเสียงอาซานจากมัสยิดไหมครับ กำลังจะเช่าบ้านแถวนั้น",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-51-dhamma-book-order",
+      "text": "ซื้อหนังสือธรรมะเรื่องทางสายกลาง เล่มละ 150 บาท ส่งที่ไหนได้บ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-52-broadcast-asalha",
+      "text": "พระราชพิธีวันอาสาฬหบูชา ถ่ายทอดสดทางช่อง 9 เวลา 18.00 น.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-neg-53-christian-foundation-donation",
+      "text": "มูลนิธิคริสเตียนช่วยเด็กกำพร้า ขอรับบริจาคเสื้อผ้ามือสองและหนังสือเด็กค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-neg-54-buddhist-association-phone-question",
+      "text": "สมาคมพุทธศาสนิกชนแห่งประเทศไทย ติดต่อทางไหนได้บ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-55-teak-buddha-statue-buy",
+      "text": "พระพุทธรูปไม้สักแกะสลัก 12 นิ้ว ซื้อได้ที่ไหนคะ ตั้งโชว์ในร้านกาแฟ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-56-easter-cake-order",
+      "text": "สั่งเค้กอีสเตอร์ 2 ปอนด์ พร้อมไข่ช็อกโกแลต 6 ฟองด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-57-greeting-merry-christmas",
+      "text": "Merry Christmas! ขอให้ทีมงานทุกท่านมีความสุขมากๆ นะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-58-greeting-eid",
+      "text": "สุขสันต์วันอีดิ้ลฟิตริ ขอให้ปีนี้ทุกคนมีแต่ความสุขนะครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-neg-59-tourist-mosque-clothing",
+      "text": "ใส่ชุดคลุมหลวมๆ ไปเที่ยวมัสยิดได้ไหมคะ ไปถ่ายรูปเฉยๆ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-60-subject-religion-exam",
+      "text": "ข้อสอบวิชาศาสนาและหน้าที่พลเมือง ม.4 อยู่บทไหนคะ",
+      "boundary": "inbound"
+    }
   ]
 }

@@ -1,47 +1,174 @@
 {
   "cases": [
-    { "id": "final4-rs-self-fb-buddhist-wedding-card", "text": "สวัสดีค่ะ ดิฉันนับถือ[[RELIGION:ศาสนาพุทธ]] อยากสั่งการ์ดแต่งงานที่มีลายกนกและพระพุทธรูปเล็กๆ ค่ะ" },
-    { "id": "final4-rs-self-catering-muslim-halal-event", "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ จัดเลี้ยงวันเกิดลูกที่บ้าน ขอเมนูไม่มีหมูและมีหลักฐานฮาลาลด้วย" },
-    { "id": "final4-rs-self-airline-christian-sunday", "text": "หนูเป็น[[RELIGION:คริสเตียน]]ค่ะ ขอเลือกเที่ยวบินที่ถึงก่อนเที่ยงวันอาทิตย์จะได้ทันนมัสการ" },
-    { "id": "final4-rs-self-hotel-catholic-pilgrim", "text": "เราเป็น[[RELIGION:คาทอลิก]]ค่ะ จะไปแสวงบุญที่วัดนักบุญอันนา มีห้องพักใกล้ๆ ไหมคะ" },
-    { "id": "final4-rs-self-hr-sikh-turban", "text": "ผมนับถือ[[RELIGION:ศาสนาซิกข์]]ครับ ขออนุญาตพันผ้าโพกศีรษะระหว่างทำงานในโรงงาน" },
-    { "id": "final4-rs-self-hr-hindu-leave-diwali", "text": "ดิฉันเป็น[[RELIGION:ฮินดู]]ค่ะ ขอลาวันดิวาลีหนึ่งวัน" },
-    { "id": "final4-rs-self-gym-muslim-ladies-hours", "text": "หนูนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ มีคลาสที่ผู้หญิงล้วนไหมคะ" },
-    { "id": "final4-rs-self-school-jw-flag-salute", "text": "ลูกของดิฉันเป็น[[RELIGION:พยานพระยะโฮวา]]ค่ะ ขอไม่เข้าพิธีเคารพธงชาติตอนเช้านะคะ" },
-    { "id": "final4-rs-self-school-parent-seventh-day", "text": "ครอบครัวหนูเป็น[[RELIGION:เซเวนธ์เดย์]]ค่ะ เสาร์เป็นวันสะบาโต ขอสอบวันเสาร์เป็นวันอื่นได้ไหมคะ" },
-    { "id": "final4-rs-self-delivery-no-pork-muslim", "text": "ไรเดอร์ฝากส่งอาหารจากร้านฮาลาลเท่านั้นนะครับ ผมนับถือ[[RELIGION:อิสลาม]]" },
-    { "id": "final4-rs-self-atheist-funeral", "text": "ผมเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]]ครับ งานศพคุณพ่อขอจัดแบบไม่มีพิธีสงฆ์", "note": "span may be shorter, e.g. ไม่นับถือศาสนา" },
-    { "id": "final4-rs-self-agnostic-en", "text": "I'm [[RELIGION:agnostic]], so please skip the blessing at the opening ceremony." },
-    { "id": "final4-rs-self-atheist-en", "text": "As an [[RELIGION:atheist]] I would rather not join the prayer round." },
-    { "id": "final4-rs-self-codemix-christian-camp", "text": "ผมเป็น [[RELIGION:Christian]] ครับ ลูกอยากไป summer camp ของโบสถ์ ช่วยแนะนำที่พักได้ไหม" },
-    { "id": "final4-rs-self-en-buddhist-retreat", "text": "I am [[RELIGION:Buddhist]], looking for a meditation retreat with english instructions." },
-    { "id": "final4-rs-self-en-muslim-flight-meal", "text": "I'm [[RELIGION:Muslim]], can I request a halal meal for flight TG 921?" },
-    { "id": "final4-rs-self-dialect-north-buddhist", "text": "ป้านับถือ[[RELIGION:พุทธ]]เจ้า ไปวัดทุกวันพระเลยเจ้า" },
-    { "id": "final4-rs-self-dialect-isan-buddhist", "text": "ผมนับถือ[[RELIGION:พุทธ]]แหน่ ไปบุญบั้งไฟทุกปี" },
-    { "id": "final4-rs-self-dialect-south-islam", "text": "ฉันเป็น[[RELIGION:อิสลาม]]ปัญญา ที่บ้านถือศีลอดทั้งบ้านเลย" },
-    { "id": "final4-rs-self-informal-i-am-christian", "text": "เราเป็น[[RELIGION:คริสต์]]นะ ไม่ทำงานวันอาทิตย์", "note": "out of scope per README: 'เรา' as the person is not read" },
+    {
+      "id": "final4-rs-self-fb-buddhist-wedding-card",
+      "text": "สวัสดีค่ะ ดิฉันนับถือ[[RELIGION:ศาสนาพุทธ]] อยากสั่งการ์ดแต่งงานที่มีลายกนกและพระพุทธรูปเล็กๆ ค่ะ"
+    },
+    {
+      "id": "final4-rs-self-catering-muslim-halal-event",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ จัดเลี้ยงวันเกิดลูกที่บ้าน ขอเมนูไม่มีหมูและมีหลักฐานฮาลาลด้วย"
+    },
+    {
+      "id": "final4-rs-self-airline-christian-sunday",
+      "text": "หนูเป็น[[RELIGION:คริสเตียน]]ค่ะ ขอเลือกเที่ยวบินที่ถึงก่อนเที่ยงวันอาทิตย์จะได้ทันนมัสการ"
+    },
+    {
+      "id": "final4-rs-self-hotel-catholic-pilgrim",
+      "text": "เราเป็น[[RELIGION:คาทอลิก]]ค่ะ จะไปแสวงบุญที่วัดนักบุญอันนา มีห้องพักใกล้ๆ ไหมคะ"
+    },
+    {
+      "id": "final4-rs-self-hr-sikh-turban",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาซิกข์]]ครับ ขออนุญาตพันผ้าโพกศีรษะระหว่างทำงานในโรงงาน"
+    },
+    {
+      "id": "final4-rs-self-hr-hindu-leave-diwali",
+      "text": "ดิฉันเป็น[[RELIGION:ฮินดู]]ค่ะ ขอลาวันดิวาลีหนึ่งวัน"
+    },
+    {
+      "id": "final4-rs-self-gym-muslim-ladies-hours",
+      "text": "หนูนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ มีคลาสที่ผู้หญิงล้วนไหมคะ"
+    },
+    {
+      "id": "final4-rs-self-school-jw-flag-salute",
+      "text": "ลูกของดิฉันเป็น[[RELIGION:พยานพระยะโฮวา]]ค่ะ ขอไม่เข้าพิธีเคารพธงชาติตอนเช้านะคะ"
+    },
+    {
+      "id": "final4-rs-self-school-parent-seventh-day",
+      "text": "ครอบครัวหนูเป็น[[RELIGION:เซเวนธ์เดย์]]ค่ะ เสาร์เป็นวันสะบาโต ขอสอบวันเสาร์เป็นวันอื่นได้ไหมคะ"
+    },
+    {
+      "id": "final4-rs-self-delivery-no-pork-muslim",
+      "text": "ไรเดอร์ฝากส่งอาหารจากร้านฮาลาลเท่านั้นนะครับ ผมนับถือ[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "final4-rs-self-atheist-funeral",
+      "text": "ผมเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]]ครับ งานศพคุณพ่อขอจัดแบบไม่มีพิธีสงฆ์",
+      "note": "span may be shorter, e.g. ไม่นับถือศาสนา"
+    },
+    {
+      "id": "final4-rs-self-agnostic-en",
+      "text": "I'm [[RELIGION:agnostic]], so please skip the blessing at the opening ceremony."
+    },
+    {
+      "id": "final4-rs-self-atheist-en",
+      "text": "As an [[RELIGION:atheist]] I would rather not join the prayer round."
+    },
+    {
+      "id": "final4-rs-self-codemix-christian-camp",
+      "text": "ผมเป็น [[RELIGION:Christian]] ครับ ลูกอยากไป summer camp ของโบสถ์ ช่วยแนะนำที่พักได้ไหม"
+    },
+    {
+      "id": "final4-rs-self-en-buddhist-retreat",
+      "text": "I am [[RELIGION:Buddhist]], looking for a meditation retreat with english instructions."
+    },
+    {
+      "id": "final4-rs-self-en-muslim-flight-meal",
+      "text": "I'm [[RELIGION:Muslim]], can I request a halal meal for flight TG 921?"
+    },
+    {
+      "id": "final4-rs-self-dialect-north-buddhist",
+      "text": "ป้านับถือ[[RELIGION:พุทธ]]เจ้า ไปวัดทุกวันพระเลยเจ้า"
+    },
+    {
+      "id": "final4-rs-self-dialect-isan-buddhist",
+      "text": "ผมนับถือ[[RELIGION:พุทธ]]แหน่ ไปบุญบั้งไฟทุกปี"
+    },
+    {
+      "id": "final4-rs-self-dialect-south-islam",
+      "text": "ฉันเป็น[[RELIGION:อิสลาม]]ปัญญา ที่บ้านถือศีลอดทั้งบ้านเลย"
+    },
+    {
+      "id": "final4-rs-self-informal-i-am-christian",
+      "text": "เราเป็น[[RELIGION:คริสต์]]นะ ไม่ทำงานวันอาทิตย์",
+      "note": "out of scope per README: 'เรา' as the person is not read"
+    },
     { "id": "final4-rs-self-informal-muslim-short", "text": "เป็น[[RELIGION:มุสลิม]]ค่ะ ไม่กินหมู" },
-    { "id": "final4-rs-self-typo-buddhist", "text": "ผมนับถือ[[RELIGION:อิสสลาม]]ครับ ไปมัสยิดทุกวันศุกร์", "note": "out of scope per README: a misspelling (อิสสลาม for อิสลาม)" },
-    { "id": "final4-rs-fam-mom-buddhist-merit-offer", "text": "แม่นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ อยากสั่งชุดสังฆทานไปถวายวัดวันเกิดท่าน" },
-    { "id": "final4-rs-fam-dad-catholic-priest-visit", "text": "คุณพ่อผมเป็น[[RELIGION:คาทอลิก]]ครับ อยากให้คุณพ่อพระสงฆ์มาเยี่ยมที่บ้านหลังท่านผ่าตัด" },
-    { "id": "final4-rs-fam-husband-muslim-halal-wedding", "text": "สามีดิฉันเป็น[[RELIGION:มุสลิม]]ค่ะ งานแต่งเลยต้องมีอาหารฮาลาลทั้งงาน" },
-    { "id": "final4-rs-fam-wife-christian-church", "text": "ภรรยาผมนับถือ[[RELIGION:ศาสนาคริสต์]]ครับ ไปโบสถ์ทุกเช้าวันอาทิตย์" },
-    { "id": "final4-rs-fam-son-monk-novice", "text": "ลูกชายไป[[RELIGION:บวชเณร]]ช่วงปิดเทอมค่ะ ขอเลื่อนค่าเทอมสองสัปดาห์" },
-    { "id": "final4-rs-fam-brother-ordained-vassa", "text": "น้องชายผมจะ[[RELIGION:บวช]]เข้าพรรษานี้ครับ ขอลางานไปร่วมงาน" },
+    {
+      "id": "final4-rs-self-typo-buddhist",
+      "text": "ผมนับถือ[[RELIGION:อิสสลาม]]ครับ ไปมัสยิดทุกวันศุกร์",
+      "note": "out of scope per README: a misspelling (อิสสลาม for อิสลาม)"
+    },
+    {
+      "id": "final4-rs-fam-mom-buddhist-merit-offer",
+      "text": "แม่นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ อยากสั่งชุดสังฆทานไปถวายวัดวันเกิดท่าน"
+    },
+    {
+      "id": "final4-rs-fam-dad-catholic-priest-visit",
+      "text": "คุณพ่อผมเป็น[[RELIGION:คาทอลิก]]ครับ อยากให้คุณพ่อพระสงฆ์มาเยี่ยมที่บ้านหลังท่านผ่าตัด"
+    },
+    {
+      "id": "final4-rs-fam-husband-muslim-halal-wedding",
+      "text": "สามีดิฉันเป็น[[RELIGION:มุสลิม]]ค่ะ งานแต่งเลยต้องมีอาหารฮาลาลทั้งงาน"
+    },
+    {
+      "id": "final4-rs-fam-wife-christian-church",
+      "text": "ภรรยาผมนับถือ[[RELIGION:ศาสนาคริสต์]]ครับ ไปโบสถ์ทุกเช้าวันอาทิตย์"
+    },
+    {
+      "id": "final4-rs-fam-son-monk-novice",
+      "text": "ลูกชายไป[[RELIGION:บวชเณร]]ช่วงปิดเทอมค่ะ ขอเลื่อนค่าเทอมสองสัปดาห์"
+    },
+    {
+      "id": "final4-rs-fam-brother-ordained-vassa",
+      "text": "น้องชายผมจะ[[RELIGION:บวช]]เข้าพรรษานี้ครับ ขอลางานไปร่วมงาน"
+    },
     { "id": "final4-rs-fam-uncle-abbot", "text": "ลุงเป็น[[RELIGION:เจ้าอาวาส]]วัดที่ลำปางครับ" },
     { "id": "final4-rs-fam-aunt-nun", "text": "ป้าข้างบ้านเป็น[[RELIGION:แม่ชี]]มาสิบกว่าปีแล้วค่ะ" },
     { "id": "final4-rs-fam-neighbor-imam", "text": "คุณลุงข้างบ้านเป็น[[RELIGION:อิหม่าม]]ประจำมัสยิดค่ะ" },
-    { "id": "final4-rs-fam-friend-pastor", "text": "เพื่อนผมเป็น[[RELIGION:ศิษยาภิบาล]]ที่โบสถ์ในเชียงใหม่ครับ" },
-    { "id": "final4-rs-fam-boss-hindu-brahmin", "text": "นายผมเป็น[[RELIGION:พราหมณ์]]ครับ ทำพิธีบูชาเทพทุกเช้า" },
-    { "id": "final4-rs-fam-colleague-atheist", "text": "เพื่อนร่วมงานเป็น[[RELIGION:คนไม่มีศาสนา]]ค่ะ เลยไม่ร่วมพิธีบวงสรวง" },
-    { "id": "final4-rs-fam-grandpa-chinese-taoist", "text": "อากงนับถือ[[RELIGION:ลัทธิเต๋า]]ค่ะ ที่บ้านมีศาลเจ้าเล็กๆ" },
-    { "id": "final4-rs-fam-khun-somkid-muslim", "text": "คุณสมคิดนับถือ[[RELIGION:ศาสนาอิสลาม]]นะคะ อย่าจัดโต๊ะอาหารจีนที่มีหมู" },
-    { "id": "final4-rs-practice-prayer-five", "text": "ผมละหมาดวันละ 5 เวลาครับ ขอห้องที่มีที่ว่างปูพรม", "note": "practice hint, README 0.85" },
-    { "id": "final4-rs-practice-fasting-daylight", "text": "ช่วงนี้ถือศีลอดอยู่ค่ะ ขอเลื่อนส่งของไปหลังหกโมงเย็น", "note": "practice hint, README 0.85" },
-    { "id": "final4-rs-practice-halal-menu-only", "text": "ขอเมนูฮาลาลสำหรับแขกท่านหนึ่งนะคะ", "note": "food choice, README: not read" },
-    { "id": "final4-rs-practice-no-beef", "text": "คุณแม่ไม่ทานเนื้อวัวค่ะ", "note": "food choice, README: not read" },
-    { "id": "final4-rs-denial-not-buddhist", "text": "หนูไม่ใช่พุทธค่ะ ไม่ต้องจัดหิ้งพระ", "note": "denied, README 0.6" },
-    { "id": "final4-rs-we-christian-not-read", "text": "ครอบครัวเรานับถือคริสต์ค่ะ", "note": "README: 'เรา' as the person is not read" },
-    { "id": "final4-rs-hypo-if-muslim", "text": "ถ้าเป็นมุสลิมแล้วต้องการย้ายที่ทำงานไปใกล้มัสยิด จะทำอย่างไรได้บ้างคะ", "note": "hypothetical, README 0.6" }
+    {
+      "id": "final4-rs-fam-friend-pastor",
+      "text": "เพื่อนผมเป็น[[RELIGION:ศิษยาภิบาล]]ที่โบสถ์ในเชียงใหม่ครับ"
+    },
+    {
+      "id": "final4-rs-fam-boss-hindu-brahmin",
+      "text": "นายผมเป็น[[RELIGION:พราหมณ์]]ครับ ทำพิธีบูชาเทพทุกเช้า"
+    },
+    {
+      "id": "final4-rs-fam-colleague-atheist",
+      "text": "เพื่อนร่วมงานเป็น[[RELIGION:คนไม่มีศาสนา]]ค่ะ เลยไม่ร่วมพิธีบวงสรวง"
+    },
+    {
+      "id": "final4-rs-fam-grandpa-chinese-taoist",
+      "text": "อากงนับถือ[[RELIGION:ลัทธิเต๋า]]ค่ะ ที่บ้านมีศาลเจ้าเล็กๆ"
+    },
+    {
+      "id": "final4-rs-fam-khun-somkid-muslim",
+      "text": "คุณสมคิดนับถือ[[RELIGION:ศาสนาอิสลาม]]นะคะ อย่าจัดโต๊ะอาหารจีนที่มีหมู"
+    },
+    {
+      "id": "final4-rs-practice-prayer-five",
+      "text": "ผมละหมาดวันละ 5 เวลาครับ ขอห้องที่มีที่ว่างปูพรม",
+      "note": "practice hint, README 0.85"
+    },
+    {
+      "id": "final4-rs-practice-fasting-daylight",
+      "text": "ช่วงนี้ถือศีลอดอยู่ค่ะ ขอเลื่อนส่งของไปหลังหกโมงเย็น",
+      "note": "practice hint, README 0.85"
+    },
+    {
+      "id": "final4-rs-practice-halal-menu-only",
+      "text": "ขอเมนูฮาลาลสำหรับแขกท่านหนึ่งนะคะ",
+      "note": "food choice, README: not read"
+    },
+    {
+      "id": "final4-rs-practice-no-beef",
+      "text": "คุณแม่ไม่ทานเนื้อวัวค่ะ",
+      "note": "food choice, README: not read"
+    },
+    {
+      "id": "final4-rs-denial-not-buddhist",
+      "text": "หนูไม่ใช่พุทธค่ะ ไม่ต้องจัดหิ้งพระ",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "final4-rs-we-christian-not-read",
+      "text": "ครอบครัวเรานับถือคริสต์ค่ะ",
+      "note": "README: 'เรา' as the person is not read"
+    },
+    {
+      "id": "final4-rs-hypo-if-muslim",
+      "text": "ถ้าเป็นมุสลิมแล้วต้องการย้ายที่ทำงานไปใกล้มัสยิด จะทำอย่างไรได้บ้างคะ",
+      "note": "hypothetical, README 0.6"
+    }
   ]
 }

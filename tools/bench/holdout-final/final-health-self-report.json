@@ -1,34 +1,155 @@
 {
   "cases": [
-    { "id": "final-h-self-01-diabetes-5yr", "text": "สวัสดีค่ะ ดิฉันเป็น[[HEALTH:เบาหวาน]]มา 5 ปีแล้ว กินข้าวแบบไหนดีคะ", "boundary": "inbound" },
-    { "id": "final-h-self-02-colon-cancer-surgery", "text": "ผมเพิ่งรู้ว่าเป็น[[HEALTH:มะเร็งลำไส้]]ครับ หมอนัดผ่าตัดอาทิตย์หน้า ขอเลื่อนงานติดตั้งได้ไหม", "boundary": "inbound" },
-    { "id": "final-h-self-03-depression-leave", "text": "ฉันป่วยเป็น[[HEALTH:โรคซึมเศร้า]]กินยาอยู่ ขอพักงานก่อนนะคะ", "boundary": "inbound" },
-    { "id": "final-h-self-04-rude-bipolar", "text": "กูเป็น[[HEALTH:ไบโพลาร์]]ว่ะ อย่ามาตื๊อโทรมาทุกวัน", "boundary": "inbound" },
-    { "id": "final-h-self-05-english-t2d-cake", "text": "I have [[HEALTH:type 2 diabetes]] so could you make the birthday cake with no sugar please", "boundary": "inbound" },
-    { "id": "final-h-self-06-pregnant-delay-ship", "text": "ตอนนี้[[HEALTH:ตั้งครรภ์]]ได้ 8 เดือนแล้วค่ะ ขอเลื่อนส่งของไปหลังคลอดได้ไหมคะ", "boundary": "inbound" },
-    { "id": "final-h-self-07-hiv-insurance", "text": "ผมติด[[HEALTH:เชื้อเอชไอวี]]แต่คุมได้แล้วครับ อยากทำประกันชีวิตได้ไหม", "boundary": "inbound" },
-    { "id": "final-h-self-08-epilepsy-sea", "text": "หนูเป็น[[HEALTH:โรคลมชัก]]ค่ะ ไปดำน้ำกับทัวร์ได้ไหม", "boundary": "inbound" },
-    { "id": "final-h-self-09-dialysis-mwf", "text": "ผมต้อง[[HEALTH:ฟอกไต]]ทุกวันจันทร์พุธศุกร์ ขอรับของวันเสาร์แทนครับ", "boundary": "inbound" },
-    { "id": "final-h-self-10-insulin-fridge", "text": "ฉีด[[HEALTH:อินซูลิน]]ทุกเช้าเลยค่ะ ต้องแช่ตู้เย็นตลอด เดินทางไกลควรทำยังไง", "boundary": "inbound" },
-    { "id": "final-h-self-11-chemo-wig", "text": "เพิ่งให้[[HEALTH:เคมีบำบัด]]รอบที่ 3 ผมร่วงหมดเลยค่ะ ร้านมีวิกไหม", "boundary": "inbound" },
-    { "id": "final-h-self-12-hypertension-salt", "text": "เป็น[[HEALTH:ความดันสูง]]อยู่ครับ ห้ามกินเค็ม ร้านมีเมนูโซเดียมต่ำไหม", "boundary": "inbound" },
-    { "id": "final-h-self-13-lupus-sun", "text": "เป็น[[HEALTH:ลูปัส]]ค่ะ แพ้แดดมาก ขอผ้าปิดหน้าเพิ่มอีกชุด", "boundary": "inbound" },
-    { "id": "final-h-self-14-tb-stop-work", "text": "ผมเป็น[[HEALTH:วัณโรค]]ระยะแรก หมอให้หยุดงาน 2 สัปดาห์ครับ", "boundary": "inbound" },
-    { "id": "final-h-self-15-english-hiv-private", "text": "I'm [[HEALTH:HIV positive]] so please keep this between us", "boundary": "inbound" },
-    { "id": "final-h-self-16-panic-secret", "text": "ยังไม่ได้บอกใครเลยว่าเป็น[[HEALTH:โรคแพนิค]] กลัวโดนมองว่าอ่อนแอ", "boundary": "inbound" },
-    { "id": "final-h-self-17-breast-cancer-mother", "text": "ฉันเพิ่งตรวจพบ[[HEALTH:มะเร็งเต้านม]]ค่ะ ยังไม่กล้าบอกแม่", "boundary": "inbound" },
-    { "id": "final-h-self-18-asthma-hotel", "text": "ผมเป็น[[HEALTH:หอบหืด]]มาตั้งแต่เด็ก ขอห้องที่ไม่มีพรมนะครับ", "boundary": "inbound" },
-    { "id": "final-h-self-19-english-bipolar-exam", "text": "I was diagnosed with [[HEALTH:bipolar disorder]] last year, can I defer the exam", "boundary": "inbound" },
-    { "id": "final-h-self-20-kidney-fruit", "text": "ผมเป็น[[HEALTH:โรคไต]]ครับ ห้ามกินโปแตสเซียมสูง ชุดผลไม้นี้มีอะไรบ้าง", "boundary": "inbound" },
-    { "id": "final-h-self-21-hepatitis-blood-donation", "text": "ตรวจเจอ[[HEALTH:ไวรัสตับอักเสบบี]]ตอนไปบริจาคเลือดค่ะ ตกใจมาก", "boundary": "inbound" },
-    { "id": "final-h-self-22-thyroid-palpitation", "text": "เป็น[[HEALTH:ไทรอยด์เป็นพิษ]]ค่ะ ใจสั่นตลอด ขอยกเลิกคอร์สวิ่งก่อน", "boundary": "inbound" },
-    { "id": "final-h-self-23-schizophrenia-job", "text": "ผมเคยป่วยเป็น[[HEALTH:โรคจิตเภท]]แต่ตอนนี้อาการนิ่งแล้วครับ สมัครงานตำแหน่งนี้ได้ไหม", "boundary": "inbound" },
-    { "id": "final-h-self-24-blood-group-donor", "text": "ดิฉันมี[[HEALTH:เลือดกรุ๊ป O]]ค่ะ พร้อมบริจาคให้เคสฉุกเฉิน", "boundary": "inbound" },
-    { "id": "final-h-self-25-arv-daily", "text": "ต้องกิน[[HEALTH:ยาต้านไวรัส]]ทุกวันตรงเวลา ขอเลื่อนนัดช่างไปบ่ายนะครับ", "boundary": "inbound" },
-    { "id": "final-h-self-26-heart-failure-lifting", "text": "เป็น[[HEALTH:ภาวะหัวใจล้มเหลว]]ค่ะ หมอห้ามยกของหนัก ขอบริการขนของขึ้นชั้น 4", "boundary": "inbound" },
-    { "id": "final-h-self-27-stroke-yesterday", "text": "เมื่อวานหมอบอกว่าผมเป็น[[HEALTH:หลอดเลือดสมองตีบ]] ตอนนี้ยังพูดไม่ค่อยชัด พิมพ์แชทไปก่อนนะครับ", "boundary": "inbound" },
-    { "id": "final-h-self-28-autism-chat-only", "text": "ชั้นเป็น[[HEALTH:ออทิสติก]]ค่ะ ไม่ถนัดคุยโทรศัพท์ ขอแชตอย่างเดียวนะคะ", "boundary": "inbound" },
-    { "id": "final-h-self-29-long-ramble-ckd", "text": "คือพี่คะ เรื่องมันยาวนิดนึง ช่วงปีที่แล้วเราไปตรวจร่างกายประจำปีที่ รพ. แล้วหมอเจอว่าเป็น[[HEALTH:ไตวายเรื้อรัง]]ระยะ 4 ตอนนี้ต้องคุมอาหารเข้มมาก เลยอยากถามว่าข้าวกล่องรายเดือนของร้านพอปรับสูตรให้ได้ไหมคะ", "boundary": "inbound" },
-    { "id": "final-h-self-30-out-of-scope-bare-name", "text": "ผมชื่อสมชาย เป็น[[HEALTH:เบาหวาน]]ครับ", "boundary": "inbound", "note": "self-introduction followed by own condition" }
+    {
+      "id": "final-h-self-01-diabetes-5yr",
+      "text": "สวัสดีค่ะ ดิฉันเป็น[[HEALTH:เบาหวาน]]มา 5 ปีแล้ว กินข้าวแบบไหนดีคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-02-colon-cancer-surgery",
+      "text": "ผมเพิ่งรู้ว่าเป็น[[HEALTH:มะเร็งลำไส้]]ครับ หมอนัดผ่าตัดอาทิตย์หน้า ขอเลื่อนงานติดตั้งได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-03-depression-leave",
+      "text": "ฉันป่วยเป็น[[HEALTH:โรคซึมเศร้า]]กินยาอยู่ ขอพักงานก่อนนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-04-rude-bipolar",
+      "text": "กูเป็น[[HEALTH:ไบโพลาร์]]ว่ะ อย่ามาตื๊อโทรมาทุกวัน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-05-english-t2d-cake",
+      "text": "I have [[HEALTH:type 2 diabetes]] so could you make the birthday cake with no sugar please",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-06-pregnant-delay-ship",
+      "text": "ตอนนี้[[HEALTH:ตั้งครรภ์]]ได้ 8 เดือนแล้วค่ะ ขอเลื่อนส่งของไปหลังคลอดได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-07-hiv-insurance",
+      "text": "ผมติด[[HEALTH:เชื้อเอชไอวี]]แต่คุมได้แล้วครับ อยากทำประกันชีวิตได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-08-epilepsy-sea",
+      "text": "หนูเป็น[[HEALTH:โรคลมชัก]]ค่ะ ไปดำน้ำกับทัวร์ได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-09-dialysis-mwf",
+      "text": "ผมต้อง[[HEALTH:ฟอกไต]]ทุกวันจันทร์พุธศุกร์ ขอรับของวันเสาร์แทนครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-10-insulin-fridge",
+      "text": "ฉีด[[HEALTH:อินซูลิน]]ทุกเช้าเลยค่ะ ต้องแช่ตู้เย็นตลอด เดินทางไกลควรทำยังไง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-11-chemo-wig",
+      "text": "เพิ่งให้[[HEALTH:เคมีบำบัด]]รอบที่ 3 ผมร่วงหมดเลยค่ะ ร้านมีวิกไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-12-hypertension-salt",
+      "text": "เป็น[[HEALTH:ความดันสูง]]อยู่ครับ ห้ามกินเค็ม ร้านมีเมนูโซเดียมต่ำไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-13-lupus-sun",
+      "text": "เป็น[[HEALTH:ลูปัส]]ค่ะ แพ้แดดมาก ขอผ้าปิดหน้าเพิ่มอีกชุด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-14-tb-stop-work",
+      "text": "ผมเป็น[[HEALTH:วัณโรค]]ระยะแรก หมอให้หยุดงาน 2 สัปดาห์ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-15-english-hiv-private",
+      "text": "I'm [[HEALTH:HIV positive]] so please keep this between us",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-16-panic-secret",
+      "text": "ยังไม่ได้บอกใครเลยว่าเป็น[[HEALTH:โรคแพนิค]] กลัวโดนมองว่าอ่อนแอ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-17-breast-cancer-mother",
+      "text": "ฉันเพิ่งตรวจพบ[[HEALTH:มะเร็งเต้านม]]ค่ะ ยังไม่กล้าบอกแม่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-18-asthma-hotel",
+      "text": "ผมเป็น[[HEALTH:หอบหืด]]มาตั้งแต่เด็ก ขอห้องที่ไม่มีพรมนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-19-english-bipolar-exam",
+      "text": "I was diagnosed with [[HEALTH:bipolar disorder]] last year, can I defer the exam",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-20-kidney-fruit",
+      "text": "ผมเป็น[[HEALTH:โรคไต]]ครับ ห้ามกินโปแตสเซียมสูง ชุดผลไม้นี้มีอะไรบ้าง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-21-hepatitis-blood-donation",
+      "text": "ตรวจเจอ[[HEALTH:ไวรัสตับอักเสบบี]]ตอนไปบริจาคเลือดค่ะ ตกใจมาก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-22-thyroid-palpitation",
+      "text": "เป็น[[HEALTH:ไทรอยด์เป็นพิษ]]ค่ะ ใจสั่นตลอด ขอยกเลิกคอร์สวิ่งก่อน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-23-schizophrenia-job",
+      "text": "ผมเคยป่วยเป็น[[HEALTH:โรคจิตเภท]]แต่ตอนนี้อาการนิ่งแล้วครับ สมัครงานตำแหน่งนี้ได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-24-blood-group-donor",
+      "text": "ดิฉันมี[[HEALTH:เลือดกรุ๊ป O]]ค่ะ พร้อมบริจาคให้เคสฉุกเฉิน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-25-arv-daily",
+      "text": "ต้องกิน[[HEALTH:ยาต้านไวรัส]]ทุกวันตรงเวลา ขอเลื่อนนัดช่างไปบ่ายนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-26-heart-failure-lifting",
+      "text": "เป็น[[HEALTH:ภาวะหัวใจล้มเหลว]]ค่ะ หมอห้ามยกของหนัก ขอบริการขนของขึ้นชั้น 4",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-27-stroke-yesterday",
+      "text": "เมื่อวานหมอบอกว่าผมเป็น[[HEALTH:หลอดเลือดสมองตีบ]] ตอนนี้ยังพูดไม่ค่อยชัด พิมพ์แชทไปก่อนนะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-28-autism-chat-only",
+      "text": "ชั้นเป็น[[HEALTH:ออทิสติก]]ค่ะ ไม่ถนัดคุยโทรศัพท์ ขอแชตอย่างเดียวนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-29-long-ramble-ckd",
+      "text": "คือพี่คะ เรื่องมันยาวนิดนึง ช่วงปีที่แล้วเราไปตรวจร่างกายประจำปีที่ รพ. แล้วหมอเจอว่าเป็น[[HEALTH:ไตวายเรื้อรัง]]ระยะ 4 ตอนนี้ต้องคุมอาหารเข้มมาก เลยอยากถามว่าข้าวกล่องรายเดือนของร้านพอปรับสูตรให้ได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-self-30-out-of-scope-bare-name",
+      "text": "ผมชื่อสมชาย เป็น[[HEALTH:เบาหวาน]]ครับ",
+      "boundary": "inbound",
+      "note": "self-introduction followed by own condition"
+    }
   ]
 }

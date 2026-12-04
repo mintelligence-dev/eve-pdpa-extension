@@ -1,28 +1,100 @@
 {
   "cases": [
-    { "id": "final5-rv-hotel-self-muslim-qibla-room", "text": "จองห้องพักค่ะ ดิฉันเป็น[[RELIGION:มุสลิม]] ขอห้องที่ไม่มีหมูในมินิบาร์และมีทิศกิบลัตติดไว้ด้วย" },
-    { "id": "final5-rv-airline-meal-hindu-vegetarian", "text": "ขอเปลี่ยนมื้ออาหารบนเครื่องค่ะ ผมนับถือ[[RELIGION:ศาสนาฮินดู]] ไม่ทานเนื้อสัตว์ทุกชนิด" },
-    { "id": "final5-rv-uni-registrar-student-sabbath-exam", "text": "เรียนอาจารย์ ผมเป็น[[RELIGION:คริสเตียนนิกายแอดเวนทิสต์]]ครับ ขอเลื่อนสอบวันเสาร์ไปวันอื่นได้ไหมครับ" },
-    { "id": "final5-rv-gym-member-ramadan-hours", "text": "สวัสดีครับ ช่วงรอมฎอนผมเป็น[[RELIGION:มุสลิม]]ต้องถือศีลอด ขอเลื่อนเวลาเทรนไปหลังพระอาทิตย์ตกได้ไหมครับ" },
-    { "id": "final5-rv-bank-cs-merit-loan-monk-guarantor", "text": "ขอสอบถามสินเชื่อค่ะ ผู้ค้ำคือพี่ชายซึ่งเป็น[[RELIGION:พระภิกษุ]] ใช้เอกสารอะไรบ้างคะ" },
-    { "id": "final5-rv-hr-benefit-self-hajj-leave", "text": "ขอลาไปทำพิธีฮัจญ์ 40 วันค่ะ ดิฉันนับถือ[[RELIGION:ศาสนาอิสลาม]]มาตั้งแต่เกิด ที่บริษัทมีสวัสดิการนี้ไหม" },
-    { "id": "final5-rv-school-parent-uniform-sikh-turban", "text": "คุณครูคะ ลูกชายนับถือ[[RELIGION:ซิกข์]] ไม่ตัดผมและต้องโพกศีรษะค่ะ ขอใช้แทนหมวกลูกเสือได้ไหมคะ" },
-    { "id": "final5-rv-delivery-instruction-buddhist-monk-recipient", "text": "ส่งของไปที่วัดค่ะ ผู้รับเป็น[[RELIGION:พระ]] ฝากบอกไรเดอร์ว่าห้ามสัมผัสตัวท่านนะคะ" },
-    { "id": "final5-rv-restaurant-catering-jain-no-root", "text": "สั่งอาหารงานเลี้ยงค่ะ คุณพ่อเป็น[[RELIGION:ศาสนาเชน]] ห้ามอาหารที่ใส่หัวหอม หัวกระเทียม และหัวใต้ดินทุกชนิด" },
-    { "id": "final5-rv-insurance-agent-self-sharia-product", "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ อยากทราบว่ามีประกันชีวิตแบบตะกาฟุลของบริษัทคุณไหม" },
-    { "id": "final5-rv-hospital-visit-patient-mother-catholic-last-rites", "text": "คุณแม่ผมนับถือ[[RELIGION:คาทอลิก]]ครับ ขอเชิญคุณพ่อมาเยี่ยมที่ห้อง ICU ได้ไหมครับ" },
-    { "id": "final5-rv-immigration-form-self-no-religion-en", "text": "On the form, I put that I'm [[RELIGION:agnostic]]. Is this section required for the visa?" },
-    { "id": "final5-rv-dating-app-support-user-hindu-profile", "text": "แอปคะ ฉันเป็น[[RELIGION:ฮินดู]] อยากกรองหาแฟนที่นับถือศาสนาเดียวกัน ฟีเจอร์นี้อยู่ตรงไหนคะ" },
-    { "id": "final5-rv-neighbor-complaint-friend-buddhist-incense", "text": "แจ้งนิติค่ะ เพื่อนบ้านห้อง 701 นับถือ[[RELIGION:ศาสนาพุทธ]] จุดธูปทุกเช้าจนควันเข้าห้องฉัน" },
-    { "id": "final5-rv-job-chat-colleague-sister-nun", "text": "ฝ่ายบุคคลคะ น้องสาวของเพื่อนร่วมงานชื่อคุณปริญญา เป็น[[RELIGION:ภิกษุณี]]ค่ะ ขอให้บริษัทจัดงานเลี้ยงแบบเจ" },
-    { "id": "final5-rv-neg-hotel-halal-menu-ask", "text": "โรงแรมมีอาหารฮาลาลสำหรับงานสัมมนาไหมคะ ราคาต่อหัวเท่าไหร่" },
-    { "id": "final5-rv-neg-airline-hajj-package-ask", "text": "แพ็กเกจเดินทางไปประกอบพิธีฮัจญ์ปีหน้าเปิดจองเมื่อไหร่คะ" },
-    { "id": "final5-rv-neg-bank-merit-fund", "text": "กองทุนรวมที่ไม่ลงทุนในธุรกิจแอลกอฮอล์และการพนันมีของธนาคารไหนบ้างคะ" },
-    { "id": "final5-rv-neg-uni-religious-studies-faculty", "text": "คณะศาสนศาสตร์รับสมัครนักศึกษาใหม่เมื่อไหร่คะ ต้องสอบอะไรบ้าง" },
-    { "id": "final5-rv-neg-gym-class-meditation", "text": "ที่ฟิตเนสมีคลาสนั่งสมาธิตอนเช้าไหมครับ ตารางวันไหนบ้าง" },
-    { "id": "final5-rv-neg-hr-holiday-calendar-buddhist-days", "text": "ปฏิทินวันหยุดปีหน้ามีวันมาฆบูชา วิสาขบูชา และอาสาฬหบูชาตรงกับวันไหนบ้างคะ" },
-    { "id": "final5-rv-neg-delivery-temple-address", "text": "ส่งของไปที่วัดบวรนิเวศวิหารได้ไหมคะ ค่าส่งเท่าไหร่" },
-    { "id": "final5-rv-neg-restaurant-vegetarian-jay", "text": "ช่วงเทศกาลกินเจร้านมีเมนูเจกี่รายการคะ ต้องจองโต๊ะล่วงหน้าไหม" },
-    { "id": "final5-rv-neg-dating-denial-not-religious", "text": "ฉันไม่ได้เคร่งศาสนานะคะ แค่ไปไหว้พระเป็นครั้งคราวตามเทศกาล" }
+    {
+      "id": "final5-rv-hotel-self-muslim-qibla-room",
+      "text": "จองห้องพักค่ะ ดิฉันเป็น[[RELIGION:มุสลิม]] ขอห้องที่ไม่มีหมูในมินิบาร์และมีทิศกิบลัตติดไว้ด้วย"
+    },
+    {
+      "id": "final5-rv-airline-meal-hindu-vegetarian",
+      "text": "ขอเปลี่ยนมื้ออาหารบนเครื่องค่ะ ผมนับถือ[[RELIGION:ศาสนาฮินดู]] ไม่ทานเนื้อสัตว์ทุกชนิด"
+    },
+    {
+      "id": "final5-rv-uni-registrar-student-sabbath-exam",
+      "text": "เรียนอาจารย์ ผมเป็น[[RELIGION:คริสเตียนนิกายแอดเวนทิสต์]]ครับ ขอเลื่อนสอบวันเสาร์ไปวันอื่นได้ไหมครับ"
+    },
+    {
+      "id": "final5-rv-gym-member-ramadan-hours",
+      "text": "สวัสดีครับ ช่วงรอมฎอนผมเป็น[[RELIGION:มุสลิม]]ต้องถือศีลอด ขอเลื่อนเวลาเทรนไปหลังพระอาทิตย์ตกได้ไหมครับ"
+    },
+    {
+      "id": "final5-rv-bank-cs-merit-loan-monk-guarantor",
+      "text": "ขอสอบถามสินเชื่อค่ะ ผู้ค้ำคือพี่ชายซึ่งเป็น[[RELIGION:พระภิกษุ]] ใช้เอกสารอะไรบ้างคะ"
+    },
+    {
+      "id": "final5-rv-hr-benefit-self-hajj-leave",
+      "text": "ขอลาไปทำพิธีฮัจญ์ 40 วันค่ะ ดิฉันนับถือ[[RELIGION:ศาสนาอิสลาม]]มาตั้งแต่เกิด ที่บริษัทมีสวัสดิการนี้ไหม"
+    },
+    {
+      "id": "final5-rv-school-parent-uniform-sikh-turban",
+      "text": "คุณครูคะ ลูกชายนับถือ[[RELIGION:ซิกข์]] ไม่ตัดผมและต้องโพกศีรษะค่ะ ขอใช้แทนหมวกลูกเสือได้ไหมคะ"
+    },
+    {
+      "id": "final5-rv-delivery-instruction-buddhist-monk-recipient",
+      "text": "ส่งของไปที่วัดค่ะ ผู้รับเป็น[[RELIGION:พระ]] ฝากบอกไรเดอร์ว่าห้ามสัมผัสตัวท่านนะคะ"
+    },
+    {
+      "id": "final5-rv-restaurant-catering-jain-no-root",
+      "text": "สั่งอาหารงานเลี้ยงค่ะ คุณพ่อเป็น[[RELIGION:ศาสนาเชน]] ห้ามอาหารที่ใส่หัวหอม หัวกระเทียม และหัวใต้ดินทุกชนิด"
+    },
+    {
+      "id": "final5-rv-insurance-agent-self-sharia-product",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ อยากทราบว่ามีประกันชีวิตแบบตะกาฟุลของบริษัทคุณไหม"
+    },
+    {
+      "id": "final5-rv-hospital-visit-patient-mother-catholic-last-rites",
+      "text": "คุณแม่ผมนับถือ[[RELIGION:คาทอลิก]]ครับ ขอเชิญคุณพ่อมาเยี่ยมที่ห้อง ICU ได้ไหมครับ"
+    },
+    {
+      "id": "final5-rv-immigration-form-self-no-religion-en",
+      "text": "On the form, I put that I'm [[RELIGION:agnostic]]. Is this section required for the visa?"
+    },
+    {
+      "id": "final5-rv-dating-app-support-user-hindu-profile",
+      "text": "แอปคะ ฉันเป็น[[RELIGION:ฮินดู]] อยากกรองหาแฟนที่นับถือศาสนาเดียวกัน ฟีเจอร์นี้อยู่ตรงไหนคะ"
+    },
+    {
+      "id": "final5-rv-neighbor-complaint-friend-buddhist-incense",
+      "text": "แจ้งนิติค่ะ เพื่อนบ้านห้อง 701 นับถือ[[RELIGION:ศาสนาพุทธ]] จุดธูปทุกเช้าจนควันเข้าห้องฉัน"
+    },
+    {
+      "id": "final5-rv-job-chat-colleague-sister-nun",
+      "text": "ฝ่ายบุคคลคะ น้องสาวของเพื่อนร่วมงานชื่อคุณปริญญา เป็น[[RELIGION:ภิกษุณี]]ค่ะ ขอให้บริษัทจัดงานเลี้ยงแบบเจ"
+    },
+    {
+      "id": "final5-rv-neg-hotel-halal-menu-ask",
+      "text": "โรงแรมมีอาหารฮาลาลสำหรับงานสัมมนาไหมคะ ราคาต่อหัวเท่าไหร่"
+    },
+    {
+      "id": "final5-rv-neg-airline-hajj-package-ask",
+      "text": "แพ็กเกจเดินทางไปประกอบพิธีฮัจญ์ปีหน้าเปิดจองเมื่อไหร่คะ"
+    },
+    {
+      "id": "final5-rv-neg-bank-merit-fund",
+      "text": "กองทุนรวมที่ไม่ลงทุนในธุรกิจแอลกอฮอล์และการพนันมีของธนาคารไหนบ้างคะ"
+    },
+    {
+      "id": "final5-rv-neg-uni-religious-studies-faculty",
+      "text": "คณะศาสนศาสตร์รับสมัครนักศึกษาใหม่เมื่อไหร่คะ ต้องสอบอะไรบ้าง"
+    },
+    {
+      "id": "final5-rv-neg-gym-class-meditation",
+      "text": "ที่ฟิตเนสมีคลาสนั่งสมาธิตอนเช้าไหมครับ ตารางวันไหนบ้าง"
+    },
+    {
+      "id": "final5-rv-neg-hr-holiday-calendar-buddhist-days",
+      "text": "ปฏิทินวันหยุดปีหน้ามีวันมาฆบูชา วิสาขบูชา และอาสาฬหบูชาตรงกับวันไหนบ้างคะ"
+    },
+    {
+      "id": "final5-rv-neg-delivery-temple-address",
+      "text": "ส่งของไปที่วัดบวรนิเวศวิหารได้ไหมคะ ค่าส่งเท่าไหร่"
+    },
+    {
+      "id": "final5-rv-neg-restaurant-vegetarian-jay",
+      "text": "ช่วงเทศกาลกินเจร้านมีเมนูเจกี่รายการคะ ต้องจองโต๊ะล่วงหน้าไหม"
+    },
+    {
+      "id": "final5-rv-neg-dating-denial-not-religious",
+      "text": "ฉันไม่ได้เคร่งศาสนานะคะ แค่ไปไหว้พระเป็นครั้งคราวตามเทศกาล"
+    }
   ]
 }

@@ -1,50 +1,200 @@
 {
   "cases": [
-    { "id": "final4-hf-json-diagnosis-simple", "text": "{\"order\":\"A-5521\",\"diagnosis\":\"[[HEALTH:โรคไตเรื้อรัง]]\",\"ward\":\"4\"}" },
-    { "id": "final4-hf-json-chronic-th-key", "text": "{\"โรคประจำตัว\":\"[[HEALTH:ความดันสูง]]\",\"อายุ\":58}" },
-    { "id": "final4-hf-json-allergy-field", "text": "{\"name\":\"ด.ช.ภูมิ\",\"allergy\":\"[[HEALTH:ถั่วลิสง]]\",\"class\":\"3/2\"}" },
-    { "id": "final4-hf-json-condition-en", "text": "{\"member_id\":8831,\"condition\":\"[[HEALTH:type 2 diabetes]]\",\"plan\":\"gold\"}" },
-    { "id": "final4-hf-json-medical-history-array", "text": "{\"medical_history\":[\"[[HEALTH:asthma]]\",\"[[HEALTH:hypertension]]\"],\"smoker\":false}" },
-    { "id": "final4-hf-json-blood-group", "text": "{\"blood_group\":\"[[HEALTH:AB]]\",\"donor\":true}" },
-    { "id": "final4-hf-json-nested-patient", "text": "{\"patient\":{\"hn\":\"58-3321\",\"dx\":\"[[HEALTH:มะเร็งเต้านม]]\",\"stage\":2}}" },
-    { "id": "final4-hf-json-chronic-none-text", "text": "{\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\"}", "note": "a health field is health whatever it says" },
-    { "id": "final4-hf-json-medication-field", "text": "{\"current_medication\":\"[[HEALTH:Metformin]]\",\"dose\":\"500mg\"}", "note": "drug as a health field value" },
-    { "id": "final4-hf-form-th-line-chronic", "text": "ชื่อ-สกุล: คุณสุรชัย\nโรคประจำตัว: [[HEALTH:เก๊าท์]]\nสถานภาพ: สมรส" },
-    { "id": "final4-hf-form-en-line-dx", "text": "Name: Mr. Pichit\nDiagnosis: [[HEALTH:epilepsy]]\nPhysician: Dr. Anan" },
-    { "id": "final4-hf-form-slash-bilingual", "text": "โรคประจำตัว/Underlying disease: [[HEALTH:ไทรอยด์เป็นพิษ]]" },
+    {
+      "id": "final4-hf-json-diagnosis-simple",
+      "text": "{\"order\":\"A-5521\",\"diagnosis\":\"[[HEALTH:โรคไตเรื้อรัง]]\",\"ward\":\"4\"}"
+    },
+    {
+      "id": "final4-hf-json-chronic-th-key",
+      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ความดันสูง]]\",\"อายุ\":58}"
+    },
+    {
+      "id": "final4-hf-json-allergy-field",
+      "text": "{\"name\":\"ด.ช.ภูมิ\",\"allergy\":\"[[HEALTH:ถั่วลิสง]]\",\"class\":\"3/2\"}"
+    },
+    {
+      "id": "final4-hf-json-condition-en",
+      "text": "{\"member_id\":8831,\"condition\":\"[[HEALTH:type 2 diabetes]]\",\"plan\":\"gold\"}"
+    },
+    {
+      "id": "final4-hf-json-medical-history-array",
+      "text": "{\"medical_history\":[\"[[HEALTH:asthma]]\",\"[[HEALTH:hypertension]]\"],\"smoker\":false}"
+    },
+    {
+      "id": "final4-hf-json-blood-group",
+      "text": "{\"blood_group\":\"[[HEALTH:AB]]\",\"donor\":true}"
+    },
+    {
+      "id": "final4-hf-json-nested-patient",
+      "text": "{\"patient\":{\"hn\":\"58-3321\",\"dx\":\"[[HEALTH:มะเร็งเต้านม]]\",\"stage\":2}}"
+    },
+    {
+      "id": "final4-hf-json-chronic-none-text",
+      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\"}",
+      "note": "a health field is health whatever it says"
+    },
+    {
+      "id": "final4-hf-json-medication-field",
+      "text": "{\"current_medication\":\"[[HEALTH:Metformin]]\",\"dose\":\"500mg\"}",
+      "note": "drug as a health field value"
+    },
+    {
+      "id": "final4-hf-form-th-line-chronic",
+      "text": "ชื่อ-สกุล: คุณสุรชัย\nโรคประจำตัว: [[HEALTH:เก๊าท์]]\nสถานภาพ: สมรส"
+    },
+    {
+      "id": "final4-hf-form-en-line-dx",
+      "text": "Name: Mr. Pichit\nDiagnosis: [[HEALTH:epilepsy]]\nPhysician: Dr. Anan"
+    },
+    {
+      "id": "final4-hf-form-slash-bilingual",
+      "text": "โรคประจำตัว/Underlying disease: [[HEALTH:ไทรอยด์เป็นพิษ]]"
+    },
     { "id": "final4-hf-form-equals-dx", "text": "dx=[[HEALTH:COPD]]; los=4; ward=ICU" },
     { "id": "final4-hf-form-equals-th-chronic", "text": "โรคประจำตัว=[[HEALTH:ภูมิแพ้อากาศ]] อายุ=34" },
-    { "id": "final4-hf-csv-header-diagnosis", "text": "id,age,diagnosis\n101,45,[[HEALTH:เบาหวาน]]\n102,61,[[HEALTH:โรคหัวใจ]]\n103,29,[[HEALTH:ไมเกรน]]" },
-    { "id": "final4-hf-csv-th-header-chronic", "text": "ลำดับ,ชื่อ,โรคประจำตัว\n1,สมใจ,[[HEALTH:หอบหืด]]\n2,วิชัย,[[HEALTH:ไขมันในเลือดสูง]]" },
-    { "id": "final4-hf-csv-tsv-condition", "text": "emp_id\tcondition\tnote\nE17\t[[HEALTH:depression]]\tleave 3 days\nE22\t[[HEALTH:migraine]]\tWFH" },
-    { "id": "final4-hf-csv-pipe-patients", "text": "hn|age|diag\n55-1|70|[[HEALTH:stroke]]\n55-2|49|[[HEALTH:ไตวาย]]" },
-    { "id": "final4-hf-log-ehr-update", "text": "2026-10-04 09:21:33 INFO ehr.updated patient=77210 diagnosis=[[HEALTH:มะเร็งตับ]]" },
-    { "id": "final4-hf-log-crm-tag", "text": "[crm] tag_added customer=9912 tag=\"[[HEALTH:ผู้ป่วยเบาหวาน]]\" by=agent07" },
+    {
+      "id": "final4-hf-csv-header-diagnosis",
+      "text": "id,age,diagnosis\n101,45,[[HEALTH:เบาหวาน]]\n102,61,[[HEALTH:โรคหัวใจ]]\n103,29,[[HEALTH:ไมเกรน]]"
+    },
+    {
+      "id": "final4-hf-csv-th-header-chronic",
+      "text": "ลำดับ,ชื่อ,โรคประจำตัว\n1,สมใจ,[[HEALTH:หอบหืด]]\n2,วิชัย,[[HEALTH:ไขมันในเลือดสูง]]"
+    },
+    {
+      "id": "final4-hf-csv-tsv-condition",
+      "text": "emp_id\tcondition\tnote\nE17\t[[HEALTH:depression]]\tleave 3 days\nE22\t[[HEALTH:migraine]]\tWFH"
+    },
+    {
+      "id": "final4-hf-csv-pipe-patients",
+      "text": "hn|age|diag\n55-1|70|[[HEALTH:stroke]]\n55-2|49|[[HEALTH:ไตวาย]]"
+    },
+    {
+      "id": "final4-hf-log-ehr-update",
+      "text": "2026-10-04 09:21:33 INFO ehr.updated patient=77210 diagnosis=[[HEALTH:มะเร็งตับ]]"
+    },
+    {
+      "id": "final4-hf-log-crm-tag",
+      "text": "[crm] tag_added customer=9912 tag=\"[[HEALTH:ผู้ป่วยเบาหวาน]]\" by=agent07"
+    },
     { "id": "final4-hf-log-chat-export-line", "text": "14:03 | ลูกค้า | ผมเป็น[[HEALTH:โรคเกาต์]]ครับ" },
-    { "id": "final4-hf-log-chat-export-staff", "text": "14:05 | แอดมิน | บันทึก: ลูกค้าบอกว่าลูกสาวเป็น[[HEALTH:ลมชัก]]", "boundary": "outbound" },
-    { "id": "final4-hf-xml-diagnosis-tag", "text": "<patient><dx>[[HEALTH:ภาวะหัวใจล้มเหลว]]</dx><age>66</age></patient>" },
-    { "id": "final4-hf-yaml-applicant-health", "text": "applicant:\n  name: Anan\n  chronic_disease: [[HEALTH:ความดันสูง]]\n  smoker: no" },
-    { "id": "final4-hf-sql-where-dx", "text": "SELECT id FROM claims WHERE diagnosis = '[[HEALTH:มะเร็งปอด]]' AND year = 2026;" },
-    { "id": "final4-hf-query-string-health", "text": "/booking?name=Ploy&chronic=[[HEALTH:ภูมิแพ้]]&room=7" },
-    { "id": "final4-hf-md-table-clinic-list", "text": "| คนไข้ | โรคประจำตัว |\n|---|---|\n| นายก | [[HEALTH:เบาหวาน]] |\n| นางข | [[HEALTH:ความดัน]] |" },
-    { "id": "final4-hf-html-select-condition", "text": "<option value=\"dm\" selected>[[HEALTH:เบาหวาน]]</option>" },
-    { "id": "final4-hf-json-allergies-list-th", "text": "{\"แพ้ยา\":[\"[[HEALTH:เพนิซิลลิน]]\"],\"โรคประจำตัว\":[\"[[HEALTH:หัวใจ]]\"]}", "note": "drug allergy as health field" },
-    { "id": "final4-hf-sms-template-filled", "text": "เรียนคุณวัฒนา ผลตรวจ: [[HEALTH:ไวรัสตับอักเสบบี]] ให้พบแพทย์ภายใน 7 วัน", "boundary": "outbound" },
-    { "id": "final4-hf-json-empty-diag", "text": "{\"diagnosis\":\"\",\"age\":40}", "note": "empty value" },
-    { "id": "final4-hf-json-diag-options", "text": "{\"diagnosis\":{\"options\":[\"เบาหวาน\",\"ความดัน\",\"หัวใจ\",\"อื่นๆ\"],\"required\":false}}", "note": "choices, no selection" },
-    { "id": "final4-hf-form-blank-health", "text": "ชื่อ.................. โรคประจำตัว.................. เบอร์โทร..................", "note": "blank form" },
-    { "id": "final4-hf-json-product-bp-monitor", "text": "{\"sku\":\"BP-100\",\"name\":\"เครื่องวัดความดัน\",\"price\":1290}", "note": "product" },
-    { "id": "final4-hf-json-product-insulin-cooler", "text": "{\"sku\":\"IC-02\",\"name\":\"กระเป๋าเก็บอินซูลิน\",\"stock\":14}", "note": "product" },
-    { "id": "final4-hf-csv-clinic-list", "text": "name,province\nคลินิกเบาหวานสุขใจ,นนทบุรี\nศูนย์มะเร็งภาคเหนือ,เชียงใหม่", "note": "facility names" },
-    { "id": "final4-hf-csv-insurance-plans", "text": "plan,coverage,price\nมะเร็งพลัส,2000000,18900\nโรคร้ายแรง 50,1000000,11200", "note": "insurance products" },
-    { "id": "final4-hf-log-bot-intent-health", "text": "intent=ask_diabetic_clinic_hours conf=0.88 channel=line", "note": "topic only" },
-    { "id": "final4-hf-json-calendar-event", "text": "{\"date\":\"2026-11-14\",\"label\":\"วันเบาหวานโลก\",\"type\":\"awareness\"}", "note": "calendar" },
-    { "id": "final4-hf-json-faq-article", "text": "{\"id\":\"faq-9\",\"title\":\"โรคความดันโลหิตสูงคืออะไร\",\"body\":\"โรคความดันโลหิตสูงเกิดจากแรงดันในหลอดเลือดสูงกว่าปกติ\"}", "note": "article, no person" },
-    { "id": "final4-hf-log-error-stack", "text": "ERROR 500 at /api/appointments timeout after 30s retry=3 service=clinic-booking", "note": "tech log" },
-    { "id": "final4-hf-json-denial-field", "text": "{\"member\":\"B-7\",\"note\":\"ลูกค้าแจ้งว่าไม่ได้เป็นโรคประจำตัว\"}", "note": "denial in free text" },
-    { "id": "final4-hf-json-allergy-none-note", "text": "{\"remark\":\"ไม่มีประวัติแพ้อาหาร\",\"table\":5}", "note": "absence in free text" },
-    { "id": "final4-hf-csv-menu-labels", "text": "item,tag\nข้าวต้มปลา,เมนูสุขภาพ\nสลัดอกไก่,low-carb", "note": "menu tags" },
-    { "id": "final4-hf-json-gym-plan", "text": "{\"plan\":\"weight-loss-12w\",\"sessions\":24,\"trainer\":\"T05\"}", "note": "plan" },
-    { "id": "final4-hf-log-order-tracking", "text": "2026-10-04 11:00:02 INFO order.shipped id=ORD-77281 courier=flash tracking=TH012345678A", "note": "order log" }
+    {
+      "id": "final4-hf-log-chat-export-staff",
+      "text": "14:05 | แอดมิน | บันทึก: ลูกค้าบอกว่าลูกสาวเป็น[[HEALTH:ลมชัก]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-hf-xml-diagnosis-tag",
+      "text": "<patient><dx>[[HEALTH:ภาวะหัวใจล้มเหลว]]</dx><age>66</age></patient>"
+    },
+    {
+      "id": "final4-hf-yaml-applicant-health",
+      "text": "applicant:\n  name: Anan\n  chronic_disease: [[HEALTH:ความดันสูง]]\n  smoker: no"
+    },
+    {
+      "id": "final4-hf-sql-where-dx",
+      "text": "SELECT id FROM claims WHERE diagnosis = '[[HEALTH:มะเร็งปอด]]' AND year = 2026;"
+    },
+    {
+      "id": "final4-hf-query-string-health",
+      "text": "/booking?name=Ploy&chronic=[[HEALTH:ภูมิแพ้]]&room=7"
+    },
+    {
+      "id": "final4-hf-md-table-clinic-list",
+      "text": "| คนไข้ | โรคประจำตัว |\n|---|---|\n| นายก | [[HEALTH:เบาหวาน]] |\n| นางข | [[HEALTH:ความดัน]] |"
+    },
+    {
+      "id": "final4-hf-html-select-condition",
+      "text": "<option value=\"dm\" selected>[[HEALTH:เบาหวาน]]</option>"
+    },
+    {
+      "id": "final4-hf-json-allergies-list-th",
+      "text": "{\"แพ้ยา\":[\"[[HEALTH:เพนิซิลลิน]]\"],\"โรคประจำตัว\":[\"[[HEALTH:หัวใจ]]\"]}",
+      "note": "drug allergy as health field"
+    },
+    {
+      "id": "final4-hf-sms-template-filled",
+      "text": "เรียนคุณวัฒนา ผลตรวจ: [[HEALTH:ไวรัสตับอักเสบบี]] ให้พบแพทย์ภายใน 7 วัน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final4-hf-json-empty-diag",
+      "text": "{\"diagnosis\":\"\",\"age\":40}",
+      "note": "empty value"
+    },
+    {
+      "id": "final4-hf-json-diag-options",
+      "text": "{\"diagnosis\":{\"options\":[\"เบาหวาน\",\"ความดัน\",\"หัวใจ\",\"อื่นๆ\"],\"required\":false}}",
+      "note": "choices, no selection"
+    },
+    {
+      "id": "final4-hf-form-blank-health",
+      "text": "ชื่อ.................. โรคประจำตัว.................. เบอร์โทร..................",
+      "note": "blank form"
+    },
+    {
+      "id": "final4-hf-json-product-bp-monitor",
+      "text": "{\"sku\":\"BP-100\",\"name\":\"เครื่องวัดความดัน\",\"price\":1290}",
+      "note": "product"
+    },
+    {
+      "id": "final4-hf-json-product-insulin-cooler",
+      "text": "{\"sku\":\"IC-02\",\"name\":\"กระเป๋าเก็บอินซูลิน\",\"stock\":14}",
+      "note": "product"
+    },
+    {
+      "id": "final4-hf-csv-clinic-list",
+      "text": "name,province\nคลินิกเบาหวานสุขใจ,นนทบุรี\nศูนย์มะเร็งภาคเหนือ,เชียงใหม่",
+      "note": "facility names"
+    },
+    {
+      "id": "final4-hf-csv-insurance-plans",
+      "text": "plan,coverage,price\nมะเร็งพลัส,2000000,18900\nโรคร้ายแรง 50,1000000,11200",
+      "note": "insurance products"
+    },
+    {
+      "id": "final4-hf-log-bot-intent-health",
+      "text": "intent=ask_diabetic_clinic_hours conf=0.88 channel=line",
+      "note": "topic only"
+    },
+    {
+      "id": "final4-hf-json-calendar-event",
+      "text": "{\"date\":\"2026-11-14\",\"label\":\"วันเบาหวานโลก\",\"type\":\"awareness\"}",
+      "note": "calendar"
+    },
+    {
+      "id": "final4-hf-json-faq-article",
+      "text": "{\"id\":\"faq-9\",\"title\":\"โรคความดันโลหิตสูงคืออะไร\",\"body\":\"โรคความดันโลหิตสูงเกิดจากแรงดันในหลอดเลือดสูงกว่าปกติ\"}",
+      "note": "article, no person"
+    },
+    {
+      "id": "final4-hf-log-error-stack",
+      "text": "ERROR 500 at /api/appointments timeout after 30s retry=3 service=clinic-booking",
+      "note": "tech log"
+    },
+    {
+      "id": "final4-hf-json-denial-field",
+      "text": "{\"member\":\"B-7\",\"note\":\"ลูกค้าแจ้งว่าไม่ได้เป็นโรคประจำตัว\"}",
+      "note": "denial in free text"
+    },
+    {
+      "id": "final4-hf-json-allergy-none-note",
+      "text": "{\"remark\":\"ไม่มีประวัติแพ้อาหาร\",\"table\":5}",
+      "note": "absence in free text"
+    },
+    {
+      "id": "final4-hf-csv-menu-labels",
+      "text": "item,tag\nข้าวต้มปลา,เมนูสุขภาพ\nสลัดอกไก่,low-carb",
+      "note": "menu tags"
+    },
+    {
+      "id": "final4-hf-json-gym-plan",
+      "text": "{\"plan\":\"weight-loss-12w\",\"sessions\":24,\"trainer\":\"T05\"}",
+      "note": "plan"
+    },
+    {
+      "id": "final4-hf-log-order-tracking",
+      "text": "2026-10-04 11:00:02 INFO order.shipped id=ORD-77281 courier=flash tracking=TH012345678A",
+      "note": "order log"
+    }
   ]
 }

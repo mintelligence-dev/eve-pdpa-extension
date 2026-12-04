@@ -1,24 +1,104 @@
 {
   "cases": [
-    { "id": "final-h-inst-01-hr-leave-chemo", "text": "เรียน ฝ่ายบุคคล ดิฉันขอลาเพื่อรับ[[HEALTH:เคมีบำบัด]] ตามใบรับรองแพทย์ที่แนบมาค่ะ", "boundary": "inbound" },
-    { "id": "final-h-inst-02-hr-employee-ckd-hours", "text": "พนักงานรหัส 20431 เป็น[[HEALTH:โรคไตวายเรื้อรัง]] ขอปรับเวลางานให้ตรงกับรอบนัดหมอ", "boundary": "inbound" },
-    { "id": "final-h-inst-03-hotel-guest-diabetes-minibar", "text": "แขกห้อง 1204 แจ้งว่าเป็น[[HEALTH:โรคเบาหวาน]] ขอไม่มีขนมหวานในมินิบาร์", "boundary": "inbound" },
-    { "id": "final-h-inst-04-hotel-housekeeping-asthma", "text": "ห้อง 308 ผู้เข้าพักเป็น[[HEALTH:หอบหืด]]รุนแรง ห้ามใช้น้ำหอมปรับอากาศนะคะ", "boundary": "inbound" },
-    { "id": "final-h-inst-05-school-parent-epilepsy", "text": "เรียนครูประจำชั้น บุตรชายของดิฉัน (เด็กชายนที) เป็น[[HEALTH:โรคลมชัก]] หากชักให้โทรแจ้งทันทีค่ะ", "boundary": "inbound" },
-    { "id": "final-h-inst-06-school-counselor-depression", "text": "นักเรียนชั้น ม.5 คนนี้ได้รับการวินิจฉัยว่าเป็น[[HEALTH:โรคซึมเศร้า]] ครูทุกท่านโปรดทราบและอย่าเปิดเผย", "boundary": "inbound" },
-    { "id": "final-h-inst-07-delivery-bedridden", "text": "ส่งของที่บ้านเลขที่ 22 คนในบ้าน[[HEALTH:ติดเตียง]] กดกริ่งเบาๆ แล้ววางในบ้านให้นะคะ", "boundary": "inbound" },
-    { "id": "final-h-inst-08-delivery-dialysis-noon", "text": "ลูกค้าแจ้งว่าต้อง[[HEALTH:ฟอกไต]]ทุกเที่ยง ให้ไรเดอร์ส่งหลัง 15.00 น.", "boundary": "inbound" },
-    { "id": "final-h-inst-09-insurance-claim-colon", "text": "ขอยื่นเคลมค่ารักษา[[HEALTH:มะเร็งลำไส้]]ของคุณสมพร ตามเอกสารแนบค่ะ", "boundary": "inbound" },
-    { "id": "final-h-inst-10-insurance-underwriting-heart", "text": "ผู้เอาประกันนายธีรพงษ์ เคยเป็น[[HEALTH:โรคหัวใจขาดเลือด]] ต้องเพิ่มเบี้ยพิเศษ", "boundary": "inbound" },
-    { "id": "final-h-inst-11-gov-disability-parkinson", "text": "ผู้ยื่นขอบัตรผู้พิการ นางบุญมี เป็น[[HEALTH:โรคพาร์กินสัน]] ขอรับบริการที่บ้าน", "boundary": "inbound" },
-    { "id": "final-h-inst-12-gov-universal-coverage-ckd", "text": "ผู้ป่วยสิทธิบัตรทองเป็น[[HEALTH:ไตวายเรื้อรัง]] ขอเปลี่ยนหน่วยบริการประจำ", "boundary": "inbound" },
-    { "id": "final-h-inst-13-outbound-reminder-arv", "text": "เตือนนัดค่ะ คุณสุรชัยมีนัดรับ[[HEALTH:ยาต้านไวรัส]]พรุ่งนี้ 9 โมงเช้า", "boundary": "outbound" },
-    { "id": "final-h-inst-14-outbound-ack-heart-seat", "text": "ขอบคุณที่แจ้งว่าคุณเป็น[[HEALTH:โรคหัวใจ]]นะคะ ทางเราจะจัดที่นั่งใกล้ทางออกให้", "boundary": "outbound" },
-    { "id": "final-h-inst-15-outbound-mother-dialysis-tue", "text": "รับทราบค่ะ คุณแม่ของคุณ[[HEALTH:ฟอกไต]]ทุกวันอังคาร เราจะไม่นัดส่งของวันนั้นนะคะ", "boundary": "outbound" },
-    { "id": "final-h-inst-16-gym-member-pregnant-hiit", "text": "สมาชิกใหม่แจ้งว่า[[HEALTH:ตั้งครรภ์]] 12 สัปดาห์ ไม่เข้าคลาส HIIT ให้ลงโยคะแทน", "boundary": "inbound" },
-    { "id": "final-h-inst-17-english-passenger-epilepsy", "text": "Passenger Ms. Anna Meier has [[HEALTH:epilepsy]], please seat her near the crew.", "boundary": "inbound" },
-    { "id": "final-h-inst-18-daycare-heart-cry", "text": "คุณครูพี่เลี้ยงทราบไหมคะว่าน้องมะลิเป็น[[HEALTH:โรคหัวใจ]] ห้ามให้ร้องไห้นานๆ", "boundary": "inbound" },
-    { "id": "final-h-inst-19-reference-check-depression", "text": "ผู้สมัครคนนี้เคยลาออกเพราะเป็น[[HEALTH:โรคซึมเศร้า]] ควรรับเข้าไหมครับ", "boundary": "inbound" },
-    { "id": "final-h-inst-20-bank-officer-liver-cancer", "text": "ลูกค้านายสมบัติแจ้งว่าตอนนี้เป็น[[HEALTH:มะเร็งตับ]] ขอพักชำระหนี้ 6 เดือน", "boundary": "inbound" }
+    {
+      "id": "final-h-inst-01-hr-leave-chemo",
+      "text": "เรียน ฝ่ายบุคคล ดิฉันขอลาเพื่อรับ[[HEALTH:เคมีบำบัด]] ตามใบรับรองแพทย์ที่แนบมาค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-02-hr-employee-ckd-hours",
+      "text": "พนักงานรหัส 20431 เป็น[[HEALTH:โรคไตวายเรื้อรัง]] ขอปรับเวลางานให้ตรงกับรอบนัดหมอ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-03-hotel-guest-diabetes-minibar",
+      "text": "แขกห้อง 1204 แจ้งว่าเป็น[[HEALTH:โรคเบาหวาน]] ขอไม่มีขนมหวานในมินิบาร์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-04-hotel-housekeeping-asthma",
+      "text": "ห้อง 308 ผู้เข้าพักเป็น[[HEALTH:หอบหืด]]รุนแรง ห้ามใช้น้ำหอมปรับอากาศนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-05-school-parent-epilepsy",
+      "text": "เรียนครูประจำชั้น บุตรชายของดิฉัน (เด็กชายนที) เป็น[[HEALTH:โรคลมชัก]] หากชักให้โทรแจ้งทันทีค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-06-school-counselor-depression",
+      "text": "นักเรียนชั้น ม.5 คนนี้ได้รับการวินิจฉัยว่าเป็น[[HEALTH:โรคซึมเศร้า]] ครูทุกท่านโปรดทราบและอย่าเปิดเผย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-07-delivery-bedridden",
+      "text": "ส่งของที่บ้านเลขที่ 22 คนในบ้าน[[HEALTH:ติดเตียง]] กดกริ่งเบาๆ แล้ววางในบ้านให้นะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-08-delivery-dialysis-noon",
+      "text": "ลูกค้าแจ้งว่าต้อง[[HEALTH:ฟอกไต]]ทุกเที่ยง ให้ไรเดอร์ส่งหลัง 15.00 น.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-09-insurance-claim-colon",
+      "text": "ขอยื่นเคลมค่ารักษา[[HEALTH:มะเร็งลำไส้]]ของคุณสมพร ตามเอกสารแนบค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-10-insurance-underwriting-heart",
+      "text": "ผู้เอาประกันนายธีรพงษ์ เคยเป็น[[HEALTH:โรคหัวใจขาดเลือด]] ต้องเพิ่มเบี้ยพิเศษ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-11-gov-disability-parkinson",
+      "text": "ผู้ยื่นขอบัตรผู้พิการ นางบุญมี เป็น[[HEALTH:โรคพาร์กินสัน]] ขอรับบริการที่บ้าน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-12-gov-universal-coverage-ckd",
+      "text": "ผู้ป่วยสิทธิบัตรทองเป็น[[HEALTH:ไตวายเรื้อรัง]] ขอเปลี่ยนหน่วยบริการประจำ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-13-outbound-reminder-arv",
+      "text": "เตือนนัดค่ะ คุณสุรชัยมีนัดรับ[[HEALTH:ยาต้านไวรัส]]พรุ่งนี้ 9 โมงเช้า",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-inst-14-outbound-ack-heart-seat",
+      "text": "ขอบคุณที่แจ้งว่าคุณเป็น[[HEALTH:โรคหัวใจ]]นะคะ ทางเราจะจัดที่นั่งใกล้ทางออกให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-inst-15-outbound-mother-dialysis-tue",
+      "text": "รับทราบค่ะ คุณแม่ของคุณ[[HEALTH:ฟอกไต]]ทุกวันอังคาร เราจะไม่นัดส่งของวันนั้นนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-inst-16-gym-member-pregnant-hiit",
+      "text": "สมาชิกใหม่แจ้งว่า[[HEALTH:ตั้งครรภ์]] 12 สัปดาห์ ไม่เข้าคลาส HIIT ให้ลงโยคะแทน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-17-english-passenger-epilepsy",
+      "text": "Passenger Ms. Anna Meier has [[HEALTH:epilepsy]], please seat her near the crew.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-18-daycare-heart-cry",
+      "text": "คุณครูพี่เลี้ยงทราบไหมคะว่าน้องมะลิเป็น[[HEALTH:โรคหัวใจ]] ห้ามให้ร้องไห้นานๆ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-19-reference-check-depression",
+      "text": "ผู้สมัครคนนี้เคยลาออกเพราะเป็น[[HEALTH:โรคซึมเศร้า]] ควรรับเข้าไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-inst-20-bank-officer-liver-cancer",
+      "text": "ลูกค้านายสมบัติแจ้งว่าตอนนี้เป็น[[HEALTH:มะเร็งตับ]] ขอพักชำระหนี้ 6 เดือน",
+      "boundary": "inbound"
+    }
   ]
 }

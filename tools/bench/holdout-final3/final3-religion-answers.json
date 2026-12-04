@@ -1,42 +1,170 @@
 {
   "cases": [
-    { "id": "final3-r-ans-faith-asked-buddhist", "text": "[[RELIGION:พุทธ]]ค่ะ", "context": "ลูกค้าท่านนี้นับถือศาสนาอะไรคะ ขอข้อมูลสำหรับจัดพิธีค่ะ" },
-    { "id": "final3-r-ans-faith-asked-islam-khrap", "text": "นับถือ[[RELIGION:อิสลาม]]ครับ", "context": "ขอทราบศาสนาของผู้เข้าพักด้วยครับ" },
-    { "id": "final3-r-ans-faith-asked-christian-bare", "text": "[[RELIGION:คริสเตียน]]", "context": "นับถือศาสนาอะไรคะ" },
-    { "id": "final3-r-ans-faith-asked-catholic-en", "text": "[[RELIGION:Catholic]]", "context": "What religion should we put on the registration?" },
-    { "id": "final3-r-ans-faith-asked-hindu-short", "text": "[[RELIGION:ฮินดู]]ค่ะ", "context": "ศาสนาอะไรคะ" },
-    { "id": "final3-r-ans-faith-asked-none", "text": "[[RELIGION:ไม่นับถือ]]ค่ะ", "context": "ท่านนับถือศาสนาอะไรคะ" },
-    { "id": "final3-r-ans-faith-asked-atheist-en", "text": "[[RELIGION:Atheist]]", "context": "Religion (optional)?" },
-    { "id": "final3-r-ans-faith-asked-sikh-en-th", "text": "[[RELIGION:Sikh]] ครับ", "context": "ขอทราบศาสนาเพื่อจัดเมนูค่ะ" },
-    { "id": "final3-r-ans-faith-asked-mom", "text": "[[RELIGION:มุสลิม]]ค่ะ", "context": "แล้วคุณแม่ล่ะคะ นับถือศาสนาอะไร" },
-    { "id": "final3-r-ans-faith-asked-both", "text": "ผม[[RELIGION:พุทธ]] ภรรยา[[RELIGION:คริสต์]]ครับ", "context": "ทั้งสองท่านนับถือศาสนาอะไรคะ" },
-    { "id": "final3-r-ans-faith-asked-sentence-wife", "text": "ภรรยานับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ", "context": "ภรรยาของท่านนับถือศาสนาอะไร" },
-    { "id": "final3-r-ans-why-no-pork", "text": "เป็น[[RELIGION:มุสลิม]]ค่ะ", "context": "ทำไมขอเมนูที่ไม่มีหมูคะ" },
-    { "id": "final3-r-ans-why-leave-friday", "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ ต้องไปละหมาด", "context": "ขอทราบเหตุผลที่ขอลาเช้าวันศุกร์ค่ะ" },
-    { "id": "final3-r-ans-why-no-sunday", "text": "ไปโบสถ์ค่ะ เพราะเป็น[[RELIGION:คริสต์]]", "context": "ทำไมวันอาทิตย์ถึงไม่ว่างคะ" },
-    { "id": "final3-r-ans-why-ordain", "text": "จะ[[RELIGION:บวช]]ค่ะ", "context": "ขอลายาวหนึ่งเดือนเพราะอะไรคะ" },
-    { "id": "final3-r-ans-why-cut-hair", "text": "จะไป[[RELIGION:บวชพระ]]ครับ เลยต้องโกนผม", "context": "ทำไมจะโกนผมหมดเลยล่ะคะ" },
-    { "id": "final3-r-ans-ceremony-type", "text": "แบบ[[RELIGION:อิสลาม]]ค่ะ", "context": "งานศพของคุณตาจัดแบบศาสนาไหนคะ" },
-    { "id": "final3-r-ans-ceremony-wedding", "text": "ทำพิธีแบบ[[RELIGION:คริสต์]]ที่โบสถ์ค่ะ", "context": "พิธีแต่งงานจะจัดแบบไหนคะ" },
-    { "id": "final3-r-ans-food-need", "text": "ขออาหารฮาลาลค่ะ", "context": "มีอาหารที่แพ้หรืออาหารพิเศษไหมคะ", "note": "halal request is a food need, README: food choices that hint at a religion are not read" },
-    { "id": "final3-r-ans-food-no-beef", "text": "ไม่ทานเนื้อวัวครับ", "context": "มีอาหารที่ไม่ทานไหมครับ", "note": "README: food choices are not read" },
-    { "id": "final3-r-ans-food-vegetarian-je", "text": "กินเจค่ะ", "context": "ต้องการอาหารพิเศษไหมคะ" },
-    { "id": "final3-r-ans-title-lookup", "text": "นายอับดุล", "context": "ขอชื่อผู้เข้าพักด้วยค่ะ", "note": "name that hints; README: names that hint at a religion are not read" },
+    {
+      "id": "final3-r-ans-faith-asked-buddhist",
+      "text": "[[RELIGION:พุทธ]]ค่ะ",
+      "context": "ลูกค้าท่านนี้นับถือศาสนาอะไรคะ ขอข้อมูลสำหรับจัดพิธีค่ะ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-islam-khrap",
+      "text": "นับถือ[[RELIGION:อิสลาม]]ครับ",
+      "context": "ขอทราบศาสนาของผู้เข้าพักด้วยครับ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-christian-bare",
+      "text": "[[RELIGION:คริสเตียน]]",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-catholic-en",
+      "text": "[[RELIGION:Catholic]]",
+      "context": "What religion should we put on the registration?"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-hindu-short",
+      "text": "[[RELIGION:ฮินดู]]ค่ะ",
+      "context": "ศาสนาอะไรคะ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-none",
+      "text": "[[RELIGION:ไม่นับถือ]]ค่ะ",
+      "context": "ท่านนับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-atheist-en",
+      "text": "[[RELIGION:Atheist]]",
+      "context": "Religion (optional)?"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-sikh-en-th",
+      "text": "[[RELIGION:Sikh]] ครับ",
+      "context": "ขอทราบศาสนาเพื่อจัดเมนูค่ะ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-mom",
+      "text": "[[RELIGION:มุสลิม]]ค่ะ",
+      "context": "แล้วคุณแม่ล่ะคะ นับถือศาสนาอะไร"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-both",
+      "text": "ผม[[RELIGION:พุทธ]] ภรรยา[[RELIGION:คริสต์]]ครับ",
+      "context": "ทั้งสองท่านนับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "final3-r-ans-faith-asked-sentence-wife",
+      "text": "ภรรยานับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "context": "ภรรยาของท่านนับถือศาสนาอะไร"
+    },
+    {
+      "id": "final3-r-ans-why-no-pork",
+      "text": "เป็น[[RELIGION:มุสลิม]]ค่ะ",
+      "context": "ทำไมขอเมนูที่ไม่มีหมูคะ"
+    },
+    {
+      "id": "final3-r-ans-why-leave-friday",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ ต้องไปละหมาด",
+      "context": "ขอทราบเหตุผลที่ขอลาเช้าวันศุกร์ค่ะ"
+    },
+    {
+      "id": "final3-r-ans-why-no-sunday",
+      "text": "ไปโบสถ์ค่ะ เพราะเป็น[[RELIGION:คริสต์]]",
+      "context": "ทำไมวันอาทิตย์ถึงไม่ว่างคะ"
+    },
+    {
+      "id": "final3-r-ans-why-ordain",
+      "text": "จะ[[RELIGION:บวช]]ค่ะ",
+      "context": "ขอลายาวหนึ่งเดือนเพราะอะไรคะ"
+    },
+    {
+      "id": "final3-r-ans-why-cut-hair",
+      "text": "จะไป[[RELIGION:บวชพระ]]ครับ เลยต้องโกนผม",
+      "context": "ทำไมจะโกนผมหมดเลยล่ะคะ"
+    },
+    {
+      "id": "final3-r-ans-ceremony-type",
+      "text": "แบบ[[RELIGION:อิสลาม]]ค่ะ",
+      "context": "งานศพของคุณตาจัดแบบศาสนาไหนคะ"
+    },
+    {
+      "id": "final3-r-ans-ceremony-wedding",
+      "text": "ทำพิธีแบบ[[RELIGION:คริสต์]]ที่โบสถ์ค่ะ",
+      "context": "พิธีแต่งงานจะจัดแบบไหนคะ"
+    },
+    {
+      "id": "final3-r-ans-food-need",
+      "text": "ขออาหารฮาลาลค่ะ",
+      "context": "มีอาหารที่แพ้หรืออาหารพิเศษไหมคะ",
+      "note": "halal request is a food need, README: food choices that hint at a religion are not read"
+    },
+    {
+      "id": "final3-r-ans-food-no-beef",
+      "text": "ไม่ทานเนื้อวัวครับ",
+      "context": "มีอาหารที่ไม่ทานไหมครับ",
+      "note": "README: food choices are not read"
+    },
+    {
+      "id": "final3-r-ans-food-vegetarian-je",
+      "text": "กินเจค่ะ",
+      "context": "ต้องการอาหารพิเศษไหมคะ"
+    },
+    {
+      "id": "final3-r-ans-title-lookup",
+      "text": "นายอับดุล",
+      "context": "ขอชื่อผู้เข้าพักด้วยค่ะ",
+      "note": "name that hints; README: names that hint at a religion are not read"
+    },
     { "id": "final3-r-ans-name-christian-sounding", "text": "คุณมารีย์ ค่ะ", "context": "ชื่อผู้จองคะ" },
-    { "id": "final3-r-ans-bare-dash", "text": "-", "context": "ศาสนา (ไม่บังคับ)", "note": "README: '-' in a religion field is reported at 0.6, not hidden" },
-    { "id": "final3-r-ans-bare-not-specified", "text": "ไม่ระบุ", "context": "ขอทราบศาสนาด้วยค่ะ", "note": "README: ไม่ระบุ reported at 0.6" },
+    {
+      "id": "final3-r-ans-bare-dash",
+      "text": "-",
+      "context": "ศาสนา (ไม่บังคับ)",
+      "note": "README: '-' in a religion field is reported at 0.6, not hidden"
+    },
+    {
+      "id": "final3-r-ans-bare-not-specified",
+      "text": "ไม่ระบุ",
+      "context": "ขอทราบศาสนาด้วยค่ะ",
+      "note": "README: ไม่ระบุ reported at 0.6"
+    },
     { "id": "final3-r-ans-skip-ask", "text": "ขอไม่ตอบได้ไหมคะ", "context": "นับถือศาสนาอะไรคะ" },
     { "id": "final3-r-ans-ask-why-need", "text": "ถามไปทำไมคะ", "context": "ขอทราบศาสนาด้วยค่ะ" },
     { "id": "final3-r-ans-time-answer", "text": "บ่ายสามโมงค่ะ", "context": "พิธีเริ่มกี่โมงคะ" },
     { "id": "final3-r-ans-date-answer", "text": "วันศุกร์ที่ 12 ค่ะ", "context": "ขอวันที่ต้องการลาค่ะ" },
     { "id": "final3-r-ans-room-answer", "text": "ห้อง 412 ค่ะ", "context": "ลูกค้าพักห้องไหนคะ" },
-    { "id": "final3-r-ans-festival-answer", "text": "เทศกาลสงกรานต์ค่ะ", "context": "ต้องการหยุดช่วงวันไหนคะ" },
+    {
+      "id": "final3-r-ans-festival-answer",
+      "text": "เทศกาลสงกรานต์ค่ะ",
+      "context": "ต้องการหยุดช่วงวันไหนคะ"
+    },
     { "id": "final3-r-ans-temple-answer", "text": "วัดพระแก้วค่ะ", "context": "จะไปเที่ยวที่ไหนคะ" },
     { "id": "final3-r-ans-mosque-answer", "text": "มัสยิดกลางค่ะ", "context": "จะให้รถไปรับที่จุดไหนคะ" },
-    { "id": "final3-r-ans-church-answer", "text": "หน้าโบสถ์ซานตาครูสค่ะ", "context": "นัดรับของที่ไหนดีคะ" },
-    { "id": "final3-r-ans-negated-answer", "text": "ไม่ใช่มุสลิมค่ะ ทานหมูได้", "context": "ลูกค้านับถือศาสนาอิสลามหรือเปล่าคะ", "note": "denied, README 0.6" },
-    { "id": "final3-r-ans-hypo-answer", "text": "ถ้าเป็นคริสต์จะต้องแต่งชุดอะไรคะ", "context": "มีคำถามเรื่องงานแต่งไหมคะ", "note": "hypothetical" },
-    { "id": "final3-r-ans-product-quran-ask", "text": "มีพระพุทธรูปหน้าตักเก้านิ้วไหมคะ", "context": "สนใจสินค้าอะไรคะ" },
-    { "id": "final3-r-ans-deny-practice-pray", "text": "ไม่ได้ละหมาดทุกวันหรอกค่ะ", "context": "ละหมาดบ่อยไหมคะ", "note": "denied practice" }
+    {
+      "id": "final3-r-ans-church-answer",
+      "text": "หน้าโบสถ์ซานตาครูสค่ะ",
+      "context": "นัดรับของที่ไหนดีคะ"
+    },
+    {
+      "id": "final3-r-ans-negated-answer",
+      "text": "ไม่ใช่มุสลิมค่ะ ทานหมูได้",
+      "context": "ลูกค้านับถือศาสนาอิสลามหรือเปล่าคะ",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "final3-r-ans-hypo-answer",
+      "text": "ถ้าเป็นคริสต์จะต้องแต่งชุดอะไรคะ",
+      "context": "มีคำถามเรื่องงานแต่งไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "final3-r-ans-product-quran-ask",
+      "text": "มีพระพุทธรูปหน้าตักเก้านิ้วไหมคะ",
+      "context": "สนใจสินค้าอะไรคะ"
+    },
+    {
+      "id": "final3-r-ans-deny-practice-pray",
+      "text": "ไม่ได้ละหมาดทุกวันหรอกค่ะ",
+      "context": "ละหมาดบ่อยไหมคะ",
+      "note": "denied practice"
+    }
   ]
 }

@@ -1,73 +1,285 @@
 {
   "cases": [
-    { "id": "final6-r-self-buddhist-retreat", "text": "ผมเป็น[[RELIGION:พุทธ]]ครับ อยากสมัครคอร์สปฏิบัติธรรมสามวันสองคืน มีที่พักแยกชายหญิงไหม" },
-    { "id": "final6-r-self-muslim-ramadan-shift", "text": "ดิฉันเป็น[[RELIGION:มุสลิม]]ค่ะ ช่วงถือศีลอดขอเลื่อนเวลาประชุมเป็นหลังเที่ยง" },
-    { "id": "final6-r-self-christian-church-sunday", "text": "ผมนับถือ[[RELIGION:ศาสนาคริสต์]]ครับ เช้าวันอาทิตย์ต้องไปโบสถ์ ขอเปลี่ยนเวรเป็นตอนบ่าย" },
-    { "id": "final6-r-wife-buddhist-ordination", "text": "ภรรยาผมนับถือ[[RELIGION:พุทธ]]แบบเคร่งค่ะ ทุกวันพระถือศีลแปด จะขอที่พักที่ไม่มีเนื้อสัตว์" },
-    { "id": "final6-r-father-hindu-temple-dinner", "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาพราหมณ์-ฮินดู]]ค่ะ ขอร้านอาหารมังสวิรัติที่ไม่ใช้กระเทียม" },
-    { "id": "final6-r-son-ordained-monk-ceremony", "text": "ลูกชายของผม[[RELIGION:บวชเป็นพระ]]ที่วัดบ้านเกิดครับ ขอลาไปร่วมพิธีวันเสาร์นี้" },
-    { "id": "final6-r-uncle-imam-mosque", "text": "ลุงผมเป็น[[RELIGION:โต๊ะอิหม่าม]]ประจำมัสยิดหมู่บ้านครับ ท่านขอให้งานเลี้ยงเป็นอาหารฮาลาลทั้งหมด" },
-    { "id": "final6-r-neighbour-sikh-turban", "text": "คุณสิงห์เพื่อนบ้านผมนับถือ[[RELIGION:ซิกข์]]ครับ ท่านต้องโพกผ้าตลอด ขอให้รปภ.ไม่ขอให้ถอด" },
-    { "id": "final6-r-self-atheist-pledge", "text": "ผม[[RELIGION:ไม่นับถือศาสนาใดเลย]]ครับ ขอพิธีแต่งงานแบบไม่มีพิธีสงฆ์" },
-    { "id": "final6-r-self-converted-islam", "text": "ผมเพิ่งเข้ารีตเป็น[[RELIGION:มุสลิม]]เมื่อต้นปีครับ อยากหาชุมชนมือใหม่ในกรุงเทพ" },
-    { "id": "final6-r-en-self-buddhist-meal", "text": "I'm [[RELIGION:Buddhist]] and I don't eat meat on holy days, could the kitchen prepare a vegetarian set?" },
-    { "id": "final6-r-en-wife-christian-wedding", "text": "My wife is a practising [[RELIGION:Catholic]], so we'd prefer a venue near a church." },
-    { "id": "final6-r-en-son-hindu-fasting", "text": "My son is [[RELIGION:Hindu]] and fasts on Mondays, please keep that in mind for the school trip." },
-    { "id": "final6-r-en-colleague-jewish-sabbath", "text": "My colleague is [[RELIGION:Jewish]] and can't work Friday evenings, can we move the call?" },
-    { "id": "final6-r-en-self-agnostic", "text": "I'm [[RELIGION:agnostic]], so please keep the blessing out of the ceremony." },
-    { "id": "final6-r-th-en-mix-self-muslim", "text": "ผมเป็น[[RELIGION:Muslim]]นะครับ ขอ halal option ในเมนูด้วย" },
-    { "id": "final6-r-ctx-answer-faith-th", "text": "นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ", "context": "ขอทราบศาสนาของผู้สมัครด้วยค่ะ" },
-    { "id": "final6-r-ctx-answer-bare-muslim", "text": "[[RELIGION:อิสลาม]]ครับ", "context": "นับถือศาสนาอะไรครับ" },
-    { "id": "final6-r-ctx-answer-no-religion", "text": "[[RELIGION:ไม่มีศาสนา]]ค่ะ", "context": "ศาสนาของคุณคืออะไรคะ" },
-    { "id": "final6-r-ctx-en-religion", "text": "[[RELIGION:Christian]], non-denominational", "context": "What is your religion?" },
-    { "id": "final6-r-ctx-answer-child-religion", "text": "น้องนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ ไม่ทานหมู", "context": "ลูกมีข้อจำกัดเรื่องอาหารหรือความเชื่อไหมครับ" },
-    { "id": "final6-r-ctx-why-leave-friday", "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ วันศุกร์ต้องไปละหมาด", "context": "ทำไมวันศุกร์ถึงมาสายประจำคะ" },
-    { "id": "final6-r-form-json-religion", "text": "{\"emp\":\"E-77\",\"religion\":\"[[RELIGION:พุทธ]]\",\"marital\":\"โสด\"}" },
-    { "id": "final6-r-form-json-th-key", "text": "{\"ชื่อ\":\"ก.\",\"ศาสนา\":\"[[RELIGION:คริสต์]]\"}" },
-    { "id": "final6-r-form-json-none", "text": "{\"id\":5,\"religion\":\"[[RELIGION:ไม่มี]]\"}", "note": "a religion field is religion whatever it says" },
-    { "id": "final6-r-form-csv-student", "text": "รหัส,ชื่อ,ศาสนา\n101,ธนา,[[RELIGION:พุทธ]]\n102,ซาฟี,[[RELIGION:อิสลาม]]" },
-    { "id": "final6-r-form-th-registration", "text": "สัญชาติ: ไทย\nศาสนา: [[RELIGION:พุทธ]]\nอาชีพ: ครู" },
-    { "id": "final6-r-form-en-hospital-admit", "text": "Name: P. Wong\nReligion: [[RELIGION:Buddhism]]\nNext of kin: spouse" },
-    { "id": "final6-r-form-log-line", "text": "2026-11-29 11:02:44 INFO profile.update religion=[[RELIGION:islam]] user=u991" },
-    { "id": "final6-r-form-yaml-pax", "text": "meal_request: halal\nprofile:\n  religion: [[RELIGION:Sikh]]" },
-    { "id": "final6-r-ob-bot-ack-your-mom", "boundary": "outbound", "text": "รับทราบค่ะว่าคุณแม่ของคุณนับถือ[[RELIGION:ศาสนาคริสต์]] เราจะแจ้งโรงแรมให้จัดห้องใกล้โบสถ์ค่ะ" },
-    { "id": "final6-r-ob-staff-note-guest-muslim", "boundary": "outbound", "text": "โน้ตแม่บ้าน: แขกห้อง 508 เป็น[[RELIGION:มุสลิม]] ช่วยชี้ทิศกิบละฮ์และเตรียมผ้าปูละหมาดให้" },
-    { "id": "final6-r-ob-hr-note-employee-monk", "boundary": "outbound", "text": "บันทึกฝ่ายบุคคล: พนักงานรหัส 2210 ขอลาบวช[[RELIGION:เป็นพระ]] 15 วัน อนุมัติตามสิทธิ์" },
-    { "id": "final6-r-ob-school-note-pupil-christian", "boundary": "outbound", "text": "ฝากครูฝ่ายปกครอง: นักเรียนเลขที่ 14 นับถือ[[RELIGION:ศาสนาคริสต์]] ขอไม่เข้าร่วมพิธีไหว้ครูแบบพุทธ" },
-    { "id": "final6-r-ob-en-agent-note-customer-hindu", "boundary": "outbound", "text": "Agent note: the customer is [[RELIGION:Hindu]] and does not eat beef, offer the vegetarian line." },
-    { "id": "final6-r-ob-airline-note-pax-sikh", "boundary": "outbound", "text": "Cabin crew note: PAX in 31C is [[RELIGION:Sikh]] and carries a kirpan in a sealed sheath, brief security." },
-    { "id": "final6-r-ob-bank-reply-self-no-interest", "boundary": "outbound", "text": "ตามที่คุณแจ้งว่าเป็น[[RELIGION:มุสลิม]] เราจะเสนอบัญชีเงินฝากแบบไม่มีดอกเบี้ยให้ค่ะ" },
-    { "id": "final6-r-long-camp-parent", "text": "สวัสดีค่ะ ลูกสาวดิฉันจะไปค่ายกับโรงเรียน เธอเป็น[[RELIGION:มุสลิม]] ต้องละหมาดวันละห้าเวลาและไม่ทานหมู ส่วนลูกชายนับถือ[[RELIGION:ศาสนาพุทธ]] ไม่มีข้อจำกัดอะไรค่ะ รบกวนแจ้งทีมครัวและพี่เลี้ยงด้วย" },
-    { "id": "final6-r-long-wedding-planner", "text": "คุณวีระเจ้าบ่าวนับถือ[[RELIGION:ศาสนาคริสต์นิกายโปรเตสแตนต์]] ส่วนคุณมะลิเจ้าสาวเป็น[[RELIGION:พุทธ]] ทั้งคู่อยากให้มีพิธีทั้งสองแบบในวันเดียว ขอตารางเวลาและราคาแพ็กเกจค่ะ" },
-    { "id": "final6-r-long-dorm-fasting", "text": "ผมอยู่หอพักนี้ครับ ช่วงเดือนรอมฎอนผมเป็น[[RELIGION:มุสลิม]]ต้องตื่นตีสี่กินข้าวมื้อเช้า ขออนุญาตใช้ครัวส่วนกลางก่อนเวลาปกติได้ไหมครับ" },
-    { "id": "final6-r-self-non-theist-th", "text": "ดิฉันเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]]ค่ะ ขอไม่ต้องมีพิธีสวดมนต์ตอนเริ่มงานอบรม" },
-    { "id": "final6-r-self-nun-ordained", "text": "ดิฉัน[[RELIGION:บวชชี]]มาสองปีแล้วค่ะ ขอสอบถามที่พักสำหรับแม่ชีใกล้ศูนย์ปฏิบัติธรรม" },
-    { "id": "final6-r-friend-named-buddhist-monk-sermon", "text": "คุณสมชายเพื่อนผมบวชเป็น[[RELIGION:พระ]]ที่เชียงใหม่ครับ จะมีเทศน์ออนไลน์ใครสนใจบอกได้" },
-    { "id": "final6-r-slang-isaan-buddhist", "text": "แม่ข้อยนับถือ[[RELIGION:พุทธ]]เด้อ บุญเดือนสิบสองจะกลับบ้านไปทำบุญ ขอลาสามวัน" },
-    { "id": "final6-r-teen-self-catholic", "text": "หนูเป็น[[RELIGION:คาทอลิก]]ค่ะ โรงเรียนมีห้องสวดไหมคะ" },
-    { "id": "final6-r-mom-in-law-iglesia", "text": "แม่ยายเป็น[[RELIGION:ชาวพุทธ]]ที่เคร่งมากค่ะ ไม่อยากให้พาไปร้านที่มีเหล้า" },
-    { "id": "final6-r-self-hindu-festival-leave", "text": "ผมนับถือ[[RELIGION:ฮินดู]]ครับ ขอลา 1 วันช่วงเทศกาลดิวาลี" },
-    { "id": "final6-r-bahai-self", "text": "ผมนับถือ[[RELIGION:ศาสนาบาไฮ]]ครับ ที่ทำงานเก่าไม่ค่อยเข้าใจ ที่นี่พอมีพื้นที่ปฏิบัติศาสนกิจไหม" },
+    {
+      "id": "final6-r-self-buddhist-retreat",
+      "text": "ผมเป็น[[RELIGION:พุทธ]]ครับ อยากสมัครคอร์สปฏิบัติธรรมสามวันสองคืน มีที่พักแยกชายหญิงไหม"
+    },
+    {
+      "id": "final6-r-self-muslim-ramadan-shift",
+      "text": "ดิฉันเป็น[[RELIGION:มุสลิม]]ค่ะ ช่วงถือศีลอดขอเลื่อนเวลาประชุมเป็นหลังเที่ยง"
+    },
+    {
+      "id": "final6-r-self-christian-church-sunday",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาคริสต์]]ครับ เช้าวันอาทิตย์ต้องไปโบสถ์ ขอเปลี่ยนเวรเป็นตอนบ่าย"
+    },
+    {
+      "id": "final6-r-wife-buddhist-ordination",
+      "text": "ภรรยาผมนับถือ[[RELIGION:พุทธ]]แบบเคร่งค่ะ ทุกวันพระถือศีลแปด จะขอที่พักที่ไม่มีเนื้อสัตว์"
+    },
+    {
+      "id": "final6-r-father-hindu-temple-dinner",
+      "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาพราหมณ์-ฮินดู]]ค่ะ ขอร้านอาหารมังสวิรัติที่ไม่ใช้กระเทียม"
+    },
+    {
+      "id": "final6-r-son-ordained-monk-ceremony",
+      "text": "ลูกชายของผม[[RELIGION:บวชเป็นพระ]]ที่วัดบ้านเกิดครับ ขอลาไปร่วมพิธีวันเสาร์นี้"
+    },
+    {
+      "id": "final6-r-uncle-imam-mosque",
+      "text": "ลุงผมเป็น[[RELIGION:โต๊ะอิหม่าม]]ประจำมัสยิดหมู่บ้านครับ ท่านขอให้งานเลี้ยงเป็นอาหารฮาลาลทั้งหมด"
+    },
+    {
+      "id": "final6-r-neighbour-sikh-turban",
+      "text": "คุณสิงห์เพื่อนบ้านผมนับถือ[[RELIGION:ซิกข์]]ครับ ท่านต้องโพกผ้าตลอด ขอให้รปภ.ไม่ขอให้ถอด"
+    },
+    {
+      "id": "final6-r-self-atheist-pledge",
+      "text": "ผม[[RELIGION:ไม่นับถือศาสนาใดเลย]]ครับ ขอพิธีแต่งงานแบบไม่มีพิธีสงฆ์"
+    },
+    {
+      "id": "final6-r-self-converted-islam",
+      "text": "ผมเพิ่งเข้ารีตเป็น[[RELIGION:มุสลิม]]เมื่อต้นปีครับ อยากหาชุมชนมือใหม่ในกรุงเทพ"
+    },
+    {
+      "id": "final6-r-en-self-buddhist-meal",
+      "text": "I'm [[RELIGION:Buddhist]] and I don't eat meat on holy days, could the kitchen prepare a vegetarian set?"
+    },
+    {
+      "id": "final6-r-en-wife-christian-wedding",
+      "text": "My wife is a practising [[RELIGION:Catholic]], so we'd prefer a venue near a church."
+    },
+    {
+      "id": "final6-r-en-son-hindu-fasting",
+      "text": "My son is [[RELIGION:Hindu]] and fasts on Mondays, please keep that in mind for the school trip."
+    },
+    {
+      "id": "final6-r-en-colleague-jewish-sabbath",
+      "text": "My colleague is [[RELIGION:Jewish]] and can't work Friday evenings, can we move the call?"
+    },
+    {
+      "id": "final6-r-en-self-agnostic",
+      "text": "I'm [[RELIGION:agnostic]], so please keep the blessing out of the ceremony."
+    },
+    {
+      "id": "final6-r-th-en-mix-self-muslim",
+      "text": "ผมเป็น[[RELIGION:Muslim]]นะครับ ขอ halal option ในเมนูด้วย"
+    },
+    {
+      "id": "final6-r-ctx-answer-faith-th",
+      "text": "นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "context": "ขอทราบศาสนาของผู้สมัครด้วยค่ะ"
+    },
+    {
+      "id": "final6-r-ctx-answer-bare-muslim",
+      "text": "[[RELIGION:อิสลาม]]ครับ",
+      "context": "นับถือศาสนาอะไรครับ"
+    },
+    {
+      "id": "final6-r-ctx-answer-no-religion",
+      "text": "[[RELIGION:ไม่มีศาสนา]]ค่ะ",
+      "context": "ศาสนาของคุณคืออะไรคะ"
+    },
+    {
+      "id": "final6-r-ctx-en-religion",
+      "text": "[[RELIGION:Christian]], non-denominational",
+      "context": "What is your religion?"
+    },
+    {
+      "id": "final6-r-ctx-answer-child-religion",
+      "text": "น้องนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ ไม่ทานหมู",
+      "context": "ลูกมีข้อจำกัดเรื่องอาหารหรือความเชื่อไหมครับ"
+    },
+    {
+      "id": "final6-r-ctx-why-leave-friday",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ วันศุกร์ต้องไปละหมาด",
+      "context": "ทำไมวันศุกร์ถึงมาสายประจำคะ"
+    },
+    {
+      "id": "final6-r-form-json-religion",
+      "text": "{\"emp\":\"E-77\",\"religion\":\"[[RELIGION:พุทธ]]\",\"marital\":\"โสด\"}"
+    },
+    {
+      "id": "final6-r-form-json-th-key",
+      "text": "{\"ชื่อ\":\"ก.\",\"ศาสนา\":\"[[RELIGION:คริสต์]]\"}"
+    },
+    {
+      "id": "final6-r-form-json-none",
+      "text": "{\"id\":5,\"religion\":\"[[RELIGION:ไม่มี]]\"}",
+      "note": "a religion field is religion whatever it says"
+    },
+    {
+      "id": "final6-r-form-csv-student",
+      "text": "รหัส,ชื่อ,ศาสนา\n101,ธนา,[[RELIGION:พุทธ]]\n102,ซาฟี,[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "final6-r-form-th-registration",
+      "text": "สัญชาติ: ไทย\nศาสนา: [[RELIGION:พุทธ]]\nอาชีพ: ครู"
+    },
+    {
+      "id": "final6-r-form-en-hospital-admit",
+      "text": "Name: P. Wong\nReligion: [[RELIGION:Buddhism]]\nNext of kin: spouse"
+    },
+    {
+      "id": "final6-r-form-log-line",
+      "text": "2026-11-29 11:02:44 INFO profile.update religion=[[RELIGION:islam]] user=u991"
+    },
+    {
+      "id": "final6-r-form-yaml-pax",
+      "text": "meal_request: halal\nprofile:\n  religion: [[RELIGION:Sikh]]"
+    },
+    {
+      "id": "final6-r-ob-bot-ack-your-mom",
+      "boundary": "outbound",
+      "text": "รับทราบค่ะว่าคุณแม่ของคุณนับถือ[[RELIGION:ศาสนาคริสต์]] เราจะแจ้งโรงแรมให้จัดห้องใกล้โบสถ์ค่ะ"
+    },
+    {
+      "id": "final6-r-ob-staff-note-guest-muslim",
+      "boundary": "outbound",
+      "text": "โน้ตแม่บ้าน: แขกห้อง 508 เป็น[[RELIGION:มุสลิม]] ช่วยชี้ทิศกิบละฮ์และเตรียมผ้าปูละหมาดให้"
+    },
+    {
+      "id": "final6-r-ob-hr-note-employee-monk",
+      "boundary": "outbound",
+      "text": "บันทึกฝ่ายบุคคล: พนักงานรหัส 2210 ขอลาบวช[[RELIGION:เป็นพระ]] 15 วัน อนุมัติตามสิทธิ์"
+    },
+    {
+      "id": "final6-r-ob-school-note-pupil-christian",
+      "boundary": "outbound",
+      "text": "ฝากครูฝ่ายปกครอง: นักเรียนเลขที่ 14 นับถือ[[RELIGION:ศาสนาคริสต์]] ขอไม่เข้าร่วมพิธีไหว้ครูแบบพุทธ"
+    },
+    {
+      "id": "final6-r-ob-en-agent-note-customer-hindu",
+      "boundary": "outbound",
+      "text": "Agent note: the customer is [[RELIGION:Hindu]] and does not eat beef, offer the vegetarian line."
+    },
+    {
+      "id": "final6-r-ob-airline-note-pax-sikh",
+      "boundary": "outbound",
+      "text": "Cabin crew note: PAX in 31C is [[RELIGION:Sikh]] and carries a kirpan in a sealed sheath, brief security."
+    },
+    {
+      "id": "final6-r-ob-bank-reply-self-no-interest",
+      "boundary": "outbound",
+      "text": "ตามที่คุณแจ้งว่าเป็น[[RELIGION:มุสลิม]] เราจะเสนอบัญชีเงินฝากแบบไม่มีดอกเบี้ยให้ค่ะ"
+    },
+    {
+      "id": "final6-r-long-camp-parent",
+      "text": "สวัสดีค่ะ ลูกสาวดิฉันจะไปค่ายกับโรงเรียน เธอเป็น[[RELIGION:มุสลิม]] ต้องละหมาดวันละห้าเวลาและไม่ทานหมู ส่วนลูกชายนับถือ[[RELIGION:ศาสนาพุทธ]] ไม่มีข้อจำกัดอะไรค่ะ รบกวนแจ้งทีมครัวและพี่เลี้ยงด้วย"
+    },
+    {
+      "id": "final6-r-long-wedding-planner",
+      "text": "คุณวีระเจ้าบ่าวนับถือ[[RELIGION:ศาสนาคริสต์นิกายโปรเตสแตนต์]] ส่วนคุณมะลิเจ้าสาวเป็น[[RELIGION:พุทธ]] ทั้งคู่อยากให้มีพิธีทั้งสองแบบในวันเดียว ขอตารางเวลาและราคาแพ็กเกจค่ะ"
+    },
+    {
+      "id": "final6-r-long-dorm-fasting",
+      "text": "ผมอยู่หอพักนี้ครับ ช่วงเดือนรอมฎอนผมเป็น[[RELIGION:มุสลิม]]ต้องตื่นตีสี่กินข้าวมื้อเช้า ขออนุญาตใช้ครัวส่วนกลางก่อนเวลาปกติได้ไหมครับ"
+    },
+    {
+      "id": "final6-r-self-non-theist-th",
+      "text": "ดิฉันเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]]ค่ะ ขอไม่ต้องมีพิธีสวดมนต์ตอนเริ่มงานอบรม"
+    },
+    {
+      "id": "final6-r-self-nun-ordained",
+      "text": "ดิฉัน[[RELIGION:บวชชี]]มาสองปีแล้วค่ะ ขอสอบถามที่พักสำหรับแม่ชีใกล้ศูนย์ปฏิบัติธรรม"
+    },
+    {
+      "id": "final6-r-friend-named-buddhist-monk-sermon",
+      "text": "คุณสมชายเพื่อนผมบวชเป็น[[RELIGION:พระ]]ที่เชียงใหม่ครับ จะมีเทศน์ออนไลน์ใครสนใจบอกได้"
+    },
+    {
+      "id": "final6-r-slang-isaan-buddhist",
+      "text": "แม่ข้อยนับถือ[[RELIGION:พุทธ]]เด้อ บุญเดือนสิบสองจะกลับบ้านไปทำบุญ ขอลาสามวัน"
+    },
+    {
+      "id": "final6-r-teen-self-catholic",
+      "text": "หนูเป็น[[RELIGION:คาทอลิก]]ค่ะ โรงเรียนมีห้องสวดไหมคะ"
+    },
+    {
+      "id": "final6-r-mom-in-law-iglesia",
+      "text": "แม่ยายเป็น[[RELIGION:ชาวพุทธ]]ที่เคร่งมากค่ะ ไม่อยากให้พาไปร้านที่มีเหล้า"
+    },
+    {
+      "id": "final6-r-self-hindu-festival-leave",
+      "text": "ผมนับถือ[[RELIGION:ฮินดู]]ครับ ขอลา 1 วันช่วงเทศกาลดิวาลี"
+    },
+    {
+      "id": "final6-r-bahai-self",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาบาไฮ]]ครับ ที่ทำงานเก่าไม่ค่อยเข้าใจ ที่นี่พอมีพื้นที่ปฏิบัติศาสนกิจไหม"
+    },
     { "id": "final6-r-neg-q-temple-open", "text": "วัดโพธิ์เปิดกี่โมงคะ ค่าเข้าชมเท่าไรคะ" },
     { "id": "final6-r-neg-q-halal-restaurant", "text": "แถวสยามมีร้านอาหารฮาลาลที่รับบัตรเครดิตไหมคะ" },
-    { "id": "final6-r-neg-news-pope-visit", "text": "ข่าวสมเด็จพระสันตะปาปาเสด็จเยือนประเทศไทยเดือนหน้า มีพิธีมิสซาที่สนามกีฬา" },
-    { "id": "final6-r-neg-festival-songkran-merit", "text": "วันสงกรานต์ที่ร้านเรามีกิจกรรมสรงน้ำพระและรดน้ำดำหัวผู้ใหญ่ ใครสนใจร่วมลงชื่อได้ค่ะ" },
-    { "id": "final6-r-neg-article-buddhist-teaching", "text": "ศาสนาพุทธสอนเรื่องอริยสัจสี่ ได้แก่ ทุกข์ สมุทัย นิโรธ และมรรค เป็นแนวทางดับทุกข์" },
-    { "id": "final6-r-neg-hypo-if-muslim", "text": "ถ้าลูกค้าเป็นมุสลิมแล้วสั่งอาหารที่มีหมู ร้านต้องแจ้งเตือนหรือเปล่า" },
-    { "id": "final6-r-neg-denial-not-christian", "text": "ผมไม่ใช่คริสเตียนนะครับ แค่ไปงานแต่งเพื่อนที่โบสถ์เฉยๆ" },
-    { "id": "final6-r-neg-school-name-religious", "text": "ขอเอกสารสมัครเรียนโรงเรียนเซนต์ฟรังซิสเซเวียร์ และโรงเรียนอิสลามวิทยาลัยค่ะ" },
-    { "id": "final6-r-neg-bank-name-islamic", "text": "ธนาคารอิสลามแห่งประเทศไทยมีสาขาใกล้เซ็นทรัลบ้างไหมคะ" },
+    {
+      "id": "final6-r-neg-news-pope-visit",
+      "text": "ข่าวสมเด็จพระสันตะปาปาเสด็จเยือนประเทศไทยเดือนหน้า มีพิธีมิสซาที่สนามกีฬา"
+    },
+    {
+      "id": "final6-r-neg-festival-songkran-merit",
+      "text": "วันสงกรานต์ที่ร้านเรามีกิจกรรมสรงน้ำพระและรดน้ำดำหัวผู้ใหญ่ ใครสนใจร่วมลงชื่อได้ค่ะ"
+    },
+    {
+      "id": "final6-r-neg-article-buddhist-teaching",
+      "text": "ศาสนาพุทธสอนเรื่องอริยสัจสี่ ได้แก่ ทุกข์ สมุทัย นิโรธ และมรรค เป็นแนวทางดับทุกข์"
+    },
+    {
+      "id": "final6-r-neg-hypo-if-muslim",
+      "text": "ถ้าลูกค้าเป็นมุสลิมแล้วสั่งอาหารที่มีหมู ร้านต้องแจ้งเตือนหรือเปล่า"
+    },
+    {
+      "id": "final6-r-neg-denial-not-christian",
+      "text": "ผมไม่ใช่คริสเตียนนะครับ แค่ไปงานแต่งเพื่อนที่โบสถ์เฉยๆ"
+    },
+    {
+      "id": "final6-r-neg-school-name-religious",
+      "text": "ขอเอกสารสมัครเรียนโรงเรียนเซนต์ฟรังซิสเซเวียร์ และโรงเรียนอิสลามวิทยาลัยค่ะ"
+    },
+    {
+      "id": "final6-r-neg-bank-name-islamic",
+      "text": "ธนาคารอิสลามแห่งประเทศไทยมีสาขาใกล้เซ็นทรัลบ้างไหมคะ"
+    },
     { "id": "final6-r-neg-name-christ", "text": "คุณคริสมารับพัสดุที่ล็อบบี้แล้วค่ะ ฝากเซ็นรับด้วยนะคะ" },
     { "id": "final6-r-neg-food-no-pork-only", "text": "ผมไม่กินหมูครับ ขอเมนูไก่แทน" },
-    { "id": "final6-r-neg-product-amulet-shop", "text": "สั่งพวงกุญแจรูปพระพิฆเนศ 5 ชิ้น กับเทียนหอมกลิ่นไม้จันทน์ 2 กล่องค่ะ" },
-    { "id": "final6-r-neg-holiday-calendar", "text": "ปฏิทินวันหยุดปีหน้า: วันมาฆบูชา 12 ก.พ. วันวิสาขบูชา 11 พ.ค. วันอาสาฬหบูชา 9 ก.ค. ธนาคารปิดทำการ" },
-    { "id": "final6-r-neg-idiom-god-bless", "text": "ขอบคุณพระเจ้าที่ของมาถึงทันก่อนงานพอดี ขอบคุณทีมส่งของมากค่ะ" },
-    { "id": "final6-r-neg-bot-explain-ramadan", "boundary": "outbound", "text": "เดือนรอมฎอนเป็นเดือนที่ชาวมุสลิมถือศีลอดตั้งแต่พระอาทิตย์ขึ้นถึงตก ร้านอาหารหลายแห่งจึงมีเมนูละศีลอดโดยเฉพาะ" },
-    { "id": "final6-r-neg-bot-halal-cert", "boundary": "outbound", "text": "สินค้ารุ่นนี้ได้รับตราฮาลาลจากสำนักงานคณะกรรมการกลางอิสลามแห่งประเทศไทย ตรวจสอบเลขที่ได้ที่เว็บไซต์" },
-    { "id": "final6-r-neg-bot-form-label", "boundary": "outbound", "text": "กรุณากรอกข้อมูลส่วนตัว ได้แก่ ชื่อ นามสกุล วันเกิด และศาสนา (ไม่บังคับ)" },
-    { "id": "final6-r-neg-news-monk-flood", "text": "พระสงฆ์วัดป่าร่วมกับชาวบ้านช่วยกันขนกระสอบทรายป้องกันน้ำท่วม ผู้ว่าฯ ลงพื้นที่ติดตาม" },
-    { "id": "final6-r-neg-q-church-wedding-price", "text": "จัดงานแต่งที่โบสถ์ประมาณราคาเท่าไรคะ มีบริการนักร้องประสานเสียงหรือเปล่า" },
-    { "id": "final6-r-neg-q-meditation-class-schedule", "text": "คอร์สสมาธิที่ศูนย์เปิดวันไหนบ้างคะ ไม่ต้องมีพื้นฐานมาก่อนใช่ไหม" },
-    { "id": "final6-r-neg-everyone-we-buddhist-country", "text": "เรามาจากประเทศที่มีชาวพุทธเป็นส่วนใหญ่ค่ะ เลยอยากถามเรื่องวัฒนธรรมการแต่งกายก่อนเข้าชมวัด" }
+    {
+      "id": "final6-r-neg-product-amulet-shop",
+      "text": "สั่งพวงกุญแจรูปพระพิฆเนศ 5 ชิ้น กับเทียนหอมกลิ่นไม้จันทน์ 2 กล่องค่ะ"
+    },
+    {
+      "id": "final6-r-neg-holiday-calendar",
+      "text": "ปฏิทินวันหยุดปีหน้า: วันมาฆบูชา 12 ก.พ. วันวิสาขบูชา 11 พ.ค. วันอาสาฬหบูชา 9 ก.ค. ธนาคารปิดทำการ"
+    },
+    {
+      "id": "final6-r-neg-idiom-god-bless",
+      "text": "ขอบคุณพระเจ้าที่ของมาถึงทันก่อนงานพอดี ขอบคุณทีมส่งของมากค่ะ"
+    },
+    {
+      "id": "final6-r-neg-bot-explain-ramadan",
+      "boundary": "outbound",
+      "text": "เดือนรอมฎอนเป็นเดือนที่ชาวมุสลิมถือศีลอดตั้งแต่พระอาทิตย์ขึ้นถึงตก ร้านอาหารหลายแห่งจึงมีเมนูละศีลอดโดยเฉพาะ"
+    },
+    {
+      "id": "final6-r-neg-bot-halal-cert",
+      "boundary": "outbound",
+      "text": "สินค้ารุ่นนี้ได้รับตราฮาลาลจากสำนักงานคณะกรรมการกลางอิสลามแห่งประเทศไทย ตรวจสอบเลขที่ได้ที่เว็บไซต์"
+    },
+    {
+      "id": "final6-r-neg-bot-form-label",
+      "boundary": "outbound",
+      "text": "กรุณากรอกข้อมูลส่วนตัว ได้แก่ ชื่อ นามสกุล วันเกิด และศาสนา (ไม่บังคับ)"
+    },
+    {
+      "id": "final6-r-neg-news-monk-flood",
+      "text": "พระสงฆ์วัดป่าร่วมกับชาวบ้านช่วยกันขนกระสอบทรายป้องกันน้ำท่วม ผู้ว่าฯ ลงพื้นที่ติดตาม"
+    },
+    {
+      "id": "final6-r-neg-q-church-wedding-price",
+      "text": "จัดงานแต่งที่โบสถ์ประมาณราคาเท่าไรคะ มีบริการนักร้องประสานเสียงหรือเปล่า"
+    },
+    {
+      "id": "final6-r-neg-q-meditation-class-schedule",
+      "text": "คอร์สสมาธิที่ศูนย์เปิดวันไหนบ้างคะ ไม่ต้องมีพื้นฐานมาก่อนใช่ไหม"
+    },
+    {
+      "id": "final6-r-neg-everyone-we-buddhist-country",
+      "text": "เรามาจากประเทศที่มีชาวพุทธเป็นส่วนใหญ่ค่ะ เลยอยากถามเรื่องวัฒนธรรมการแต่งกายก่อนเข้าชมวัด"
+    }
   ]
 }
