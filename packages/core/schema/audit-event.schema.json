@@ -50,7 +50,8 @@
         "PERSON_NAME",
         "HEALTH",
         "RELIGION",
-        "ETHNICITY"
+        "ETHNICITY",
+        "DISABILITY"
       ]
     },
     "action": {

@@ -63,6 +63,7 @@ export function canonicalValue(entity: EntityType, folded: string): string {
     case 'HEALTH':
     case 'RELIGION':
     case 'ETHNICITY':
+    case 'DISABILITY':
       return folded.replace(/\s+/g, ' ').trim().toLowerCase()
 
     // Address.

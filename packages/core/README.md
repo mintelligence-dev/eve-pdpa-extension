@@ -24,7 +24,7 @@
    · passport number (with a cue word)
    · PromptPay ID · address · person name
    — in Thai or Arabic digits.
-   Health data, religion and ethnicity (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26), [Religion](#religion-pdpa-section-26) and [Ethnicity](#ethnicity-pdpa-section-26).
+   Health data, religion, ethnicity and disability (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26), [Religion](#religion-pdpa-section-26), [Ethnicity](#ethnicity-pdpa-section-26) and [Disability](#disability-pdpa-section-26).
 2. **Protects each one the way your policy says**, in 6 ways chosen per type. See [The 6 actions](#the-6-actions).
 3. **Audits every scan**, and an audit event **never contains the real value**. See [Audit](#audit).
 4. **Runs anywhere:** zero dependencies · ~200 KB minified (~63 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
@@ -231,6 +231,21 @@ guard.processSync('แม่ผมเป็นชาวม้งครับ', {
 - **Under the default 0.95, reported but not hidden:** a denied or supposed one ("ผมไม่ใช่คนม้ง", "ถ้าเป็นชาวเขา…", 0.6) · a question ("คุณเป็นคนม้งไหมคะ", 0.5)
 - **A form line with several fields** ("เชื้อชาติ: ไทย สัญชาติ: ไทย ศาสนา: พุทธ") is read field by field: the ethnicity and the religion are hidden, the nationality is not
 - **A policy that does not name `ETHNICITY` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
+
+## Disability (PDPA section 26)
+
+Read the same way from a fourth word list (`DISABILITY_LEXICON`, also on by default; `dictionaries: []` turns off all four). Its label is `[ความพิการ]` / `[disability]`:
+
+```ts
+guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inbound' }).text
+// 'ลูกสาว[ความพิการ]ค่ะ'
+```
+
+- **What counts:** the seven kinds of disability in Thai law, said of a particular person: seeing ("ลูกสาวตาบอด", "my dad is blind"), hearing or speaking ("พี่สาวหูหนวก", "แม่หูตึง"), moving ("พ่อเป็นอัมพาตครึ่งล่าง", "พิการ"), mind, intellect ("ดาวน์ซินโดรม"), learning ("ดิสเล็กเซีย") and autism ("ลูกเป็นออทิสติก", "my son is autistic") · a disability card or benefit ("ผมมีบัตรคนพิการ"), a prosthesis, a white cane or sign language · the value of a disability field (`ความพิการ: ทางการเคลื่อนไหว`, `"disability": "hearing"`)
+- **The line with health data:** a condition that causes a disability is `HEALTH` (a stroke, glaucoma, depression, ADHD); the disability itself is `DISABILITY`. Before this list, disability words were read as `HEALTH`: **a policy that sets an action for `HEALTH` no longer covers them**, so name `DISABILITY` too
+- **Under the default 0.95, reported but not hidden:** using a wheelchair, a cane, crutches or a hearing aid ("แม่นั่งวีลแชร์", 0.85), which may be for a while · a denied or supposed one ("ผมไม่ได้พิการ", "ถ้าเป็นคนพิการ…", 0.6) · "ไม่มี" in a disability field (0.6)
+- **Not:** ramps, toilets, parking, schools and charities for disabled people ("ทางลาดสำหรับคนพิการ") · idioms ("ใบ้หวย", "ตาบอดคลำช้าง", "อึ้งเป็นใบ้", "turn a blind eye", "blind spot") · colour blindness · news and statistics · animals · slurs
+- **A policy that does not name `DISABILITY` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
 
 ## Audit
 
@@ -440,6 +455,7 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 - **Health misses about one in four** at the default threshold: conditions not on the list (read after "เป็นโรค…" but reported at 0.85, not hidden), everyday illness (0.85 by design), and sentences that tie the condition to a person in a way the rules do not read · do not rely on it alone
 - **False flags:** on health articles and bot answers that name no one, about 3 messages per 1,000 are flagged for health and under 1 per 1,000 for religion; ordinary chat got none
 - **Ethnicity** (4 December 2026, one round): on a sealed set of 171 values written before any tuning, recall 83.0% before the round and **89.5% after**, precision 95.3% then 95.0% · on its open set 98.3% / 99.6% · no ethnicity flag in about 2,250 holdout chat and article messages · a name spaced or dotted letter by letter ("ม้ ง") is missed, and so is one answer that names two people
+- **Disability** (4 December 2026, two rounds): on the first sealed set of 160 values, recall 77.5% before tuning and **85.0% after**, precision 95.4% then 95.1% · on a second sealed set of 165 values written for round 2, 85.5% before it and **88.5% after**, precision 99.3% · on its open sets 90.9% / 99.2% · no disability flag in about 2,250 holdout messages · letters spaced out ("ตา บอด"), a line break inside the sentence, and a question about something else after it ("…ลูกที่เป็นออทิสติกได้ไหมคะ", read as asked) are missed
 
 > **Read these numbers with care** — every message is synthetic, so they only measure the shapes we thought of.
 > Real data always has shapes nobody anticipated. **Every figure is an upper bound**, not what you will see in production,

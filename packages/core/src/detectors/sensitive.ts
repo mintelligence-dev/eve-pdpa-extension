@@ -47,6 +47,11 @@ export interface SensitiveLexicon {
    * card, "เชื้อชาติ (ไทย)". Each must also be one of `keys`.
    */
   readonly labels?: string
+  /**
+   * A space joins traits in a list as "และ" does: "ผู้ป่วยหญิง นับถือศาสนาพุทธ
+   * หูหนวก". Too loose for health, where "ลูกค้า เช่น HIV" is a policy.
+   */
+  readonly spaceLists?: boolean
   readonly openStops: string
   /**
    * Words that narrow a term and belong to it, so they are hidden with it:
@@ -352,7 +357,7 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     before: new Set(split(lexicon.parts?.before ?? '')),
     labels: lexicon.labels
       ? new RegExp(
-          `(?:^|[\\s,;(|/])(${lexicon.labels})(?:/[A-Za-z]+|[ \\t]*\\([A-Za-z ]+\\))?(?:[ \\t]*[:：(\\n][ \\t\\n(]*|[ \\t]+)([^\\s,;()|:：]+)`,
+          `(?:^|[\\s,;(|/])(${lexicon.labels})(?:/[A-Za-z]+|[ \\t]*\\([A-Za-z ]+\\))?(?:[ \\t]*[:：=(\\n][ \\t\\n(]*|[ \\t]+)([^\\s,;()|:：=]+)`,
           'g',
         )
       : undefined,
@@ -737,8 +742,13 @@ function readAhead(cues: Node<number>, text: string, end: number, e: Evidence): 
     // "การลาอุปสมบทของคุณสมศักดิ์": whose it is, said after it.
     if (t === 0 && text.startsWith('ของ', tok.start)) {
       const next = tokens[t + 1]?.bits === SPACE ? tokens[t + 2] : tokens[t + 1]
-      // A named person, not a role: "ข้อมูล HIV ของผู้สมัคร" is a policy.
-      if (next !== undefined && next.bits > 0 && (next.bits & TITLE) !== 0) {
+      // A named person or a relative, not a role: "ข้อมูล HIV ของผู้สมัคร" is
+      // a policy, "บัตรคนพิการของคุณพ่อ" is a father's.
+      if (
+        next !== undefined &&
+        next.bits > 0 &&
+        ((next.bits & TITLE) !== 0 || KIN.test(text.slice(next.start, next.end)))
+      ) {
         e.who = true
         // Read on past the owner: "ผลตรวจเอชไอวีของคุณเป็นลบ".
         t = tokens.indexOf(next)
@@ -862,10 +872,14 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           ])
         }
       }
-      if (/[,|\t]/.test(text) && text.includes('\n') && !/^\s*[{[]/.test(text))
-        fields.push(...columns(text))
-      // "เชื้อชาติ ไทย สัญชาติ ไทย": a label with no colon. A question is no value.
+      // A value that holds one word or one cell, never extended over a comma list.
       const labelled = new Set<number>()
+      if (/[,|\t]/.test(text) && text.includes('\n') && !/^\s*[{[]/.test(text))
+        for (const f of columns(text)) {
+          fields.push(f)
+          labelled.add(f[1])
+        }
+      // "เชื้อชาติ ไทย สัญชาติ ไทย": a label with no colon. A question is no value.
       if (L.labels !== undefined) {
         L.labels.lastIndex = 0
         for (let m = L.labels.exec(text); m !== null; m = L.labels.exec(text)) {
@@ -1001,6 +1015,10 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           i = end
           continue
         }
+        if (/^[ \t]*[:：=]/.test(text.slice(end, end + 4)) && isKey(L, text.slice(i, end))) {
+          i = end
+          continue
+        }
         if (term.kind === INTRO) {
           i = readIntro(L, text, i, end, raws)
           continue
@@ -1048,7 +1066,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         if (
           term.kind === MAJOR &&
           /(?:คุณ|นาย|นาง|นางสาว|น\.ส\.)$/.test(text.slice(Math.max(0, i - 8), i)) &&
-          !/ขอบคุณ$/.test(text.slice(Math.max(0, i - 8), i))
+          !/(?:ขอบคุณ|ของคุณ|ว่าคุณ)$/.test(text.slice(Math.max(0, i - 8), i))
         ) {
           i = end
           continue
@@ -1137,9 +1155,12 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         // sentence names a person, and nothing in it speaks against that.
         // The person may stand further back; "has it" must touch the term:
         // "ผมเป็นครูสอนวิชาพุทธศาสนา" teaches it.
+        const joined = (lexicon.spaceLists ? /(?:และ|กับ|แล้วก็|รวมถึง|,|[ \t])\s*$/ : JOINED).test(
+          text.slice(Math.max(0, r.anchor - 8), r.anchor),
+        )
         if (
           !r.e.who &&
-          (r.e.state || r.forced) &&
+          (r.e.state || r.forced || joined) &&
           !r.e.generic &&
           !r.e.neg &&
           !r.e.hypo &&
@@ -1265,6 +1286,19 @@ function widen(L: Compiled, text: string, start: number, end: number): [number, 
   const n = L.countedBefore?.exec(text.slice(Math.max(0, start - 16), start))
   if (n) start -= n[0].length
   return [start, end]
+}
+
+/** Joined to the term before by a list word. */
+const JOINED = /(?:และ|กับ|แล้วก็|รวมถึง|,)\s*$/
+
+/** A relative, who is always a particular person. */
+const KIN =
+  /^(?:คุณ)?(?:พ่อ|แม่|ลูก|ลูกสาว|ลูกชาย|สามี|ภรรยา|แฟน|พี่|พี่สาว|พี่ชาย|น้อง|น้องสาว|น้องชาย|ปู่|ย่า|ตา|ยาย|หลาน|บิดา|มารดา)$/
+
+/** `word` names one of the list's fields: "ความพิการ" before its colon. */
+function isKey(L: Compiled, word: string): boolean {
+  const key = word.toLowerCase().replace(/[\s_\-.]/g, '')
+  return L.keys.some((k) => (k[0] === '=' ? key === k.slice(1) : key.includes(k)))
 }
 
 /** A field that lists choices, not an answer: `religion_options`, `<option>`. */

@@ -80,6 +80,10 @@
           "$ref": "#/$defs/rule",
           "description": "Race or ethnic origin, sensitive under PDPA section 26: a sentence that says a particular person belongs to a people (แม่เป็นชาวม้ง, my husband is Black) or is of a descent (คนไทยเชื้อสายจีน, of Chinese descent), the value of a race or ethnicity field in JSON or a form (เชื้อชาติ: ไทย), or the answer to a question that asked for it. Nationality is not: a country's name alone (ลูกค้าคนจีน) is never read, and a nationality field (สัญชาติ) is left alone. Read by default with a built-in word list; with no ETHNICITY rule it follows onUnmapped. Turned off in code, not here: createGuard({ dictionaries: [] }) turns off every section 26 list. Never matched against the allowlist."
         },
+        "DISABILITY": {
+          "$ref": "#/$defs/rule",
+          "description": "Disability, sensitive under PDPA section 26: a sentence that says a particular person has one of the seven kinds in Thai disability law, seeing, hearing or speaking, moving, mind, intellect, learning, or autism (ลูกสาวตาบอด, พ่อเป็นอัมพาตครึ่งล่าง, my son is autistic), holds a disability card or uses a prosthesis, a white cane or sign language, or the value of a disability field in JSON or a form. A condition that causes one (a stroke, glaucoma) is HEALTH. Using a wheelchair or a cane may be for a while and is reported under the default threshold; ramps, toilets and parking for disabled people are not read. Read by default with a built-in word list; with no DISABILITY rule it follows onUnmapped. Turned off in code, not here: createGuard({ dictionaries: [] }) turns off every section 26 list. Never matched against the allowlist."
+        },
         "LICENSE_PLATE": {
           "$ref": "#/$defs/rule",
           "description": "Thai vehicle plate, e.g. กข 1234 or 1กข 2345. Found when a cue word such as ทะเบียน stands beside it; a bare letters-and-digits run is not claimed."
