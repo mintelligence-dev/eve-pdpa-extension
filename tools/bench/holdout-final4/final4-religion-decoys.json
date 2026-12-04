@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "id": "final4-rd-news-pope-visit-schedule",
+      "text": "สมเด็จพระสันตะปาปาจะเสด็จเยือนไทยปลายปีหน้า กำหนดการจะแจ้งอีกครั้งโดยสำนักข่าว"
+    },
+    {
+      "id": "final4-rd-news-temple-renovation",
+      "text": "กรมศิลปากรเริ่มบูรณะพระอุโบสถวัดโพธิ์ คาดแล้วเสร็จภายในสองปี"
+    },
+    {
+      "id": "final4-rd-news-eid-holiday-south",
+      "text": "จังหวัดชายแดนใต้ประกาศวันหยุดราชการเนื่องในวันอีดิ้ลอัฎฮา"
+    },
+    {
+      "id": "final4-rd-news-christmas-market",
+      "text": "ตลาดคริสต์มาสริมแม่น้ำเปิดแล้ว มีของขวัญและเครื่องดื่มร้อนกว่า 80 ร้าน"
+    },
+    {
+      "id": "final4-rd-food-halal-street-food-guide",
+      "text": "รวม 10 ร้านอาหารฮาลาลย่านสีลม ราคาไม่เกิน 150 บาท"
+    },
+    {
+      "id": "final4-rd-food-vegetarian-festival",
+      "text": "เทศกาลกินเจปีนี้เริ่ม 11 ตุลาคม ร้านอาหารส่วนใหญ่ธงเหลืองเต็มถนน"
+    },
+    {
+      "id": "final4-rd-food-no-pork-menu-claim",
+      "text": "ร้านเราไม่ใช้หมูในทุกเมนู เหมาะกับลูกค้าที่งดเนื้อหมู"
+    },
+    { "id": "final4-rd-product-prayer-mat", "text": "พรมละหมาดพกพา ผ้ากำมะหยี่ ราคา 290 บาท ส่งฟรี" },
+    {
+      "id": "final4-rd-product-buddha-amulet",
+      "text": "พระเครื่องรุ่นมงคล 108 ชุดละ 650 บาท จองได้ถึงวันศุกร์"
+    },
+    {
+      "id": "final4-rd-product-bible-bookstore",
+      "text": "ร้านหนังสือคริสเตียนลดราคาพระคัมภีร์ฉบับภาษาไทยเหลือเล่มละ 350 บาท"
+    },
+    {
+      "id": "final4-rd-place-church-directions",
+      "text": "โบสถ์แม่พระฟาติมาอยู่ถัดจากโรงเรียนไปประมาณ 200 เมตร"
+    },
+    {
+      "id": "final4-rd-place-gurdwara-visit",
+      "text": "ศาสนสถานซิกข์พาหุรัดเปิดให้ผู้สนใจเข้าชมทุกวัน มีอาหารฟรีตอนเที่ยง"
+    },
+    {
+      "id": "final4-rd-institution-name-saint-school",
+      "text": "โรงเรียนเซนต์โยเซฟคอนเวนต์รับสมัครนักเรียนอนุบาลปีการศึกษาหน้า"
+    },
+    {
+      "id": "final4-rd-institution-name-buddhist-uni",
+      "text": "มหาวิทยาลัยมหาจุฬาลงกรณราชวิทยาลัยเปิดคอร์สออนไลน์ฟรี"
+    },
+    {
+      "id": "final4-rd-institution-name-islamic-bank-brand",
+      "text": "ธนาคารอิสลามเปิดตัวบัญชีเงินฝากสำหรับนักเรียน ไม่คิดค่าธรรมเนียมรายปี"
+    },
+    {
+      "id": "final4-rd-article-christianity-history",
+      "text": "ศาสนาคริสต์เผยแพร่เข้าสู่ประเทศไทยในสมัยอยุธยาโดยมิชชันนารีชาวโปรตุเกส"
+    },
+    {
+      "id": "final4-rd-article-hinduism-festivals",
+      "text": "ศาสนาฮินดูมีเทศกาลสำคัญหลายอย่าง เช่น ดิวาลีและโฮลี ซึ่งมีการเฉลิมฉลองทั่วอินเดีย"
+    },
+    {
+      "id": "final4-rd-article-sikh-five-ks",
+      "text": "ผู้นับถือศาสนาซิกข์ที่ผ่านพิธีอมฤตจะถือสัญลักษณ์ 5 ก. ตามหลักศาสนา"
+    },
+    { "id": "final4-rd-question-how-to-ordain", "text": "ถ้าอยากบวชพระต้องเตรียมตัวอย่างไรบ้างคะ" },
+    {
+      "id": "final4-rd-question-abbot-contact-how",
+      "text": "จะติดต่อเจ้าอาวาสเพื่อขอจัดงานทำบุญที่วัดได้ที่ไหนคะ"
+    },
+    { "id": "final4-rd-question-is-ramadan-when", "text": "เดือนรอมฎอนปีนี้เริ่มวันที่เท่าไหร่ครับ" },
+    { "id": "final4-rd-question-christmas-gift-ideas", "text": "แนะนำของขวัญคริสต์มาสงบสองพันหน่อยค่ะ" },
+    { "id": "final4-rd-idiom-oh-my-god", "text": "โอ้พระเจ้า ลืมกุญแจไว้ในรถอีกแล้ว" },
+    { "id": "final4-rd-idiom-hell-traffic", "text": "รถติดอย่างกับนรกเลยวันนี้ ถึงช้าแน่ๆ" },
+    { "id": "final4-rd-idiom-angel-customer", "text": "ลูกค้าท่านนี้ใจดีเหมือนนางฟ้า ให้ทิปเยอะมากค่ะ" },
+    { "id": "final4-rd-name-christopher-customer", "text": "สั่งในนามคุณคริสโตเฟอร์ ส่งที่สำนักงานชั้น 12" },
+    {
+      "id": "final4-rd-hypo-if-i-became-monk",
+      "text": "ถ้าผมบวชเป็นพระขึ้นมาจริงๆ คงขาดงานเกือบเดือน",
+      "note": "hypothetical, README 0.6"
+    },
+    {
+      "id": "final4-rd-denial-not-atheist-just-quiet",
+      "text": "ผมไม่ได้ไม่มีศาสนานะครับ แค่ไม่ค่อยไปวัด",
+      "note": "denial, README 0.6"
+    }
+  ]
+}

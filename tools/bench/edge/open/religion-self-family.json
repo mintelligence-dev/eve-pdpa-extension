@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "id": "rel-self-nap-thue-phut",
+      "text": "ผมนับถือศาสนา[[RELIGION:พุทธ]]ครับ",
+      "note": "README example"
+    },
+    { "id": "rel-self-pen-muslim-female", "text": "ฉันเป็น[[RELIGION:มุสลิม]]ค่ะ" },
+    { "id": "rel-mother-muslim", "text": "แม่เป็น[[RELIGION:มุสลิม]]ค่ะ", "note": "README example" },
+    {
+      "id": "rel-wife-catholic",
+      "text": "ภรรยาผมเป็น[[RELIGION:คาทอลิก]]ครับ",
+      "note": "README example"
+    },
+    {
+      "id": "rel-father-imam",
+      "text": "พ่อเป็น[[RELIGION:อิหม่าม]]ค่ะ",
+      "note": "README example, clergy"
+    },
+    {
+      "id": "rel-son-ordained",
+      "text": "ลูกชายบวชเป็น[[RELIGION:พระ]]อยู่ค่ะ",
+      "note": "README example, ordained"
+    },
+    { "id": "rel-grandma-christian", "text": "ยายนับถือ[[RELIGION:คริสต์]]ค่ะ" },
+    { "id": "rel-husband-buddhist", "text": "สามีเป็น[[RELIGION:พุทธ]]ค่ะ" },
+    { "id": "rel-brother-sikh", "text": "พี่ชายเป็น[[RELIGION:ซิกข์]]ครับ" },
+    { "id": "rel-self-hindu", "text": "ผมเป็น[[RELIGION:ฮินดู]]ครับ" },
+    { "id": "rel-daughter-sasana-christ", "text": "ลูกสาวหนูนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ" },
+    { "id": "rel-father-sasana-islam-polite", "text": "คุณพ่อของดิฉันนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ" },
+    {
+      "id": "rel-two-people-two-religions",
+      "text": "น้องสาวเป็น[[RELIGION:พุทธ]]แต่แฟนเป็น[[RELIGION:มุสลิม]]ค่ะ"
+    },
+    {
+      "id": "rel-whole-family-islam",
+      "text": "ครอบครัวผมนับถือ[[RELIGION:อิสลาม]]ทั้งบ้านครับ",
+      "note": "a family group rather than one person; borderline"
+    },
+    { "id": "rel-self-christian-small-girl", "text": "หนูเป็น[[RELIGION:คริสเตียน]]ค่ะ" },
+    { "id": "rel-friend-buddhist", "text": "เพื่อนผมเป็น[[RELIGION:พุทธ]]ครับ" },
+    { "id": "rel-aunt-sasana-phut-devout", "text": "ป้าเป็นคนนับถือ[[RELIGION:ศาสนาพุทธ]]มากค่ะ" },
+    { "id": "rel-self-chao-phut", "text": "ผมเป็นชาว[[RELIGION:พุทธ]]ครับ" },
+    { "id": "rel-parents-mixed", "text": "พ่อผมเป็น[[RELIGION:คริสเตียน]]ส่วนแม่เป็น[[RELIGION:พุทธ]]ครับ" },
+    {
+      "id": "rel-grandma-brahmin",
+      "text": "คุณยายนับถือ[[RELIGION:ศาสนาพราหมณ์]]ค่ะ",
+      "note": "less common religion"
+    },
+    {
+      "id": "rel-no-pronoun-pen-phut",
+      "text": "เป็น[[RELIGION:พุทธ]]ค่ะ",
+      "note": "no subject at all"
+    },
+    { "id": "rel-tua-eng-islam", "text": "ตัวเองนับถือ[[RELIGION:อิสลาม]]ค่ะ" },
+    { "id": "rel-son-muslim-no-pork", "text": "ลูกชายเป็น[[RELIGION:มุสลิม]] เลยทานหมูไม่ได้ค่ะ" },
+    {
+      "id": "rel-husband-converted-islam",
+      "text": "สามีเปลี่ยนมานับถือ[[RELIGION:อิสลาม]]ตอนแต่งงานค่ะ",
+      "note": "convert"
+    },
+    {
+      "id": "rel-self-khao-rit",
+      "text": "ผมเข้ารีตเป็น[[RELIGION:คริสต์]]เมื่อปีที่แล้วครับ",
+      "note": "convert, older wording"
+    },
+    {
+      "id": "rel-self-changed-religion-phut",
+      "text": "เพิ่งเปลี่ยนศาสนามาเป็น[[RELIGION:พุทธ]]ค่ะ",
+      "note": "convert"
+    },
+    { "id": "rel-sister-sikh", "text": "พี่สาวเป็น[[RELIGION:ซิกข์]]ค่ะ" },
+    { "id": "rel-partner-protestant", "text": "แฟนผมเป็น[[RELIGION:โปรเตสแตนต์]]ครับ" },
+    { "id": "rel-self-mormon", "text": "ผมเป็น[[RELIGION:มอร์มอน]]ครับ", "note": "less common" },
+    {
+      "id": "rel-self-confucian",
+      "text": "ผมนับถือ[[RELIGION:ลัทธิขงจื๊อ]]ครับ",
+      "note": "belief, less common"
+    },
+    {
+      "id": "rel-parents-two-sasana",
+      "text": "แม่นับถือ[[RELIGION:ศาสนาพุทธ]] พ่อนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ"
+    },
+    { "id": "rel-relative-jehovah", "text": "ญาติผมเป็น[[RELIGION:พยานพระยะโฮวา]]ค่ะ" },
+    { "id": "rel-self-bahai", "text": "ผมเป็น[[RELIGION:บาไฮ]]ครับ", "note": "less common" },
+    { "id": "rel-grandpa-hindu", "text": "ตาเป็น[[RELIGION:ฮินดู]]ค่ะ" },
+    { "id": "rel-self-thue-sasana-islam", "text": "ผมถือ[[RELIGION:ศาสนาอิสลาม]]ครับ" },
+    { "id": "rel-husband-theravada", "text": "สามีดิฉันนับถือ[[RELIGION:ศาสนาพุทธ]]นิกายเถรวาทค่ะ" },
+    {
+      "id": "rel-uncle-catholic-sect",
+      "text": "ลุงนับถือ[[RELIGION:ศาสนาคริสต์]]นิกาย[[RELIGION:คาทอลิก]]ค่ะ",
+      "note": "marking fixed: the denomination word is also religion"
+    },
+    { "id": "rel-self-shia", "text": "ผมเป็น[[RELIGION:ชีอะห์]]ครับ", "note": "denomination only" },
+    { "id": "rel-self-sunni", "text": "ผมเป็น[[RELIGION:ซุนนี]]ครับ", "note": "denomination only" },
+    { "id": "rel-self-phut-with-emoji", "text": "ผมนับถือศาสนา[[RELIGION:พุทธ]]ครับ 🙏" },
+    {
+      "id": "rel-self-muslim-sentence-before-order",
+      "text": "สั่งเค้ก 2 ชิ้นค่ะ แล้วก็ แม่เป็น[[RELIGION:มุสลิม]]ค่ะ ขอไม่มีเจลาติน"
+    },
+    {
+      "id": "rel-line-break-before-religion",
+      "text": "ขอแจ้งไว้ก่อนนะคะ\nคุณแม่นับถือ[[RELIGION:อิสลาม]]ค่ะ"
+    },
+    { "id": "rel-self-orthodox", "text": "ผมเป็น[[RELIGION:ออร์โธดอกซ์]]ครับ", "note": "less common" }
+  ]
+}

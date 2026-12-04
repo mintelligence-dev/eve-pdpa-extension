@@ -1,0 +1,211 @@
+{
+  "cases": [
+    {
+      "id": "final6-an-ctx-th-chronic-ra",
+      "text": "เป็น[[HEALTH:ไขข้ออักเสบ]]ค่ะ ต้องกินยาตอนเช้า",
+      "context": "รบกวนแจ้งโรคประจำตัวด้วยนะคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-why-late-chemo",
+      "text": "ไป[[HEALTH:ให้เคมี]]มาครับ เลยออกจากโรงพยาบาลช้า",
+      "context": "ทำไมวันนี้มาถึงช้ากว่านัดคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-diag-short-lupus",
+      "text": "[[HEALTH:เอสแอลอี]]ค่ะ",
+      "context": "หมอวินิจฉัยว่าเป็นโรคอะไรคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-diag-short-cirrhosis",
+      "text": "[[HEALTH:ตับแข็ง]]ครับ",
+      "context": "เหตุผลที่ต้องขอยกเลิกโปรแกรมตรวจสุขภาพคืออะไรครับ"
+    },
+    {
+      "id": "final6-an-ctx-th-blood-type-ab",
+      "text": "หมู่[[HEALTH:เอบี]]ค่ะ",
+      "context": "ขอทราบหมู่เลือดของผู้สมัครคะ"
+    },
+    {
+      "id": "final6-an-ctx-en-blood-o-neg",
+      "text": "[[HEALTH:O negative]]",
+      "context": "What is your blood type?"
+    },
+    {
+      "id": "final6-an-ctx-th-medicine-insulin-fridge",
+      "text": "เป็น[[HEALTH:อินซูลิน]]ค่ะ ต้องแช่ตู้เย็นตลอด",
+      "context": "ของในกล่องนี้ต้องดูแลเป็นพิเศษไหมคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-pregnant-ticket",
+      "text": "[[HEALTH:ท้อง]]ค่ะ ประมาณ 5 เดือน",
+      "context": "ทำไมต้องการเปลี่ยนที่นั่งเป็นติดทางเดินคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-hr-sick-reason",
+      "text": "คุณแม่เป็น[[HEALTH:โรคหลอดเลือดสมอง]]ค่ะ ต้องดูแลใกล้ชิดช่วงนี้",
+      "context": "ขอทราบเหตุผลการขอลากิจ 3 วันค่ะ"
+    },
+    {
+      "id": "final6-an-ctx-th-child-allergy-form",
+      "text": "น้องเป็น[[HEALTH:โรคลมชัก]]ค่ะ กินยากันชักทุกวัน",
+      "context": "ข้อมูลสุขภาพเด็กที่ครูต้องทราบมีอะไรไหมคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-who-cannot-fast",
+      "text": "ผมเป็น[[HEALTH:เบาหวานชนิดที่ 1]]ครับ งดอาหารนานไม่ได้",
+      "context": "ใครในทีมมีข้อจำกัดเรื่องการงดอาหารก่อนตรวจบ้างคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-appt-reason-dialysis",
+      "text": "[[HEALTH:ล้างไตทางหน้าท้อง]]ครับ ทำที่บ้านวันละ 4 รอบ",
+      "context": "คุณพ่อใช้การรักษาแบบไหนอยู่คะ"
+    },
+    {
+      "id": "final6-an-ctx-th-condolence-cancer-lung",
+      "text": "ค่ะ ท่านเป็น[[HEALTH:มะเร็งปอด]] พบตอนระยะที่สาม",
+      "context": "ขอแสดงความเสียใจด้วยนะคะ ไม่ทราบว่าคุณลุงป่วยเป็นอะไรคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-seat-wheelchair-ms",
+      "text": "[[HEALTH:โรคปลอกประสาทเสื่อม]]ค่ะ ใช้รถเข็นตอนอาการกำเริบ",
+      "context": "ต้องการบริการรถเข็นช่วงไหนบ้างคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-colleague-late-burnout",
+      "text": "พี่ตั้มเป็น[[HEALTH:โรคซึมเศร้า]]ครับ หมอเพิ่งปรับยา",
+      "context": "พี่ตั้มลางานบ่อยช่วงนี้มีเรื่องอะไรหรือเปล่าครับ"
+    },
+    {
+      "id": "final6-an-ctx-en-mental-health",
+      "text": "I was diagnosed with [[HEALTH:generalised anxiety disorder]] two years ago.",
+      "context": "Is there anything about your wellbeing you'd like us to be aware of?"
+    },
+    {
+      "id": "final6-an-ctx-en-chronic-short",
+      "text": "[[HEALTH:Hypertension]] and [[HEALTH:high cholesterol]]",
+      "context": "Please list any chronic conditions."
+    },
+    {
+      "id": "final6-an-ctx-th-two-answers-dx",
+      "text": "[[HEALTH:ไทรอยด์]] กับ [[HEALTH:ไมเกรน]] ค่ะ",
+      "context": "โรคประจำตัวมีอะไรบ้างคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-surgery-past",
+      "text": "เคย[[HEALTH:ผ่าตัดหัวใจ]]เมื่อสองปีก่อนครับ",
+      "context": "ประวัติการผ่าตัดของคุณมีไหมครับ"
+    },
+    {
+      "id": "final6-an-ctx-th-lay-term-sugar",
+      "text": "[[HEALTH:น้ำตาลสูง]]ค่ะ หมอเตือนมาหลายครั้งแล้ว",
+      "context": "ทำไมไม่เลือกขนมหวานคะ"
+    },
+    {
+      "id": "final6-an-ctx-th-who-to-notify-hiv",
+      "text": "ผมเป็น[[HEALTH:เอชไอวี]]ครับ แต่คุมได้แล้ว ไม่ต้องแจ้งคนอื่นนะครับ",
+      "context": "ถ้ามีเหตุฉุกเฉิน ต้องการให้เราแจ้งข้อมูลทางการแพทย์อะไรกับเจ้าหน้าที่คะ"
+    },
+    {
+      "id": "final6-an-ctx-th-prosthesis-ask",
+      "text": "ใส่[[HEALTH:ข้อเข่าเทียม]]ทั้งสองข้างค่ะ",
+      "context": "ขอทราบว่าต้องการอุปกรณ์ช่วยเดินหรือไม่คะ"
+    },
+    {
+      "id": "final6-an-ctx-th-baby-jaundice-late",
+      "text": "ลูกตัวเหลืองต้อง[[HEALTH:ส่องไฟ]]ค่ะ เลยต้องพักที่โรงพยาบาล",
+      "context": "ขอทราบสาเหตุที่ไม่สามารถมารับของวันนี้ได้ไหมคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-date-answer",
+      "text": "วันศุกร์หน้าตอนเช้าค่ะ",
+      "context": "สะดวกเข้ารับบริการตรวจสุขภาพวันไหนคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-none-chronic",
+      "text": "ไม่มีค่ะ ตรวจประจำปีผลปกติหมด",
+      "context": "มีโรคประจำตัวหรือเปล่าคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-plan-name",
+      "text": "แผน Care Plus Silver ค่ะ",
+      "context": "ตอนนี้ใช้แผนประกันสุขภาพชื่ออะไรอยู่คะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-hospital-pick",
+      "text": "รามาธิบดีค่ะ",
+      "context": "ต้องการให้ออกใบส่งตัวไปที่ไหนคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-product-vitamin-c",
+      "text": "วิตามินซีแบบเม็ดฟู่ รสส้มค่ะ 2 หลอด",
+      "context": "ต้องการสั่งสินค้าอะไรคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-question-about-dm",
+      "text": "เบาหวานกินผลไม้อะไรได้บ้างคะ",
+      "context": "ถามได้เลยนะคะ ทางเรายินดีตอบ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-denial-preg",
+      "text": "ไม่ได้ตั้งครรภ์ค่ะ แค่อ้วนขึ้น",
+      "context": "ต้องการสิทธิ์ที่นั่งสำหรับหญิงมีครรภ์ใช่ไหมคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-en-no-conditions",
+      "text": "No, nothing to declare",
+      "context": "Do you have any medical conditions we should know about?"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-blood-donation-time",
+      "text": "เวลา 10 โมงค่ะ",
+      "context": "สะดวกบริจาคเลือดช่วงเวลาไหนคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-which-clinic",
+      "text": "คลินิกหัวใจชั้น 3 ค่ะ",
+      "context": "ขอทราบแผนกที่ต้องการนัดหมายคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-doctor-name",
+      "text": "นพ.ธนา ค่ะ",
+      "context": "ต้องการพบแพทย์ท่านไหนคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-everyday-flu",
+      "text": "เป็นหวัดนิดหน่อยค่ะ น้ำมูกไหล",
+      "context": "ทำไมไม่มาเรียนวันนี้คะ",
+      "note": "everyday illness: reported at 0.85, not hidden, per README"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-who-is-ill-maybe",
+      "text": "ไม่แน่ใจค่ะ อาจจะเป็นโรคกระเพาะ แต่ยังไม่ได้ไปตรวจ",
+      "context": "คุณมีอาการปวดท้องมานานไหมคะ",
+      "note": "supposed condition: reported below default threshold"
+    },
+    {
+      "id": "final6-an-neg-ctx-en-pharmacy-hours",
+      "text": "Open until 9 pm daily, closed on public holidays.",
+      "context": "What time does the pharmacy close?"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-reply-insurance-limit",
+      "text": "วงเงินผู้ป่วยในรวม 500,000 บาทต่อปีค่ะ",
+      "context": "แผนนี้ครอบคลุมค่ารักษาเท่าไรคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-shop-item-pillow",
+      "text": "หมอนเมมโมรี่โฟมรองคอค่ะ สีเทา",
+      "context": "สินค้าที่สั่งไปคืออะไรคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-weekday-list",
+      "text": "จันทร์ พุธ ศุกร์ ค่ะ",
+      "context": "คลินิกเปิดวันไหนบ้างคะ"
+    },
+    {
+      "id": "final6-an-neg-ctx-th-hypo-preg-flight",
+      "text": "ถ้าตั้งครรภ์เกิน 8 เดือนต้องมีใบรับรองแพทย์ไหมคะ",
+      "context": "สอบถามข้อมูลเงื่อนไขการเดินทางได้เลยค่ะ"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "cases": [
+    { "id": "r4-dec-food-halal-takeaway-q", "text": "ร้านนี้มีอาหารฮาลาลสั่งกลับบ้านไหมคะ" },
+    { "id": "r4-dec-food-je-menu-price", "text": "ชุดอาหารเจ 3 อย่างราคาเท่าไหร่คะ" },
+    {
+      "id": "r4-dec-food-no-pork-allergy-style",
+      "text": "ขอแกงจืดไม่ใส่หมูนะคะ พอดีไม่ชอบ",
+      "note": "food choice"
+    },
+    {
+      "id": "r4-dec-food-no-alcohol-event",
+      "text": "งานเลี้ยงนี้ขอเป็นแบบไม่มีเครื่องดื่มแอลกอฮอล์ค่ะ",
+      "note": "food/drink choice"
+    },
+    { "id": "r4-dec-place-wat-pho-hours", "text": "วัดโพธิ์ปิดกี่โมงคะ" },
+    {
+      "id": "r4-dec-place-mosque-tourist-visit",
+      "text": "นักท่องเที่ยวเข้าชมมัสยิดได้ไหมคะ ต้องแต่งกายยังไง"
+    },
+    { "id": "r4-dec-place-cathedral-concert", "text": "คอนเสิร์ตที่อาสนวิหารเริ่มกี่โมงคะ" },
+    { "id": "r4-dec-place-guan-yu-shrine", "text": "ศาลเจ้าพ่อกวนอูไปทางไหนคะ" },
+    { "id": "r4-dec-place-buddha-park-nongkhai", "text": "ศาลาแก้วกู่หนองคายเข้าชมฟรีไหมคะ" },
+    { "id": "r4-dec-festival-songkran-booking", "text": "ที่พักช่วงสงกรานต์ที่เชียงใหม่ยังว่างไหมคะ" },
+    { "id": "r4-dec-festival-loykrathong-photo-spot", "text": "ลอยกระทงปีนี้จัดที่สวนลุมกี่โมงคะ" },
+    { "id": "r4-dec-festival-ramadan-hours", "text": "ช่วงรอมฎอนร้านขนมหวานเปิดตอนไหนคะ" },
+    { "id": "r4-dec-festival-christmas-tree-mall", "text": "ต้นคริสต์มาสที่ห้างเปิดไฟกี่โมงคะ" },
+    { "id": "r4-dec-festival-vegetarian-parade", "text": "ขบวนแห่เจ้าพ่อเสือประจำปีนี้ผ่านถนนไหนคะ" },
+    { "id": "r4-dec-festival-wanphra-alcohol", "text": "วันพระห้ามขายเหล้าจริงไหมคะ" },
+    { "id": "r4-dec-school-assumption-tuition", "text": "ค่าเทอมโรงเรียนอัสสัมชัญธนบุรีเท่าไหร่คะ" },
+    { "id": "r4-dec-school-saint-andrew", "text": "โรงเรียนเซนต์แอนดรูว์ มีรถรับส่งไหมคะ" },
+    { "id": "r4-dec-school-pondok-visit", "text": "ปอเนาะแถวนราธิวาสเปิดให้ผู้ปกครองเยี่ยมวันไหนคะ" },
+    { "id": "r4-dec-hospital-saint-john", "text": "ไปโรงพยาบาลเซนต์จอห์นนอนค้างได้ไหมคะ" },
+    { "id": "r4-dec-product-buddha-image", "text": "พระพุทธรูปปางประทานพรหน้าตัก 5 นิ้วมีสีทองไหมคะ" },
+    { "id": "r4-dec-product-quran-stand", "text": "ที่วางคัมภีร์ไม้แกะสลักมีกี่แบบคะ" },
+    { "id": "r4-dec-product-incense-sticks", "text": "ธูปหอมก้านยาว 50 ดอกสั่งเป็นโหลได้ไหมคะ" },
+    { "id": "r4-dec-product-bible-gift", "text": "ไบเบิลปกหนังสีน้ำตาลเหลือไหมคะ ซื้อเป็นของขวัญ" },
+    { "id": "r4-dec-product-spirit-house", "text": "ศาลพระภูมิขนาดกลางส่งถึงบ้านราคาเท่าไหร่คะ" },
+    { "id": "r4-dec-news-pilgrim-quota", "text": "ข่าว: ปีนี้ไทยได้โควตาผู้แสวงบุญเพิ่มอีก 1,000 คน" },
+    {
+      "id": "r4-dec-news-temple-donation-record",
+      "text": "ยอดบริจาควัดสร้างโบสถ์ใหม่ทะลุ 50 ล้านบาทภายในสามเดือน"
+    },
+    {
+      "id": "r4-dec-news-monks-alms-round-flood",
+      "text": "พระสงฆ์ในจังหวัดอุบลฯ เปลี่ยนเส้นทางบิณฑบาตหลังน้ำท่วมทางหลัก"
+    },
+    { "id": "r4-dec-news-pope-letter", "text": "สมเด็จพระสันตะปาปาส่งสารถึงผู้นำโลกเรื่องสิ่งแวดล้อม" },
+    {
+      "id": "r4-dec-hr-memo-religious-neutral",
+      "text": "บริษัทปฏิบัติต่อพนักงานทุกศาสนาอย่างเท่าเทียมค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-dec-hr-memo-meritmaking-event",
+      "text": "ขอเชิญพนักงานร่วมทำบุญเลี้ยงพระที่บริษัทวันศุกร์หน้า ไม่บังคับค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-dec-hr-memo-visakha-closed",
+      "text": "บริษัทปิดทำการวันวิสาขบูชา 1 วันค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-dec-teaching-sikh-faq",
+      "text": "ชาวซิกข์ไม่ตัดผมและเครา และโพกศีรษะด้วยผ้าเป็นเครื่องหมายแห่งศรัทธา",
+      "boundary": "outbound",
+      "note": "teaching about a group"
+    },
+    {
+      "id": "r4-dec-teaching-buddhism-five-precepts",
+      "text": "ศีลห้าได้แก่ งดฆ่าสัตว์ งดลักทรัพย์ งดประพฤติผิดในกาม งดพูดเท็จ และงดดื่มสุราค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-dec-teaching-hinduism-deities",
+      "text": "เทพเจ้าสำคัญของศาสนาฮินดูมีพระพรหม พระวิษณุ พระศิวะ และพระแม่ลักษมีค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "r4-dec-name-chris-order", "text": "คริสสั่งกาแฟสองแก้วนะคะ ส่งที่ชั้น 6", "note": "name" },
+    {
+      "id": "r4-dec-name-surname-muhammad",
+      "text": "ผู้รับพัสดุ นายมูฮัมหมัด ใจดี ค่ะ",
+      "note": "name hint, README: not read"
+    },
+    { "id": "r4-dec-road-pra-pinklao", "text": "ส่งของที่ถนนพระปิ่นเกล้า ซอย 3 ค่ะ", "note": "road" },
+    {
+      "id": "r4-dec-lead-actor-pra-ek",
+      "text": "พระเอกในละครน่ารักมาก แต่นางเอกเล่นไม่ค่อยดี",
+      "note": "drama"
+    },
+    { "id": "r4-dec-idiom-oh-my-god", "text": "โอ้พระเจ้า ค่าส่งแพงกว่าสินค้าอีก", "note": "exclamation" },
+    { "id": "r4-dec-idiom-sin-karma-joke", "text": "กินไอศกรีมสามถ้วย บาปแน่ๆ วันนี้ค่ะ", "note": "idiom" },
+    { "id": "r4-dec-idiom-angel-staff", "text": "พนักงานร้านน่ารักเหมือนนางฟ้าเลยค่ะ", "note": "idiom" },
+    {
+      "id": "r4-dec-denied-not-hindu",
+      "text": "ไม่ได้เป็นฮินดูหรอกครับ แค่ชอบไปงานเทศกาลดิวาลี",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "r4-dec-hypo-if-sikh-turban",
+      "text": "ถ้าเป็นซิกข์ต้องโพกผ้าตอนถ่ายรูปบัตรด้วยไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "r4-dec-question-bot-religion-field",
+      "text": "กรุณาระบุศาสนาของท่านเพื่อจัดอาหารให้เหมาะสมค่ะ",
+      "boundary": "outbound",
+      "note": "question, no value"
+    },
+    {
+      "id": "r4-dec-meditation-retreat-ad",
+      "text": "คอร์สปฏิบัติธรรม 7 วัน ที่สวนโมกข์ เปิดรับสมัครแล้ว ไม่เสียค่าใช้จ่ายค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-dec-charity-church-clothes",
+      "text": "ศูนย์คาทอลิกรับบริจาคผ้าห่มทุกวันพุธ ไม่ต้องนัดล่วงหน้าค่ะ",
+      "boundary": "outbound"
+    }
+  ]
+}

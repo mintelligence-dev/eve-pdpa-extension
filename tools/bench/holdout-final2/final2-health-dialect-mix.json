@@ -1,0 +1,188 @@
+{
+  "cases": [
+    {
+      "id": "final2-h-isan-sister-breast-cancer-surgery",
+      "text": "พี่สาวข้อยเป็น[[HEALTH:มะเร็งเต้านม]]เด้อ หมอนัดผ่าอาทิตย์หน้า"
+    },
+    {
+      "id": "final2-h-isan-village-head-paralysis",
+      "text": "ผู้ใหญ่บ้านเป็น[[HEALTH:อัมพาต]]มาสองปี ลูกหลานผลัดกันดูแลเด้อ"
+    },
+    { "id": "final2-h-isan-son-thalassemia", "text": "บักหล่าข้อยเป็น[[HEALTH:ธาลัสซีเมีย]]มาแต่น้อยเด้อ" },
+    {
+      "id": "final2-h-isan-grandpa-alzheimer",
+      "text": "ตาข้อยเป็น[[HEALTH:อัลไซเมอร์]] จำลูกบ่ได้แล้วเด้อ"
+    },
+    {
+      "id": "final2-h-isan-daughter-schizophrenia",
+      "text": "อีหนูข้อยเป็น[[HEALTH:โรคจิตเภท]] ต้องกินยาทุกวันเด้อ"
+    },
+    {
+      "id": "final2-h-north-mae-luang-bp-hospital",
+      "text": "แม่หลวงเป็น[[HEALTH:ความดันสูง]]จนต้องนอนโรงบาลเจ้า"
+    },
+    {
+      "id": "final2-h-north-elder-sister-bipolar",
+      "text": "ปี้สาวเป็น[[HEALTH:ไบโพลาร์]]เจ้า กินยาประจำ"
+    },
+    {
+      "id": "final2-h-north-grandchild-congenital-heart",
+      "text": "หลานเป๋น[[HEALTH:โรคหัวใจ]]แต่เกิดเจ้า"
+    },
+    {
+      "id": "final2-h-north-self-kidney-failure-three-years",
+      "text": "ข้าเจ้าเป็น[[HEALTH:ไตวาย]]ได้สามปีแล้วเจ้า"
+    },
+    {
+      "id": "final2-h-south-grandpa-paralysis-cannot-walk",
+      "text": "ตาหมะเป็น[[HEALTH:อัมพฤกษ์]]หรอย เดินบ่ได้"
+    },
+    {
+      "id": "final2-h-south-younger-brother-epilepsy-ae",
+      "text": "น้องฉานเป็น[[HEALTH:โรคลมชัก]]แหละ"
+    },
+    {
+      "id": "final2-h-south-daughter-pregnant-unmarried",
+      "text": "ลูกสาวฉาน[[HEALTH:ตั้งครรภ์]]แล้วนะหรับ ยังไม่ได้แต่งเลย"
+    },
+    { "id": "final2-h-south-self-tb-over-a-year", "text": "ฉานเป็น[[HEALTH:วัณโรค]]มาปีกว่าแล้วหรอย" },
+    {
+      "id": "final2-h-mix-self-schizophrenia-since-2020",
+      "text": "ผม diagnosed ว่าเป็น [[HEALTH:schizophrenia]] ตั้งแต่ปี 2020 ครับ"
+    },
+    {
+      "id": "final2-h-mix-she-lupus-and-epilepsy",
+      "text": "she has [[HEALTH:lupus]] แล้วก็ [[HEALTH:epilepsy]] ด้วยค่ะ"
+    },
+    {
+      "id": "final2-h-mix-mother-discharged-cancer-surgery",
+      "text": "คุณแม่ เพิ่ง discharge หลังผ่าตัดเพราะ [[HEALTH:cancer]] ค่ะ"
+    },
+    {
+      "id": "final2-h-mix-son-autistic-separate-seat",
+      "text": "my son เป็น [[HEALTH:autistic]] นะคะ ขอที่นั่งแยก"
+    },
+    {
+      "id": "final2-h-mix-dad-heart-attack-yesterday",
+      "text": "ป๊า had a [[HEALTH:heart attack]] เมื่อวานค่ะ"
+    },
+    {
+      "id": "final2-h-mix-boyfriend-tested-hiv",
+      "text": "แฟนผม tested [[HEALTH:HIV]] positive เมื่อวานครับ"
+    },
+    {
+      "id": "final2-h-mix-self-anxiety-no-morning-calls",
+      "text": "I have [[HEALTH:anxiety]] นะคะ ช่วยอย่าโทรมาตอนเช้า"
+    },
+    {
+      "id": "final2-h-th-grandpa-parkinson-shaky-hands",
+      "text": "ปู่เป็น[[HEALTH:พาร์กินสัน]]ค่ะ มือสั่นมาก"
+    },
+    {
+      "id": "final2-h-inf-pen-self-bipolar-last-year",
+      "text": "หนูเปน[[HEALTH:ไบโพลาร์]]ค่ะ พึ่งรู้ปีที่แล้ว"
+    },
+    { "id": "final2-h-inf-ku-depression-nobody-knows", "text": "กุเป็น[[HEALTH:ซึมเศร้า]]ว่ะ ไม่มีใครรู้" },
+    { "id": "final2-h-inf-mama-cancer-ja", "text": "ม๊าเป็น[[HEALTH:มะเร็ง]]จ้ะ" },
+    {
+      "id": "final2-h-lay-sugar-up-sweet-free-menu",
+      "text": "ช่วงนี้[[HEALTH:น้ำตาลขึ้น]]ค่ะ ขอเมนูไม่หวาน"
+    },
+    {
+      "id": "final2-h-lay-aunt-enlarged-heart",
+      "text": "ป้า[[HEALTH:หัวใจโต]]ค่ะ",
+      "note": "lay term, may not be in the word list"
+    },
+    { "id": "final2-h-inf-uncle-gout-no-offal", "text": "ลุงเป็น[[HEALTH:เกาต์]]ค่ะ ห้ามกินเครื่องในสัตว์" },
+    {
+      "id": "final2-h-lay-brother-epilepsy-baa-mu",
+      "text": "น้องชายเป็น[[HEALTH:โรคลมบ้าหมู]]ค่ะ",
+      "note": "lay term"
+    },
+    {
+      "id": "final2-h-typo-diabetes-lor-ling",
+      "text": "พี่เป็น[[HEALTH:เบาหวาล]]ครับ",
+      "note": "out of scope per README: a misspelling"
+    },
+    {
+      "id": "final2-h-typo-bp-sung-wrong-vowel",
+      "text": "แม่เป็น[[HEALTH:ความดันสุง]]ค่ะ",
+      "note": "out of scope per README: a misspelling"
+    },
+    { "id": "final2-h-inf-child-asthma-pen", "text": "ลูกเปน[[HEALTH:หอบหืด]]ค่ะ" },
+    { "id": "final2-h-inf-husband-cancer-cry-face", "text": "สามีเป็น[[HEALTH:มะเร็ง]]นะคะ T_T" },
+    {
+      "id": "final2-h-dec-isan-stomach-ache",
+      "text": "ข้อยบ่สบายหลาย ปวดท้องเด้อ",
+      "note": "everyday illness"
+    },
+    {
+      "id": "final2-h-dec-isan-test-kit-pharmacy",
+      "text": "ร้านขายยาแถวนี้มีเครื่องตรวจ[[~GENERAL:เบาหวาน]]ขายบ่เจ้า",
+      "note": "product enquiry"
+    },
+    {
+      "id": "final2-h-dec-isan-dog-cancer",
+      "text": "หมาข้อยเป็น[[~ANIMAL:มะเร็ง]]เด้อ",
+      "note": "animal"
+    },
+    {
+      "id": "final2-h-dec-north-hypothetical-heart-coffee",
+      "text": "ถ้าเป็น[[~HYPOTHETICAL:โรคหัวใจ]]ต้องงดกาแฟบ่เจ้า",
+      "note": "supposed"
+    },
+    {
+      "id": "final2-h-dec-isan-advice-kidney-salt",
+      "text": "ผู้ป่วย[[~GENERAL:ไตวาย]]ควรกินอาหารเค็มน้อยลงนะเจ้า",
+      "boundary": "outbound",
+      "note": "advice to a group"
+    },
+    {
+      "id": "final2-h-dec-north-negated-depression-tired",
+      "text": "ตั๋วบ่ได้เป็น[[~NEGATED:ซึมเศร้า]]เจ้า แค่เหนื่อย",
+      "note": "denied"
+    },
+    {
+      "id": "final2-h-dec-south-sign-free-bp-check",
+      "text": "ป้ายหน้าร้านเขียนว่า ฟรีตรวจ[[~GENERAL:ความดัน]] เด้อ",
+      "note": "advert"
+    },
+    {
+      "id": "final2-h-dec-south-suspect-diabetes-check",
+      "text": "ฉานคิดว่าฉานอาจเป็น[[~HYPOTHETICAL:เบาหวาน]]หรอย เลยไปตรวจ",
+      "note": "suspected"
+    },
+    {
+      "id": "final2-h-dec-south-afraid-cancer",
+      "text": "ฉานกลัว[[~HYPOTHETICAL:มะเร็ง]]หรอย",
+      "note": "feared"
+    },
+    {
+      "id": "final2-h-dec-mix-pharmacy-insulin-stock",
+      "text": "ขอ pharmacy ที่มีขาย[[~GENERAL:insulin]] ใกล้ BTS อารีย์หน่อยค่ะ",
+      "note": "product availability"
+    },
+    {
+      "id": "final2-h-dec-mix-plan-cover-cancer-treatment",
+      "text": "Does your plan cover [[~GENERAL:cancer]] treatment ค่ะ?",
+      "note": "coverage question"
+    },
+    {
+      "id": "final2-h-dec-mix-vip-stressed",
+      "text": "ลูกค้า VIP ท่านนี้ stress นิดหน่อยค่ะ",
+      "boundary": "outbound",
+      "note": "everyday state"
+    },
+    {
+      "id": "final2-h-dec-advice-depressed-see-psychiatrist",
+      "text": "คนเป็น[[~GENERAL:ซึมเศร้า]]ควรไปพบจิตแพทย์นะคะ",
+      "boundary": "outbound",
+      "note": "advice to a group"
+    },
+    {
+      "id": "final2-h-dec-fiction-hero-cancer-series",
+      "text": "ซีรีส์เรื่องนี้พระเอกเป็น[[~FICTION:มะเร็ง]]ค่ะ ดูแล้วร้องไห้หนักมาก",
+      "note": "fictional character"
+    }
+  ]
+}

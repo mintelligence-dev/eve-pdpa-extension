@@ -1,0 +1,181 @@
+{
+  "cases": [
+    {
+      "id": "rel-ctx-answer-phut",
+      "text": "[[RELIGION:พุทธ]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "boundary": "inbound",
+      "note": "README: answers 'นับถือศาสนาอะไรคะ'"
+    },
+    { "id": "rel-ctx-answer-islam", "text": "[[RELIGION:อิสลาม]]ครับ", "context": "นับถือศาสนาอะไรคะ" },
+    { "id": "rel-ctx-answer-christ", "text": "[[RELIGION:คริสต์]]", "context": "นับถือศาสนาอะไรคะ" },
+    { "id": "rel-ctx-answer-muslim", "text": "[[RELIGION:มุสลิม]]ค่ะ", "context": "นับถือศาสนาอะไรคะ" },
+    {
+      "id": "rel-ctx-answer-none",
+      "text": "[[RELIGION:ไม่มี]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "note": "holding no religion counts"
+    },
+    {
+      "id": "rel-ctx-answer-sasana-phut",
+      "text": "ศาสนา[[RELIGION:พุทธ]]ครับ",
+      "context": "ขอทราบศาสนาด้วยค่ะ"
+    },
+    {
+      "id": "rel-ctx-answer-bare-phut-khrap",
+      "text": "[[RELIGION:พุทธ]]ครับ",
+      "context": "ขอทราบศาสนาด้วยค่ะ"
+    },
+    {
+      "id": "rel-ctx-answer-en-question",
+      "text": "[[RELIGION:Buddhist]]",
+      "context": "What is your religion?"
+    },
+    {
+      "id": "rel-ctx-answer-two-people",
+      "text": "[[RELIGION:พุทธ]] ส่วนสามี[[RELIGION:อิสลาม]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "rel-ctx-mother-question",
+      "text": "[[RELIGION:คริสต์]]ค่ะ",
+      "context": "คุณแม่นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "rel-ctx-answer-nap-thue-prefix",
+      "text": "นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "context": "ศาสนาอะไรครับ"
+    },
+    {
+      "id": "rel-ctx-answer-islam-in-sentence",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "rel-ctx-answer-catholic",
+      "text": "[[RELIGION:คาทอลิก]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    { "id": "rel-ctx-answer-sikh", "text": "[[RELIGION:ซิกข์]]ครับ", "context": "นับถือศาสนาอะไรคะ" },
+    {
+      "id": "rel-ctx-answer-ellipsis",
+      "text": "อ๋อ... [[RELIGION:พุทธ]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "rel-ctx-answer-emoji",
+      "text": "[[RELIGION:อิสลาม]]ค่ะ 🙏",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "rel-ctx-answer-bot-english-ask-th-reply",
+      "text": "[[RELIGION:พุทธ]]",
+      "context": "Please tell us your religion for the registration form."
+    },
+    {
+      "id": "rel-ctx-answer-menu-ask",
+      "text": "[[RELIGION:อิสลาม]]ค่ะ",
+      "context": "ลูกค้านับถือศาสนาอะไรคะ จะได้จัดเมนูให้ถูกต้อง"
+    },
+    {
+      "id": "rel-ctx-irrelevant-bare-phut-place",
+      "text": "พุทธมณฑลสาย 4 ค่ะ",
+      "context": "จัดส่งที่ไหนคะ",
+      "note": "place name answering an address question"
+    },
+    {
+      "id": "rel-ctx-irrelevant-bare-word-phut",
+      "text": "วันพุธค่ะ",
+      "context": "สะดวกรับของวันไหนคะ",
+      "note": "Wednesday, not Buddhism"
+    },
+    {
+      "id": "rel-ctx-bare-christmas",
+      "text": "คริสต์มาสค่ะ",
+      "context": "อยากได้ของขวัญสำหรับเทศกาลไหนคะ"
+    },
+    {
+      "id": "rel-ctx-answer-name-field",
+      "text": "คริสตี้ค่ะ",
+      "context": "ขอชื่อเล่นด้วยค่ะ",
+      "note": "a nickname that starts like คริส"
+    },
+    {
+      "id": "rel-ctx-bare-islam-bank",
+      "text": "อิสลามค่ะ",
+      "context": "จะเปิดบัญชีกับธนาคารไหนคะ",
+      "note": "answers a bank question; arguably the bank, not the person; may be ambiguous"
+    },
+    {
+      "id": "rel-form-json-religion-phut",
+      "text": "{\"religion\": \"[[RELIGION:พุทธ]]\", \"age\": 30}"
+    },
+    { "id": "rel-form-json-thai-key", "text": "{\"ศาสนา\":\"[[RELIGION:อิสลาม]]\"}" },
+    { "id": "rel-form-colon-thai", "text": "ศาสนา: [[RELIGION:คริสต์]]" },
+    { "id": "rel-form-equals-en", "text": "religion=[[RELIGION:Buddhism]]" },
+    { "id": "rel-form-colon-en", "text": "Religion: [[RELIGION:Islam]]" },
+    {
+      "id": "rel-form-json-none-th",
+      "text": "{\"religion\":\"[[RELIGION:ไม่มี]]\"}",
+      "note": "README: 'ไม่มี' is religion in a religion field"
+    },
+    {
+      "id": "rel-form-json-none-en",
+      "text": "{\"religion\":\"[[RELIGION:none]]\"}",
+      "note": "same, English"
+    },
+    {
+      "id": "rel-form-json-dash",
+      "text": "{\"religion\":\"-\"}",
+      "note": "README: '-' reported at 0.6, not hidden"
+    },
+    {
+      "id": "rel-form-json-unspecified",
+      "text": "{\"religion\":\"ไม่ระบุ\"}",
+      "note": "README: 'ไม่ระบุ' reported at 0.6, not hidden"
+    },
+    { "id": "rel-form-multiline-sasana", "text": "ชื่อเล่น: ฝน\nศาสนา: [[RELIGION:อิสลาม]]\nอาชีพ: ครู" },
+    { "id": "rel-form-html-input", "text": "<input name=\"religion\" value=\"[[RELIGION:พุทธ]]\">" },
+    { "id": "rel-form-quoted-colon-en", "text": "religion: \"[[RELIGION:Christian]]\"" },
+    {
+      "id": "rel-form-csv",
+      "text": "id,religion\n1,[[RELIGION:Buddhist]]",
+      "note": "CSV is not promised by the README (health says tables/CSV are missed)"
+    },
+    {
+      "id": "rel-form-nested-json",
+      "text": "{\"user\":{\"profile\":{\"religion\":\"[[RELIGION:ซิกข์]]\"}}}"
+    },
+    { "id": "rel-form-id-card-style", "text": "เชื้อชาติ: ไทย สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]" },
+    {
+      "id": "rel-form-id-card-no-colon",
+      "text": "เชื้อชาติ ไทย สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]",
+      "note": "OCR of the Thai ID card, no colons"
+    },
+    { "id": "rel-form-json-thai-key-spaced", "text": "{ \"ศาสนา\" : \"[[RELIGION:คริสต์]]\" }" },
+    { "id": "rel-form-key-religion-th-english-value", "text": "ศาสนา: [[RELIGION:Muslim]]" },
+    { "id": "rel-form-key-single-quote", "text": "{'religion': '[[RELIGION:Hindu]]'}" },
+    { "id": "rel-form-uppercase-key", "text": "RELIGION: [[RELIGION:ISLAM]]" },
+    {
+      "id": "rel-form-url-query",
+      "text": "https://form.example.co.th/reg?name=a&religion=[[RELIGION:buddhism]]&age=30",
+      "note": "query key"
+    },
+    {
+      "id": "rel-form-decoy-offered-list",
+      "text": "{\"religions_offered\":[\"Buddhism\",\"Islam\",\"Christianity\"]}",
+      "note": "a list of options, not one person's value; key is not exactly 'religion'"
+    },
+    { "id": "rel-form-decoy-product-json", "text": "{\"product\":\"พระพุทธรูป\",\"price\":500}" },
+    {
+      "id": "rel-form-decoy-religion-class-field",
+      "text": "{\"class\":\"วิชาศาสนา\",\"room\":\"B204\"}"
+    },
+    {
+      "id": "rel-form-decoy-prayer-room-floor",
+      "text": "{\"facility\":\"ห้องละหมาด\",\"floor\":3}"
+    },
+    { "id": "rel-form-empty-religion-value", "text": "{\"religion\":\"\"}", "note": "empty field" },
+    { "id": "rel-form-null-religion-value", "text": "{\"religion\":null}", "note": "null field" }
+  ]
+}

@@ -27,7 +27,7 @@
 //
 // Scoring follows D5: a value found only in part is a miss.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { HEALTH_LEXICON } from '../../packages/core/dist/data/index.js'
+import { HEALTH_LEXICON, RELIGION_LEXICON } from '../../packages/core/dist/data/index.js'
 import * as core from '../../packages/core/dist/index.js'
 
 const here = (p) => new URL(p, import.meta.url)
@@ -49,10 +49,12 @@ const MEASURED = [
   'DATE_OF_BIRTH',
   'PASSPORT',
   // Section 26. Where a condition's name ends is a judgement call (มะเร็ง or
-  // มะเร็งปอด), so a HEALTH finding that overlaps the marked words counts as
-  // found; a different span is listed, not failed.
+  // มะเร็งปอด), so a finding that overlaps the marked words counts as found;
+  // a different span is listed, not failed.
   'HEALTH',
+  'RELIGION',
 ]
+const SECTION_26 = new Set(['HEALTH', 'RELIGION'])
 const THRESHOLD = 0.95
 
 const policy = core.definePolicy({
@@ -64,7 +66,11 @@ const policy = core.definePolicy({
 })
 const guard = core.createGuard({
   policy,
-  detectors: [...core.BUILTIN_DETECTORS, core.createSensitiveDetector(HEALTH_LEXICON)],
+  detectors: [
+    ...core.BUILTIN_DETECTORS,
+    core.createSensitiveDetector(HEALTH_LEXICON),
+    core.createSensitiveDetector(RELIGION_LEXICON),
+  ],
   onAudit: () => {},
 })
 
@@ -115,7 +121,7 @@ function judge(c) {
       tally(g.kind).found++
       continue
     }
-    if (g.kind === 'HEALTH' && same.length > 0) {
+    if (SECTION_26.has(g.kind) && same.length > 0) {
       tally(g.kind).found++
       spans.push({ value, got: same.map((p) => text.slice(p.start, p.end)).join(' | ') })
       continue
@@ -197,7 +203,7 @@ const lines = [
 ]
 const spanNotes = results.flatMap((r) => (r.spans ?? []).map((s) => ({ id: r.id, ...s })))
 if (spanNotes.length > 0) {
-  lines.push(`HEALTH found with a different span: ${spanNotes.length}`, '')
+  lines.push(`Section 26 found with a different span: ${spanNotes.length}`, '')
   if (DETAIL)
     for (const s of spanNotes)
       lines.push(`- ${s.id}: marked ${JSON.stringify(s.value)} → found ${JSON.stringify(s.got)}`)

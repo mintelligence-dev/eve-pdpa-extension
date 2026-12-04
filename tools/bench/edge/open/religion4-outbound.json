@@ -1,0 +1,119 @@
+{
+  "cases": [
+    {
+      "id": "r4-out-bot-recap-self-christian-booking",
+      "text": "รับทราบค่ะ คุณเป็น[[RELIGION:คริสต์]] เราจะไม่จัดกิจกรรมของทัวร์ช่วงเช้าวันอาทิตย์นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-recap-husband-muslim",
+      "text": "ขอบคุณค่ะ สามีของคุณเป็น[[RELIGION:มุสลิม]] เราจะเตรียมอาหารฮาลาลและห้องละหมาดให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-handoff-note-buddhist",
+      "text": "ส่งต่อเจ้าหน้าที่: ลูกค้านับถือ[[RELIGION:ศาสนาพุทธ]] ต้องการจัดชุดสังฆทานพร้อมการ์ดอวยพร",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-en-note-hindu",
+      "text": "Agent note: guest is [[RELIGION:Hindu]], no beef or pork on the banquet menu.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-profile-saved",
+      "text": "บันทึกข้อมูลสมาชิกแล้วค่ะ ชื่อ มณี ศาสนา: [[RELIGION:พุทธ]] วันเกิด: ยังไม่ระบุ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-confirm-ordination-leave",
+      "text": "ฝ่ายบุคคลอนุมัติการลา[[RELIGION:อุปสมบท]]ของคุณสมศักดิ์แล้ว ตั้งแต่ 1 ถึง 15 ธ.ค. ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-quote-user-words",
+      "text": "ตามที่คุณบอกว่า \"หนูเป็น[[RELIGION:มุสลิม]]\" ทางร้านจะแจ้งครัวไม่ใส่หมูและเบคอนนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-no-belief-note",
+      "text": "รับทราบค่ะ คุณ[[RELIGION:ไม่มีศาสนา]] เราจะไม่ส่งคำเชิญเข้าร่วมพิธีทางศาสนานะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-mother-christian-funeral",
+      "text": "ขออนุญาตยืนยันรายละเอียดงานศพนะคะ คุณแม่ของท่านนับถือ[[RELIGION:ศาสนาคริสต์]] พิธีจะจัดที่โบสถ์เวลา 10.00 น.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-bot-guess-from-name",
+      "text": "จากชื่อ อาจจะเป็นมุสลิมหรือเปล่าคะ ขอยืนยันก่อนเตรียมเมนูนะคะ",
+      "boundary": "outbound",
+      "note": "guess from a name; supposed, unmarked"
+    },
+    {
+      "id": "r4-out-gen-ask-religion-for-food",
+      "text": "หากท่านต้องการอาหารตามความเชื่อทางศาสนา กรุณาแจ้งล่วงหน้า 24 ชั่วโมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-privacy-religion",
+      "text": "เราจะไม่เก็บข้อมูลศาสนาของท่านโดยไม่ได้รับความยินยอมค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-closed-makha",
+      "text": "วันมาฆบูชา ร้านปิดทำการ และเปิดตามปกติวันถัดไปค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-eid-greeting-shop",
+      "text": "ขอส่งความสุขในเทศกาลอีดอัลอัฎฮา ร้านเปิดตามเวลาปกติค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-christmas-eve-hours",
+      "text": "คริสต์มาสอีฟเปิดถึงเที่ยงคืนค่ะ มีเมนูพิเศษสำหรับทุกท่าน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-halal-certificate",
+      "text": "ร้านของเรามีใบรับรองฮาลาลหมายเลข 1234 ตรวจสอบได้ที่หน้าร้านค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-amulet-promo",
+      "text": "เหรียญหลวงพ่อรุ่นใหม่เปิดจอง เหลือ 20 เหรียญ ส่งฟรีค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-mosque-directions",
+      "text": "มัสยิดกลางอยู่ใกล้ตลาด เดินจากร้านประมาณ 400 เมตรค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r4-out-gen-bot-teaches-ramadan",
+      "text": "รอมฎอนเป็นเดือนที่ชาวมุสลิมถือศีลอดตั้งแต่รุ่งอรุณจนพระอาทิตย์ตกดิน เป็นหนึ่งในหลัก 5 ประการของอิสลามค่ะ",
+      "boundary": "outbound",
+      "note": "teaching about a group"
+    },
+    {
+      "id": "r4-out-gen-bot-teaches-merit",
+      "text": "การทำบุญตักบาตรเป็นประเพณีของชาวพุทธ ทำได้ทุกเช้าที่วัดหรือบริเวณที่พระสงฆ์เดินบิณฑบาตค่ะ",
+      "boundary": "outbound",
+      "note": "teaching about a group"
+    },
+    {
+      "id": "r4-out-gen-quiz-religion-question",
+      "text": "ท่านนับถือศาสนาพุทธใช่ไหมคะ",
+      "boundary": "outbound",
+      "note": "question, README 0.6"
+    },
+    {
+      "id": "r4-out-gen-no-record-religion",
+      "text": "ในระบบยังไม่มีข้อมูลศาสนาของท่านค่ะ",
+      "boundary": "outbound",
+      "note": "no record"
+    }
+  ]
+}

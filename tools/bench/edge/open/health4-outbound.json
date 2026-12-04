@@ -1,0 +1,110 @@
+{
+  "cases": [
+    {
+      "id": "h4-out-bot-recap-husband-stroke",
+      "text": "ขอบคุณที่แจ้งค่ะ สามีของคุณเป็น[[HEALTH:อัมพาต]] เราจะแนะนำแพ็กเกจพยาบาลดูแลที่บ้านให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-recap-self-anxiety",
+      "text": "ทราบแล้วค่ะ คุณเป็น[[HEALTH:โรควิตกกังวล]] ทางเราจะจัดห้องเงียบให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-agent-handoff-hiv",
+      "text": "ส่งต่อเจ้าหน้าที่ประกัน: ผู้เอาประกันแจ้งว่าตนเป็น[[HEALTH:เอชไอวี]] กรุณาขอเอกสารจากแพทย์เพิ่ม",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-en-handoff-bipolar",
+      "text": "Handoff: user said they have [[HEALTH:bipolar disorder]] and prefer text over calls.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-profile-line-blood",
+      "text": "บันทึกข้อมูลแล้วค่ะ ชื่อ ปิยะ หมู่เลือด: [[HEALTH:O]] ผู้ติดต่อฉุกเฉิน: มารดา",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-reminder-dialysis-slot",
+      "text": "คุณประยุทธ์ นัด[[HEALTH:ฟอกไต]]รอบเช้าพรุ่งนี้ 6.30 น. เตียง 4 ค่ะ",
+      "boundary": "outbound",
+      "note": "treatment with a named person, README: read; marked ฟอกไต"
+    },
+    {
+      "id": "h4-out-bot-appointment-oncology",
+      "text": "ยืนยันนัดของคุณสุกัญญา พบแพทย์เพื่อติดตามผล[[HEALTH:มะเร็งเต้านม]] วันที่ 14 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-room-service-diet-ckd",
+      "text": "ห้อง 806 ผู้เข้าพักเป็น[[HEALTH:โรคไตเรื้อรัง]] กรุณาเตรียมอาหารโซเดียมต่ำค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-school-line-ocd",
+      "text": "ครูรับทราบค่ะ ว่าน้องภูเป็น[[HEALTH:โรคย้ำคิดย้ำทำ]] จะไม่เร่งงานเด็กนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-bot-lab-sms-pregnancy-positive",
+      "text": "ผลตรวจครรภ์ของคุณมะลิ: [[HEALTH:ตั้งครรภ์]] กรุณานัดฝากครรภ์ที่แผนกสูติค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-gen-clinic-hours",
+      "text": "คลินิกเบาหวานและต่อมไร้ท่อเปิดทุกวันจันทร์ถึงพฤหัสบดี 8.00-15.00 น. ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-gen-diabetes-diet-tips",
+      "text": "ผู้ป่วยเบาหวานควรแบ่งมื้ออาหารเป็นมื้อเล็กๆ หลายมื้อ และเลือกคาร์บเชิงซ้อนค่ะ",
+      "boundary": "outbound",
+      "note": "group advice"
+    },
+    {
+      "id": "h4-out-gen-pregnancy-class-ad",
+      "text": "คลาสเตรียมคลอดสำหรับคุณแม่ตั้งครรภ์ ทุกวันเสาร์ 10.00 น. สมัครได้ที่เคาน์เตอร์ค่ะ",
+      "boundary": "outbound",
+      "note": "advert"
+    },
+    {
+      "id": "h4-out-gen-privacy-notice-health",
+      "text": "เราเก็บข้อมูลสุขภาพของท่านด้วยความยินยอม และจะไม่เปิดเผยแก่บุคคลภายนอกค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-gen-ask-condition",
+      "text": "กรุณาแจ้งโรคประจำตัวหรือข้อจำกัดด้านสุขภาพ เพื่อให้เราดูแลได้เหมาะสมนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-gen-medicine-leaflet-statin",
+      "text": "ยากลุ่มสแตตินใช้ลดไขมันในเลือดสำหรับผู้ที่มีไขมันสูง รับประทานตอนเย็นหลังอาหารค่ะ",
+      "boundary": "outbound",
+      "note": "leaflet, README: sometimes flagged"
+    },
+    {
+      "id": "h4-out-gen-emergency-numbers",
+      "text": "กรณีฉุกเฉินทางการแพทย์ โทร 1669 ตลอด 24 ชั่วโมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h4-out-gen-quiz-question-hiv",
+      "text": "คุณเคยตรวจเอชไอวีหรือไม่คะ",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "h4-out-gen-no-record-condition",
+      "text": "ไม่พบประวัติโรคประจำตัวของท่านในระบบค่ะ",
+      "boundary": "outbound",
+      "note": "no record"
+    },
+    {
+      "id": "h4-out-gen-wishes",
+      "text": "ขอให้คุณสุขภาพแข็งแรง ไม่เจ็บไม่ป่วยตลอดปีนะคะ",
+      "boundary": "outbound"
+    }
+  ]
+}

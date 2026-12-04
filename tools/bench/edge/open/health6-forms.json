@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "id": "h6-fm-json-pt-problem-list",
+      "text": "{\"hn\":\"22914\",\"problem_list\":[\"[[HEALTH:atrial fibrillation]]\",\"[[HEALTH:CKD stage 3]]\"],\"ward\":\"4B\"}"
+    },
+    {
+      "id": "h6-fm-json-th-medical-condition",
+      "text": "{\"ผู้เข้าพัก\":\"2210\",\"ข้อมูลสุขภาพ\":\"[[HEALTH:โรคหัวใจเต้นผิดปกติ]]\"}"
+    },
+    {
+      "id": "h6-fm-json-camp-medication",
+      "text": "{\"camper\":\"C-8\",\"health\":{\"chronic\":\"[[HEALTH:ลมชัก]]\",\"allergy\":\"[[HEALTH:ยาแอสไพริน]]\"}}"
+    },
+    {
+      "id": "h6-fm-json-hr-accommodation",
+      "text": "{\"emp\":\"E-310\",\"accommodation_reason\":\"[[HEALTH:ภาวะซึมเศร้าและวิตกกังวล]]\"}"
+    },
+    {
+      "id": "h6-fm-json-chat-log-msg",
+      "text": "{\"from\":\"cust\",\"msg\":\"ลูกสาวผมเป็น[[HEALTH:โรคหัวใจรูมาติก]]ครับ\",\"ts\":1730000000}"
+    },
+    {
+      "id": "h6-fm-json-no-chronic",
+      "text": "{\"chronic_disease\":\"[[HEALTH:none]]\",\"smoker\":false}",
+      "note": "a health field is health whatever it says"
+    },
+    {
+      "id": "h6-fm-csv-th-clinic-queue",
+      "text": "คิว,ชื่อ,อาการ\n21,คุณสมพร,[[HEALTH:ปวดเต้านมและพบก้อน]]\n22,คุณวิทย์,[[HEALTH:เบาหวานเท้าชา]]"
+    },
+    {
+      "id": "h6-fm-csv-en-insurance-claims",
+      "text": "claim,age,dx\nC1,52,[[HEALTH:type 2 diabetes mellitus]]\nC2,37,[[HEALTH:major depressive disorder]]"
+    },
+    {
+      "id": "h6-fm-csv-school-nurse-log",
+      "text": "date,student,condition\n2026-11-03,ป.5/2 ต้นข้าว,[[HEALTH:ลมชัก]]\n2026-11-04,ม.1/1 ภูผา,[[HEALTH:หอบหืด]]"
+    },
+    {
+      "id": "h6-fm-table-md-ward-round",
+      "text": "| bed | pt | issue |\n|---|---|---|\n| 1 | K.Somying | [[HEALTH:pneumonia with COPD]] |\n| 2 | K.Prasert | [[HEALTH:ischemic stroke]] |"
+    },
+    {
+      "id": "h6-fm-log-ehr-sync-allergy",
+      "text": "2026-11-30 08:20:44 INFO ehr.patient hn=44102 allergy=[[HEALTH:penicillin]] diagnosis=[[HEALTH:pulmonary embolism]]"
+    },
+    {
+      "id": "h6-fm-log-nginx-referer-query",
+      "text": "10.0.4.7 - - [30/Nov/2026] \"GET /apply?name=A&health=[[HEALTH:hepatitis_b]] HTTP/1.1\" 200 512"
+    },
+    {
+      "id": "h6-fm-yaml-employee-health",
+      "text": "employee:\n  id: 5521\n  chronic_conditions:\n    - [[HEALTH:เบาหวาน]]\n    - [[HEALTH:ความดันสูง]]"
+    },
+    {
+      "id": "h6-fm-xml-hl7-like",
+      "text": "<dx><code>E11</code><description>[[HEALTH:type 2 diabetes]]</description></dx>"
+    },
+    {
+      "id": "h6-fm-sql-condition-update",
+      "text": "UPDATE staff SET medical_note = '[[HEALTH:ตั้งครรภ์]] 20 สัปดาห์' WHERE id = 91;"
+    },
+    {
+      "id": "h6-fm-form-th-registration-card",
+      "text": "บัตรประวัติผู้ป่วย\nชื่อ: นางมะลิ\nโรคประจำตัว: [[HEALTH:โรคไตเรื้อรัง]]\nแพ้ยา: [[HEALTH:ไม่มี]]"
+    },
+    {
+      "id": "h6-fm-form-en-gym-par-q",
+      "text": "Name: T. Brown\nMedical conditions: [[HEALTH:high cholesterol]], [[HEALTH:sleep apnoea]]\nDate: 2026-11-10"
+    },
+    {
+      "id": "h6-fm-form-dash-list-notes",
+      "text": "สรุปลูกค้า: คุณวรา อายุ 58 - โรคประจำตัว: [[HEALTH:มะเร็งเต้านม]] - ต้องการอาหารเสริม"
+    },
+    {
+      "id": "h6-fm-form-line-oa-export-tabbed",
+      "text": "2026-11-12 09:01\tcust_88\tพ่อผม[[HEALTH:สมองเสื่อม]]ครับ ขอบริการดูแลที่บ้าน"
+    },
+    {
+      "id": "h6-fm-form-pipe-case-file",
+      "text": "case 1180 | จังหวัดนนทบุรี | ผู้ร้อง: ป่วย[[HEALTH:ติดเตียง]] | สถานะ: รอตรวจสอบ",
+      "note": "bedridden; span may differ"
+    },
+    {
+      "id": "h6-fm-form-env-style-health-note",
+      "text": "HEALTH_NOTE=\"ผู้ใช้แจ้งว่า[[HEALTH:ตาบอดสี]] ปรับธีมสีแล้ว\""
+    },
+    {
+      "id": "h6-fm-form-quoted-csv-multiple",
+      "text": "\"member\",\"health_notes\"\n\"M-90\",\"[[HEALTH:กระดูกสันหลังคด]]; [[HEALTH:ข้อเข่าเสื่อม]]\""
+    },
+    {
+      "id": "h6-fm-form-xlsx-paste-header-diseases",
+      "text": "ลำดับ\tชื่อ\tโรคที่เป็น\n1\tสมศรี\t[[HEALTH:โรคเบาหวาน]]\n2\tสมปอง\t[[HEALTH:โรคไต]]"
+    },
+    {
+      "id": "h6-fm-form-json-array-health-flags",
+      "text": "{\"flags\":[\"vip\",\"[[HEALTH:pregnant]]\",\"late_pay\"]}",
+      "note": "flag inside array not under a health key; may be missed"
+    },
+    {
+      "id": "h6-fm-form-ndjson-two-lines",
+      "text": "{\"u\":1,\"dx\":\"[[HEALTH:ภาวะหัวใจล้มเหลว]]\"}\n{\"u\":2,\"dx\":\"[[HEALTH:โรคตับแข็ง]]\"}"
+    },
+    {
+      "id": "h6-fm-form-url-encoded",
+      "text": "name=ปรีชา&age=47&disease=[[HEALTH:ความดันโลหิตสูง]]&submit=1"
+    },
+    {
+      "id": "h6-fm-neg-json-product",
+      "text": "{\"sku\":\"VT-02\",\"name\":\"วิตามินรวม\",\"price\":350,\"stock\":120}"
+    },
+    { "id": "h6-fm-neg-json-empty-condition", "text": "{\"condition\":\"\",\"id\":9}" },
+    {
+      "id": "h6-fm-neg-csv-appointments",
+      "text": "slot,dept,doctor\n09:00,อายุรกรรม,นพ.ชาติ\n10:00,กุมารเวช,พญ.ใจ"
+    },
+    {
+      "id": "h6-fm-neg-log-healthcheck",
+      "text": "2026-11-30 08:21:00 INFO health.probe status=ok latency=14ms"
+    },
+    {
+      "id": "h6-fm-neg-yaml-config-disease-name-key",
+      "text": "feature_flags:\n  show_diabetes_article: true\n  show_cancer_banner: false"
+    },
+    {
+      "id": "h6-fm-neg-sql-select-articles",
+      "text": "SELECT title FROM articles WHERE category = 'โรคหัวใจ' ORDER BY date DESC;"
+    },
+    {
+      "id": "h6-fm-neg-form-labels-only",
+      "text": "โรคประจำตัว: __________  แพ้ยา: __________  ผู้ติดต่อฉุกเฉิน: __________"
+    },
+    {
+      "id": "h6-fm-neg-html-nav-label",
+      "text": "<a href=\"/health\">สุขภาพ</a> <a href=\"/clinic\">คลินิก</a> <a href=\"/news\">ข่าว</a>"
+    },
+    { "id": "h6-fm-neg-csv-sick-leave-numbers", "text": "emp,sick_leave_days\nE1,4\nE2,0\nE3,1" },
+    {
+      "id": "h6-fm-neg-md-article-toc",
+      "text": "# สารบัญ\n1. โรคความดันโลหิตสูงคืออะไร\n2. วิธีป้องกัน\n3. เมื่อไรควรพบแพทย์"
+    }
+  ]
+}

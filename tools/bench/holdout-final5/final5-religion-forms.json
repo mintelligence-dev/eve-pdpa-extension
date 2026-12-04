@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "id": "final5-rf-json-student-religion-th",
+      "text": "{\"student\":\"S-2210\",\"religion\":\"[[RELIGION:อิสลาม]]\",\"class\":\"ม.2/4\"}"
+    },
+    {
+      "id": "final5-rf-json-thai-key-religion-none",
+      "text": "{\"ชื่อ\":\"ด.ญ.แก้ว\",\"ศาสนา\":\"[[RELIGION:ไม่มี]]\"}",
+      "note": "a religion field is religion whatever it says"
+    },
+    {
+      "id": "final5-rf-json-hr-profile-en",
+      "text": "{\"employee\":\"E-77\",\"religion\":\"[[RELIGION:Christianity]]\",\"nationality\":\"Thai\"}"
+    },
+    {
+      "id": "final5-rf-csv-roster-religion-column",
+      "text": "เลขที่,ชื่อ,ศาสนา\n1,ด.ช.เมฆ,[[RELIGION:พุทธ]]\n2,ด.ญ.ลม,[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "final5-rf-csv-en-hotel-guests",
+      "text": "guest_id,country,religion\n810,TH,[[RELIGION:Buddhism]]\n811,MY,[[RELIGION:Islam]]"
+    },
+    {
+      "id": "final5-rf-form-th-application",
+      "text": "ใบสมัครงาน\nชื่อ: นายกิตติ\nศาสนา: [[RELIGION:พุทธ]]\nสถานภาพ: โสด"
+    },
+    {
+      "id": "final5-rf-form-yaml-profile",
+      "text": "applicant:\n  name: Somsri\n  religion: [[RELIGION:ฮินดู]]\n  province: Phuket"
+    },
+    {
+      "id": "final5-rf-log-crm-note-text",
+      "text": "[crm] cust=2290 note=\"ลูกค้าเป็น[[RELIGION:มุสลิม]] งดเมนูหมู\" status=saved"
+    },
+    {
+      "id": "final5-rf-xml-passenger-meal-pref",
+      "text": "<pax id=\"3\"><religion>[[RELIGION:Sikh]]</religion><meal>vegetarian</meal></pax>"
+    },
+    {
+      "id": "final5-rf-sql-update-religion",
+      "text": "UPDATE members SET religion = '[[RELIGION:คริสต์]]' WHERE member_id = 4108;"
+    },
+    {
+      "id": "final5-rf-neg-json-religion-dash",
+      "text": "{\"ศาสนา\":\"-\",\"ชั้น\":\"ป.5\"}",
+      "note": "'-' reported at 0.6 only, so not found at default"
+    },
+    {
+      "id": "final5-rf-neg-json-order",
+      "text": "{\"order\":\"B-5521\",\"item\":\"ธูปหอม\",\"qty\":3}"
+    },
+    {
+      "id": "final5-rf-neg-csv-temple-trip-prices",
+      "text": "tour,place,price\nT1,วัดอรุณ,350\nT2,วัดไชยวัฒนาราม,420"
+    },
+    {
+      "id": "final5-rf-neg-log-error-prayer-module",
+      "text": "2026-11-29T10:00:03Z WARN prayer_times.fetch timeout api=aladhan retry=2"
+    },
+    {
+      "id": "final5-rf-neg-form-blank-religion",
+      "text": "ชื่อ: ______  ศาสนา: ______  วันเกิด: ______"
+    },
+    { "id": "final5-rf-neg-query-search", "text": "/search?q=ชุดละหมาด&sort=price&page=2" },
+    {
+      "id": "final5-rf-neg-markdown-faq",
+      "text": "## วันหยุดตามประเพณี\n- วันมาฆบูชา\n- วันอาสาฬหบูชา\n- วันเข้าพรรษา"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "cases": [
+    {
+      "id": "final2-r-form-sql-insert-religion-buddhism",
+      "text": "INSERT INTO members (name, religion) VALUES ('Mali', '[[RELIGION:Buddhism]]');"
+    },
+    {
+      "id": "final2-r-form-ndjson-two-religions",
+      "text": "{\"id\":1,\"religion\":\"[[RELIGION:Islam]]\"}\n{\"id\":2,\"religion\":\"[[RELIGION:Christianity]]\"}"
+    },
+    {
+      "id": "final2-r-form-ini-religion-buddhism",
+      "text": "[guest]\nname=Lee\nreligion=[[RELIGION:Buddhism]]"
+    },
+    {
+      "id": "final2-r-form-toml-religion-hinduism",
+      "text": "religion = \"[[RELIGION:Hinduism]]\""
+    },
+    {
+      "id": "final2-r-form-html-th-td-sasana",
+      "text": "<tr><th>ศาสนา</th><td>[[RELIGION:พุทธ]]</td></tr>"
+    },
+    {
+      "id": "final2-r-form-html-input-thai-name-islam",
+      "text": "<input type=\"text\" id=\"sasana\" name=\"ศาสนา\" value=\"[[RELIGION:อิสลาม]]\">"
+    },
+    {
+      "id": "final2-r-form-xml-attr-religion-sikh",
+      "text": "<member name=\"Lee\" religion=\"[[RELIGION:Sikh]]\"/>"
+    },
+    {
+      "id": "final2-r-form-graphql-religion-muslim",
+      "text": "mutation { addGuest(name: \"Mali\", religion: \"[[RELIGION:Muslim]]\") { id } }"
+    },
+    {
+      "id": "final2-r-form-curl-d-religion-buddhist",
+      "text": "curl -d 'name=Somchai&religion=[[RELIGION:Buddhist]]' https://api.example.co.th/reg"
+    },
+    {
+      "id": "final2-r-form-log-checkin-religion-phut",
+      "text": "INFO checkin: guest=77 religion=\"[[RELIGION:พุทธ]]\" room=305"
+    },
+    {
+      "id": "final2-r-form-md-list-religion-islam",
+      "text": "- ชื่อ: สมหมาย\n- ศาสนา: [[RELIGION:อิสลาม]]\n- ห้อง: 12"
+    },
+    {
+      "id": "final2-r-form-excel-paste-two-rows",
+      "text": "ลำดับ\tชื่อ\tศาสนา\n1\tนางสุนีย์\t[[RELIGION:พุทธ]]\n2\tนายประสิทธิ์\t[[RELIGION:คริสต์]]"
+    },
+    {
+      "id": "final2-r-form-csv-semicolon-religion-muslim",
+      "text": "name;religion;room\nSomying;[[RELIGION:Muslim]];204"
+    },
+    {
+      "id": "final2-r-form-csv-th-header-hindu",
+      "text": "รหัส,ชื่อ,ศาสนา\n007,สมหญิง,[[RELIGION:ฮินดู]]"
+    },
+    {
+      "id": "final2-r-form-query-member-religion-christian",
+      "text": "?member=77&religion=[[RELIGION:christian]]"
+    },
+    { "id": "final2-r-form-query-thai-key-sasana", "text": "name=a&ศาสนา=[[RELIGION:พุทธ]]" },
+    { "id": "final2-r-form-kv-no-space-religion", "text": "religion:[[RELIGION:Buddhist]]" },
+    { "id": "final2-r-form-kv-equals-spaced-sasana", "text": "ศาสนา = [[RELIGION:คริสต์]]" },
+    {
+      "id": "final2-r-form-vcard-note-muslim-halal",
+      "text": "NOTE:ลูกค้าเป็น[[RELIGION:มุสลิม]] ขอเมนูฮาลาล"
+    },
+    {
+      "id": "final2-r-form-gform-en-religion-answer",
+      "text": "Q3. What is your religion? A: [[RELIGION:Buddhism]]"
+    },
+    {
+      "id": "final2-r-form-gform-th-religion-answer",
+      "text": "คำถาม: ศาสนาของคุณ — คำตอบ: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "final2-r-form-fb-export-self-islam",
+      "text": "สมชาย ใจดี: ผมนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ"
+    },
+    {
+      "id": "final2-r-form-fb-export-en-christian-by-the-way",
+      "text": "Mali K. (Mar 3, 10:20 AM): I'm [[RELIGION:Christian]], by the way"
+    },
+    {
+      "id": "final2-r-form-line-export-husband-buddhist",
+      "text": "10:05 สมศรี สามีเป็น[[RELIGION:พุทธ]]ค่ะ"
+    },
+    {
+      "id": "final2-r-form-telegram-wife-muslim",
+      "text": "[03.04.2026 10:05:11] Somchai: my wife is [[RELIGION:Muslim]]"
+    },
+    {
+      "id": "final2-r-form-widget-json-child-christian",
+      "text": "{\"sender\":\"visitor\",\"message\":\"ลูกเป็น[[RELIGION:คริสต์]]ค่ะ\"}"
+    },
+    { "id": "final2-r-form-bot-slot-religion-islam", "text": "slot[religion]=[[RELIGION:Islam]]" },
+    {
+      "id": "final2-r-form-bot-entity-religion-buddhism",
+      "text": "intent=register; entity.religion=[[RELIGION:Buddhism]]"
+    },
+    {
+      "id": "final2-r-form-json-nested-thai-key-phut",
+      "text": "{\"customer\":{\"details\":{\"ศาสนา\":\"[[RELIGION:พุทธ]]\"}}}"
+    },
+    {
+      "id": "final2-r-form-ctx-answer-muslim-bare-en",
+      "text": "[[RELIGION:Muslim]]",
+      "context": "ลูกค้านับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "final2-r-form-ctx-answer-sikh-en-question",
+      "text": "[[RELIGION:ซิกข์]]ค่ะ",
+      "context": "Your religion?"
+    },
+    {
+      "id": "final2-r-form-md-table-th-header-two-rows",
+      "text": "| ชื่อ | ศาสนา |\n|---|---|\n| คุณสมใจ | [[RELIGION:อิสลาม]] |\n| คุณมานะ | [[RELIGION:คริสต์]] |"
+    },
+    {
+      "id": "final2-r-form-yaml-employee-religion-none-grade",
+      "text": "employee:\n  id: E77\n  religion: [[RELIGION:ไม่มี]]\n  grade: B2",
+      "note": "none in a religion field"
+    },
+    {
+      "id": "final2-r-dec-form-sql-menu-halal-rice",
+      "text": "INSERT INTO menu (name) VALUES ('ข้าวหมกไก่[[~FOOD:ฮาลาล]]');",
+      "note": "menu row"
+    },
+    {
+      "id": "final2-r-dec-form-json-religion-empty",
+      "text": "{\"religion\":\"\",\"city\":\"Bangkok\"}",
+      "note": "empty field"
+    },
+    {
+      "id": "final2-r-dec-form-ini-religion-empty",
+      "text": "[guest]\nname=Lee\nreligion=",
+      "note": "empty field"
+    },
+    {
+      "id": "final2-r-dec-form-html-sasana-dash",
+      "text": "<th>ศาสนา</th><td>-</td>",
+      "note": "README: '-' is reported at 0.6, not hidden"
+    },
+    { "id": "final2-r-dec-form-kv-religion-null", "text": "religion=null", "note": "empty" },
+    {
+      "id": "final2-r-dec-form-url-blog-buddhism-meditation",
+      "text": "https://blog.example.com/buddhism-and-meditation-guide",
+      "note": "blog slug"
+    },
+    {
+      "id": "final2-r-dec-form-csv-incense-product",
+      "text": "name,price\nธูปหอมไหว้พระ,45",
+      "note": "product"
+    },
+    {
+      "id": "final2-r-dec-form-bot-info-ramadan-start",
+      "text": "[10:05] บอท: เทศกาลรอมฎอนปีนี้เริ่มวันที่ 18 กุมภาพันธ์ค่ะ",
+      "boundary": "outbound",
+      "note": "festival information"
+    },
+    {
+      "id": "final2-r-dec-form-bot-slot-religion-empty",
+      "text": "slot[religion]=",
+      "note": "empty slot"
+    },
+    {
+      "id": "final2-r-dec-form-gform-prefer-not-to-say",
+      "text": "Q3. What is your religion? A: prefer not to say",
+      "note": "declined to answer"
+    },
+    {
+      "id": "final2-r-dec-form-email-newsletter-christmas-hours",
+      "text": "Subject: Newsletter - Christmas and New Year opening hours",
+      "note": "festival"
+    },
+    {
+      "id": "final2-r-dec-form-json-kathin-event",
+      "text": "{\"event\":\"งานบุญกฐิน\",\"date\":\"2026-11-10\"}",
+      "note": "festival event"
+    },
+    {
+      "id": "final2-r-dec-form-fb-negated-islam-asking-for-friend",
+      "text": "สมชาย ใจดี: ผมไม่ได้นับถือ[[~NEGATED:ศาสนาอิสลาม]]นะครับ ถามแทนเพื่อน",
+      "note": "denial"
+    },
+    {
+      "id": "final2-r-dec-form-fb-question-halal-menu",
+      "text": "Mali K.: Do you have a [[~FOOD:halal]] menu?",
+      "note": "food"
+    },
+    {
+      "id": "final2-r-dec-form-line-export-husband-coming",
+      "text": "10:05 สมศรี: เดี๋ยวสามีมาที่ร้านนะคะ",
+      "note": "no religion stated"
+    },
+    {
+      "id": "final2-r-dec-form-regulation-religion-optional",
+      "text": "ICD: religion field is optional per ministry regulation",
+      "note": "general text"
+    }
+  ]
+}

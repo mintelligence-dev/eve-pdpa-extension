@@ -1,0 +1,113 @@
+{
+  "cases": [
+    { "id": "rel-typo-muslim-long-i", "text": "แม่เป็น[[RELIGION:มุสลีม]]ค่ะ", "note": "misspelt มุสลิม" },
+    { "id": "rel-typo-muslim-r", "text": "ผมเป็น[[RELIGION:มุสริม]]ครับ", "note": "ร for ล" },
+    {
+      "id": "rel-typo-muslim-mustlim",
+      "text": "แฟนผมเป็น[[RELIGION:มัสลิม]]ค่ะ",
+      "note": "misspelt มุสลิม with สระอะ"
+    },
+    {
+      "id": "rel-typo-phut-no-tho",
+      "text": "ผมนับถือศาสนา[[RELIGION:พุธ]]ครับ",
+      "note": "พุธ (Wednesday) written instead of พุทธ; after 'ศาสนา' it means Buddhism"
+    },
+    { "id": "rel-typo-phut-tho-double", "text": "ป้าเป็น[[RELIGION:พุทธธ]]ค่ะ", "note": "double ธ" },
+    { "id": "rel-informal-chris", "text": "หนูเป็น[[RELIGION:คริส]]ค่ะ", "note": "informal for คริสต์" },
+    { "id": "rel-informal-christian-th-spelling", "text": "แม่เป็น[[RELIGION:คริสเตี้ยน]]ค่ะ" },
+    { "id": "rel-informal-chris-no-thanthakhat", "text": "บ้านผมนับถือ[[RELIGION:คริส]]ครับ" },
+    { "id": "rel-spacing-after-sasana", "text": "ผมนับถือ ศาสนา[[RELIGION:พุทธ]] ครับ" },
+    { "id": "rel-spacing-triple", "text": "ผมนับถือศาสนา   [[RELIGION:พุทธ]]ครับ" },
+    { "id": "rel-spacing-newline", "text": "ผมนับถือ\nศาสนา[[RELIGION:อิสลาม]]ครับ" },
+    { "id": "rel-spacing-no-spaces-glued", "text": "ผมเป็น[[RELIGION:มุสลิม]]ผมไม่ทานหมูครับ" },
+    {
+      "id": "rel-south-nap-thue-islam",
+      "text": "ผมถือ[[RELIGION:อิสลาม]]นะหรับ",
+      "note": "southern particle"
+    },
+    {
+      "id": "rel-south-mak-islam",
+      "text": "แหมะเป็น[[RELIGION:อิสลาม]]ค่ะ",
+      "note": "แหมะ = mother in southern Thai"
+    },
+    {
+      "id": "rel-south-chan-islam",
+      "text": "ฉานเป็น[[RELIGION:อิสลาม]]หรอย",
+      "note": "southern first-person"
+    },
+    { "id": "rel-malay-pen-khon-islam", "text": "ผมเป็นคน[[RELIGION:อิสลาม]]ครับ" },
+    {
+      "id": "rel-malay-luk-khao-islam",
+      "text": "ลูกผมเข้า[[RELIGION:อิสลาม]]แล้วครับ",
+      "note": "Malay-influenced wording: เข้าอิสลาม"
+    },
+    {
+      "id": "rel-malay-pen-khon-malayu-ethnic",
+      "text": "ผมเป็นคนมลายูครับ",
+      "note": "ethnicity, not religion"
+    },
+    { "id": "rel-malay-pen-khon-malayu-islam", "text": "ผมเป็นคนมลายู นับถือ[[RELIGION:อิสลาม]]ครับ" },
+    { "id": "rel-informal-khao-muslim", "text": "เค้าเป็น[[RELIGION:มุสลิม]]อ่ะ" },
+    { "id": "rel-informal-pa-christ", "text": "ป๊าเป็น[[RELIGION:คริสต์]]นะ" },
+    { "id": "rel-informal-mami-phut", "text": "หม่ามี้เป็น[[RELIGION:พุทธ]]จ้า" },
+    { "id": "rel-informal-ku-phut", "text": "กูเป็น[[RELIGION:พุทธ]]" },
+    { "id": "rel-typo-pen-spelled-pen", "text": "แม่เปน[[RELIGION:มุสลิม]]ค่ะ", "note": "เปน for เป็น" },
+    { "id": "rel-informal-nap-thue-jaa", "text": "นับถือ[[RELIGION:พุทธ]]จ้าาา" },
+    { "id": "rel-informal-kharubbb", "text": "ผมนับถือศาสนา[[RELIGION:พุทธ]]ครับบบ" },
+    { "id": "rel-informal-khap", "text": "ผมเป็น[[RELIGION:พุทธ]]คับ" },
+    {
+      "id": "rel-informal-fullwidth-muslim",
+      "text": "ผมเป็น[[RELIGION:Ｍｕｓｌｉｍ]]ครับ",
+      "note": "full-width Latin letters; evasion"
+    },
+    { "id": "rel-informal-emoji-after", "text": "แม่เป็น[[RELIGION:มุสลิม]]นะคะ 😊" },
+    {
+      "id": "rel-informal-sasana-islam-no-nap",
+      "text": "ศาสนา[[RELIGION:อิสลาม]]ค่ะ",
+      "note": "short answer with the word ศาสนา"
+    },
+    {
+      "id": "rel-informal-ph-kra-pen-phut",
+      "text": "ผมเป็น[[RELIGION:พุทธศาสนิกชน]]ครับ",
+      "note": "formal word for a Buddhist"
+    },
+    {
+      "id": "rel-informal-kha-sasana",
+      "text": "ข้าพเจ้านับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ",
+      "note": "formal first-person"
+    },
+    {
+      "id": "rel-informal-khon-islam-mak",
+      "text": "บ้านนี้เป็น[[RELIGION:มุสลิม]]ทั้งหมดค่ะ",
+      "note": "household; borderline"
+    },
+    {
+      "id": "rel-informal-muslim-ah",
+      "text": "[[RELIGION:มุสลิม]]ค่ะ แม่ก็[[RELIGION:มุสลิม]]ด้วย",
+      "context": "ลูกค้าเป็นมุสลิมหรือเปล่าคะ"
+    },
+    { "id": "rel-informal-mix-case-islam", "text": "ผมนับถือ[[RELIGION:Islam]]ครับ" },
+    { "id": "rel-informal-wife-th-en-islam", "text": "เมียผมเป็น[[RELIGION:Muslim]]ครับ" },
+    {
+      "id": "rel-typo-khati-christian",
+      "text": "เพื่อนผมเป็น[[RELIGION:คริสต์เตียน]]ครับ",
+      "note": "misspelt คริสเตียน"
+    },
+    {
+      "id": "rel-typo-catholic-th-spelling",
+      "text": "แม่เป็น[[RELIGION:แคทอลิก]]ค่ะ",
+      "note": "alt spelling of คาทอลิก"
+    },
+    {
+      "id": "rel-typo-hindu-spelling",
+      "text": "สามีเป็นฮินดีค่ะ",
+      "note": "ฮินดี is a language (Hindi); likely slip for ฮินดู but ambiguous, so left unmarked"
+    },
+    { "id": "rel-typo-nap-thue-sasana-islam-sa", "text": "ผมนับถือศาสนา[[RELIGION:อิสลาม]]ครับ" },
+    {
+      "id": "rel-typo-islam-spelled-itsalam",
+      "text": "ผมนับถือ[[RELIGION:อิสสลาม]]ครับ",
+      "note": "extra ส"
+    }
+  ]
+}

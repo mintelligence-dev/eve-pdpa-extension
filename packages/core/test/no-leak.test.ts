@@ -73,6 +73,7 @@ describe('no real value ever leaves the guard', () => {
       'PERSON_NAME',
       // Health (section 26), from the word list read by default.
       'HEALTH',
+      'RELIGION',
     ])
   })
 })

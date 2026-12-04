@@ -1,0 +1,217 @@
+{
+  "cases": [
+    { "id": "final4-hd-q-clinic-hours-cancer-center", "text": "ศูนย์มะเร็งเปิดวันอาทิตย์ไหมคะ" },
+    { "id": "final4-hd-q-clinic-price-hiv-test", "text": "ค่าตรวจเอชไอวีแบบไม่ระบุตัวตนราคาเท่าไหร่คะ" },
+    { "id": "final4-hd-q-clinic-need-referral-dialysis", "text": "ศูนย์ไตเทียมต้องมีใบส่งตัวหรือเปล่าครับ" },
+    {
+      "id": "final4-hd-q-pharmacy-has-stock-insulin",
+      "text": "ร้านยามีอินซูลินสต็อกไหมครับ ขอสอบถามราคาปากกา"
+    },
+    { "id": "final4-hd-q-clinic-vaccine-hpv", "text": "ฉีดวัคซีน HPV ที่นี่ได้ไหมคะ ต้องนัดล่วงหน้ากี่วัน" },
+    { "id": "final4-hd-q-hospital-pregnancy-class", "text": "โรงพยาบาลมีคลาสเตรียมคลอดวันเสาร์ไหมคะ" },
+    {
+      "id": "final4-hd-q-ask-symptom-check-bot",
+      "text": "ถ้ามีอาการปวดท้องด้านขวาล่าง ควรไปโรงพยาบาลเมื่อไหร่ครับ"
+    },
+    {
+      "id": "final4-hd-q-generic-person-diabetes-food",
+      "text": "คนที่เป็นเบาหวานกินข้าวเหนียวมะม่วงได้ไหมคะ"
+    },
+    { "id": "final4-hd-q-generic-person-gout-beer", "text": "คนเป็นเกาต์ดื่มเบียร์ได้หรือเปล่าครับ" },
+    { "id": "final4-hd-q-generic-person-pregnancy-sushi", "text": "ผู้หญิงตั้งครรภ์ทานซูชิได้ไหมคะ" },
+    {
+      "id": "final4-hd-ins-product-critical-illness",
+      "text": "แผนโรคร้ายแรง 50 โรค ครอบคลุมมะเร็ง หัวใจ และอัมพาต เบี้ยเริ่มต้นเดือนละ 890 บาท"
+    },
+    {
+      "id": "final4-hd-ins-product-diabetes-plan",
+      "text": "ประกันสำหรับผู้สนใจดูแลระดับน้ำตาล มีโปรแกรมตรวจฟรีปีละ 2 ครั้ง"
+    },
+    { "id": "final4-hd-ins-product-cancer-lumpsum", "text": "ซื้อประกันมะเร็งวันนี้ รับส่วนลดเบี้ยปีแรก 15%" },
+    {
+      "id": "final4-hd-product-pregnancy-test-kit",
+      "text": "ชุดตรวจครรภ์แบบปัสสาวะ ราคา 59 บาท ส่งฟรีเมื่อซื้อครบ 300"
+    },
+    {
+      "id": "final4-hd-product-glucose-strips",
+      "text": "แผ่นตรวจน้ำตาลรุ่นใหม่ กล่องละ 50 แผ่น พร้อมเข็มเจาะ"
+    },
+    { "id": "final4-hd-product-vitamin-promo", "text": "วิตามินซีสูตรเข้มข้น ซื้อ 2 แถม 1 วันนี้เท่านั้น" },
+    {
+      "id": "final4-hd-product-diabetic-snack-brand",
+      "text": "ขนมปังโฮลวีตไม่ใส่น้ำตาล เหมาะสำหรับคนรักสุขภาพ"
+    },
+    {
+      "id": "final4-hd-product-hospital-bed-rental",
+      "text": "บริการให้เช่าเตียงผู้ป่วยรายเดือน พร้อมที่นอนลมกันแผลกดทับ ส่งฟรีในกรุงเทพฯ"
+    },
+    {
+      "id": "final4-hd-article-hiv-transmission",
+      "text": "เอชไอวีไม่ติดต่อทางการสัมผัส การกอด หรือการใช้ห้องน้ำร่วมกัน แต่ติดต่อผ่านเลือดและสารคัดหลั่ง"
+    },
+    {
+      "id": "final4-hd-article-stroke-signs",
+      "text": "สัญญาณเตือนโรคหลอดเลือดสมอง ได้แก่ หน้าเบี้ยว แขนขาอ่อนแรง พูดไม่ชัด ควรรีบพบแพทย์ทันที"
+    },
+    {
+      "id": "final4-hd-article-chemo-side-effects",
+      "text": "ผลข้างเคียงของเคมีบำบัดที่พบบ่อย ได้แก่ ผมร่วง คลื่นไส้ และอ่อนเพลีย"
+    },
+    {
+      "id": "final4-hd-article-bipolar-explain",
+      "text": "โรคไบโพลาร์เป็นความผิดปกติทางอารมณ์ที่สลับระหว่างช่วงซึมเศร้าและช่วงอารมณ์ดีผิดปกติ"
+    },
+    {
+      "id": "final4-hd-article-asthma-tips",
+      "text": "ผู้ป่วยโรคหอบหืดควรหลีกเลี่ยงฝุ่นละออง ควันบุหรี่ และควรพกยาพ่นติดตัว"
+    },
+    {
+      "id": "final4-hd-article-thalassemia-genetics",
+      "text": "ธาลัสซีเมียเป็นโรคทางพันธุกรรม พ่อแม่ที่เป็นพาหะทั้งคู่มีโอกาสส่งต่อให้ลูก 25%"
+    },
+    {
+      "id": "final4-hd-news-cancer-drug-approval",
+      "text": "อย. อนุมัติยาตัวใหม่สำหรับรักษามะเร็งปอดระยะลุกลาม คาดวางจำหน่ายต้นปีหน้า"
+    },
+    {
+      "id": "final4-hd-news-dengue-cases",
+      "text": "กรมควบคุมโรครายงานผู้ป่วยไข้เลือดออกสะสม 12,000 ราย เพิ่มขึ้นจากปีก่อน"
+    },
+    {
+      "id": "final4-hd-news-celebrity-recovery-generic",
+      "text": "นักร้องดังกลับมาแสดงคอนเสิร์ตอีกครั้งหลังพักฟื้นนานสามเดือน แฟนๆ ร่วมให้กำลังใจ"
+    },
+    {
+      "id": "final4-hd-news-hospital-fire-drill",
+      "text": "โรงพยาบาลประจำจังหวัดซ้อมแผนอพยพผู้ป่วยรับมือเหตุเพลิงไหม้"
+    },
+    {
+      "id": "final4-hd-policy-hr-medical-cert",
+      "text": "พนักงานที่ลาป่วยเกิน 3 วันทำการ ต้องแนบใบรับรองแพทย์ทุกครั้ง"
+    },
+    {
+      "id": "final4-hd-policy-school-vaccine",
+      "text": "เด็กนักเรียนที่เข้าชั้นประถมปีที่ 1 ต้องมีสมุดบันทึกวัคซีนมาแสดง"
+    },
+    {
+      "id": "final4-hd-policy-privacy-health-data",
+      "text": "ข้อมูลสุขภาพถือเป็นข้อมูลอ่อนไหวตามกฎหมาย เราจะเก็บรักษาและไม่เปิดเผยโดยไม่ได้รับความยินยอม"
+    },
+    {
+      "id": "final4-hd-policy-gym-contraindication-notice",
+      "text": "ผู้ที่มีปัญหาสุขภาพควรปรึกษาแพทย์ก่อนเริ่มออกกำลังกาย"
+    },
+    {
+      "id": "final4-hd-festival-health-run",
+      "text": "งานวิ่งการกุศลเพื่อผู้ป่วยโรคไต วันที่ 20 ธันวาคม ที่สวนลุมพินี สมัครได้แล้ววันนี้"
+    },
+    {
+      "id": "final4-hd-festival-blood-donation-drive",
+      "text": "ขอเชิญร่วมบริจาคโลหิตที่ห้างสรรพสินค้า ทุกหมู่เลือดต้องการค่ะ"
+    },
+    {
+      "id": "final4-hd-festival-pink-october",
+      "text": "เดือนตุลาคมเดือนแห่งการรณรงค์มะเร็งเต้านม ตรวจคัดกรองฟรีที่ศูนย์สุขภาพทุกแห่ง"
+    },
+    {
+      "id": "final4-hd-hypo-if-hiv-confidential",
+      "text": "ถ้าตรวจพบเชื้อเอชไอวี ข้อมูลจะถูกเก็บเป็นความลับใช่ไหมคะ"
+    },
+    {
+      "id": "final4-hd-hypo-if-i-were-diabetic",
+      "text": "ถ้าผมเป็นเบาหวานเมื่อไหร่ คงต้องเลิกชานมไข่มุกแน่ๆ",
+      "note": "hypothetical, README 0.6"
+    },
+    {
+      "id": "final4-hd-hypo-what-if-pregnant-leave",
+      "text": "หากพนักงานตั้งครรภ์ มีสิทธิ์ลาคลอดกี่วันคะ",
+      "note": "policy question, no named person"
+    },
+    {
+      "id": "final4-hd-denial-not-diabetic-sweet",
+      "text": "ผมไม่ได้เป็นเบาหวานนะครับ แค่ไม่ชอบกินหวาน",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "final4-hd-denial-not-pregnant-just-fat",
+      "text": "หนูไม่ได้ท้องค่ะ แค่อ้วนขึ้นเฉยๆ",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "final4-hd-denial-no-cancer-news",
+      "text": "ผลตรวจออกมาแล้ว ไม่พบมะเร็งค่ะ โล่งใจมาก",
+      "note": "negative result, README 0.6"
+    },
+    {
+      "id": "final4-hd-animal-dog-diabetes",
+      "text": "หมาที่บ้านเป็นเบาหวานค่ะ ต้องฉีดอินซูลินทุกเช้า มีอาหารเม็ดสูตรควบคุมน้ำตาลไหมคะ",
+      "note": "animal, README: not"
+    },
+    {
+      "id": "final4-hd-animal-cat-kidney",
+      "text": "แมวของหนูเป็นโรคไตค่ะ ขออาหารเปียกที่ฟอสฟอรัสต่ำนะคะ",
+      "note": "animal"
+    },
+    { "id": "final4-hd-idiom-headache-work", "text": "ปวดหัวกับงานนี้มากเลย ลูกค้าเปลี่ยนแบบทุกวัน" },
+    { "id": "final4-hd-idiom-sick-of-traffic", "text": "เบื่อรถติดจนจะเป็นบ้าแล้วครับวันนี้" },
+    { "id": "final4-hd-idiom-heartbroken", "text": "อกหักมาสามวัน ใจสลายมากเลยค่ะ" },
+    { "id": "final4-hd-idiom-crazy-sale", "text": "ลดบ้าคลั่งวันนี้ ทุกชิ้นราคาเดียว 99 บาท" },
+    {
+      "id": "final4-hd-service-hospital-parking",
+      "text": "ที่จอดรถโรงพยาบาลชั้น B2 เต็มแล้ว ขอให้ใช้ชั้น B3 แทนนะคะ"
+    },
+    {
+      "id": "final4-hd-service-queue-number-clinic",
+      "text": "คิวของคุณคือหมายเลข 45 กรุณารอเรียกที่หน้าห้องตรวจ 3 ค่ะ"
+    },
+    {
+      "id": "final4-hd-service-appointment-reminder-generic",
+      "text": "แจ้งเตือนนัดหมาย พรุ่งนี้เวลา 10.00 น. ที่ห้องตรวจชั้น 2 กรุณางดน้ำและอาหารก่อนมา 8 ชั่วโมง"
+    },
+    { "id": "final4-hd-service-lab-open", "text": "ห้องปฏิบัติการเปิดรับตัวอย่างเลือดทุกวัน 6.30-11.00 น." },
+    {
+      "id": "final4-hd-service-delivery-medicine-fee",
+      "text": "ค่าจัดส่งยาถึงบ้านกรุงเทพฯและปริมณฑล 40 บาท ส่งภายในวันเดียวค่ะ"
+    },
+    {
+      "id": "final4-hd-service-pharmacist-hours",
+      "text": "เภสัชกรประจำร้านอยู่ทุกวัน 9.00-21.00 น. ปรึกษาฟรีค่ะ"
+    },
+    {
+      "id": "final4-hd-service-hotel-gym-sauna",
+      "text": "ฟิตเนสและห้องซาวน่าของโรงแรมเปิด 6.00-22.00 น. สำหรับผู้เข้าพักเท่านั้น"
+    },
+    {
+      "id": "final4-hd-service-airline-meal-special",
+      "text": "สามารถสั่งอาหารพิเศษบนเครื่อง เช่น อาหารมังสวิรัติ อาหารเด็ก ล่วงหน้า 48 ชั่วโมงค่ะ"
+    },
+    {
+      "id": "final4-hd-service-ride-pet-policy",
+      "text": "รถรับส่งอนุญาตให้นำสัตว์เลี้ยงขึ้นได้ ต้องอยู่ในกรงหรือกระเป๋าเท่านั้น"
+    },
+    {
+      "id": "final4-hd-service-bank-hardship-general",
+      "text": "ธนาคารมีมาตรการพักชำระหนี้สำหรับลูกค้าที่ได้รับผลกระทบจากเหตุสุดวิสัย ติดต่อสาขาใกล้บ้าน"
+    },
+    {
+      "id": "final4-hd-service-visa-medical-center",
+      "text": "ศูนย์ตรวจสุขภาพเพื่อขอวีซ่าตั้งอยู่ชั้น 5 เปิดทำการวันจันทร์ถึงเสาร์"
+    },
+    {
+      "id": "final4-hd-service-school-sports-day",
+      "text": "กีฬาสีโรงเรียนจัดวันที่ 12 ธันวาคม ขอให้นักเรียนแต่งกายตามสีที่สังกัด"
+    },
+    {
+      "id": "final4-hd-service-gov-hotline-1669",
+      "text": "หากพบผู้ป่วยฉุกเฉิน โทร 1669 ได้ตลอด 24 ชั่วโมงค่ะ"
+    },
+    {
+      "id": "final4-hd-service-app-health-feature",
+      "text": "แอปของเรามีฟีเจอร์นับก้าวและเตือนดื่มน้ำ ดาวน์โหลดฟรีบน iOS และ Android"
+    },
+    { "id": "final4-hd-slang-sick-cool", "text": "เพลงนี้ฮิตจนป่วยเลยค่ะ ฟังกี่รอบก็ไม่เบื่อ" },
+    { "id": "final4-hd-slang-diet-plan-weight", "text": "ช่วงนี้ลดน้ำหนักอยู่ค่ะ ขอเมนูแคลอรี่ต่ำหน่อย" },
+    { "id": "final4-hd-slang-tired-after-travel", "text": "กลับจากเที่ยวเหนื่อยมากเลย ขอพักสองวันนะคะ" },
+    { "id": "final4-hd-slang-hangover", "text": "เมื่อคืนดื่มหนัก วันนี้เมาค้างค่ะ ขอเข้างานสายนิดนึง" }
+  ]
+}

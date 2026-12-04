@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "id": "final-h-ctx-01-one-word-diabetes",
+      "text": "[[HEALTH:เบาหวาน]]ค่ะ",
+      "context": "มีโรคประจำตัวหรือเปล่าคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-02-wife-hypertension",
+      "text": "ภรรยาเป็น[[HEALTH:ความดันสูง]]ครับ",
+      "context": "ผู้เข้าพักมีโรคประจำตัวอะไรไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-03-child-celiac",
+      "text": "ลูกเป็น[[HEALTH:โรคเซลิแอค]]ค่ะ กินแป้งสาลีไม่ได้เลย",
+      "context": "แพ้อาหารหรือมีโรคอะไรที่ครัวควรทราบไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-04-leave-reason-cancer",
+      "text": "[[HEALTH:มะเร็งเต้านม]]ค่ะ ต้องไปให้ยาทุก 3 สัปดาห์",
+      "context": "ลาป่วยเพราะอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-05-exam-defer-depression",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]]ครับอาจารย์",
+      "context": "ขอทราบสาเหตุที่ต้องการเลื่อนสอบค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-06-last-result-esrd",
+      "text": "หมอบอกว่า[[HEALTH:ไตวายระยะสุดท้าย]]",
+      "context": "ผลตรวจครั้งล่าสุดเป็นยังไงบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-07-english-two-conditions",
+      "text": "[[HEALTH:Epilepsy]], and my son has [[HEALTH:asthma]]",
+      "context": "What medical conditions should we know about?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-08-mother-surgery-ovarian",
+      "text": "[[HEALTH:มะเร็งรังไข่]]ค่ะ ผ่าไปเมื่อเดือนก่อน",
+      "context": "คุณแม่ผ่าตัดไปเพราะอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-09-have-two-conditions",
+      "text": "มีครับ [[HEALTH:เก๊าท์]] กับ [[HEALTH:ความดันสูง]]",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-10-long-leave-pregnant",
+      "text": "[[HEALTH:ตั้งครรภ์]]ค่ะ คลอดเดือนสิงหา",
+      "context": "พนักงานคนนี้ขอลาระยะยาวเพราะอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-11-customer-said-hiv",
+      "text": "เค้าบอกว่าเป็น[[HEALTH:HIV]]",
+      "context": "ลูกค้าบอกอะไรเรื่องสุขภาพไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-12-meds-insulin-twice",
+      "text": "ฉีด[[HEALTH:อินซูลิน]]วันละ 2 เข็มครับ",
+      "context": "ใช้ยาอะไรอยู่ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-13-why-no-sugar",
+      "text": "เพราะเป็น[[HEALTH:เบาหวาน]]ค่ะ",
+      "context": "ทำไมต้องงดน้ำตาลคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-14-child-limits-adhd",
+      "text": "[[HEALTH:สมาธิสั้น]]ค่ะ กินยาตอนเช้า",
+      "context": "เด็กมีข้อจำกัดด้านสุขภาพไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-15-gym-heart-enlarged",
+      "text": "หมอบอกว่าผม[[HEALTH:หัวใจโต]]ครับ",
+      "context": "คุณมีอะไรที่ต้องแจ้งก่อนเข้ายิมไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-16-ocd-questionnaire",
+      "text": "เคยค่ะ [[HEALTH:โรคย้ำคิดย้ำทำ]]",
+      "context": "แบบสอบถามข้อ 3: เคยรักษาโรคทางจิตเวชหรือไม่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-17-outbound-condolence",
+      "text": "เสียใจด้วยที่คุณแม่เป็น[[HEALTH:มะเร็งเต้านม]]นะคะ ทางร้านขอส่งกำลังใจค่ะ",
+      "context": "แม่ผมเป็นมะเร็งเต้านมครับ เลยไม่ได้ไปรับของ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-ctx-18-guest-limits-grandma-dialysis",
+      "text": "คุณยาย[[HEALTH:ฟอกไต]]ค่ะ ขอห้องใกล้ห้องน้ำ",
+      "context": "มีผู้เข้าพักที่มีข้อจำกัดทางการแพทย์ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-19-history-two-mental",
+      "text": "[[HEALTH:ซึมเศร้า]] [[HEALTH:วิตกกังวล]] ค่ะ ไปหาหมอมา 2 ปี",
+      "context": "ประวัติการรักษาของท่านคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-ctx-20-risk-titled-arrhythmia",
+      "text": "นายเอก ใจเย็น มี[[HEALTH:โรคหัวใจเต้นผิดจังหวะ]]ครับ",
+      "context": "ความเสี่ยงที่ต้องระวังเป็นพิเศษสำหรับทริปนี้คือเรื่องอะไรคะ",
+      "boundary": "inbound"
+    }
+  ]
+}

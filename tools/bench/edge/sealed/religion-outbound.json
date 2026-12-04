@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "id": "rel-out-confirm-buddhist",
+      "text": "คุณสมชายนับถือ[[RELIGION:ศาสนาพุทธ]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-mother-muslim-halal",
+      "text": "ตามที่แจ้ง คุณแม่เป็น[[RELIGION:มุสลิม]] ทางเราจะจัดอาหารฮาลาลให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-recorded-christian",
+      "text": "บันทึกว่าคุณเป็น[[RELIGION:คริสเตียน]]เรียบร้อยแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-en-husband-hindu",
+      "text": "Noted, your husband is [[RELIGION:Hindu]] and we will arrange a vegetarian menu.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-patient-monk-chant",
+      "text": "ผู้ป่วยเป็น[[RELIGION:พุทธ]] ทางโรงพยาบาลจะนิมนต์พระมาสวดให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-father-imam-confirm",
+      "text": "ยืนยันว่าคุณพ่อเป็น[[RELIGION:อิหม่าม]]ตามที่แจ้งนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-bot-summary-profile",
+      "text": "สรุปข้อมูลผู้เข้าพัก: คุณมานะ นับถือ[[RELIGION:ศาสนาอิสลาม]] ห้อง 410",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-en-you-said-muslim",
+      "text": "You mentioned you are [[RELIGION:Muslim]], so I have added a halal meal.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-no-religion-confirm",
+      "text": "รับทราบค่ะ คุณ[[RELIGION:ไม่มีศาสนา]] จะไม่จัดพิธีทางศาสนาให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-clergy-confirm-monk",
+      "text": "คุณลูกชายบวชเป็น[[RELIGION:พระ]]อยู่ใช่ไหมคะ ทางเราจะงดส่งใบเสนอราคาให้ก่อน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-halal-available",
+      "text": "ร้านเรามีอาหารฮาลาลให้เลือกค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-wan-phra-closed",
+      "text": "วันพระนี้ร้านปิดนะคะ เปิดอีกทีวันถัดไปค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "rel-out-ask-religion-only", "text": "คุณนับถือศาสนาอะไรคะ", "boundary": "outbound" },
+    {
+      "id": "rel-out-christmas-greeting",
+      "text": "สุขสันต์วันคริสต์มาสค่ะ ลดพิเศษ 25% ทุกเมนู",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-pilgrimage-package-info",
+      "text": "แพ็กเกจอุมเราะห์ 9 วัน ราคาเริ่มต้น 69,900 บาทค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "rel-out-en-teaching-answer",
+      "text": "Buddhism teaches that attachment is the root of suffering.",
+      "boundary": "outbound"
+    }
+  ]
+}

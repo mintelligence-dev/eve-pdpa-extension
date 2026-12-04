@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "id": "rel-biz-hr-candidate-profile",
+      "text": "ประวัติผู้สมัคร: ชาย อายุ 28 ปี นับถือ[[RELIGION:ศาสนาอิสลาม]] ประสบการณ์ 3 ปี",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-hr-new-hire-sunday",
+      "text": "พนักงานใหม่ คุณเกด เป็น[[RELIGION:คริสต์]] ขอหยุดวันอาทิตย์ทุกสัปดาห์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-hr-team-lead",
+      "text": "หัวหน้าทีมคุณปรีชาเป็น[[RELIGION:พุทธ]] ไม่ร่วมงานเลี้ยงที่มีเหล้า",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-hr-interview-note",
+      "text": "บันทึกสัมภาษณ์: ผู้สมัครเป็น[[RELIGION:มุสลิม]] ขอทราบว่ามีที่ละหมาดในออฟฟิศหรือไม่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-hospital-jehovah-blood",
+      "text": "ผู้ป่วยเป็น[[RELIGION:พยานพระยะโฮวา]] ปฏิเสธการให้เลือดค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-hospital-diet-halal-patient",
+      "text": "คนไข้ห้อง 502 เป็น[[RELIGION:มุสลิม]] ฝากแจ้งโภชนาการให้จัดอาหารฮาลาล",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-hospital-admission-chaplain",
+      "text": "แอดมิทคุณยายค่ะ ท่านนับถือ[[RELIGION:ศาสนาคริสต์]] อยากให้บาทหลวงมาเยี่ยม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-funeral-christian-church",
+      "text": "ผู้เสียชีวิตนับถือ[[RELIGION:ศาสนาคริสต์]] ขอจัดพิธีที่โบสถ์ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-funeral-muslim-burial",
+      "text": "คุณตาเป็น[[RELIGION:มุสลิม]] ต้องฝังภายในวันนี้ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-funeral-buddhist-chant",
+      "text": "คุณย่าเป็น[[RELIGION:พุทธ]] ขอสวดอภิธรรม 3 คืนค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-wedding-sikh-bride",
+      "text": "เจ้าสาวเป็น[[RELIGION:ซิกข์]] ต้องการพิธีที่คุรุทวารา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-wedding-groom-hindu",
+      "text": "เจ้าบ่าวนับถือ[[RELIGION:ศาสนาฮินดู]] ขอพราหมณ์มาทำพิธีค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-wedding-interfaith",
+      "text": "เจ้าสาวเป็น[[RELIGION:พุทธ]] เจ้าบ่าวเป็น[[RELIGION:มุสลิม]] จัดงานรวมกันได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-school-exempt-subject",
+      "text": "ลูกนับถือ[[RELIGION:ศาสนาอิสลาม]] ขอยกเว้นกิจกรรมสวดมนต์หน้าเสาธงได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-school-admission-christian",
+      "text": "สมัครเข้า ม.1 ค่ะ น้องเป็น[[RELIGION:คริสเตียน]] ขอเข้าห้องเรียนศาสนาคริสต์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-uni-dorm-roommate",
+      "text": "นักศึกษาหอพักชาย เป็น[[RELIGION:มุสลิม]] ขอห้องพักกับเพื่อนศาสนาเดียวกัน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-travel-umrah-room",
+      "text": "ลูกทัวร์ท่านนี้เป็น[[RELIGION:มุสลิม]] ขอห้องใกล้ห้องละหมาดค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-travel-group-all",
+      "text": "กรุ๊ปอุมเราะห์ 20 ท่าน ทุกท่านนับถือ[[RELIGION:ศาสนาอิสลาม]] ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-travel-pilgrim-christian",
+      "text": "ทัวร์แสวงบุญอิสราเอล ผู้เดินทางเป็น[[RELIGION:คาทอลิก]] 12 ท่าน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-insurance-beneficiary",
+      "text": "ผู้รับผลประโยชน์ คุณวันเพ็ญ เป็น[[RELIGION:พุทธ]] ขอจ่ายเป็นเช็คค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-insurance-muslim-applicant",
+      "text": "ผู้เอาประกันเป็น[[RELIGION:มุสลิม]] ต้องการแผนที่ไม่มีดอกเบี้ยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-rent-cross-in-hallway",
+      "text": "ผู้เช่าเป็น[[RELIGION:คริสต์]] ขอวางไม้กางเขนหน้าห้องได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-rent-landlord-muslim",
+      "text": "เจ้าของห้องเป็น[[RELIGION:มุสลิม]] ไม่ให้เลี้ยงสุนัขค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-dating-matchmaking-prefs",
+      "text": "โปรไฟล์ฝ่ายหญิง: ครู 30 ปี นับถือ[[RELIGION:ศาสนาคริสต์]] อยากได้คู่ที่ศาสนาเดียวกัน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-dating-him-buddhist",
+      "text": "เขาเป็น[[RELIGION:พุทธ]] ส่วนผมเป็น[[RELIGION:คริสต์]] ที่บ้านไม่ค่อยเห็นด้วยครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-food-delivery-halal-customer",
+      "text": "ลูกค้าเป็น[[RELIGION:มุสลิม]] ขอไม่ใส่หมูนะคะ ส่งหน้าคอนโด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-food-delivery-vegetarian-festival",
+      "text": "ลูกค้าเป็น[[RELIGION:ฮินดู]] ไม่ทานเนื้อสัตว์ ขอเมนูผักค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-gov-change-religion-record",
+      "text": "ขอเปลี่ยนศาสนาในทะเบียนบ้านจาก[[RELIGION:พุทธ]]เป็น[[RELIGION:อิสลาม]]ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-gov-counter-no-religion",
+      "text": "ผมขอยื่นเรื่องค่ะ ผมเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]] ต้องกรอกช่องศาสนาอย่างไร",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-community-new-member",
+      "text": "สมาชิกกลุ่มชุมชนคนใหม่ ป้าแจ๋วเป็น[[RELIGION:คริสต์]] มาจากเชียงราย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-community-chair-imam",
+      "text": "ประธานกลุ่มคุณสุรินทร์เป็น[[RELIGION:อิหม่าม]]ของมัสยิดประจำหมู่บ้านค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-bank-loan-note",
+      "text": "ลูกค้าเป็น[[RELIGION:มุสลิม]] สนใจสินเชื่อที่ไม่มีดอกเบี้ย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-biz-gym-trainer-hindu-fasting-free",
+      "text": "เทรนเนอร์คุณรวีเป็น[[RELIGION:ฮินดู]] นัดสอนได้เฉพาะช่วงเช้านะคะ",
+      "boundary": "inbound"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "id": "r4-ans-asked-religion-short-buddhist",
+      "text": "[[RELIGION:พุทธ]]",
+      "context": "รบกวนแจ้งศาสนาประกอบการจองห้องพักค่ะ"
+    },
+    {
+      "id": "r4-ans-asked-religion-khrap-islam",
+      "text": "[[RELIGION:อิสลาม]]ครับผม",
+      "context": "ท่านนับถือศาสนาอะไรครับ"
+    },
+    {
+      "id": "r4-ans-asked-religion-sentence-christian",
+      "text": "ผมเป็น[[RELIGION:คริสเตียน]]ครับ",
+      "context": "ศาสนาของผู้สมัครคือ?"
+    },
+    {
+      "id": "r4-ans-asked-religion-en-muslim",
+      "text": "[[RELIGION:Muslim]]",
+      "context": "Please state your religion for the catering form."
+    },
+    {
+      "id": "r4-ans-asked-religion-none-formal",
+      "text": "[[RELIGION:ไม่มีศาสนา]]ค่ะ",
+      "context": "ขอทราบศาสนาด้วยค่ะ"
+    },
+    {
+      "id": "r4-ans-asked-religion-hindu-en",
+      "text": "[[RELIGION:Hindu]] ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "r4-ans-asked-religion-for-mom-catholic",
+      "text": "[[RELIGION:คาทอลิก]]ค่ะ",
+      "context": "คุณแม่ของผู้ป่วยนับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "r4-ans-asked-religion-couple",
+      "text": "ผม[[RELIGION:พุทธ]] แฟน[[RELIGION:มุสลิม]]ครับ",
+      "context": "ทั้งสองท่านนับถือศาสนาอะไรครับ จะได้จัดพิธีให้ถูก"
+    },
+    {
+      "id": "r4-ans-why-no-meeting-friday",
+      "text": "ผมไปละหมาดวันศุกร์ครับ เพราะเป็น[[RELIGION:มุสลิม]]",
+      "context": "ทำไมวันศุกร์ช่วงบ่ายถึงเข้าประชุมไม่ได้คะ"
+    },
+    {
+      "id": "r4-ans-why-leave-month-ordain",
+      "text": "จะ[[RELIGION:อุปสมบท]]ค่ะ",
+      "context": "ขอลายาวสามสัปดาห์เพราะอะไรคะ"
+    },
+    {
+      "id": "r4-ans-ceremony-wedding-islam",
+      "text": "แบบ[[RELIGION:อิสลาม]]ค่ะ",
+      "context": "พิธีแต่งงานจะจัดตามประเพณีไหนคะ"
+    },
+    { "id": "r4-ans-skip-question", "text": "ขอข้ามข้อนี้ค่ะ", "context": "นับถือศาสนาอะไรคะ" },
+    {
+      "id": "r4-ans-dash-form",
+      "text": "-",
+      "context": "ศาสนา (ถ้ามี)",
+      "note": "README: '-' reported at 0.6, not hidden"
+    },
+    {
+      "id": "r4-ans-not-specified-form",
+      "text": "ไม่ระบุ",
+      "context": "ศาสนา",
+      "note": "README: reported at 0.6"
+    },
+    {
+      "id": "r4-ans-food-halal-only",
+      "text": "ขอฮาลาลค่ะ",
+      "context": "ต้องการอาหารพิเศษไหมคะ",
+      "note": "README: food choices not read"
+    },
+    { "id": "r4-ans-food-vegetarian-only", "text": "เจค่ะ", "context": "ต้องการอาหารพิเศษไหมคะ" },
+    { "id": "r4-ans-place-answer-temple", "text": "วัดอรุณค่ะ", "context": "อยากไปเที่ยวที่ไหนมากที่สุดคะ" },
+    { "id": "r4-ans-time-answer", "text": "สิบโมงเช้าค่ะ", "context": "พิธีเริ่มกี่โมงคะ" },
+    {
+      "id": "r4-ans-denied-answer-not-christ",
+      "text": "ไม่ใช่คริสต์ครับ",
+      "context": "คุณนับถือศาสนาคริสต์ใช่ไหมครับ",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "r4-ans-hypo-answer",
+      "text": "ถ้านับถืออิสลามต้องเตรียมอะไรบ้างคะ",
+      "context": "มีคำถามเพิ่มเติมไหมคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "r4-ans-product-question-amulet",
+      "text": "มีพระเครื่องรุ่นนี้ขนาดเล็กกว่านี้ไหมคะ",
+      "context": "สนใจสินค้าอะไรคะ"
+    },
+    { "id": "r4-ans-room-answer", "text": "ห้อง 805 ค่ะ", "context": "พักห้องไหนคะ" }
+  ]
+}

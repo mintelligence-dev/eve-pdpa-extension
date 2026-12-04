@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "id": "final4-rv-hospital-chaplain-request",
+      "text": "ขอพบผู้นำศาสนาให้คุณแม่ค่ะ ท่านนับถือ[[RELIGION:ศาสนาคริสต์]] อยู่ห้อง ICU เตียง 4"
+    },
+    {
+      "id": "final4-rv-hospital-food-diet-form",
+      "text": "ผู้ป่วยเป็น[[RELIGION:มุสลิม]]ค่ะ ขอใบสั่งอาหารฮาลาลตลอดการนอน รพ."
+    },
+    {
+      "id": "final4-rv-hospital-last-rites-catholic",
+      "text": "คุณตาเป็น[[RELIGION:คาทอลิก]]ค่ะ ครอบครัวอยากให้คุณพ่อมาโปรดศีลเจิมที่เตียง"
+    },
+    {
+      "id": "final4-rv-gov-id-card-religion-update",
+      "text": "ขอแก้ศาสนาในทะเบียนบ้านค่ะ เปลี่ยนมานับถือ[[RELIGION:อิสลาม]]ตามสามี"
+    },
+    {
+      "id": "final4-rv-gov-military-religion-ceremony",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาคริสต์]]ครับ ขอยกเว้นการร่วมพิธีทำบุญตักบาตรของหน่วย"
+    },
+    {
+      "id": "final4-rv-gov-school-registration-field",
+      "text": "ลงทะเบียนนักเรียนใหม่ค่ะ ลูกชายนับถือ[[RELIGION:ศาสนาพุทธ]] ต้องการเรียนวิชาพุทธศาสนาหรือไม่ต้องคะ"
+    },
+    {
+      "id": "final4-rv-school-cafeteria-no-pork-note",
+      "text": "ฝากแจ้งโรงอาหารด้วยครับ ลูกสาวเป็น[[RELIGION:อิสลาม]] ขอเมนูที่ไม่มีหมูตลอดเทอม"
+    },
+    {
+      "id": "final4-rv-school-morning-prayer-excuse",
+      "text": "คุณครูครับ ลูกผมเป็น[[RELIGION:คริสเตียน]] ขอไม่สวดมนต์ไหว้พระหน้าเสาธงนะครับ"
+    },
+    {
+      "id": "final4-rv-hotel-reserve-prayer-room-muslim-group",
+      "text": "กลุ่มของเรา 12 ท่านเป็น[[RELIGION:มุสลิม]]ทั้งหมดค่ะ ขอห้องประชุมเล็กไว้ละหมาดตอนเที่ยงด้วย"
+    },
+    {
+      "id": "final4-rv-hotel-reserve-honeymoon-hindu",
+      "text": "คู่บ่าวสาวเป็น[[RELIGION:ฮินดู]]ค่ะ ขอห้องที่ไม่มีเนื้อวัวและตกแต่งด้วยดอกไม้สีส้ม"
+    },
+    {
+      "id": "final4-rv-gym-sauna-jehovah",
+      "text": "ดิฉันเป็น[[RELIGION:พยานพระยะโฮวา]]ค่ะ ขอเลื่อนคลาสที่ตรงกับวันประชุมประจำสัปดาห์ของชุมชน"
+    },
+    {
+      "id": "final4-rv-ride-driver-muslim-friday",
+      "text": "ผมเป็นคนขับรถ นับถือ[[RELIGION:อิสลาม]]ครับ ขอปิดรับงานทุกวันศุกร์ 11.30-13.30"
+    },
+    {
+      "id": "final4-rv-ride-passenger-monk-seat",
+      "text": "ผู้โดยสารเป็น[[RELIGION:พระ]]ค่ะ ขอคนขับที่เป็นผู้ชายและขออนุญาตไม่รับเงินสดจากท่านโดยตรง"
+    },
+    {
+      "id": "final4-rv-delivery-bakery-non-gelatin-jain",
+      "text": "แม่บ้านผมเป็น[[RELIGION:ศาสนาเชน]]ครับ ไม่ทานไข่และเจลาติน ขอเค้กที่ไม่มีส่วนผสมนี้"
+    },
+    {
+      "id": "final4-rv-insurer-halal-takaful",
+      "text": "สามีดิฉันเป็น[[RELIGION:มุสลิม]]ค่ะ มีประกันแบบตะกาฟุลที่ไม่มีดอกเบี้ยไหมคะ"
+    },
+    {
+      "id": "final4-rv-bank-islamic-loan",
+      "text": "ผมนับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ อยากสอบถามสินเชื่อบ้านที่ไม่คิดดอกเบี้ย"
+    },
+    {
+      "id": "final4-rv-hr-ordination-leave-form",
+      "text": "ขอลาอุปสมบทค่ะ น้องชายจะ[[RELIGION:บวช]]ที่วัดบ้านเกิด 15 วัน",
+      "note": "relative ordains"
+    },
+    {
+      "id": "final4-rv-hr-employee-ordination-self",
+      "text": "ผมต้องการลา[[RELIGION:อุปสมบท]]ตามประเพณีครับ ขอลา 30 วันโดยไม่ได้รับค่าจ้าง"
+    },
+    {
+      "id": "final4-rv-hr-ramadan-flex-hours",
+      "text": "ดิฉันเป็น[[RELIGION:มุสลิม]]ค่ะ ช่วงรอมฎอนขอเลิกงานก่อนเวลาหนึ่งชั่วโมงเพื่อไปละศีลอด"
+    },
+    {
+      "id": "final4-rv-hr-christmas-bonus-attitude-no",
+      "text": "ออฟฟิศเราจะจัดแลกของขวัญคริสต์มาสวันที่ 24 ธันวาคมนะคะ ใครสะดวกเข้าร่วมแจ้งได้เลย"
+    },
+    {
+      "id": "final4-rv-airline-seat-monk-no-female-neighbor",
+      "text": "คุณพ่อเป็น[[RELIGION:พระภิกษุ]]ค่ะ ขอที่นั่งที่ไม่ติดกับผู้หญิงนะคะ"
+    },
+    {
+      "id": "final4-rv-travel-agent-hajj",
+      "text": "คุณแม่เป็น[[RELIGION:มุสลิม]]ค่ะ อยากไปประกอบพิธีฮัจญ์ มีแพ็กเกจไหมคะ"
+    },
+    {
+      "id": "final4-rv-travel-agent-buddhist-pilgrim-india",
+      "text": "เราสองคนนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ อยากไปสังเวชนียสถานที่อินเดีย",
+      "note": "out of scope per README: 'เรา' as the person is not read"
+    },
+    {
+      "id": "final4-rv-gov-office-ask-form-religion-needed",
+      "text": "แบบฟอร์มขอทำบัตรประชาชนใหม่ต้องระบุศาสนาหรือไม่คะ"
+    },
+    { "id": "final4-rv-hotel-ask-halal-breakfast", "text": "อาหารเช้าของโรงแรมมีส่วนที่เป็นฮาลาลไหมคะ" },
+    {
+      "id": "final4-rv-hotel-ask-chapel-wedding",
+      "text": "โรงแรมมีโบสถ์เล็กสำหรับจัดงานแต่งงานแบบคริสต์ไหมคะ ราคาเท่าไหร่"
+    },
+    {
+      "id": "final4-rv-school-ask-religion-class-hours",
+      "text": "วิชาศาสนาของโรงเรียนเรียนวันไหนบ้างคะ"
+    },
+    { "id": "final4-rv-bank-ask-islamic-products", "text": "ธนาคารมีผลิตภัณฑ์สินเชื่อแบบอิสลามกี่ประเภทครับ" },
+    {
+      "id": "final4-rv-delivery-ask-prayer-time-closing",
+      "text": "ร้านปิดช่วงละหมาดวันศุกร์กี่โมงถึงกี่โมงคะ"
+    },
+    {
+      "id": "final4-rv-ride-promo-temple-tour",
+      "text": "แพ็กเกจรถรับส่งไหว้พระ 9 วัด เหมาคันละ 1,800 บาท"
+    },
+    {
+      "id": "final4-rv-airline-promo-umrah-fare",
+      "text": "โปรโมชั่นตั๋วเครื่องบินไปเมกกะ เริ่มต้น 19,900 บาท"
+    },
+    {
+      "id": "final4-rv-insurance-promo-merit-life",
+      "text": "ประกันชีวิตแผนสบายใจ คุ้มครองถึงอายุ 99 ปี พร้อมสิทธิ์พิเศษช่วงสงกรานต์"
+    },
+    {
+      "id": "final4-rv-gov-info-songkran-holiday",
+      "text": "ธนาคารและส่วนราชการหยุดวันสงกรานต์ ระหว่าง 13-15 เมษายน"
+    },
+    {
+      "id": "final4-rv-hotel-info-eid-celebration",
+      "text": "โรงแรมจัดบุฟเฟต์พิเศษเนื่องในวันอีดิ้ลฟิตริ มีเมนูฮาลาลสำหรับผู้สนใจทุกท่าน"
+    },
+    {
+      "id": "final4-rv-gym-info-meditation-class",
+      "text": "คลาสสมาธิบำบัดวันพุธ 18.30 น. ไม่ต้องมีพื้นฐานมาก่อน"
+    },
+    {
+      "id": "final4-rv-school-info-name-saint",
+      "text": "โรงเรียนเซนต์ปีเตอร์เปิดรับสมัครนักเรียนใหม่ถึงสิ้นเดือนนี้"
+    },
+    {
+      "id": "final4-rv-bank-info-name-islamic-bank",
+      "text": "ธนาคารอิสลามแห่งประเทศไทยสาขาหาดใหญ่เปิดทำการวันจันทร์ถึงศุกร์"
+    },
+    {
+      "id": "final4-rv-hospital-info-name-temple-hospital",
+      "text": "โรงพยาบาลวัดคำประมงให้บริการตรวจรักษาเฉพาะวันธรรมดา"
+    },
+    {
+      "id": "final4-rv-hr-policy-religious-leave",
+      "text": "บริษัทอนุญาตให้พนักงานลาเพื่อประกอบพิธีทางศาสนาได้ตามประกาศ โดยแจ้งล่วงหน้า 7 วัน"
+    }
+  ]
+}

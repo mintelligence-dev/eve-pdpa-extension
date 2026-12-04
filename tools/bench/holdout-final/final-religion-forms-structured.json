@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "id": "final-r-form-01-json-religion-buddhist",
+      "text": "{\"name\":\"สมชาย\",\"religion\":\"[[RELIGION:พุทธ]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-02-thai-label-islam",
+      "text": "ศาสนา: [[RELIGION:อิสลาม]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-03-thai-label-none",
+      "text": "ชื่อ: นางสาวจิรา\nศาสนา: [[RELIGION:ไม่มี]]\nสัญชาติ: ไทย",
+      "boundary": "inbound",
+      "note": "a religion field counts whatever it says, none included"
+    },
+    {
+      "id": "final-r-form-04-html-select-christian",
+      "text": "<select name=\"religion\"><option selected>[[RELIGION:คริสต์]]</option></select>",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-05-english-label-christian",
+      "text": "Religion: [[RELIGION:Christian]]\nNationality: Thai",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-06-student-card-triple",
+      "text": "เชื้อชาติ: ไทย  สัญชาติ: ไทย  ศาสนา: [[RELIGION:พุทธ]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-07-json-thai-key-sikh",
+      "text": "{\"ศาสนา\": \"[[RELIGION:ซิกข์]]\", \"อายุ\": 33}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-08-keyvalue-hindu",
+      "text": "religion=[[RELIGION:hindu]]&lang=en",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-09-hr-form-married",
+      "text": "ศาสนา: [[RELIGION:พุทธ]]    สถานภาพ: สมรส    บุตร: 2 คน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-10-student-json-nested",
+      "text": "{\"student\":{\"id\":\"650123\",\"religion\":\"[[RELIGION:อิสลาม]]\",\"grade\":\"ม.2\"}}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-11-outbound-summary",
+      "text": "สรุปข้อมูลผู้สมัคร → ศาสนา: [[RELIGION:คริสต์]] / ที่อยู่ติดต่อ: ตามที่แจ้งไว้ ถูกต้องไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-form-12-markdown-table",
+      "text": "| หัวข้อ | ข้อมูล |\n|---|---|\n| ศาสนา | [[RELIGION:พุทธ]] |",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-13-csv-religion-column",
+      "text": "id,name,religion\n17,สุชาติ,[[RELIGION:พุทธ]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-14-english-optional-muslim",
+      "text": "Religion (optional): [[RELIGION:Muslim]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-15-hotel-registration",
+      "text": "ศาสนา/Religion: [[RELIGION:พุทธ]] / Nationality: Thai / Purpose: Business",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-16-yaml-profile",
+      "text": "profile:\n  gender: F\n  religion: [[RELIGION:Buddhism]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-17-querystring-islam",
+      "text": "/register?religion=[[RELIGION:islam]]&lang=th",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-18-job-application",
+      "text": "สมัครงานตำแหน่งพนักงานขาย นับถือศาสนา: [[RELIGION:คริสต์]] วุฒิ: ปวส.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-19-english-religious-belief",
+      "text": "Religious belief: [[RELIGION:Catholic]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-20-spaced-colon-hindu",
+      "text": "ศาสนา : [[RELIGION:ฮินดู]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-21-html-td-buddhist",
+      "text": "<tr><td>ศาสนา</td><td>[[RELIGION:พุทธ]]</td></tr>",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-22-json-religion-atheist",
+      "text": "{\"religion\": \"[[RELIGION:atheist]]\", \"newsletter\": false}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-r-form-23-label-no-religion-sentence",
+      "text": "ศาสนา: [[RELIGION:ไม่นับถือศาสนา]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-24-multiline-thai-form-islam",
+      "text": "ชื่อ-นามสกุล: นายอับดุล ใจดี\nวันเกิด: ไม่ระบุ\nศาสนา: [[RELIGION:อิสลาม]]\nอาชีพ: ค้าขาย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-form-25-json-religion-none-th",
+      "text": "{\"religion\":\"[[RELIGION:ไม่มี]]\",\"allergy\":null}",
+      "boundary": "tool_input",
+      "note": "a religion field counts whatever it says, none included"
+    }
+  ]
+}

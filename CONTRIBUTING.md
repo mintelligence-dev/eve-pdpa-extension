@@ -26,7 +26,7 @@ import { makeThaiId } from './helpers/make-thai-id.js'
 |---|---|
 | zero runtime dependencies | build config + `pnpm gate:deps` |
 | no `node:` builtins, no DOM, no network | `tsconfig` (`"types": []`, `"lib": ["ES2022"]`) + `pnpm gate:builtins` + `deno run` with no permissions |
-| under 150 KB minified including dictionaries | `pnpm size` |
+| under 184 KB minified including dictionaries | `pnpm size` |
 | runs on Node 18+, Deno, Bun, workerd, browsers | `pnpm smoke` |
 | no reference to sibling packages | `pnpm gate:ner` |
 

@@ -130,7 +130,14 @@ try {
   // Raised to 1700 KB on 2026-12-02: 1,641,724 bytes with HEALTH, whose word
   // list core now reads by default and so ships in both core and /data, with
   // the detector and their maps.
-  const MAX_UNPACKED = 1700 * 1024
+  //
+  // Raised to 1800 KB on 2026-12-02: 1,757,722 bytes with RELIGION, a second
+  // word list read by default, shipped like HEALTH's in core and /data.
+  //
+  // Raised to 2000 KB on 2026-12-04: 1,993,534 bytes with the section 26
+  // recall work (larger HEALTH and RELIGION lists, the loose read-back, wider
+  // form reading), only dist/ and its maps: each map is 560 KB.
+  const MAX_UNPACKED = 2000 * 1024
   if (meta.unpackedSize > MAX_UNPACKED) {
     note(`tarball: unpacked ${meta.unpackedSize} bytes exceeds the ${MAX_UNPACKED} byte tripwire`)
   }

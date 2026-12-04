@@ -1,0 +1,168 @@
+{
+  "cases": [
+    {
+      "id": "final5-hf-json-gym-medical-history",
+      "text": "{\"member\":\"G-3321\",\"medical_history\":\"[[HEALTH:โรคข้อเข่าเสื่อม]]\",\"plan\":\"12m\"}"
+    },
+    {
+      "id": "final5-hf-json-en-condition-nested",
+      "text": "{\"guest\":{\"id\":\"8842\",\"special_needs\":\"[[HEALTH:wheelchair user]]\",\"condition\":\"[[HEALTH:multiple sclerosis]]\"}}"
+    },
+    {
+      "id": "final5-hf-json-th-allergy-medicine",
+      "text": "{\"ชื่อ\":\"ด.ช.ภูมิ\",\"แพ้ยา\":\"[[HEALTH:ซัลฟา]]\",\"ชั้น\":\"ป.4\"}"
+    },
+    {
+      "id": "final5-hf-json-sick-reason-hr",
+      "text": "{\"leave\":{\"type\":\"sick\",\"diagnosis\":\"[[HEALTH:ภาวะหัวใจล้มเหลว]]\",\"days\":14}}"
+    },
+    {
+      "id": "final5-hf-json-medication-list",
+      "text": "{\"meds\":[\"[[HEALTH:เมทฟอร์มิน]]\",\"[[HEALTH:ลิเทียม]]\"],\"patient_ref\":\"P-5\"}",
+      "note": "medicines that reveal a condition; span may be shorter or missed"
+    },
+    {
+      "id": "final5-hf-json-disability-field",
+      "text": "{\"disability\":\"[[HEALTH:บกพร่องทางการได้ยิน]]\",\"employee\":\"E-0412\"}"
+    },
+    {
+      "id": "final5-hf-json-pregnant-flag-text",
+      "text": "{\"note\":\"พนักงาน[[HEALTH:ตั้งครรภ์]] ขอเปลี่ยนเป็นงานเบา\",\"shift\":\"B\"}"
+    },
+    {
+      "id": "final5-hf-json-empty-allergy-none",
+      "text": "{\"allergy\":\"[[HEALTH:ไม่มี]]\",\"blood\":\"[[HEALTH:A]]\"}",
+      "note": "a health field is health whatever it says"
+    },
+    {
+      "id": "final5-hf-csv-camp-roster",
+      "text": "no,name,health_note\n1,ด.ช.ต้น,[[HEALTH:ภูมิแพ้อาหารทะเล]]\n2,ด.ญ.มินต์,[[HEALTH:เบาหวานชนิดที่ 1]]\n3,ด.ช.ภพ,-"
+    },
+    {
+      "id": "final5-hf-csv-en-patients",
+      "text": "id,age,condition\n501,44,[[HEALTH:psoriatic arthritis]]\n502,31,[[HEALTH:generalized anxiety disorder]]"
+    },
+    {
+      "id": "final5-hf-csv-th-leave-register",
+      "text": "รหัส,วันที่,สาเหตุการลา\nE17,2026-10-02,[[HEALTH:ผ่าตัดไส้เลื่อน]]\nE18,2026-10-05,[[HEALTH:รักษามะเร็งตับ]]"
+    },
+    {
+      "id": "final5-hf-table-md-dx",
+      "text": "| room | name | dx |\n|---|---|---|\n| 3 | Mr. Pong | [[HEALTH:COPD]] |\n| 4 | Ms. Rin | [[HEALTH:lupus nephritis]] |"
+    },
+    {
+      "id": "final5-hf-log-triage-note",
+      "text": "2026-11-28T09:14:02Z INFO triage queue=B ticket=7741 complaint=\"[[HEALTH:ภาวะซึมเศร้า]] ไม่ยอมกินยา\" level=2"
+    },
+    {
+      "id": "final5-hf-log-api-insurance-claim",
+      "text": "POST /claims 200 body={\"policy\":\"L-8812\",\"icd_desc\":\"[[HEALTH:acute myeloid leukemia]]\"}"
+    },
+    {
+      "id": "final5-hf-log-crm-ticket-text",
+      "text": "[ticket #4412] customer says: ผู้ใช้งานเป็น[[HEALTH:โรคหลอดเลือดหัวใจตีบ]] ขอคืนเงินคอร์สออกกำลังกาย"
+    },
+    {
+      "id": "final5-hf-yaml-student-profile",
+      "text": "student:\n  name: Nong Fah\n  condition: [[HEALTH:โรคลมชักชนิดเหม่อ]]\n  grade: 3"
+    },
+    {
+      "id": "final5-hf-xml-patient-problem",
+      "text": "<patient id=\"88\"><problem>[[HEALTH:ตับอักเสบจากแอลกอฮอล์]]</problem><ward>5</ward></patient>"
+    },
+    {
+      "id": "final5-hf-html-form-prefilled",
+      "text": "<input name=\"chronic_disease\" value=\"[[HEALTH:ความดันโลหิตสูง]]\"> <input name=\"age\" value=\"67\">"
+    },
+    {
+      "id": "final5-hf-sql-insert-diagnosis",
+      "text": "INSERT INTO visits (hn, diagnosis) VALUES ('1288', '[[HEALTH:pulmonary tuberculosis]]');"
+    },
+    {
+      "id": "final5-hf-query-string-condition",
+      "text": "/book?service=massage&condition=[[HEALTH:สโคลิโอซิส]]&time=14"
+    },
+    {
+      "id": "final5-hf-form-th-health-declaration",
+      "text": "แบบแจ้งสุขภาพ\nชื่อ: ภัทรา\nโรคประจำตัว: [[HEALTH:ภูมิคุ้มกันบกพร่อง]]\nยาที่ใช้: ตามแพทย์สั่ง"
+    },
+    {
+      "id": "final5-hf-form-en-visa-medical",
+      "text": "Applicant: S. Wong\nMedical history: [[HEALTH:chronic hepatitis C]]\nSigned: yes"
+    },
+    {
+      "id": "final5-hf-form-key-value-short",
+      "text": "ผู้ป่วย: คุณวีระ | อาการ: [[HEALTH:อัมพาต]] | เบอร์ติดต่อญาติ: ไม่ระบุ"
+    },
+    {
+      "id": "final5-hf-form-line-oa-export",
+      "text": "[10:42] ลูกค้า: คุณแม่ [[HEALTH:สมองฝ่อ]] ค่ะ\n[10:43] แอดมิน: รับทราบค่ะ"
+    },
+    {
+      "id": "final5-hf-form-slack-hr-ticket",
+      "text": "HR-221 | อนุมัติลา 30 วัน | เหตุผล: [[HEALTH:ผ่าตัดเปลี่ยนข้อสะโพก]]"
+    },
+    {
+      "id": "final5-hf-form-mobile-app-profile",
+      "text": "profile.health.conditions = [\"[[HEALTH:ภาวะความดันต่ำ]]\", \"[[HEALTH:ไมเกรน]]\"]"
+    },
+    {
+      "id": "final5-hf-form-csv-quoted-th",
+      "text": "\"ชื่อ\",\"โรคประจำตัว\"\n\"นางพิมพ์\",\"[[HEALTH:โรคตับแข็ง]], [[HEALTH:ความดันสูง]]\""
+    },
+    {
+      "id": "final5-hf-form-xlsx-paste-tab",
+      "text": "สมาชิก\tโรคประจำตัว\tหมายเหตุ\nนายก้อง\t[[HEALTH:หัวใจโต]]\tงดกิจกรรมหนัก"
+    },
+    {
+      "id": "final5-hf-form-env-var-note",
+      "text": "NOTE=\"พนักงานขับรถ ห้ามขับกะดึก เพราะ[[HEALTH:ภาวะเบาหวานขึ้นตา]]\""
+    },
+    {
+      "id": "final5-hf-form-json-array-chat-history",
+      "text": "[{\"role\":\"user\",\"content\":\"น้องสาวผมเป็น[[HEALTH:ซิสติกไฟโบรซิส]]ครับ\"},{\"role\":\"assistant\",\"content\":\"รับทราบครับ\"}]"
+    },
+    {
+      "id": "final5-hf-neg-json-empty-chronic",
+      "text": "{\"chronic\":\"\",\"member\":\"G-3322\"}"
+    },
+    {
+      "id": "final5-hf-neg-json-order-no-health",
+      "text": "{\"order\":\"A-7731\",\"items\":[\"โปรตีนเวย์\",\"ถุงเท้า\"],\"total\":1290}"
+    },
+    {
+      "id": "final5-hf-neg-csv-product-supplement",
+      "text": "sku,name,price\nS-10,วิตามินซี 1000 มก.,299\nS-11,น้ำมันปลา,450"
+    },
+    {
+      "id": "final5-hf-neg-log-health-check-endpoint",
+      "text": "2026-11-28T09:15:00Z GET /healthz 200 12ms upstream=pg ok"
+    },
+    {
+      "id": "final5-hf-neg-yaml-service-config",
+      "text": "service:\n  name: clinic-booking\n  timeout: 30\n  department: cardiology"
+    },
+    {
+      "id": "final5-hf-neg-sql-select-clinic",
+      "text": "SELECT name, address FROM clinics WHERE specialty = 'ตรวจโรคเบาหวาน' LIMIT 20;"
+    },
+    {
+      "id": "final5-hf-neg-html-icon-heart",
+      "text": "<button class=\"icon-heart\" aria-label=\"favorite\">ชอบสินค้านี้</button>"
+    },
+    {
+      "id": "final5-hf-neg-markdown-faq-header",
+      "text": "## คำถามที่พบบ่อย\n- ทำนัดตรวจสุขภาพได้ที่ไหน\n- เบิกประกันกลุ่มอย่างไร"
+    },
+    {
+      "id": "final5-hf-neg-form-th-blank-label",
+      "text": "ชื่อ-นามสกุล: ______\nวันที่ตรวจ: ______\nแผนก: อายุรกรรม"
+    },
+    { "id": "final5-hf-neg-csv-sick-days-count-only", "text": "emp,sick_days\nE17,3\nE18,0" },
+    { "id": "final5-hf-neg-query-search-term", "text": "/search?q=ยาแก้ปวดหัว&sort=price" },
+    {
+      "id": "final5-hf-neg-log-error-diagnostic",
+      "text": "ERROR 2026-11-28 payment.diagnostics: timeout while contacting gateway, retry=3"
+    }
+  ]
+}

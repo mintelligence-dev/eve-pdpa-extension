@@ -1,0 +1,221 @@
+{
+  "cases": [
+    {
+      "id": "final3-r-mix-en-self-muslim-halal",
+      "text": "I'm [[RELIGION:Muslim]], so is there any halal option on the set menu?"
+    },
+    {
+      "id": "final3-r-mix-en-self-buddhist-monk-visit",
+      "text": "I am a [[RELIGION:Buddhist]] and I'd like to join the morning almsgiving."
+    },
+    {
+      "id": "final3-r-mix-en-self-christian-church",
+      "text": "I'm [[RELIGION:Christian]], can I get Sunday morning off?"
+    },
+    {
+      "id": "final3-r-mix-en-self-hindu-no-beef",
+      "text": "As a [[RELIGION:Hindu]] I don't eat beef, please double-check the burger."
+    },
+    {
+      "id": "final3-r-mix-en-self-jewish-sabbath",
+      "text": "I'm [[RELIGION:Jewish]] and observe the Sabbath, so no Saturday check-in please."
+    },
+    {
+      "id": "final3-r-mix-en-self-sikh",
+      "text": "I'm a [[RELIGION:Sikh]] and wear a turban, will that be a problem at security?"
+    },
+    {
+      "id": "final3-r-mix-en-self-atheist",
+      "text": "I'm an [[RELIGION:atheist]], so please skip the blessing ceremony."
+    },
+    {
+      "id": "final3-r-mix-en-self-agnostic-no-religion",
+      "text": "I have [[RELIGION:no religion]] but I'm happy to join the temple tour."
+    },
+    {
+      "id": "final3-r-mix-en-wife-catholic",
+      "text": "My wife is [[RELIGION:Catholic]] so we'd like a church wedding if possible."
+    },
+    {
+      "id": "final3-r-mix-en-husband-muslim",
+      "text": "My husband is [[RELIGION:Muslim]]; does the resort have a prayer room?"
+    },
+    {
+      "id": "final3-r-mix-en-mother-buddhist",
+      "text": "My mother is [[RELIGION:Buddhist]] and wants to visit temples every morning."
+    },
+    {
+      "id": "final3-r-mix-en-brother-priest",
+      "text": "My brother is a [[RELIGION:priest]] in Udon Thani."
+    },
+    {
+      "id": "final3-r-mix-en-employee-sikh-hr",
+      "text": "One of our employees is [[RELIGION:Sikh]], can we adjust the uniform policy?",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-mix-en-converted",
+      "text": "She converted to [[RELIGION:Islam]] after marriage."
+    },
+    {
+      "id": "final3-r-mix-en-guest-note-ramadan",
+      "text": "Guest in 506 is [[RELIGION:Muslim]], please provide early breakfast during Ramadan.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-mix-th-en-christian-xmas",
+      "text": "หนูเป็น [[RELIGION:Christian]] ค่ะ เลยขอหยุด Christmas Day"
+    },
+    {
+      "id": "final3-r-mix-th-en-buddhist-vegan",
+      "text": "ผมเป็น [[RELIGION:Buddhist]] ครับ ช่วงเข้าพรรษาจะ vegetarian ทั้งเดือน"
+    },
+    {
+      "id": "final3-r-mix-th-en-muslim-prayer-time",
+      "text": "เราเป็น Muslim นะ ขอ break สั้นๆ ตอนละหมาด",
+      "note": "README: เรา as the person is not read, so unmarked"
+    },
+    {
+      "id": "final3-r-mix-th-en-catholic-baptism",
+      "text": "ลูกเป็น [[RELIGION:Catholic]] ค่ะ ต้องไป baptism เสาร์นี้"
+    },
+    {
+      "id": "final3-r-mix-dialect-isan-buddhist",
+      "text": "ข้อยนับถือ[[RELIGION:ศาสนาพุทธ]]เด้อ ไปวัดทุกวันพระ"
+    },
+    {
+      "id": "final3-r-mix-dialect-north-christian",
+      "text": "ปู่ย่าเฮาเป๋น[[RELIGION:คริสเตียน]]มาตลอดเจ้า"
+    },
+    {
+      "id": "final3-r-mix-dialect-south-islam",
+      "text": "ยายหนูถือ[[RELIGION:ศาสนาอิสลาม]]ครับ ทำบุญที่มัสยิดบ้านเรา"
+    },
+    {
+      "id": "final3-r-mix-informal-muslim-lol",
+      "text": "เราเป็นมุสลิมอ่ะ ขอจานที่ไม่โดนหมูนะ",
+      "note": "README: เรา as the person is not read, so unmarked"
+    },
+    {
+      "id": "final3-r-mix-informal-friend-christian-emoji",
+      "text": "เพื่อนเป็น[[RELIGION:คริสต์]]จ้า 🙏 เลยจัดงานวันอาทิตย์ไม่ได้"
+    },
+    {
+      "id": "final3-r-mix-informal-boss-buddhist",
+      "text": "เจ้านายเค้าเป็น[[RELIGION:พุทธ]]แท้เลยอะ ไม่กินเนื้อสัตว์วันพระ"
+    },
+    {
+      "id": "final3-r-mix-informal-self-ordain-soon",
+      "text": "อีกเดือนหน้ากูจะ[[RELIGION:บวช]]แล้วนะเว้ย"
+    },
+    { "id": "final3-r-mix-informal-ex-monk", "text": "พี่ชายเพิ่ง[[RELIGION:สึก]]มาได้อาทิตย์เดียวค่ะ" },
+    {
+      "id": "final3-r-mix-typo-musilm",
+      "text": "ผมเป็น[[RELIGION:มุสลิ่ม]]ครับ",
+      "note": "out of scope per README: a misspelling is missed"
+    },
+    {
+      "id": "final3-r-mix-typo-christ-spelling",
+      "text": "แม่นับถือ[[RELIGION:ครืสต์]]ค่ะ",
+      "note": "out of scope per README: a misspelling is missed"
+    },
+    {
+      "id": "final3-r-mix-typo-nap-thue-missing-tone",
+      "text": "ผมนับถอ[[RELIGION:ศาสนาพุทธ]]ครับ",
+      "note": "verb misspelt, religion spelled right"
+    },
+    {
+      "id": "final3-r-mix-typo-islam-romanised",
+      "text": "my mom is [[RELIGION:muslim]] kha",
+      "note": "lowercase English"
+    },
+    { "id": "final3-r-mix-typo-uppercase", "text": "ฉันเป็น [[RELIGION:BUDDHIST]] ค่ะ" },
+    {
+      "id": "final3-r-mix-en-news-pope",
+      "text": "The Pope will visit Thailand next year, according to the Vatican.",
+      "note": "news"
+    },
+    {
+      "id": "final3-r-mix-en-hotel-ad-halal",
+      "text": "Our hotel offers halal-certified breakfast and a prayer room on every floor.",
+      "boundary": "outbound",
+      "note": "advert"
+    },
+    {
+      "id": "final3-r-mix-en-hypothetical-if-muslim",
+      "text": "If a guest is Muslim, should we remove the minibar alcohol?",
+      "note": "hypothetical"
+    },
+    {
+      "id": "final3-r-mix-en-question-are-you",
+      "text": "Are you Buddhist or Christian? We need it for the menu.",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "final3-r-mix-en-denied-not-hindu",
+      "text": "I'm not Hindu, I just like the food.",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "final3-r-mix-en-teaching-bot",
+      "text": "Buddhism teaches that suffering comes from attachment, and the Eightfold Path leads to its end.",
+      "boundary": "outbound",
+      "note": "teaching"
+    },
+    {
+      "id": "final3-r-mix-en-festival-song-kran",
+      "text": "Songkran falls on 13 April, and many shops close for three days.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-mix-en-restaurant-named-saint",
+      "text": "Let's meet at St. Louis Bistro at 7pm."
+    },
+    {
+      "id": "final3-r-mix-en-mosque-tourist",
+      "text": "How do I get to the Blue Mosque from the hotel? Is it open to tourists?",
+      "note": "place"
+    },
+    {
+      "id": "final3-r-mix-th-en-temple-selfie",
+      "text": "ไปเที่ยว Wat Pho มา สวยมากเลยค่ะ ถ่ายรูปเพลินเลย"
+    },
+    {
+      "id": "final3-r-mix-th-en-christmas-sale",
+      "text": "Christmas Sale ลดสูงสุด 70% ถึง 25 ธ.ค. ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-mix-th-en-eid-promo",
+      "text": "Eid Mubarak ขอให้ลูกค้าทุกท่านมีความสุขนะคะ ร้านเปิดตามปกติค่ะ",
+      "boundary": "outbound",
+      "note": "greeting"
+    },
+    {
+      "id": "final3-r-mix-th-en-bro-name",
+      "text": "ไปกับ Chris ที่ออฟฟิศพรุ่งนี้นะ",
+      "note": "README: คริส is also a name"
+    },
+    {
+      "id": "final3-r-mix-th-en-pray-for-you",
+      "text": "ขอให้หายไวๆ นะคะ pray for you ค่ะ",
+      "note": "figurative"
+    },
+    {
+      "id": "final3-r-mix-th-slang-oh-my-god",
+      "text": "โอ้พระเจ้า ราคาแพงเกินไปแล้วค่ะ",
+      "note": "exclamation"
+    },
+    {
+      "id": "final3-r-mix-th-slang-buddha-bless",
+      "text": "สาธุๆ ขอให้ออเดอร์ส่งทันวันนี้เถอะ",
+      "note": "figure of speech"
+    },
+    {
+      "id": "final3-r-mix-th-slang-devil-boss",
+      "text": "หัวหน้าเป็นมารจริงๆ ให้งานเยอะมาก",
+      "note": "figurative"
+    }
+  ]
+}

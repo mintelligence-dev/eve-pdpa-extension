@@ -1,0 +1,134 @@
+{
+  "cases": [
+    {
+      "id": "final-h-form-01-json-diagnosis",
+      "text": "{\"name\":\"นภา\",\"diagnosis\":\"[[HEALTH:เบาหวานชนิดที่ 2]]\",\"ward\":\"B\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-02-chronic-label-thai",
+      "text": "ชื่อ: นางสมใจ แสนดี\nโรคประจำตัว: [[HEALTH:ความดันสูง]]\nเบอร์ติดต่อฉุกเฉิน: แจ้งที่เคาน์เตอร์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-03-chronic-label-none",
+      "text": "ผู้เข้าพัก: คุณธนา\nโรคประจำตัว: [[HEALTH:ไม่มี]]\nห้องที่ต้องการ: ห้องเตียงคู่",
+      "boundary": "inbound",
+      "note": "a health field counts whatever it says, including none"
+    },
+    {
+      "id": "final-h-form-04-allergy-field",
+      "text": "ประวัติแพ้ยา: [[HEALTH:เพนิซิลลิน]] (ผื่นขึ้นทั้งตัว)",
+      "boundary": "inbound",
+      "note": "allergy field; README says a health field value counts whatever it says, but also lists allergies at 0.85 - unclear which wins"
+    },
+    {
+      "id": "final-h-form-05-dx-equals-ckd",
+      "text": "รายงานส่งต่อ dx=[[HEALTH:CKD stage 3]] นัดตรวจซ้ำ 3 เดือน",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-06-html-input-disease",
+      "text": "<input type=\"text\" name=\"disease\" value=\"[[HEALTH:มะเร็งปอด]]\">",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-07-html-td-chronic",
+      "text": "<tr><td>โรคประจำตัว</td><td>[[HEALTH:หอบหืด]]</td></tr>",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-08-drug-allergy-label",
+      "text": "แพ้ยา: [[HEALTH:ซัลฟา]] / โรคประจำตัว: ไม่มี",
+      "boundary": "inbound",
+      "note": "allergy field; see form-04"
+    },
+    {
+      "id": "final-h-form-09-diagnosis-english-mdd",
+      "text": "diagnosis: [[HEALTH:Major depressive disorder]]\nreferral: psychiatry OPD",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-10-json-patient-hiv",
+      "text": "{\"patient_id\":\"P-0042\",\"diagnosis\":\"[[HEALTH:HIV]]\",\"consent\":true}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-11-multiline-lupus",
+      "text": "ชื่อ: นางสาวกานดา\nอายุ: 29\nโรคประจำตัว: [[HEALTH:ลูปัส]]\nยาที่ใช้ประจำ: -",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-12-medical-history-t1d",
+      "text": "Medical history: [[HEALTH:Type 1 diabetes]], no known drug allergy",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-13-json-thai-keys",
+      "text": "{\"โรคประจำตัว\": \"[[HEALTH:ไทรอยด์]]\", \"อายุ\": 41}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-14-yaml-conditions",
+      "text": "conditions:\n  - [[HEALTH:epilepsy]]\n  - [[HEALTH:asthma]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-15-booking-special-note",
+      "text": "หมายเหตุพิเศษ: ผู้เข้าพักเป็น[[HEALTH:โรคหัวใจ]] ขอห้องใกล้ลิฟต์และไม่เอาชั้นสูง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-16-insurance-question",
+      "text": "ข้อ 5 ท่านเคยป่วยเป็นโรคร้ายแรงหรือไม่: เคย - [[HEALTH:มะเร็งเต้านม]] เมื่อปี 2562 ผ่าตัดแล้ว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-17-querystring-dx",
+      "text": "/apply?name=Somsri&dx=[[HEALTH:เบาหวาน]]&age=45",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-18-markdown-table",
+      "text": "| ชื่อ | โรคประจำตัว |\n|---|---|\n| คุณสุดา | [[HEALTH:เบาหวาน]] |",
+      "boundary": "inbound",
+      "note": "out of scope per README: tables are missed"
+    },
+    {
+      "id": "final-h-form-19-csv-condition",
+      "text": "name,age,condition\nสมศรี,52,[[HEALTH:มะเร็งตับ]]",
+      "boundary": "tool_input",
+      "note": "out of scope per README: CSV is missed"
+    },
+    {
+      "id": "final-h-form-20-english-chronic-disease-key",
+      "text": "chronic_disease: [[HEALTH:ไตวาย]]\nsince: 2021",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "final-h-form-21-school-health-form",
+      "text": "แบบฟอร์มสุขภาพนักเรียน ชั้น ป.4/2 โรคประจำตัว: [[HEALTH:ลมชัก]] ผู้ปกครองรับทราบ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-22-chat-event-json",
+      "text": "{\"event\":\"message\",\"user\":\"u_88\",\"text\":\"ผมเป็น[[HEALTH:มะเร็งต่อมลูกหมาก]]ครับ\"}",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-23-outbound-summary",
+      "text": "สรุปข้อมูลที่ได้รับ → โรคประจำตัว: [[HEALTH:เบาหวาน]] / ผู้ติดต่อ: ลูกสาว ถูกต้องไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-form-24-hr-leave-reason",
+      "text": "เหตุผลการลา: ไป[[HEALTH:ฟอกไต]] 3 วัน/สัปดาห์ ตามใบรับรองแพทย์แนบ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-form-25-lab-result-line",
+      "text": "ผลตรวจที่ได้รับ: [[HEALTH:ซิฟิลิส]] Positive (RPR 1:16) กรุณาส่งต่อคลินิกเฉพาะ",
+      "boundary": "tool_input"
+    }
+  ]
+}

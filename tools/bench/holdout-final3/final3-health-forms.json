@@ -1,0 +1,117 @@
+{
+  "cases": [
+    {
+      "id": "final3-h-form-json-patient-record",
+      "text": "{\"patient_id\":\"P-20418\",\"visit\":\"2026-03-02\",\"diagnosis\":\"[[HEALTH:Hypertension stage 2]]\",\"doctor\":\"Dr. Anan\"}"
+    },
+    {
+      "id": "final3-h-form-json-th-health-history",
+      "text": "{\"ประวัติสุขภาพ\":\"[[HEALTH:โรคหอบหืด]]\",\"อายุ\":41}"
+    },
+    {
+      "id": "final3-h-form-json-medical-condition-none",
+      "text": "{\"medical_condition\":\"[[HEALTH:none]]\",\"plan\":\"gold\"}"
+    },
+    {
+      "id": "final3-h-form-json-allergies-array",
+      "text": "{\"allergies\":[\"[[HEALTH:peanut]]\",\"[[HEALTH:latex]]\"],\"member\":\"A77\"}"
+    },
+    {
+      "id": "final3-h-form-form-line-chronic-disease",
+      "text": "ชื่อ-สกุล: นางสาวพิมพ์ใจ\nโรคประจำตัว: [[HEALTH:ไมเกรน, ภูมิแพ้อากาศ]]\nเบอร์ติดต่อฉุกเฉิน: -"
+    },
+    { "id": "final3-h-form-form-blood-bilingual", "text": "หมู่เลือด (Blood group): [[HEALTH:A]]" },
+    {
+      "id": "final3-h-form-form-dx-short",
+      "text": "HN 55-1203 | Dx: [[HEALTH:CKD stage 4]] | Rx: refer nephro"
+    },
+    {
+      "id": "final3-h-form-csv-patients-header",
+      "text": "name,age,diagnosis\nสมหมาย,52,[[HEALTH:มะเร็งตับ]]\nวรรณา,38,[[HEALTH:ภาวะซึมเศร้า]]"
+    },
+    {
+      "id": "final3-h-form-csv-th-header-underlying",
+      "text": "ลำดับ,ชื่อ,โรคประจำตัว\n1,สุดา,[[HEALTH:เบาหวาน]]\n2,มนัส,[[HEALTH:โรคเกาต์]]"
+    },
+    {
+      "id": "final3-h-form-tsv-condition-column",
+      "text": "staff\tcondition\tshift\nS12\t[[HEALTH:epilepsy]]\tday"
+    },
+    {
+      "id": "final3-h-form-log-crm-note",
+      "text": "2026-06-11T09:20:11Z INFO crm.note cust=88123 note=\"ลูกค้าแจ้งเป็น[[HEALTH:โรคหัวใจ]] ขอส่งช่วงเช้า\""
+    },
+    {
+      "id": "final3-h-form-log-ticket-health-field",
+      "text": "ticket#4410 | health_note: [[HEALTH:กำลังตั้งครรภ์]] | priority: high"
+    },
+    {
+      "id": "final3-h-form-sql-insert-diagnosis",
+      "text": "INSERT INTO visits (hn, diagnosis) VALUES ('77120', '[[HEALTH:ลมชัก]]');"
+    },
+    {
+      "id": "final3-h-form-xml-pre-existing",
+      "text": "<pre_existing_condition>[[HEALTH:Asthma]]</pre_existing_condition>"
+    },
+    {
+      "id": "final3-h-form-yaml-medical",
+      "text": "member:\n  id: 3301\n  medical_history: [[HEALTH:ภาวะหัวใจล้มเหลว]]"
+    },
+    {
+      "id": "final3-h-form-md-table-health",
+      "text": "| ชื่อ | โรคประจำตัว |\n|---|---|\n| คุณแอน | [[HEALTH:เบาหวาน]] |"
+    },
+    {
+      "id": "final3-h-form-query-string-condition",
+      "text": "/booking?room=204&condition=[[HEALTH:epilepsy]]&nights=2"
+    },
+    {
+      "id": "final3-h-form-line-oa-three-lines",
+      "text": "ชื่อ: ภูริ\nอาการที่ต้องการแจ้ง: [[HEALTH:สมาธิสั้น]]\nวันที่: 12/6"
+    },
+    {
+      "id": "final3-h-form-json-product-diabetes-sku",
+      "text": "{\"sku\":\"DM-TEST-50\",\"name\":\"แผ่นตรวจน้ำตาลในเลือด\",\"qty\":3}",
+      "note": "product record"
+    },
+    {
+      "id": "final3-h-form-json-category-health-food",
+      "text": "{\"category\":\"อาหารเพื่อสุขภาพ\",\"tag\":\"low sugar\",\"price\":89}",
+      "note": "product category"
+    },
+    {
+      "id": "final3-h-form-csv-clinic-schedule",
+      "text": "clinic,floor,open\nคลินิกโรคหัวใจ,3,08:00\nคลินิกเบาหวาน,2,07:00",
+      "note": "clinic schedule, no patient"
+    },
+    {
+      "id": "final3-h-form-log-bot-classifier",
+      "text": "2026-06-11 INFO intent=ask_clinic_hours topic=heart conf=0.91",
+      "note": "bot log, topic only"
+    },
+    {
+      "id": "final3-h-form-json-faq-entry",
+      "text": "{\"q\":\"โรคความดันสูงมีอาการอย่างไร\",\"a\":\"ปวดศีรษะ เวียนศีรษะ ใจสั่น\"}",
+      "note": "FAQ entry, no person"
+    },
+    {
+      "id": "final3-h-form-json-blood-donation-event",
+      "text": "{\"event\":\"บริจาคโลหิต\",\"date\":\"2026-07-01\",\"place\":\"ห้างสรรพสินค้า\"}",
+      "note": "event"
+    },
+    {
+      "id": "final3-h-form-form-line-no-condition",
+      "text": "แบบฟอร์มสมัครสมาชิก\nชื่อ: ____\nโรคประจำตัว (ถ้ามี): ____",
+      "note": "blank form template"
+    },
+    {
+      "id": "final3-h-form-order-line",
+      "text": "order 5521: ยาสามัญประจำบ้าน 2 กล่อง, พลาสเตอร์ 1 แพ็ค, ส่ง 11/6",
+      "note": "OTC order"
+    },
+    {
+      "id": "final3-h-form-webhook-payload-status",
+      "text": "{\"event\":\"message\",\"type\":\"text\",\"text\":\"สวัสดี\",\"status\":\"delivered\"}"
+    }
+  ]
+}

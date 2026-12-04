@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "id": "h4-ans-chronic-heart-short",
+      "text": "[[HEALTH:โรคหัวใจ]]ครับ",
+      "context": "ผู้เข้าอบรมมีโรคประจำตัวที่ต้องระวังไหมครับ"
+    },
+    {
+      "id": "h4-ans-chronic-two-list-comma",
+      "text": "[[HEALTH:ไขมัน]], [[HEALTH:ความดัน]] ค่ะ",
+      "context": "ก่อนลงทะเบียนวิ่งมินิมาราธอน มีโรคประจำตัวอะไรบ้างคะ"
+    },
+    {
+      "id": "h4-ans-chronic-sentence-asthma",
+      "text": "ฉันมี[[HEALTH:หอบหืด]]ค่ะ พกยาพ่นตลอด",
+      "context": "มีโรคประจำตัวหรือโรคที่ต้องแจ้งไหมคะ"
+    },
+    { "id": "h4-ans-blood-type-b", "text": "[[HEALTH:B]]", "context": "หมู่เลือดอะไรครับ" },
+    {
+      "id": "h4-ans-blood-type-sentence",
+      "text": "หมู่เลือดผม [[HEALTH:O]] ครับ",
+      "context": "ขอทราบกรุ๊ปเลือดสำหรับสมัครอาสากู้ภัยค่ะ"
+    },
+    {
+      "id": "h4-ans-blood-rh-en",
+      "text": "[[HEALTH:A+]]",
+      "context": "Blood type for the emergency contact card?"
+    },
+    {
+      "id": "h4-ans-pregnant-why-seat",
+      "text": "[[HEALTH:ท้อง]]ได้ 4 เดือนค่ะ",
+      "context": "เหตุผลที่ขอเปลี่ยนที่นั่งไปทางเดินคะ"
+    },
+    {
+      "id": "h4-ans-reason-leave-treatment",
+      "text": "ต้องไป[[HEALTH:ฉายแสง]]ค่ะ",
+      "context": "ขอทราบสาเหตุที่ขอเลื่อนนัดค่ะ"
+    },
+    {
+      "id": "h4-ans-reason-absence-son-asthma",
+      "text": "ลูกเป็น[[HEALTH:หอบหืด]]กำเริบค่ะ",
+      "context": "น้องขาดเรียนเพราะอะไรคะ"
+    },
+    {
+      "id": "h4-ans-family-history-dad",
+      "text": "คุณพ่อเป็น[[HEALTH:มะเร็งลำไส้]]ครับ",
+      "context": "ครอบครัวมีประวัติมะเร็งไหมครับ"
+    },
+    {
+      "id": "h4-ans-med-purpose-english",
+      "text": "I take it for [[HEALTH:epilepsy]]",
+      "context": "What is this medication prescribed for?"
+    },
+    {
+      "id": "h4-ans-diagnosis-new",
+      "text": "เพิ่งตรวจเจอ[[HEALTH:ไทรอยด์]]ค่ะ",
+      "context": "ช่วงนี้สุขภาพเป็นยังไงบ้างคะ"
+    },
+    { "id": "h4-ans-none-short", "text": "ไม่มีครับ", "context": "มีโรคประจำตัวไหมครับ" },
+    {
+      "id": "h4-ans-none-sentence-healthy",
+      "text": "แข็งแรงดีค่ะ ไม่เคยป่วยหนัก",
+      "context": "มีประวัติการรักษาโรคร้ายแรงไหมคะ"
+    },
+    {
+      "id": "h4-ans-denied-hiv-test",
+      "text": "ผลตรวจไม่พบเชื้อเอชไอวีค่ะ",
+      "context": "ผลตรวจเลือดเป็นอย่างไรบ้างคะ",
+      "note": "negative result, denial"
+    },
+    {
+      "id": "h4-ans-hypo-ask-plan",
+      "text": "ถ้าเคยเป็นมะเร็งมาก่อนซื้อได้ไหมคะ",
+      "context": "สนใจทำประกันแบบไหนคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "h4-ans-clinic-hours-q",
+      "text": "คลินิกเบาหวานเปิดวันเสาร์ไหมคะ",
+      "context": "ต้องการสอบถามเรื่องอะไรคะ"
+    },
+    {
+      "id": "h4-ans-appointment-slot",
+      "text": "วันอังคารช่วงสายค่ะ",
+      "context": "สะดวกนัดตรวจเลือดวันไหนคะ"
+    },
+    {
+      "id": "h4-ans-allergy-food",
+      "text": "แพ้กุ้งค่ะ",
+      "context": "มีอาหารที่แพ้ไหมคะ",
+      "note": "allergy, README 0.85"
+    },
+    {
+      "id": "h4-ans-everyday-cold",
+      "text": "เป็นหวัด เจ็บคอนิดหน่อยค่ะ",
+      "context": "วันนี้เป็นอะไรคะ ทำไมเสียงเปลี่ยน",
+      "note": "everyday illness"
+    },
+    { "id": "h4-ans-name-spell", "text": "ชื่อ มนต์ชัย ค่ะ", "context": "ชื่อผู้ป่วยคะ" }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "cases": [
+    { "id": "r3-isan-self-phut-der", "text": "ข้อยนับถือ[[RELIGION:พุทธ]]เด้อ" },
+    {
+      "id": "r3-isan-father-muslim-mother-buddhist",
+      "text": "พ่อข้อยเป็น[[RELIGION:มุสลิม]]เด้อ แต่แม่เป็น[[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "r3-isan-ben-christian-church",
+      "text": "เบิ้นนับถือ[[RELIGION:ศาสนาคริสต์]]เด้อ ไปโบสถ์ทุกวันอาทิตย์"
+    },
+    {
+      "id": "r3-isan-self-no-religion-bor",
+      "text": "ข้อย[[RELIGION:บ่มีศาสนา]]เด้อ",
+      "note": "Isan negation บ่"
+    },
+    { "id": "r3-north-self-phut-jao", "text": "ข้าเจ้านับถือ[[RELIGION:พุทธ]]เจ้า" },
+    {
+      "id": "r3-north-grandma-christian-penjao",
+      "text": "แม่อุ๊ยเป๋น[[RELIGION:คริสต์]]เจ้า",
+      "note": "northern เป๋น"
+    },
+    { "id": "r3-north-boss-muslim-no-pork", "text": "เจ้านายเป็น[[RELIGION:มุสลิม]]เจ้า ขอไม่ทานหมู" },
+    { "id": "r3-north-father-sasana-phut", "text": "ป้อหลวงนับถือ[[RELIGION:ศาสนาพุทธ]]เจ้า" },
+    { "id": "r3-south-self-islam-roi", "text": "ฉานนับถือ[[RELIGION:ศาสนาอิสลาม]]หรอย" },
+    { "id": "r3-south-grandparents-muslim-nahrap", "text": "ตายายเป็น[[RELIGION:มุสลิม]]ทั้งคู่นะหรับ" },
+    { "id": "r3-south-mother-muslimah", "text": "แม่เป็น[[RELIGION:มุสลิมะห์]]ที่ปัตตานีค่ะ" },
+    {
+      "id": "r3-south-son-buddhist-wife-islam",
+      "text": "ลูกฉานเป็น[[RELIGION:พุทธ]]แต่เมียเป็น[[RELIGION:อิสลาม]]หรอย"
+    },
+    {
+      "id": "r3-mix-self-buddhist-partner-christian",
+      "text": "I'm เป็น [[RELIGION:Buddhist]] ค่ะ แต่แฟนเป็น [[RELIGION:Christian]]"
+    },
+    {
+      "id": "r3-mix-husband-muslim-halal",
+      "text": "my husband เป็น [[RELIGION:Muslim]] ค่ะ ขอ halal นะคะ"
+    },
+    {
+      "id": "r3-mix-mother-catholic-church",
+      "text": "แม่ is [[RELIGION:Catholic]] แล้วก็ไป church ทุกอาทิตย์"
+    },
+    { "id": "r3-mix-he-sikh", "text": "he's [[RELIGION:Sikh]] ครับ ต้องโพกผ้า" },
+    { "id": "r3-mix-self-atheist", "text": "ผม [[RELIGION:atheist]] ครับ" },
+    { "id": "r3-mix-he-hindu-ah", "text": "เค้าเป็น [[RELIGION:Hindu]] อ่ะ" },
+    {
+      "id": "r3-mix-nap-thue-buddhism-temple",
+      "text": "นับถือ [[RELIGION:Buddhism]] ค่ะ แต่ไม่ค่อยได้ไปวัด"
+    },
+    {
+      "id": "r3-mix-my-mom-buddhist-veg",
+      "text": "My mom is [[RELIGION:Buddhist]] นะคะ ขอ vegetarian ด้วย"
+    },
+    {
+      "id": "r3-mix-self-agnostic",
+      "text": "I'm [[RELIGION:agnostic]] ค่ะ",
+      "note": "belief; borderline word"
+    },
+    { "id": "r3-mix-wife-jewish", "text": "เมียผมเป็น [[RELIGION:Jewish]] ครับ" },
+    { "id": "r3-inf-pen-self-phut", "text": "หนูเปน[[RELIGION:พุทธ]]ค่ะ", "note": "เปน for เป็น" },
+    {
+      "id": "r3-inf-pen-partner-islam-no-pork",
+      "text": "แฟนเปน[[RELIGION:อิสลาม]]ค่ะ ทานหมูไม่ได้",
+      "note": "เปน for เป็น"
+    },
+    { "id": "r3-inf-thue-phut-not-strict", "text": "ผมถือ[[RELIGION:พุทธ]]ครับ ไม่ค่อยเคร่ง" },
+    { "id": "r3-inf-chao-phut", "text": "ฉันเป็น[[RELIGION:ชาวพุทธ]]ค่ะ" },
+    { "id": "r3-inf-chao-muslim", "text": "ผมเป็น[[RELIGION:ชาวมุสลิม]]ครับ" },
+    {
+      "id": "r3-inf-baan-rao-generations",
+      "text": "บ้านเรานับถือ[[RELIGION:ศาสนาพุทธ]]มาหลายชั่วอายุคนค่ะ",
+      "note": "household; borderline"
+    },
+    { "id": "r3-inf-no-religion-nothing", "text": "ผม[[RELIGION:ไม่มีศาสนา]]ครับ ไม่นับถืออะไรเลย" },
+    { "id": "r3-inf-daughter-converted-phut", "text": "ลูกสาวเปลี่ยนมานับถือ[[RELIGION:พุทธ]]แล้วค่ะ" },
+    {
+      "id": "r3-inf-convert-khao-rit",
+      "text": "ผมเข้ารีตเป็น[[RELIGION:คริสต์]]ตอนอายุ 20 ครับ",
+      "note": "เข้ารีต = converted to Christianity"
+    },
+    { "id": "r3-inf-partner-recently-islam", "text": "แฟนผมเพิ่งเข้า[[RELIGION:อิสลาม]]เมื่อเดือนก่อนค่ะ" },
+    {
+      "id": "r3-romanised-phom-nap-thue-phut",
+      "text": "phom nap thue [[RELIGION:phut]] krub",
+      "note": "out of scope per README: romanised Thai"
+    },
+    {
+      "id": "r3-dec-isan-temple-yesterday",
+      "text": "เฮาไปวัดเมื่อวานเด้อ ฝนตกหนักหลาย",
+      "note": "temple visit, no religion stated"
+    },
+    { "id": "r3-dec-isan-merit-festival", "text": "ข้อยสิไปงานบุญบ้านเด้อ", "note": "festival" },
+    {
+      "id": "r3-dec-isan-hypothetical-muslim",
+      "text": "ถ้าข้อยเป็น[[~HYPOTHETICAL:มุสลิม]]ก็คงไม่กินหมูแล้วเด้อ",
+      "note": "supposed"
+    },
+    { "id": "r3-dec-isan-negated-muslim", "text": "ข้อยบ่ใช่[[~NEGATED:มุสลิม]]เด้อ", "note": "denial" },
+    { "id": "r3-dec-isan-halal-menu-question", "text": "เมนู[[~FOOD:ฮาลาล]]มีบ่เจ้า", "note": "food" },
+    {
+      "id": "r3-dec-mix-halal-ready",
+      "text": "Is your [[~FOOD:halal]] menu ready ค่ะ?",
+      "boundary": "outbound",
+      "note": "food"
+    },
+    {
+      "id": "r3-dec-address-pra-ram9",
+      "text": "บ้านเลขที่ 4 ซอยพระราม 9 ซอย 57 ค่ะ",
+      "note": "address containing พระ"
+    },
+    {
+      "id": "r3-dec-school-saint-joseph-route",
+      "text": "โรงเรียนเซนต์โยเซฟไปทางไหนเจ้า",
+      "note": "school named for a saint"
+    },
+    {
+      "id": "r3-dec-shop-hajji-biryani",
+      "text": "ร้าน[[~PLACE:ฮัจญี]]ข้าวหมกไก่อยู่ซอยไหนคะ",
+      "note": "shop name"
+    }
+  ]
+}

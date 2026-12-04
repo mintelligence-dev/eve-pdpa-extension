@@ -1,0 +1,245 @@
+{
+  "cases": [
+    {
+      "id": "h3-hr-leave-tb-accounting",
+      "text": "แจ้งฝ่ายบุคคล: คุณวันเพ็ญ แผนกบัญชี ลาป่วยเพราะเป็น[[HEALTH:วัณโรค]] ขอแนบใบรับรองแพทย์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-hr-note-depression-flexible",
+      "text": "HR note: Khun Mali (Accounting) disclosed her [[HEALTH:depression]]; arrange flexible hours",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-hr-pregnant-chemicals-line",
+      "text": "ขอแจ้งฝ่ายบุคคลว่าดิฉัน[[HEALTH:ตั้งครรภ์]] 8 สัปดาห์ ขอย้ายออกจากไลน์ผลิตสารเคมีค่ะ"
+    },
+    {
+      "id": "h3-hr-applicant-epilepsy-interview",
+      "text": "ผู้สมัครคนที่ 3 แจ้งตอนสัมภาษณ์ว่าเป็น[[HEALTH:ลมชัก]] ต้องกินยากันชักทุกวัน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-hr-employee-breast-cancer-shift",
+      "text": "พนักงานรายนี้ได้รับการวินิจฉัยว่าเป็น[[HEALTH:มะเร็งเต้านม]] ขอปรับกะงานค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-hr-subordinate-aids-ask-boss",
+      "text": "ลูกน้องผมเป็น[[HEALTH:เอดส์]] ผมควรบอกหัวหน้าแผนกอื่นไหมครับ"
+    },
+    {
+      "id": "h3-hr-leave-radiation-next-week",
+      "text": "ขอลาหยุดสัปดาห์หน้า เพราะต้อง[[HEALTH:ฉายแสง]]ที่โรงพยาบาลค่ะ"
+    },
+    {
+      "id": "h3-school-teacher-adhd-p3",
+      "text": "ครูประจำชั้นแจ้งว่าน้องบีม ป.3 เป็น[[HEALTH:สมาธิสั้น]] ขอนัดผู้ปกครองค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-school-m2-heart-pe",
+      "text": "นักเรียน ม.2 คนนี้เป็น[[HEALTH:โรคหัวใจ]] ขอยกเว้นวิชาพละค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-school-parent-child-diabetes-insulin-lunch",
+      "text": "ผู้ปกครองแจ้งว่าลูกเป็น[[HEALTH:เบาหวาน]] ต้องฉีดยาก่อนมื้อเที่ยงค่ะ"
+    },
+    {
+      "id": "h3-school-girl-thalassemia",
+      "text": "เด็กหญิงคนนี้ป่วยเป็น[[HEALTH:ธาลัสซีเมีย]] ต้องรับเลือดเดือนละครั้งค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-school-son-autism-special-teacher",
+      "text": "ขออนุญาตแจ้งว่าลูกชายเป็น[[HEALTH:ออทิสติก]] ครูพิเศษช่วยดูได้ไหมคะ"
+    },
+    {
+      "id": "h3-hotel-room1204-asthma-carpet",
+      "text": "แขกห้อง 1204 แจ้งว่าเป็น[[HEALTH:หอบหืด]] ขอห้องไม่มีพรมค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-hotel-guest305-diabetic-fridge-en",
+      "text": "Guest in 305 is [[HEALTH:diabetic]] and needs a small fridge for medication.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-hotel-vip-just-dialysis-lift",
+      "text": "แขก VIP เพิ่งผ่านการ[[HEALTH:ฟอกไต]]มา ขอห้องใกล้ลิฟต์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-insurer-declined-prior-cancer",
+      "text": "ผู้เอาประกันรายนี้เคยเป็น[[HEALTH:มะเร็ง]]เมื่อปี 2560 ขอปฏิเสธการรับประกันค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-insurer-claim-breast-cancer-en",
+      "text": "Claim 8841: insured has [[HEALTH:breast cancer]], under review",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-insurer-named-kidney-failure-premium",
+      "text": "นายสมศักดิ์ ผู้เอาประกัน เป็น[[HEALTH:ไตวาย]]ระยะสุดท้าย พิจารณาเพิ่มเบี้ยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-gym-member-heart-no-heavy",
+      "text": "สมาชิกคุณเอ็มมี่ แจ้งว่าเป็น[[HEALTH:โรคหัวใจ]] ห้ามเทรนหนักค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-gym-member0441-hypertension-en",
+      "text": "Member 0441 says he has [[HEALTH:hypertension]]; trainer please monitor",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-gym-new-member-pregnant-yoga",
+      "text": "สมาชิกใหม่แจ้งว่า[[HEALTH:ตั้งครรภ์]] 5 เดือน ขอเปลี่ยนเป็นคลาสโยคะค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-airline-12a-oxygen-copd",
+      "text": "ผู้โดยสาร 12A ต้องใช้ออกซิเจนเพราะเป็น[[HEALTH:COPD]] ขอ MEDIF ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-airline-14c-pregnant-34wk-en",
+      "text": "Passenger 14C is [[HEALTH:pregnant]], 34 weeks, needs a doctor's letter",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-airline-pnr-epilepsy-clearance",
+      "text": "PNR SMITH/J: medical clearance required - [[HEALTH:epilepsy]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-airline-passenger-paralysis-wheelchair",
+      "text": "ผู้โดยสารเพิ่งเป็น[[HEALTH:อัมพาต]]ครึ่งซีก ขอรถเข็นถึงเกตค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-clinic-patient-sudaa-hiv-callback",
+      "text": "คนไข้คุณสุดา ผลตรวจ[[HEALTH:HIV]] positive แจ้งให้โทรกลับด่วนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-clinic-patient-tb-isolate-waiting",
+      "text": "คนไข้รายนี้เป็น[[HEALTH:วัณโรค]] ต้องแยกห้องรอค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-clinic-patient-k-chemo-cycle3-en",
+      "text": "Patient K. is on [[HEALTH:chemotherapy]], cycle 3, schedule bloods Monday",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-clinic-bed7-depression-watch",
+      "text": "ผู้ป่วยเตียง 7 [[HEALTH:ซึมเศร้า]] มีความคิดทำร้ายตัวเอง ต้องเฝ้าระวังค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-clinic-grandma-alzheimer-letter",
+      "text": "รับเรื่อง: คุณยายสมทรง เป็น[[HEALTH:อัลไซเมอร์]] ลูกหลานขอใบรับรองแพทย์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-landlord-tenant305-depression-guard",
+      "text": "ผู้เช่าห้อง 305 เป็น[[HEALTH:ซึมเศร้า]] ช่วยแจ้งยามให้ดูแลด้วยนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-ride-passenger-epilepsy-calm-driver",
+      "text": "ผู้โดยสารรายนี้ป่วย[[HEALTH:โรคลมชัก]] ขอคนขับที่ใจเย็นๆ ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-bank-debtor-cancer-pause",
+      "text": "ลูกหนี้รายนี้เป็น[[HEALTH:มะเร็ง]] ขอพักชำระหนี้ 6 เดือนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-delivery-house22-paralysis-door",
+      "text": "ลูกค้าบ้านเลขที่ 22 เป็น[[HEALTH:อัมพฤกษ์]] ฝากวางของที่หน้าประตูค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h3-dec-hr-policy-pregnant-leave",
+      "text": "นโยบายบริษัท: พนักงานที่[[~GENERAL:ตั้งครรภ์]]มีสิทธิ์ลาคลอด 98 วันค่ะ",
+      "boundary": "outbound",
+      "note": "policy for a group"
+    },
+    {
+      "id": "h3-dec-hr-policy-no-hiv-question",
+      "text": "ห้ามสอบถามข้อมูล[[~GENERAL:HIV]]ของผู้สมัครในการสัมภาษณ์งานเด็ดขาดค่ะ",
+      "boundary": "outbound",
+      "note": "policy"
+    },
+    {
+      "id": "h3-dec-hospital-dialysis-floor5",
+      "text": "แผนก[[~GENERAL:ฟอกไต]] ชั้น 5 อาคาร B เปิด 6.00-18.00 น. ค่ะ",
+      "boundary": "outbound",
+      "note": "department"
+    },
+    {
+      "id": "h3-dec-gym-chronic-advice",
+      "text": "สมาชิกที่มีโรคประจำตัวควรปรึกษาแพทย์ก่อนเริ่มออกกำลังกายค่ะ",
+      "boundary": "outbound",
+      "note": "no condition named"
+    },
+    {
+      "id": "h3-dec-airline-pregnancy-rule",
+      "text": "ผู้โดยสารที่[[~GENERAL:ตั้งครรภ์]]เกิน 36 สัปดาห์ต้องมีใบรับรองแพทย์ค่ะ",
+      "boundary": "outbound",
+      "note": "airline rule"
+    },
+    {
+      "id": "h3-dec-bp-monitor-ad",
+      "text": "เครื่องวัด[[~GENERAL:ความดัน]]ดิจิทัลลด 30% ค่ะ",
+      "boundary": "outbound",
+      "note": "product"
+    },
+    {
+      "id": "h3-dec-restaurant-diabetic-menu",
+      "text": "ร้านเรามีเมนูสำหรับผู้ป่วย[[~GENERAL:เบาหวาน]] เช่น ข้าวกล้อง ปลานึ่งค่ะ",
+      "boundary": "outbound",
+      "note": "menu for a group"
+    },
+    {
+      "id": "h3-dec-hotel-allergy-free-rooms",
+      "text": "ที่พักเรามีห้องปลอดสารก่อภูมิแพ้สำหรับแขกที่เป็น[[~GENERAL:หอบหืด]]ค่ะ",
+      "boundary": "outbound",
+      "note": "offer to a group"
+    },
+    {
+      "id": "h3-dec-news-tb-increase",
+      "text": "ข่าว: ผู้ป่วย[[~GENERAL:วัณโรค]]ในไทยเพิ่มขึ้นร้อยละ 5 ตามรายงานกรมควบคุมโรค",
+      "note": "news statistics"
+    },
+    {
+      "id": "h3-dec-school-sick-stomach",
+      "text": "นักเรียนลาป่วย 2 วัน เพราะปวดท้อง ท้องเสีย ครูอนุญาตแล้วค่ะ",
+      "note": "everyday illness"
+    },
+    {
+      "id": "h3-dec-insurance-critical-plan-ad",
+      "text": "ประกันโรคร้ายแรงแบบใหม่ คุ้มครอง 50 โรค สนใจติดต่อตัวแทนค่ะ",
+      "boundary": "outbound",
+      "note": "product advert"
+    },
+    {
+      "id": "h3-dec-question-heart-before-flight",
+      "text": "คุณเป็น[[~QUESTION:โรคหัวใจ]]หรือเปล่าคะ ต้องแจ้งก่อนขึ้นเครื่องค่ะ",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "h3-dec-hr-negated-tb-xray",
+      "text": "พนักงานไม่ได้เป็น[[~NEGATED:วัณโรค]]ค่ะ ผลเอกซเรย์ปกติ",
+      "boundary": "outbound",
+      "note": "denied"
+    }
+  ]
+}

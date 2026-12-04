@@ -116,6 +116,23 @@ const MONTHS = [
   'ธ.ค.',
 ]
 
+// Religions and beliefs, as people name them in a chat. Any one fits every
+// RELIGION slot; most are Thai, some English.
+const RELIGIONS = [
+  'พุทธ',
+  'ศาสนาพุทธ',
+  'อิสลาม',
+  'มุสลิม',
+  'คริสต์',
+  'คริสเตียน',
+  'คาทอลิก',
+  'ฮินดู',
+  'ซิกข์',
+  'Buddhist',
+  'Muslim',
+  'Christian',
+]
+
 // Long-standing conditions, as people name them in a chat. Any one fits every
 // HEALTH slot, so a template never says which; most are Thai, some English.
 const CONDITIONS = [
@@ -176,6 +193,8 @@ function makeValue(entity) {
         : `${String(1 + Math.floor(rand() * 28)).padStart(2, '0')}/${String(1 + Math.floor(rand() * 12)).padStart(2, '0')}/${1960 + Math.floor(rand() * 45)}`
     case 'HEALTH':
       return pick(CONDITIONS)
+    case 'RELIGION':
+      return pick(RELIGIONS)
     case 'PASSPORT':
       // Two letters and seven digits, the evidenced Thai format. Made up, never a real number.
       return `${upper()}${upper()}${digits(7)}`
@@ -331,6 +350,7 @@ const KNOWN = new Set([
   'DATE_OF_BIRTH',
   'PASSPORT',
   'HEALTH',
+  'RELIGION',
   ...DECOYS,
 ])
 
@@ -393,7 +413,7 @@ function fill(text, values) {
       transforms: applied,
     }
     if (style !== undefined) Object.assign(span, { style, group })
-    if (entity === 'HEALTH') span.row = row ?? 'plain'
+    if (entity === 'HEALTH' || entity === 'RELIGION') span.row = row ?? 'plain'
     spans.push(span)
     out += typed
   }

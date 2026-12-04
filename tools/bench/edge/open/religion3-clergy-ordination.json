@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "id": "r3-clergy-brother-will-ordain-saturday",
+      "text": "พี่ชายจะ[[RELIGION:บวช]]วันเสาร์นี้ค่ะ ขอเชิญไปร่วมงาน",
+      "note": "future ordination"
+    },
+    { "id": "r3-clergy-son-ordain-15-days", "text": "ลูกชายบวช[[RELIGION:พระ]] 15 วันค่ะ" },
+    { "id": "r3-clergy-grandpa-three-rains", "text": "ตาเคยบวชเป็น[[RELIGION:พระ]] 3 พรรษาค่ะ" },
+    { "id": "r3-clergy-self-disrobed-two-years", "text": "ผม[[RELIGION:ลาสิกขา]]มาสองปีแล้วครับ" },
+    { "id": "r3-clergy-father-disrobed-married", "text": "พ่อ[[RELIGION:ลาสิกขา]]ออกมาแต่งงานกับแม่ค่ะ" },
+    {
+      "id": "r3-clergy-sister-sister-convent",
+      "text": "น้องสาวเป็น[[RELIGION:ซิสเตอร์]]อยู่คอนแวนต์ที่เชียงใหม่ค่ะ"
+    },
+    { "id": "r3-clergy-aunt-maechi-ten-years", "text": "ป้าเป็น[[RELIGION:แม่ชี]]ที่วัดมาสิบปีแล้วค่ะ" },
+    { "id": "r3-clergy-mother-hajjah", "text": "แม่ผมเป็น[[RELIGION:ฮัจญะห์]]แล้วครับ" },
+    { "id": "r3-clergy-uncle-hajji-makkah", "text": "คุณลุงเป็น[[RELIGION:ฮัจญี]]เพิ่งกลับจากมักกะห์ค่ะ" },
+    { "id": "r3-clergy-principal-tokru-pondok", "text": "อาจารย์ใหญ่เป็น[[RELIGION:โต๊ะครู]]ที่ปอเนาะค่ะ" },
+    { "id": "r3-clergy-father-in-law-imam", "text": "พ่อตาเป็น[[RELIGION:อิหม่าม]]ที่มัสยิดกลางค่ะ" },
+    { "id": "r3-clergy-friend-priest-ubon", "text": "เพื่อนผมเป็น[[RELIGION:บาทหลวง]]อยู่ที่อุบลฯ ครับ" },
+    {
+      "id": "r3-clergy-nephew-novice-forest-temple",
+      "text": "หลานชายเป็น[[RELIGION:สามเณร]]อยู่วัดป่าค่ะ"
+    },
+    { "id": "r3-clergy-ex-husband-bhikkhu", "text": "อดีตสามีบวชเป็น[[RELIGION:ภิกษุ]]แล้วค่ะ" },
+    {
+      "id": "r3-clergy-brother-monk-chiangmai-en",
+      "text": "my brother is a [[RELIGION:monk]] at a temple in Chiang Mai ค่ะ"
+    },
+    { "id": "r3-clergy-aunt-nun-en", "text": "my aunt is a [[RELIGION:nun]] ค่ะ" },
+    {
+      "id": "r3-clergy-self-ordained-three-months-en",
+      "text": "I was ordained as a [[RELIGION:monk]] for three months last year"
+    },
+    {
+      "id": "r3-clergy-father-paul-priest-en",
+      "text": "Father Paul is a [[RELIGION:priest]] at the church near my house"
+    },
+    {
+      "id": "r3-clergy-uncle-bilal-mosque",
+      "text": "ลุงเป็น[[RELIGION:บิหลั่น]]ที่มัสยิดบ้านเราค่ะ",
+      "note": "muezzin"
+    },
+    {
+      "id": "r3-clergy-daughter-bhikkhuni-nakhonpathom",
+      "text": "ลูกสาวบวชเป็น[[RELIGION:ภิกษุณี]]ที่นครปฐมค่ะ"
+    },
+    { "id": "r3-clergy-childhood-novice", "text": "ตอนเด็กผมเคยบวชเป็น[[RELIGION:เณร]]ครับ" },
+    { "id": "r3-clergy-uncle-abbot-banna", "text": "คุณลุงของผมเป็น[[RELIGION:เจ้าอาวาส]]วัดบ้านนาค่ะ" },
+    {
+      "id": "r3-clergy-hr-leave-upasampada",
+      "text": "ขอลา[[RELIGION:อุปสมบท]] 15 วันครับ",
+      "note": "HR leave request"
+    },
+    {
+      "id": "r3-clergy-hr-employee-ordain-leave",
+      "text": "พนักงานคนนี้ลา[[RELIGION:บวช]]ตามสิทธิ์ 15 วันค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "r3-clergy-just-left-robes",
+      "text": "ผมเพิ่ง[[RELIGION:สึก]]ออกมาครับ",
+      "note": "left the monkhood"
+    },
+    {
+      "id": "r3-clergy-was-monk-then-disrobed",
+      "text": "เมื่อก่อนผมเป็น[[RELIGION:พระ]]ครับ ตอนนี้[[RELIGION:ลาสิกขา]]แล้ว"
+    },
+    { "id": "r3-clergy-grandma-chi-temple", "text": "ยายเป็น[[RELIGION:ชี]]ที่วัดนี้มานานแล้วค่ะ" },
+    {
+      "id": "r3-clergy-parish-father-italian",
+      "text": "คุณพ่อประจำวัดเป็น[[RELIGION:บาทหลวง]]ชาวอิตาลีค่ะ",
+      "note": "คุณพ่อ here is the parish priest"
+    },
+    {
+      "id": "r3-clergy-dec-pra-ram9-traffic",
+      "text": "รถติดถนนพระราม 9 มากค่ะ",
+      "note": "road name"
+    },
+    {
+      "id": "r3-clergy-dec-drama-actor",
+      "text": "พระเอกละครเรื่องนี้หล่อมากค่ะ",
+      "note": "พระเอก = male lead"
+    },
+    {
+      "id": "r3-clergy-dec-ordination-service-ad",
+      "text": "ร้านรับจัดงาน[[~SERVICE:บวช]]ราคาเริ่มต้น 5,000 บาทค่ะ",
+      "boundary": "outbound",
+      "note": "service advert"
+    },
+    {
+      "id": "r3-clergy-dec-sangkhathan-receipt",
+      "text": "ขอใบเสร็จค่าสังฆทานด้วยค่ะ",
+      "note": "merit-making receipt"
+    },
+    {
+      "id": "r3-clergy-dec-news-monks-vesak",
+      "text": "ข่าว: [[~NEWS:พระสงฆ์]] 500 รูปร่วมพิธีเจริญพระพุทธมนต์เนื่องในวันวิสาขบูชา",
+      "note": "news about a group"
+    },
+    {
+      "id": "r3-clergy-dec-school-admission",
+      "text": "โรงเรียนเซนต์ร่วมฤดีรับสมัครนักเรียนใหม่ค่ะ",
+      "boundary": "outbound",
+      "note": "school named for a saint"
+    },
+    {
+      "id": "r3-clergy-dec-amulet-market",
+      "text": "ซื้อ[[~PRODUCT:พระเครื่อง]]ที่ตลาดท่าพระจันทร์ราคา 300 ค่ะ",
+      "note": "amulet purchase"
+    },
+    {
+      "id": "r3-clergy-dec-salon-sister",
+      "text": "ร้านเสริมสวยซิสเตอร์อยู่ตรงข้ามธนาคารค่ะ",
+      "note": "shop named Sister"
+    },
+    {
+      "id": "r3-clergy-dec-temple-address-pa-daeng",
+      "text": "วัดป่าแดงอยู่ซอยไหนคะ จะไปถวายผ้าป่า",
+      "note": "temple, no one's religion stated"
+    },
+    {
+      "id": "r3-clergy-dec-nakh-ordination-schedule",
+      "text": "ตารางงาน: พิธีบวชนาคหมู่ ปีละครั้งที่วัดบางพระ",
+      "boundary": "outbound",
+      "note": "event listing"
+    },
+    { "id": "r3-clergy-dec-vegetarian-menu", "text": "ขอเมนูเจ 2 ที่ค่ะ", "note": "vegetarian food" }
+  ]
+}

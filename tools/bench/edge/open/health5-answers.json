@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "id": "h5-an-chronic-short-heart",
+      "text": "[[HEALTH:โรคหัวใจ]]ครับ",
+      "context": "ก่อนเข้าห้องซาวน่า มีโรคประจำตัวที่เราควรทราบไหมครับ"
+    },
+    {
+      "id": "h5-an-chronic-list-slash",
+      "text": "[[HEALTH:เบาหวาน]]/[[HEALTH:ความดัน]]",
+      "context": "โรคประจำตัวคะ"
+    },
+    {
+      "id": "h5-an-chronic-sentence-have-gout",
+      "text": "ผมมี[[HEALTH:เกาต์]]ครับ ห้ามกินเครื่องในกับเบียร์",
+      "context": "มีข้อจำกัดเรื่องอาหารไหมครับ"
+    },
+    {
+      "id": "h5-an-chronic-en-one-word",
+      "text": "[[HEALTH:Asthma]]",
+      "context": "Do you have any health conditions we should note?"
+    },
+    { "id": "h5-an-blood-single-letter", "text": "[[HEALTH:AB]]", "context": "ขอทราบกรุ๊ปเลือดด้วยค่ะ" },
+    {
+      "id": "h5-an-blood-sentence-th",
+      "text": "เลือดผมหมู่ [[HEALTH:B]] ครับ",
+      "context": "ขอหมู่เลือดสำหรับทะเบียนอาสาสมัครครับ"
+    },
+    {
+      "id": "h5-an-why-absent-chemo",
+      "text": "ไปให้[[HEALTH:คีโม]]ค่ะ",
+      "context": "สัปดาห์ที่แล้วทำไมไม่มาทำงานคะ"
+    },
+    {
+      "id": "h5-an-why-late-dialysis",
+      "text": "[[HEALTH:ล้างไต]]ครับ",
+      "context": "ทำไมวันอังคารมาช้าทุกสัปดาห์ครับ"
+    },
+    {
+      "id": "h5-an-why-diet-celiac-kid",
+      "text": "ลูกเป็น[[HEALTH:ซีลีแอค]]ค่ะ",
+      "context": "ทำไมไม่ให้น้องกินขนมปังคะ"
+    },
+    {
+      "id": "h5-an-what-treated-hospital",
+      "text": "รักษา[[HEALTH:มะเร็งปอด]]อยู่ที่ศิริราชค่ะ",
+      "context": "คุณพ่อรักษาที่ไหนคะ"
+    },
+    {
+      "id": "h5-an-family-hist-sister",
+      "text": "พี่สาวเป็น[[HEALTH:มะเร็งรังไข่]]ค่ะ",
+      "context": "ญาติสายตรงมีประวัติมะเร็งไหมคะ"
+    },
+    {
+      "id": "h5-an-med-purpose-th",
+      "text": "กินเพื่อรักษา[[HEALTH:ซึมเศร้า]]ค่ะ",
+      "context": "ยานี้หมอสั่งเพราะอะไรคะ"
+    },
+    {
+      "id": "h5-an-med-purpose-en",
+      "text": "For my [[HEALTH:high cholesterol]]",
+      "context": "What is this prescription for?"
+    },
+    {
+      "id": "h5-an-seat-reason-pregnant",
+      "text": "[[HEALTH:ท้อง]]ได้ 7 เดือนค่ะ",
+      "context": "เหตุผลที่ขอที่นั่งพิเศษคืออะไรคะ"
+    },
+    {
+      "id": "h5-an-staff-reply-patient-named",
+      "text": "คุณสมพงษ์ [[HEALTH:ไตวาย]]",
+      "context": "ผู้ป่วยรายใดที่ต้องจัดคิวพิเศษคะ",
+      "boundary": "outbound",
+      "note": "titled person, no verb"
+    },
+    {
+      "id": "h5-an-no-chronic",
+      "text": "ไม่มีค่ะ แข็งแรงดี",
+      "context": "มีโรคประจำตัวไหมคะ",
+      "note": "denial answer"
+    },
+    {
+      "id": "h5-an-no-allergy",
+      "text": "ไม่แพ้อะไรครับ",
+      "context": "แพ้ยาหรืออาหารอะไรไหมครับ",
+      "note": "absence answer"
+    },
+    {
+      "id": "h5-an-product-answer",
+      "text": "รุ่น Accu-Chek Guide ครับ",
+      "context": "เครื่องตรวจน้ำตาลที่ใช้อยู่รุ่นไหนครับ",
+      "note": "product"
+    },
+    {
+      "id": "h5-an-weight-answer",
+      "text": "52 กิโลค่ะ",
+      "context": "น้ำหนักตอนนี้เท่าไหร่คะ",
+      "note": "body data"
+    },
+    {
+      "id": "h5-an-time-answer",
+      "text": "ตอนเช้าก่อนเก้าโมงค่ะ",
+      "context": "สะดวกรับสายจากทีมพยาบาลช่วงไหนคะ",
+      "note": "schedule"
+    },
+    {
+      "id": "h5-an-hospital-answer",
+      "text": "โรงพยาบาลเอกชนใกล้บ้านค่ะ",
+      "context": "ปกติไปตรวจที่ไหนคะ",
+      "note": "facility"
+    },
+    {
+      "id": "h5-an-staff-question-echo",
+      "text": "คุณเป็นเบาหวานหรือเปล่าคะ",
+      "context": "ลูกค้าขอเมนูไม่ใส่น้ำตาลค่ะ",
+      "boundary": "outbound",
+      "note": "question, README: not hidden"
+    },
+    {
+      "id": "h5-an-hypo-ans",
+      "text": "ถ้าเป็นโรคหัวใจก็ต้องซื้อแผนที่สูงกว่านี้ใช่ไหมคะ",
+      "context": "แผนนี้ไม่คุ้มครองโรคหัวใจ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "h5-an-everyday-ans",
+      "text": "เป็นหวัดนิดหน่อยค่ะ",
+      "context": "วันนี้สบายดีไหมคะ",
+      "note": "everyday illness, README 0.85"
+    }
+  ]
+}

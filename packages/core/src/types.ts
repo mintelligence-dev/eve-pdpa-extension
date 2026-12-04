@@ -18,15 +18,17 @@ export const ENTITY_TYPES = [
   'PERSON_NAME',
   // Section 26.
   'HEALTH',
+  'RELIGION',
 ] as const
 export type EntityType = (typeof ENTITY_TYPES)[number]
 
 /**
- * Sensitive data under PDPA section 26. Read from a word list, `HEALTH_LEXICON`
- * by default (see `dictionaries`), and never matched against the allowlist: an allowlist entry has no entity, and "เบาหวาน" allowed for one
- * reason would let every diabetic customer's message through.
+ * Sensitive data under PDPA section 26. Read from word lists, `HEALTH_LEXICON`
+ * and `RELIGION_LEXICON` by default (see `dictionaries`), and never matched
+ * against the allowlist: an allowlist entry has no entity, and "เบาหวาน" allowed
+ * for one reason would let every diabetic customer's message through.
  */
-export const SECTION_26: ReadonlySet<EntityType> = new Set<EntityType>(['HEALTH'])
+export const SECTION_26: ReadonlySet<EntityType> = new Set<EntityType>(['HEALTH', 'RELIGION'])
 
 export const ACTIONS = ['redact', 'mask', 'tokenise', 'hash', 'flag', 'block'] as const
 export type Action = (typeof ACTIONS)[number]
@@ -446,9 +448,9 @@ export interface GuardOptions {
   readonly detectors?: readonly Detector[]
   /**
    * Word lists for sensitive data (PDPA section 26). Each adds a detector to
-   * the set above. Defaults to `[HEALTH_LEXICON]` (from
+   * the set above. Defaults to `[HEALTH_LEXICON, RELIGION_LEXICON]` (from
    * `@eve-pdpa-extension/core/data`), or to `[]` when `detectors` is given.
-   * Pass `[]` to read no health data; pass your own list to replace it.
+   * Pass `[]` to read no section 26 data; pass your own lists to replace them.
    */
   readonly dictionaries?: readonly SensitiveLexicon[]
 }

@@ -240,6 +240,22 @@ describe('one action speaks for a shared span, in a fixed order (D19)', () => {
   })
 })
 
+describe('section 26 names a shared span', () => {
+  it('between equal actions, over a name read across it', () => {
+    const r = run([claim('PERSON_NAME', 0, 12, 0.97), claim('RELIGION', 6, 12, 1)], {
+      PERSON_NAME: { action: 'redact' },
+      RELIGION: { action: 'redact' },
+    })
+    expect(r.text).toBe(`[ศาสนา]${TEXT.slice(12)}`)
+    // A stricter action still speaks first.
+    const s = run([claim('PERSON_NAME', 0, 12, 0.97), claim('HEALTH', 6, 12, 1)], {
+      PERSON_NAME: { action: 'block' },
+      HEALTH: { action: 'redact' },
+    })
+    expect(s.findings[0]).toMatchObject({ entity: 'PERSON_NAME', action: 'block' })
+  })
+})
+
 describe('with the built-in detectors', () => {
   it('keeps a PromptPay number usable: a token beats a placeholder (D19)', () => {
     const r = run(

@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "id": "rel-en-son-muslim-canteen",
+      "text": "My son is [[RELIGION:Muslim]], does the canteen offer halal food?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-nun-buddhist",
+      "text": "She is a [[RELIGION:Buddhist nun]], please seat her near the exit.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-boss-sikh",
+      "text": "My boss is [[RELIGION:Sikh]] and wears a turban at work.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-guest-jewish-kosher",
+      "text": "The guest is [[RELIGION:Jewish]] so we need a kosher meal.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-applicant-christian",
+      "text": "The applicant is [[RELIGION:Christian]] and requests Sundays off.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-i-follow",
+      "text": "I follow [[RELIGION:Buddhism]] and meditate every morning.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-thai-mixed-christian",
+      "text": "ผมเป็น [[RELIGION:Christian]] ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-thai-mixed-gf-muslim",
+      "text": "แฟนเป็น [[RELIGION:Muslim]] ค่ะ ขอห้องแยก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-thai-mixed-mom-buddhist",
+      "text": "คุณแม่เป็น [[RELIGION:Buddhist]] ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-my-religion-is",
+      "text": "My religion is [[RELIGION:Hinduism]].",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-practicing-catholic",
+      "text": "I am a practicing [[RELIGION:Catholic]] and attend mass weekly.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-jw",
+      "text": "I'm one of [[RELIGION:Jehovah's Witnesses]], so no blood transfusion.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-bahai",
+      "text": "He is [[RELIGION:Baha'i]] and lives in Chiang Rai.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-mormon",
+      "text": "My neighbour is [[RELIGION:Mormon]] and very kind.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-orthodox",
+      "text": "Our guest from Russia is [[RELIGION:Orthodox Christian]].",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-wife-hindu-hr",
+      "text": "Employee note: his wife is [[RELIGION:Hindu]] and joins no company events on Diwali.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-religion-none-form",
+      "text": "In my passport application I put religion as [[RELIGION:none]], I'm not religious.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-en-his-faith-islam",
+      "text": "His faith is [[RELIGION:Islam]], please note for the catering.",
+      "boundary": "inbound"
+    },
+    { "id": "rel-typo-pen-phut", "text": "ผมเปน[[RELIGION:พุทธ]]ครับ", "boundary": "inbound" },
+    { "id": "rel-typo-pen-muslim", "text": "หนูเปน[[RELIGION:มุสลิม]]ค่ะ", "boundary": "inbound" },
+    { "id": "rel-typo-mom-christ-jaa", "text": "แม่เปน[[RELIGION:คริสต์]]จ้า", "boundary": "inbound" },
+    { "id": "rel-typo-kub-catholic", "text": "ผมเปน[[RELIGION:คาทอลิก]]คับ", "boundary": "inbound" },
+    {
+      "id": "rel-typo-grandpa-christian-informal",
+      "text": "ปู่เป็น[[RELIGION:คริสต์]]อ่ะ",
+      "boundary": "inbound"
+    },
+    { "id": "rel-typo-laugh-phut", "text": "ผมเป็น[[RELIGION:พุทธ]]นะครับ555", "boundary": "inbound" },
+    { "id": "rel-typo-na-ja-muslim", "text": "เป็น[[RELIGION:มุสลิม]]นะจ๊ะ", "boundary": "inbound" },
+    { "id": "rel-typo-en-budhist", "text": "im a [[RELIGION:budhist]] btw", "boundary": "inbound" },
+    {
+      "id": "rel-typo-en-lowercase-muslim",
+      "text": "my gf is [[RELIGION:muslim]] lol",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-typo-en-catholic-lower",
+      "text": "my mom is [[RELIGION:catholic]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-typo-extra-letter-phut",
+      "text": "หนูเป็น[[RELIGION:พุทธ]]ค่าาา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-typo-thai-digits-neutral",
+      "text": "ห้อง ๓๐๕ เป็นห้องไม่สูบบุหรี่ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-typo-ig-style-hindu",
+      "text": "พ่อหนูเปนชาว[[RELIGION:ฮินดู]]อะ",
+      "boundary": "inbound"
+    }
+  ]
+}

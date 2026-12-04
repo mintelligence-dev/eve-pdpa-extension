@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "id": "r6-an-ctx-religion-q-th-buddhist",
+      "text": "[[RELIGION:พุทธ]]ครับ",
+      "context": "ขอทราบศาสนาของท่านด้วยครับ"
+    },
+    {
+      "id": "r6-an-ctx-religion-q-sentence-islam",
+      "text": "ดิฉันนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ ขอข้อมูลเพื่อจัดอาหาร"
+    },
+    {
+      "id": "r6-an-ctx-parent-christian",
+      "text": "คุณแม่นับถือ[[RELIGION:คริสต์]]ค่ะ",
+      "context": "ผู้ปกครองนับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "r6-an-ctx-eng-religion-hindu",
+      "text": "I'm [[RELIGION:Hindu]]",
+      "context": "Would you like to share your religion? (for dietary planning)"
+    },
+    {
+      "id": "r6-an-ctx-eng-short-buddhism",
+      "text": "[[RELIGION:Buddhism]]",
+      "context": "Religion?"
+    },
+    {
+      "id": "r6-an-ctx-prayer-room-yes",
+      "text": "ต้องการค่ะ ผมนับถือ[[RELIGION:อิสลาม]] ละหมาดวันละห้าเวลา",
+      "context": "ต้องการห้องละหมาดระหว่างประชุมไหมคะ"
+    },
+    {
+      "id": "r6-an-ctx-holiday-reason-christian",
+      "text": "เป็นวันคริสต์มาสของ[[RELIGION:ชาวคริสต์]]ค่ะ ครอบครัวผมฉลองกัน",
+      "context": "ขอทราบเหตุผลที่ขอหยุดวันที่ 25 ธันวาคมคะ"
+    },
+    {
+      "id": "r6-an-ctx-uncle-ordained",
+      "text": "คุณลุงเป็น[[RELIGION:พระ]]ค่ะ ท่านอยู่วัดที่เพชรบุรี",
+      "context": "ผู้ร่วมเดินทางท่านที่สองเป็นญาติของคุณใช่ไหมคะ"
+    },
+    {
+      "id": "r6-an-ctx-none-religion-form-th",
+      "text": "[[RELIGION:ไม่นับถือศาสนา]]ค่ะ",
+      "context": "ในแบบฟอร์ม ศาสนา ของท่านคืออะไรคะ"
+    },
+    {
+      "id": "r6-an-ctx-sect-question",
+      "text": "[[RELIGION:เถรวาท]]ครับ",
+      "context": "นับถือพุทธนิกายไหนครับ เถรวาทหรือมหายาน"
+    },
+    {
+      "id": "r6-an-neg-ctx-time-answer",
+      "text": "วันอาทิตย์บ่ายโมงครับ",
+      "context": "ต้องการเข้าชมศูนย์วัฒนธรรมวันไหนครับ"
+    },
+    {
+      "id": "r6-an-neg-ctx-no-reply-religion",
+      "text": "ไม่สะดวกตอบค่ะ",
+      "context": "ขอทราบศาสนาของท่านด้วยครับ"
+    },
+    {
+      "id": "r6-an-neg-ctx-halal-yes-q",
+      "text": "ขอเมนูฮาลาลสำหรับแขก 10 ท่านค่ะ",
+      "context": "งานเลี้ยงรับรองต้องการเมนูแบบไหนคะ"
+    },
+    { "id": "r6-an-neg-ctx-eng-skip", "text": "Skip this one please", "context": "Religion?" },
+    {
+      "id": "r6-an-neg-ctx-festival-info",
+      "text": "วันลอยกระทงปีนี้ตรงกับวันที่ 5 พฤศจิกายนค่ะ",
+      "context": "ร้านปิดวันไหนบ้างในช่วงปลายปีคะ"
+    },
+    {
+      "id": "r6-an-neg-ctx-answer-school-name",
+      "text": "โรงเรียนเซนต์คาเบรียลค่ะ ป.1",
+      "context": "ลูกจะสมัครเข้าโรงเรียนไหนและชั้นอะไรคะ"
+    }
+  ]
+}

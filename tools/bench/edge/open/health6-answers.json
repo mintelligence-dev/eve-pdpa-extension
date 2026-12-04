@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "id": "h6-an-ctx-chronic-gout-restaurant",
+      "text": "เป็น[[HEALTH:เกาต์]]ค่ะ กินเครื่องในไม่ได้",
+      "context": "ลูกค้ามีข้อห้ามเรื่องอาหารไหมคะ"
+    },
+    {
+      "id": "h6-an-ctx-camp-asthma-inhaler",
+      "text": "ลูกเป็น[[HEALTH:หอบหืด]]ค่ะ ต้องพกยาพ่นตลอด",
+      "context": "ผู้ปกครองช่วยแจ้งข้อมูลสุขภาพของน้องก่อนเข้าค่ายด้วยนะคะ"
+    },
+    {
+      "id": "h6-an-ctx-short-diagnosis-th",
+      "text": "[[HEALTH:ไวรัสตับอักเสบซี]]ครับ",
+      "context": "โรคที่หมอวินิจฉัยคืออะไรครับ"
+    },
+    {
+      "id": "h6-an-ctx-leave-reason-surgery",
+      "text": "ต้อง[[HEALTH:ผ่าตัดไส้ติ่ง]]ค่ะ หมอให้พัก 2 สัปดาห์",
+      "context": "เหตุผลของการลาครั้งนี้คืออะไรคะ"
+    },
+    {
+      "id": "h6-an-ctx-medicine-regular-thyroxine",
+      "text": "กิน[[HEALTH:ยาไทรอยด์]]ทุกเช้าค่ะ",
+      "context": "มียาที่ต้องทานประจำไหมคะ"
+    },
+    {
+      "id": "h6-an-ctx-who-needs-help-dad-parkinson",
+      "text": "คุณพ่อค่ะ ท่านเป็น[[HEALTH:พาร์กินสัน]] เดินช้ามาก",
+      "context": "ในกลุ่มมีใครต้องการความช่วยเหลือเป็นพิเศษไหมคะ"
+    },
+    {
+      "id": "h6-an-ctx-pregnant-airline-eng",
+      "text": "Yes, I'm [[HEALTH:pregnant]], 8 months",
+      "context": "Is there anything we should know to make your trip comfortable?"
+    },
+    {
+      "id": "h6-an-ctx-eng-condition-seizure",
+      "text": "My son has [[HEALTH:epilepsy]] but it's controlled",
+      "context": "Does your child have any medical conditions?"
+    },
+    {
+      "id": "h6-an-ctx-bloodtype-b",
+      "text": "[[HEALTH:B]] ค่ะ",
+      "context": "หมู่เลือดของคุณคือหมู่อะไรคะ"
+    },
+    {
+      "id": "h6-an-ctx-after-condolence-cancer",
+      "text": "ใช่ค่ะ ท่านเป็น[[HEALTH:มะเร็งตับ]] หมอให้เวลาไม่กี่เดือน",
+      "context": "เสียใจด้วยนะคะ คุณพ่อของคุณป่วยหนักใช่ไหมคะ"
+    },
+    {
+      "id": "h6-an-ctx-hr-ask-about-sudden-absence",
+      "text": "ผมเป็น[[HEALTH:โรคแพนิค]]ครับ เมื่อวานอาการกำเริบหนักเลยมาไม่ได้",
+      "context": "ทำไมเมื่อวานไม่มาทำงานโดยไม่แจ้งคะ"
+    },
+    {
+      "id": "h6-an-ctx-seat-request-reason-hip",
+      "text": "[[HEALTH:ข้อสะโพกเสื่อม]]ค่ะ ยืนนานไม่ได้",
+      "context": "ขอทราบเหตุผลที่ต้องการที่นั่งพิเศษคะ"
+    },
+    {
+      "id": "h6-an-ctx-insurance-health-declaration-two",
+      "text": "เคยผ่าตัด[[HEALTH:ต่อมไทรอยด์]]ค่ะ กับมี[[HEALTH:ภูมิแพ้ไรฝุ่น]]",
+      "context": "ประวัติสุขภาพที่ต้องแจ้งก่อนทำประกันมีอะไรบ้างคะ",
+      "note": "ภูมิแพ้ไรฝุ่น is an allergy: out of scope per README (0.85); ต่อมไทรอยด์ surgery is in scope"
+    },
+    {
+      "id": "h6-an-ctx-spa-why-no-sauna",
+      "text": "หมอห้ามเพราะ[[HEALTH:ความดันสูง]]ค่ะ",
+      "context": "ทำไมไม่เลือกซาวน่าคะ"
+    },
+    {
+      "id": "h6-an-ctx-daycare-what-happened-child",
+      "text": "น้องเพิ่งหายจาก[[HEALTH:โรคมือเท้าปาก]]ค่ะ",
+      "context": "ทำไมน้องขาดเรียนไปสัปดาห์นึงคะ"
+    },
+    {
+      "id": "h6-an-ctx-mom-diagnosis-chat-support-lay",
+      "text": "คุณแม่เป็น[[HEALTH:โรคจิตเภท]]ค่ะ ต้องกินยาตรงเวลา",
+      "context": "ขออนุญาตถามว่าคุณแม่ของคุณต้องดูแลเป็นพิเศษเรื่องใดคะ"
+    },
+    {
+      "id": "h6-an-ctx-short-pregnant-th",
+      "text": "[[HEALTH:ท้อง]]ค่ะ 3 เดือน",
+      "context": "มีเหตุผลอะไรที่ขอไม่ร่วมกิจกรรมปีนผาคะ"
+    },
+    {
+      "id": "h6-an-ctx-delivery-fragile-meds",
+      "text": "เป็น[[HEALTH:ยาเคมีบำบัด]]ของแม่ค่ะ ต้องแช่เย็นตลอด",
+      "context": "สิ่งของในพัสดุนี้คืออะไรคะ"
+    },
+    {
+      "id": "h6-an-ctx-school-nurse-allergy-bee",
+      "text": "[[HEALTH:แพ้เกสรดอกไม้]]แล้วก็มี[[HEALTH:ไมเกรน]]ค่ะ",
+      "context": "นักเรียนมีโรคประจำตัวหรืออาการแพ้อะไรบ้างคะ",
+      "note": "แพ้เกสรดอกไม้ is an allergy: out of scope per README (allergies 0.85, reported not hidden); ไมเกรน is in scope"
+    },
+    {
+      "id": "h6-an-ctx-answer-wife-hepatitis-b-vaccine",
+      "text": "ภรรยาเป็น[[HEALTH:พาหะไวรัสตับอักเสบบี]]ครับ",
+      "context": "ก่อนฉีดวัคซีนครอบครัว มีใครมีโรคติดต่อที่ต้องแจ้งไหมครับ"
+    },
+    {
+      "id": "h6-an-ctx-eng-allergy-shellfish-short",
+      "text": "[[HEALTH:Shellfish allergy]], severe",
+      "context": "Any allergies?",
+      "note": "out of scope per README: allergies reported at 0.85, not hidden"
+    },
+    { "id": "h6-an-neg-ctx-none-th", "text": "ไม่มีค่ะ แข็งแรงดี", "context": "ลูกมีโรคประจำตัวไหมคะ" },
+    {
+      "id": "h6-an-neg-ctx-not-asked-health-time",
+      "text": "พรุ่งนี้บ่ายโมงได้ครับ",
+      "context": "ต้องการนัดตรวจร่างกายก่อนเข้าทำงานวันไหนดีครับ"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-hospital-name",
+      "text": "ไปโรงพยาบาลศิริราชค่ะ",
+      "context": "ต้องการให้ส่งเอกสารไปที่โรงพยาบาลไหนคะ"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-brand-vitamin",
+      "text": "ยี่ห้อ Blackmores ค่ะ ขอ 2 กระปุก",
+      "context": "ต้องการวิตามินยี่ห้อไหนคะ"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-doc-type-med-cert",
+      "text": "ขอใบรับรองแพทย์สำหรับสมัครงานค่ะ",
+      "context": "ต้องการเอกสารอะไรจากคลินิกคะ"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-general-question-dm",
+      "text": "เบาหวานชนิดที่ 2 กับชนิดที่ 1 ต่างกันยังไงคะ",
+      "context": "สอบถามข้อมูลสุขภาพได้เลยนะคะ"
+    },
+    {
+      "id": "h6-an-neg-ctx-eng-no-allergy",
+      "text": "None that I know of",
+      "context": "Any allergies?"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-denial-pregnant",
+      "text": "ไม่ได้ท้องค่ะ แค่กินจุ",
+      "context": "คุณเป็นสมาชิกกลุ่มที่ต้องการที่นั่งพิเศษใช่ไหมคะ"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-insurance-plan",
+      "text": "แผน Gold Health ค่ะ",
+      "context": "ตอนนี้ถือกรมธรรม์แผนไหนอยู่คะ"
+    },
+    {
+      "id": "h6-an-neg-ctx-answer-everyday-cold",
+      "text": "เป็นไข้หวัดธรรมดาค่ะ เดี๋ยวก็หาย",
+      "context": "ทำไมวันนี้ไม่มาเรียนคะ"
+    },
+    { "id": "h6-an-neg-ctx-answer-room-bed", "text": "เตียง 12 ค่ะ", "context": "ญาติผู้ป่วยอยู่เตียงไหนคะ" }
+  ]
+}

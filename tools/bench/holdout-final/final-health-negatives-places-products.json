@@ -1,0 +1,154 @@
+{
+  "cases": [
+    {
+      "id": "final-h-neg-01-clinic-hours",
+      "text": "คลินิกเบาหวานเปิดวันเสาร์ถึงกี่โมงคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-02-insurance-shopping",
+      "text": "อยากซื้อประกันโรคร้ายแรงให้พ่อ ตัวไหนคุ้มที่สุดคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-03-hospital-parking",
+      "text": "ที่ [[~HOSPITAL:โรงพยาบาลมะเร็งอุดรธานี]] มีที่จอดรถไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-04-hospital-route",
+      "text": "เดินทางไป[[~HOSPITAL:สถาบันโรคทรวงอก]]ยังไงคะ มีรถตู้จากหมอชิตไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-05-dialysis-centre-listing",
+      "text": "ศูนย์ไตเทียมแถวรังสิตมีสาขาไหนบ้างคะ อยากได้ลิสต์ไว้แนะนำเพื่อนบ้าน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-06-psychiatric-hospital-donation",
+      "text": "[[~HOSPITAL:โรงพยาบาลจิตเวชขอนแก่นราชนครินทร์]] รับบริจาคของใช้ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-07-bp-monitor-buy",
+      "text": "อยากได้เครื่องวัดความดันแบบสายรัดข้อมือ รุ่นไหนแม่นสุดคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-08-glucometer-listing",
+      "text": "ขายเครื่องตรวจน้ำตาลปลายนิ้ว ราคา 890 บาท ส่งฟรี ทักแชตได้เลยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-09-clean-food-menu",
+      "text": "ร้านอาหารคลีนมีเมนูสำหรับคนคุมน้ำตาลไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-10-hiv-test-kit-where",
+      "text": "ชุดตรวจ HIV แบบทำเองที่บ้านซื้อได้ที่ไหนบ้างครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-11-blood-type-test-price",
+      "text": "ตรวจกรุ๊ปเลือดที่ รพ. ราคาเท่าไหร่คะ ต้องงดอาหารก่อนไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-12-checkup-promotion",
+      "text": "โปรโมชันตรวจสุขภาพประจำปี ฟรีตรวจมะเร็งเต้านมสำหรับผู้หญิงอายุ 40 ปีขึ้นไป ถึง 31 ม.ค.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-13-insulin-cooler-product",
+      "text": "มีกระเป๋าเก็บความเย็นขนาดพกพาสำหรับเก็บยาไหมคะ ราคาเท่าไหร่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-14-name-sukkhaphap",
+      "text": "ขอส่งของให้คุณสุขภาพ ใจดี ที่ 55 ซอยลาดพร้าว 71 ค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-15-name-contains-disease-word",
+      "text": "คุณหวานใจ แสงทอง รับเค้กชิ้นเล็กไปแล้วนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-16-nickname-heart",
+      "text": "น้องหัวใจ ลูกค้าประจำของร้านมาแล้วค่ะ ขอเมนูเดิม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-17-animal-heartworm",
+      "text": "หมาผมเป็นพยาธิหนอนหัวใจครับ พาไปคลินิกสัตว์ที่ไหนดี",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-18-animal-cat-diabetes",
+      "text": "แมวที่บ้านเป็นเบาหวาน หมอสั่งอาหารเม็ดสูตรพิเศษ มีขายไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-19-generic-kidney-fruit",
+      "text": "คนที่เป็นโรคไตควรเลี่ยงผลไม้อะไรบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-20-generic-cancer-supplement",
+      "text": "ผู้ป่วยมะเร็งทานอาหารเสริมตัวนี้ได้ไหม ในฉลากไม่ได้บอกไว้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-21-noodle-shop-near-hospital",
+      "text": "ก๋วยเตี๋ยวเรือหน้า[[~HOSPITAL:โรงพยาบาลมะเร็งลพบุรี]] อร่อยจริงไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-22-diet-porridge",
+      "text": "ข้าวต้มปลาสูตรลดน้ำตาล เหมาะกับสายรักสุขภาพนะคะ ชามละ 59 บาท",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-23-balm-wholesale",
+      "text": "ยาหม่องตราเสือ ราคาส่งโหลละเท่าไหร่คะ ส่งไปเชียงใหม่ได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-24-charity-run",
+      "text": "งานวิ่งการกุศลเพื่อผู้ป่วยโรคมะเร็ง ปีนี้จัดที่สวนลุมพินี สมัครได้ถึงวันศุกร์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-25-nurse-job-posting",
+      "text": "รับสมัครพยาบาลหอผู้ป่วยมะเร็งและหน่วยไตเทียม เงินเดือน 28,000 บาท",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-26-hospital-room-price",
+      "text": "ราคาห้องพักคนไข้ชั้น 5 โรงพยาบาลกรุงเทพ คืนละเท่าไหร่ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-27-sensitive-skin-sunscreen",
+      "text": "ครีมกันแดดสูตรผิวบอบบาง SPF50 มีไหมคะ จะซื้อสองหลอด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-28-yoga-stress-class",
+      "text": "คอร์สโยคะผ่อนคลายความเครียด สอนที่สตูดิโอสาทรทุกเย็นวันพุธ สมัครได้เลยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-h-neg-29-durian-order",
+      "text": "ขอสั่งทุเรียนหมอนทอง 2 ลูก ส่งที่คอนโดชั้น 12 นะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-h-neg-30-neutral-grocery",
+      "text": "ผักบุ้งไฟแดง 2 กำ น้ำพริกหนุ่ม 1 กระปุก ส่งก่อนเที่ยงได้ไหมคะ",
+      "boundary": "inbound"
+    }
+  ]
+}

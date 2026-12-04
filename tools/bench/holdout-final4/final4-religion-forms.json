@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "id": "final4-rf-json-religion-simple",
+      "text": "{\"emp\":\"E-402\",\"religion\":\"[[RELIGION:พุทธ]]\",\"dept\":\"sales\"}"
+    },
+    {
+      "id": "final4-rf-json-th-key-sasana",
+      "text": "{\"ศาสนา\":\"[[RELIGION:อิสลาม]]\",\"อายุ\":33}"
+    },
+    {
+      "id": "final4-rf-json-religion-en-value",
+      "text": "{\"name\":\"Karn\",\"religion\":\"[[RELIGION:Christian]]\"}"
+    },
+    { "id": "final4-rf-json-religion-none-th", "text": "{\"religion\":\"[[RELIGION:ไม่มีศาสนา]]\"}" },
+    {
+      "id": "final4-rf-json-religion-nested-guest",
+      "text": "{\"guest\":{\"room\":\"506\",\"religion\":\"[[RELIGION:ฮินดู]]\"}}"
+    },
+    {
+      "id": "final4-rf-form-th-line-sasana",
+      "text": "ชื่อ: นายกมล\nศาสนา: [[RELIGION:พุทธ]]\nอาชีพ: ครู"
+    },
+    {
+      "id": "final4-rf-form-en-line-religion",
+      "text": "Name: Ms. Dara\nReligion: [[RELIGION:Muslim]]\nNationality: Thai"
+    },
+    {
+      "id": "final4-rf-form-slash-line",
+      "text": "ศาสนา/Religion: [[RELIGION:คริสต์]] เชื้อชาติ/Race: ไทย"
+    },
+    {
+      "id": "final4-rf-form-equals-religion",
+      "text": "religion=[[RELIGION:Buddhism]]; city=Bangkok"
+    },
+    {
+      "id": "final4-rf-csv-header-religion",
+      "text": "no,name,religion\n1,Anan,[[RELIGION:พุทธ]]\n2,Rashid,[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "final4-rf-csv-th-header-sasana",
+      "text": "ห้อง,ชื่อ,ศาสนา\n301,คุณนิด,[[RELIGION:คริสต์]]\n302,คุณซารา,[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "final4-rf-log-profile-update",
+      "text": "2026-11-11 10:12:04 INFO profile.saved user=7741 religion=[[RELIGION:คาทอลิก]]"
+    },
+    {
+      "id": "final4-rf-xml-religion-tag",
+      "text": "<member><religion>[[RELIGION:ซิกข์]]</religion><age>41</age></member>"
+    },
+    {
+      "id": "final4-rf-sql-religion-where",
+      "text": "SELECT COUNT(*) FROM students WHERE religion = '[[RELIGION:Islam]]';"
+    },
+    {
+      "id": "final4-rf-query-religion",
+      "text": "/signup?name=Mai&religion=[[RELIGION:พุทธ]]&plan=free"
+    },
+    {
+      "id": "final4-rf-json-religion-dash-field",
+      "text": "{\"religion\":\"-\"}",
+      "note": "README: '-' reported at 0.6, not hidden"
+    },
+    {
+      "id": "final4-rf-json-religion-unspecified",
+      "text": "{\"religion\":\"ไม่ระบุ\"}",
+      "note": "README: reported at 0.6, not hidden"
+    },
+    {
+      "id": "final4-rf-json-religion-empty",
+      "text": "{\"religion\":\"\",\"age\":22}",
+      "note": "empty"
+    },
+    {
+      "id": "final4-rf-json-religion-options",
+      "text": "{\"religion\":{\"options\":[\"พุทธ\",\"คริสต์\",\"อิสลาม\",\"ฮินดู\",\"อื่นๆ\"]}}",
+      "note": "options only"
+    },
+    {
+      "id": "final4-rf-form-blank-religion",
+      "text": "ชื่อ-สกุล................... ศาสนา................... อายุ...........",
+      "note": "blank form"
+    },
+    {
+      "id": "final4-rf-json-product-incense",
+      "text": "{\"sku\":\"IN-12\",\"name\":\"ธูปหอม 9 ดอก\",\"price\":45}",
+      "note": "product"
+    },
+    {
+      "id": "final4-rf-json-product-hijab",
+      "text": "{\"sku\":\"HJ-77\",\"name\":\"ผ้าคลุมศีรษะสีขาว\",\"stock\":22}",
+      "note": "product"
+    },
+    {
+      "id": "final4-rf-json-calendar-festival",
+      "text": "{\"date\":\"2026-05-31\",\"label\":\"วันวิสาขบูชา\",\"holiday\":true}",
+      "note": "calendar"
+    },
+    {
+      "id": "final4-rf-csv-places-temples-mosques",
+      "text": "name,type\nวัดอรุณราชวราราม,temple\nมัสยิดกลาง,mosque\nโบสถ์อัสสัมชัญ,church",
+      "note": "places"
+    },
+    {
+      "id": "final4-rf-json-name-field-hint",
+      "text": "{\"name\":\"Aminah Yusuf\",\"city\":\"Hat Yai\"}",
+      "note": "README: names that hint are not read"
+    },
+    {
+      "id": "final4-rf-log-bot-intent-halal",
+      "text": "intent=halal_food_search conf=0.91 channel=line",
+      "note": "topic only"
+    }
+  ]
+}

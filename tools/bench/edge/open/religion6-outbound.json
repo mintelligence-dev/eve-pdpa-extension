@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "id": "r6-ob-bot-ack-self-muslim-meal",
+      "boundary": "outbound",
+      "text": "รับทราบค่ะ คุณเป็น[[RELIGION:มุสลิม]] เราจะจัดอาหารฮาลาลและแจ้งเวลาพักละหมาดไว้ในกำหนดการให้นะคะ"
+    },
+    {
+      "id": "r6-ob-staff-note-guest-monk-no-meat",
+      "boundary": "outbound",
+      "text": "โน้ตเชฟ: แขกโต๊ะ 5 เป็น[[RELIGION:พระภิกษุ]] ห้ามเสิร์ฟอาหารหลังเที่ยงและไม่มีแอลกอฮอล์ในอาหาร"
+    },
+    {
+      "id": "r6-ob-hr-note-employee-christian-sunday",
+      "boundary": "outbound",
+      "text": "หมายเหตุฝ่ายบุคคล: พนักงานรายนี้นับถือ[[RELIGION:ศาสนาคริสต์]] ไม่จัดกะเช้าวันอาทิตย์"
+    },
+    {
+      "id": "r6-ob-school-note-student-hindu-fast",
+      "boundary": "outbound",
+      "text": "แจ้งครูประจำชั้น: นักเรียนเลขที่ 7 เป็น[[RELIGION:ฮินดู]] ช่วงเทศกาลจะงดเนื้อสัตว์ ขอเมนูมังสวิรัติ"
+    },
+    {
+      "id": "r6-ob-en-crew-note-passenger-sikh",
+      "boundary": "outbound",
+      "text": "Crew note: passenger 18B is [[RELIGION:Sikh]], carries a ceremonial kirpan in cabin baggage per airline policy."
+    },
+    {
+      "id": "r6-ob-en-bot-your-dad-muslim",
+      "boundary": "outbound",
+      "text": "Thank you for telling us your dad is [[RELIGION:Muslim]]. We'll mark his meals halal and book a room near the prayer area."
+    },
+    {
+      "id": "r6-ob-hospital-note-patient-imam-prayer",
+      "boundary": "outbound",
+      "text": "แจ้งทีมพยาบาล: ผู้ป่วยเตียง 6 เป็น[[RELIGION:อิหม่าม]] ขอให้จัดทิศละหมาดและม่านกั้นให้ด้วย"
+    },
+    {
+      "id": "r6-ob-bot-congrats-ordain",
+      "boundary": "outbound",
+      "text": "ยินดีด้วยค่ะที่น้องชายคุณ[[RELIGION:บวชพระ]] ทางเรามีชุดผ้าไตรจีวรและชุดสังฆทานให้เลือกค่ะ"
+    },
+    {
+      "id": "r6-ob-daycare-note-family-jw",
+      "boundary": "outbound",
+      "text": "ฝ่ายศูนย์เด็ก: ผู้ปกครองของน้องเป็น[[RELIGION:พยานพระยะโฮวา]] ไม่ร่วมกิจกรรมวันเกิดและเทศกาลต่างๆ ที่โรงเรียน"
+    },
+    {
+      "id": "r6-ob-bank-note-customer-nun",
+      "boundary": "outbound",
+      "text": "โน้ตสาขา: ลูกค้าเป็น[[RELIGION:ภิกษุณี]] ใช้ชื่อฉายาในเอกสาร ไม่ต้องขอเอกสารซ้ำ"
+    },
+    {
+      "id": "r6-ob-neg-bot-halal-meaning",
+      "boundary": "outbound",
+      "text": "ฮาลาลหมายถึงสิ่งที่ศาสนาอิสลามอนุญาตให้บริโภค เช่น เนื้อสัตว์ที่ผ่านการเชือดอย่างถูกวิธีและไม่มีหมูหรือแอลกอฮอล์เป็นส่วนผสม"
+    },
+    {
+      "id": "r6-ob-neg-bot-dress-temple",
+      "boundary": "outbound",
+      "text": "เมื่อเข้าชมพระบรมมหาราชวังและวัดพระแก้ว ขอให้แต่งกายสุภาพ ห้ามสวมกางเกงขาสั้นหรือรองเท้าแตะ"
+    },
+    {
+      "id": "r6-ob-neg-bot-store-hours-songkran",
+      "boundary": "outbound",
+      "text": "ช่วงสงกรานต์ร้านเปิด 10:00-18:00 น. ยกเว้นวันที่ 13 เมษายนปิดทั้งวันค่ะ"
+    },
+    {
+      "id": "r6-ob-neg-bot-teaching-christmas-origin",
+      "boundary": "outbound",
+      "text": "คริสต์มาสเป็นวันที่ระลึกถึงการประสูติของพระเยซู ตรงกับวันที่ 25 ธันวาคมของทุกปี"
+    },
+    {
+      "id": "r6-ob-neg-bot-islamic-bank-product",
+      "boundary": "outbound",
+      "text": "ธนาคารอิสลามมีบัญชีเงินฝากแบบไม่มีดอกเบี้ย สอบถามรายละเอียดที่สาขาใกล้บ้านได้ค่ะ"
+    },
+    {
+      "id": "r6-ob-neg-bot-ask-diet-preference",
+      "boundary": "outbound",
+      "text": "หากมีข้อจำกัดด้านอาหารตามความเชื่อหรือสุขภาพ กรุณาแจ้งก่อนวันงาน 3 วันนะคะ"
+    },
+    {
+      "id": "r6-ob-neg-bot-news-vesak",
+      "boundary": "outbound",
+      "text": "วันวิสาขบูชาปีนี้ทางจังหวัดจัดเวียนเทียนที่ลานหน้าศาลากลาง เริ่มเวลา 19:00 น."
+    },
+    {
+      "id": "r6-ob-neg-bot-system-no-religion-stored",
+      "boundary": "outbound",
+      "text": "ระบบนี้ไม่ได้เก็บข้อมูลศาสนา หากต้องการอาหารพิเศษ กรุณาแจ้งที่เคาน์เตอร์ค่ะ"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "cases": [
+    {
+      "id": "h6-sf-camp-self-hemophilia",
+      "text": "ผมเป็น[[HEALTH:ฮีโมฟีเลีย]]ครับ ถ้าเลือดออกต้องรีบไปโรงพยาบาล ขอแจ้งทีมงานก่อนเริ่มกิจกรรมแคมป์"
+    },
+    {
+      "id": "h6-sf-aunt-als-electric-chair",
+      "text": "คุณน้าเป็น[[HEALTH:โรคเอแอลเอส]]ค่ะ กล้ามเนื้ออ่อนแรงลงเรื่อยๆ ขอรถเข็นไฟฟ้าที่สนามบิน"
+    },
+    {
+      "id": "h6-sf-self-itp-gym",
+      "text": "หนูเป็น[[HEALTH:โรคเกร็ดเลือดต่ำ]]ค่ะ ฟกช้ำง่าย ไม่เอาคลาสมวยไทยนะคะ"
+    },
+    {
+      "id": "h6-sf-partner-skin-cancer-sun",
+      "text": "แฟนผมเป็น[[HEALTH:มะเร็งผิวหนัง]]ครับ ห้ามโดนแดดเลย ทริปทะเลต้องเลือกที่ร่มทั้งวัน"
+    },
+    {
+      "id": "h6-sf-father-in-law-brain-tumour",
+      "text": "พ่อตาเป็น[[HEALTH:เนื้องอกในสมอง]]ค่ะ เพิ่งผ่าตัดไปเมื่อสัปดาห์ก่อน ยังจำชื่อคนไม่ได้"
+    },
+    {
+      "id": "h6-sf-son-congenital-heart",
+      "text": "ลูกชายเป็น[[HEALTH:โรคหัวใจพิการแต่กำเนิด]]ค่ะ เล่นกีฬาหนักไม่ได้ ขอยกเว้นวิชาพละ"
+    },
+    {
+      "id": "h6-sf-self-herpes-shy",
+      "text": "ผมเพิ่งรู้ว่าเป็น[[HEALTH:เริม]]ครับ อายมากเลย ไม่รู้จะบอกที่ทำงานยังไง"
+    },
+    {
+      "id": "h6-sf-wife-gestational-diabetes-menu",
+      "text": "ภรรยาผมเป็น[[HEALTH:เบาหวานขณะตั้งครรภ์]]ครับ ขอเมนูอาหารที่คุมน้ำตาลหน่อย"
+    },
+    {
+      "id": "h6-sf-sister-anorexia-lunch",
+      "text": "น้องสาวเป็น[[HEALTH:โรคอะนอเร็กเซีย]]ค่ะ เลยไม่อยากให้พาไปบุฟเฟ่ต์ในวันเกิดเธอ"
+    },
+    {
+      "id": "h6-sf-friend-claustrophobia-lift",
+      "text": "เพื่อนผมเป็น[[HEALTH:โรคกลัวที่แคบ]]ครับ ขอห้องที่ไม่ต้องขึ้นลิฟต์ได้ไหม"
+    },
+    {
+      "id": "h6-sf-nephew-cerebral-palsy-school",
+      "text": "หลานชายเป็น[[HEALTH:โรคสมองพิการ]]ค่ะ โรงเรียนมีห้องน้ำสำหรับรถเข็นไหมคะ"
+    },
+    {
+      "id": "h6-sf-grandpa-blind-born",
+      "text": "ตาผม[[HEALTH:ตาบอด]]สนิททั้งสองข้างตั้งแต่เด็กครับ ขอสุนัขนำทางเข้าร้านได้ไหม"
+    },
+    {
+      "id": "h6-sf-self-fatty-liver-diet",
+      "text": "หมอบอกว่าผมเป็น[[HEALTH:ไขมันพอกตับ]]ครับ เลยอยากสั่งอาหารคลีนแบบรายสัปดาห์"
+    },
+    {
+      "id": "h6-sf-self-miscarriage-leave",
+      "text": "หนู[[HEALTH:แท้งลูก]]มาเมื่อเดือนก่อนค่ะ ขอลาพักผ่อนต่ออีกหนึ่งสัปดาห์ได้ไหมคะ"
+    },
+    {
+      "id": "h6-sf-wife-hysterectomy-yesterday",
+      "text": "ภรรยาผม[[HEALTH:ผ่าตัดมดลูก]]เมื่อวานนี้ครับ ขอเลื่อนส่งของไปสัปดาห์หน้า"
+    },
+    {
+      "id": "h6-sf-aunt-ovarian-cancer",
+      "text": "น้าสาวเป็น[[HEALTH:มะเร็งรังไข่]]ค่ะ ตอนนี้อยู่ระหว่างให้[[HEALTH:เคมีบำบัด]] ผมร่วงหมดแล้ว"
+    },
+    {
+      "id": "h6-sf-en-wife-multiple-myeloma",
+      "text": "My wife has [[HEALTH:multiple myeloma]] so we need to avoid crowded tours."
+    },
+    {
+      "id": "h6-sf-en-brother-schizophrenia",
+      "text": "My brother suffers from [[HEALTH:schizophrenia]]; please don't call him on the shop phone."
+    },
+    {
+      "id": "h6-sf-en-self-ulcerative-colitis",
+      "text": "I have [[HEALTH:ulcerative colitis]], can the tour guide stop for toilets often?"
+    },
+    {
+      "id": "h6-sf-en-daughter-cystic-fibrosis",
+      "text": "Our daughter has [[HEALTH:cystic fibrosis]] and needs to do her treatments twice a day in the room."
+    },
+    {
+      "id": "h6-sf-en-dad-after-stroke",
+      "text": "My dad is bedridden after a [[HEALTH:stroke]], do you deliver to the door?"
+    },
+    {
+      "id": "h6-sf-self-narcolepsy-driver",
+      "text": "ผมเป็น[[HEALTH:โรคลมหลับ]]ครับ เลยไม่ได้ขับรถเอง ขอบริการรถรับส่งตลอดทริปได้ไหม"
+    },
+    {
+      "id": "h6-sf-mr-paraplegia",
+      "text": "คุณสุชาติเป็น[[HEALTH:อัมพาตครึ่งล่าง]]ค่ะ ช่วยจัดโต๊ะที่เข้าได้ด้วยรถเข็นนะคะ"
+    },
+    {
+      "id": "h6-sf-dr-ischemic-heart",
+      "text": "ดร.พงษ์เป็น[[HEALTH:โรคหัวใจขาดเลือด]]ครับ ท่านขอเลื่อนบรรยายไปเป็นออนไลน์"
+    },
+    {
+      "id": "h6-sf-girl-heart-leak-school",
+      "text": "ด.ญ.แพรเป็น[[HEALTH:โรคหัวใจรั่ว]]ค่ะ ครูพละช่วยดูแลเป็นพิเศษด้วยนะคะ"
+    },
+    {
+      "id": "h6-sf-teacher-esophageal-cancer",
+      "text": "อาจารย์สมหมายเป็น[[HEALTH:มะเร็งหลอดอาหาร]]ค่ะ นักศึกษากำลังรวมเงินช่วยค่ารักษา"
+    },
+    {
+      "id": "h6-sf-self-radiation-neck",
+      "text": "ผมต้อง[[HEALTH:ฉายรังสี]]รักษา[[HEALTH:มะเร็งคอ]]ทุกเช้าครับ ขอเลื่อนเวลาเรียนไปช่วงบ่าย"
+    },
+    {
+      "id": "h6-sf-self-hemodialysis-tue-sat",
+      "text": "ฉัน[[HEALTH:ฟอกเลือด]]ทุกวันอังคารกับวันเสาร์ค่ะ ขอไม่นัดงานสองวันนี้นะคะ"
+    },
+    {
+      "id": "h6-sf-mom-chemo-third-round",
+      "text": "แม่ผมกำลังทำ[[HEALTH:คีโม]]รอบที่ 3 ค่ะ เลยไม่อยากให้มีคนมาเยี่ยมเยอะ"
+    },
+    {
+      "id": "h6-sf-wife-early-pregnancy-hike",
+      "text": "เมียผมกำลัง[[HEALTH:ท้องอ่อน]]ครับ ทริปเดินป่าครั้งนี้ขอยกเลิกก่อน"
+    },
+    {
+      "id": "h6-sf-ex-hiv-worry",
+      "text": "แฟนเก่าผมเป็น[[HEALTH:เอชไอวี]]ครับ ผมกังวลมากว่าต้องไปตรวจที่ไหนดี"
+    },
+    {
+      "id": "h6-sf-neighbour-woman-named-lupus-th",
+      "text": "คุณป้าสมจิตรข้างบ้านเป็น[[HEALTH:โรคเอสแอลอี]]ค่ะ แกกลัวแสงแดดมาก ปิดม่านทุกบาน"
+    },
+    {
+      "id": "h6-sf-colleague-named-seizure-desk",
+      "text": "พี่นิดเพื่อนร่วมงานเคยมี[[HEALTH:อาการชัก]]ตอนประชุมค่ะ เลยย้ายโต๊ะมาใกล้ประตู"
+    },
+    {
+      "id": "h6-sf-self-two-conditions-th",
+      "text": "ดิฉันเป็น[[HEALTH:โรคไทรอยด์]]และ[[HEALTH:ความดันต่ำ]]ค่ะ ลุกเร็วแล้วจะหน้ามืด ขอเก้าอี้ใกล้ทางเข้า"
+    },
+    {
+      "id": "h6-sf-brother-in-law-copd-smell",
+      "text": "พี่เขยเป็น[[HEALTH:โรคถุงลมโป่งพอง]]ครับ กลิ่นควันธูปเข้าไม่ได้เลย"
+    },
+    { "id": "h6-sf-neg-generic-lupus-diet", "text": "ผู้ป่วยโรคเอสแอลอีควรกินอะไรบ้างคะ ขอเป็นข้อมูลทั่วไป" },
+    { "id": "h6-sf-neg-denial-not-herpes", "text": "ผมไม่ได้เป็นเริมนะครับ แค่ริมฝีปากแห้งเพราะอากาศหนาว" },
+    { "id": "h6-sf-neg-hypo-if-gestational", "text": "ถ้าเป็นเบาหวานขณะตั้งครรภ์จะคลอดธรรมชาติได้ไหมคะ" },
+    { "id": "h6-sf-neg-dog-hip", "text": "สุนัขของผมสะโพกเสื่อมครับ ร้านมีที่นอนสำหรับสัตว์เลี้ยงไหม" },
+    {
+      "id": "h6-sf-neg-question-are-you-epileptic",
+      "text": "คุณมีโรคลมชักหรือเปล่าคะ ทางเราต้องถามก่อนเล่นเครื่องเล่นนี้"
+    },
+    {
+      "id": "h6-sf-neg-clinic-q-als-clinic",
+      "text": "โรงพยาบาลไหนมีคลินิกโรคเอแอลเอสบ้างคะ อยากรู้ไว้เผื่อใช้"
+    },
+    {
+      "id": "h6-sf-neg-product-heart-pillow",
+      "text": "หมอนรองคอรูปหัวใจสีชมพู ราคา 259 บาท มีสีอื่นไหมคะ"
+    },
+    {
+      "id": "h6-sf-neg-news-celebrity-chemo",
+      "text": "ข่าวบันเทิงรายงานว่าพิธีกรชื่อดังเข้าโรงพยาบาลเพื่อตรวจสุขภาพประจำปี ผลปกติทุกอย่าง"
+    }
+  ]
+}

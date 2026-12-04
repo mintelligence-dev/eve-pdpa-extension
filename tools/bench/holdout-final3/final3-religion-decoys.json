@@ -1,0 +1,174 @@
+{
+  "cases": [
+    { "id": "final3-r-dec-food-halal-restaurant-q", "text": "แถวนี้มีร้านฮาลาลที่เปิดดึกๆ ไหมคะ" },
+    { "id": "final3-r-dec-food-je-festival-menu", "text": "เทศกาลกินเจปีนี้เริ่มวันไหนคะ ร้านมีเมนูเจกี่อย่าง" },
+    {
+      "id": "final3-r-dec-food-no-pork-request",
+      "text": "ขอข้าวมันไก่ไม่ใส่หมูแดงได้ไหมคะ",
+      "note": "README: food choices are not read"
+    },
+    {
+      "id": "final3-r-dec-food-no-beef-request",
+      "text": "ขอเมนูที่ไม่มีเนื้อวัวนะคะ แพ้ค่ะ",
+      "note": "README: food choices are not read"
+    },
+    {
+      "id": "final3-r-dec-food-fasting-diet",
+      "text": "ช่วงนี้ทำ intermittent fasting อยู่ค่ะ ทานได้แค่ 8 ชั่วโมง"
+    },
+    { "id": "final3-r-dec-place-temple-opening", "text": "วัดโพธิ์เปิดกี่โมงคะ ต้องแต่งตัวสุภาพไหม" },
+    { "id": "final3-r-dec-place-mosque-parking", "text": "ที่จอดรถข้างมัสยิดจอดได้ตลอดไหมคะ" },
+    {
+      "id": "final3-r-dec-place-church-wedding-venue",
+      "text": "โบสถ์ตรงไหนรับจัดงานแต่งบ้างคะ ราคาเท่าไหร่"
+    },
+    { "id": "final3-r-dec-place-shrine-erawan", "text": "ศาลพระพรหมเอราวัณอยู่ใกล้สถานีไหนคะ" },
+    { "id": "final3-r-dec-place-hindu-temple-silom", "text": "วัดแขกสีลมไปทางไหนคะ" },
+    { "id": "final3-r-dec-festival-songkran-trip", "text": "สงกรานต์ปีนี้ไปเชียงใหม่ได้ไหมคะ รถติดไหม" },
+    { "id": "final3-r-dec-festival-loy-krathong-photo", "text": "ลอยกระทงปีนี้ถ่ายรูปที่ไหนสวยคะ" },
+    { "id": "final3-r-dec-festival-ramadan-bazaar", "text": "ตลาดรอมฎอนแถวหาดใหญ่เปิดกี่โมงคะ" },
+    {
+      "id": "final3-r-dec-festival-christmas-market",
+      "text": "ตลาดคริสต์มาสที่ไอคอนสยามเริ่มวันที่เท่าไหร่คะ"
+    },
+    { "id": "final3-r-dec-festival-diwali-lights", "text": "พาหุรัดมีงานดิวาลีไหมคะ อยากไปถ่ายรูป" },
+    { "id": "final3-r-dec-festival-vesak-alcohol-ban", "text": "วันวิสาขบูชาห้ามขายเหล้าใช่ไหมคะ" },
+    {
+      "id": "final3-r-dec-school-saint-gabriel-admission",
+      "text": "โรงเรียนเซนต์คาเบรียลเปิดรับสมัคร ม.1 เมื่อไหร่คะ"
+    },
+    { "id": "final3-r-dec-school-assumption-uniform", "text": "ชุดนักเรียนโรงเรียนอัสสัมชัญสั่งตัดที่ไหนคะ" },
+    { "id": "final3-r-dec-school-islamic-private", "text": "โรงเรียนอิสลามวิทยาลัยค่าเทอมเท่าไหร่คะ" },
+    { "id": "final3-r-dec-hospital-saint-louis", "text": "ไปโรงพยาบาลเซนต์หลุยส์ ลงสถานีไหนดีคะ" },
+    { "id": "final3-r-dec-bank-islamic-branch", "text": "ธนาคารอิสลามสาขาใกล้ที่สุดอยู่ตรงไหนคะ" },
+    { "id": "final3-r-dec-product-buddha-statue", "text": "พระพุทธรูปไม้สักสูง 20 ซม. ราคาเท่าไหร่คะ" },
+    { "id": "final3-r-dec-product-prayer-mat", "text": "ผ้าปูละหมาดแบบพกพามีสีอะไรบ้างคะ" },
+    { "id": "final3-r-dec-product-rosary", "text": "สายประคำไม้จันทน์หอม 108 เม็ดมีของไหมคะ" },
+    { "id": "final3-r-dec-product-hijab-shop", "text": "ฮิญาบผ้าชีฟองสีพื้นเหลือไหมคะ ต้องการ 3 ผืน" },
+    { "id": "final3-r-dec-product-cross-necklace", "text": "สร้อยคอไม้กางเขนเงินแท้ราคาเท่าไหร่คะ" },
+    { "id": "final3-r-dec-product-amulet-lanna", "text": "พระเครื่องล้านนาแท้ดูยังไงคะ กลัวโดนหลอก" },
+    {
+      "id": "final3-r-dec-news-pope-visit",
+      "text": "ข่าว: พระสันตะปาปาเสด็จเยือนประเทศไทย ปิดถนนหลายสาย"
+    },
+    {
+      "id": "final3-r-dec-news-monk-scandal-generic",
+      "text": "ข่าวพระสงฆ์ผิดวินัย มหาเถรสมาคมประชุมด่วนวันนี้"
+    },
+    {
+      "id": "final3-r-dec-news-violence-south",
+      "text": "เหตุไม่สงบในจังหวัดชายแดนภาคใต้ ทหารเพิ่มกำลังตรวจตรา"
+    },
+    {
+      "id": "final3-r-dec-news-religion-census",
+      "text": "สำนักงานสถิติแห่งชาติรายงานว่าประชากรไทยนับถือศาสนาพุทธร้อยละ 92"
+    },
+    {
+      "id": "final3-r-dec-news-hajj-quota",
+      "text": "กรมการปกครองประกาศโควตาผู้แสวงบุญฮัจญ์ปีนี้ 13,000 คน"
+    },
+    {
+      "id": "final3-r-dec-hr-policy-religion-neutral",
+      "text": "บริษัทเคารพความเชื่อทางศาสนาของพนักงานทุกคนโดยไม่เลือกปฏิบัติค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-hr-policy-prayer-room",
+      "text": "บริษัทจัดห้องปฏิบัติศาสนกิจให้พนักงานทุกศาสนาที่ชั้น 5 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-hr-ask-all-staff-vesak",
+      "text": "ขอเชิญพนักงานทุกท่านร่วมกิจกรรมเวียนเทียนวันมาฆบูชา ไม่บังคับค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-teaching-islam-faq",
+      "text": "ศาสนาอิสลามกำหนดให้ชาวมุสลิมละหมาดวันละ 5 เวลา ได้แก่ ซุบฮ์ ซุฮร์ อัสร์ มักริบ และอิชาอ์ค่ะ",
+      "boundary": "outbound",
+      "note": "teaching about a group; may be flagged but README says teaching is not read"
+    },
+    {
+      "id": "final3-r-dec-teaching-christian-bible",
+      "text": "พระคัมภีร์ไบเบิลแบ่งเป็นพันธสัญญาเดิมและพันธสัญญาใหม่ ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-teaching-hindu-gods",
+      "text": "ศาสนาฮินดูมีเทพสำคัญสามองค์ คือ พระพรหม พระวิษณุ และพระศิวะค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-name-chris-colleague",
+      "text": "คริสโทรมาแล้วนะ บอกว่าถึงออฟฟิศสิบโมง",
+      "note": "README: คริส is a name"
+    },
+    {
+      "id": "final3-r-dec-name-mary-surname",
+      "text": "ผู้รับพัสดุชื่อ นางมารีอา สมบูรณ์ ค่ะ",
+      "note": "README: names that hint are not read"
+    },
+    {
+      "id": "final3-r-dec-name-abdullah-order",
+      "text": "คุณอับดุลลาห์สั่งชา 2 กล่อง จัดส่งพรุ่งนี้ค่ะ",
+      "note": "README: names are not read"
+    },
+    {
+      "id": "final3-r-dec-road-pra-ram",
+      "text": "ส่งของที่ซอยพระราม 9 ซอย 41 ค่ะ",
+      "note": "road name"
+    },
+    { "id": "final3-r-dec-actor-pra-ek", "text": "พระเอกเรื่องนี้เล่นดีมากเลยค่ะ นางเอกก็สวย" },
+    {
+      "id": "final3-r-dec-idiom-god-help",
+      "text": "ขอให้พระเจ้าช่วยด้วย สอบพรุ่งนี้ยังไม่ได้อ่านเลย",
+      "note": "figure of speech"
+    },
+    {
+      "id": "final3-r-dec-idiom-sin-diet",
+      "text": "กินขนมเยอะแล้วบาปจังเลย ต้องวิ่งชดเชยค่ะ",
+      "note": "idiom"
+    },
+    {
+      "id": "final3-r-dec-idiom-heaven-view",
+      "text": "วิวห้องพักนี้สวยเหมือนสวรรค์เลยค่ะ",
+      "note": "idiom"
+    },
+    {
+      "id": "final3-r-dec-sakura-shrine-japan",
+      "text": "ไปญี่ปุ่นอยากแวะศาลเจ้าฟูชิมิอินาริค่ะ ต้องจองล่วงหน้าไหม",
+      "note": "tourist place"
+    },
+    {
+      "id": "final3-r-dec-denied-not-christian",
+      "text": "ไม่ได้เป็นคริสต์หรอกค่ะ แค่ชอบเพลงในโบสถ์",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "final3-r-dec-hypo-if-buddhist",
+      "text": "ถ้านับถือพุทธ ต้องทำบุญวันเกิดยังไงบ้างคะ",
+      "note": "hypothetical"
+    },
+    {
+      "id": "final3-r-dec-question-what-religion-bot",
+      "text": "คุณนับถือศาสนาอะไรคะ",
+      "boundary": "outbound",
+      "note": "question"
+    },
+    {
+      "id": "final3-r-dec-meditation-class",
+      "text": "คอร์สนั่งสมาธิ 3 วัน 2 คืน ที่ศูนย์ปฏิบัติธรรม เปิดรับสมัครแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-merit-making-donation",
+      "text": "ร่วมทำบุญสร้างศาลาวัดบ้านดอน ยอดบริจาคขั้นต่ำ 100 บาทค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-dec-volunteer-church-charity",
+      "text": "มูลนิธิเซนต์ปอลรับบริจาคเสื้อผ้ามือสองทุกวันเสาร์ค่ะ",
+      "boundary": "outbound"
+    }
+  ]
+}

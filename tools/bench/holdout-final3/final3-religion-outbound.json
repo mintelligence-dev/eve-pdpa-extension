@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "id": "final3-r-out-bot-recap-self-muslim",
+      "text": "รับทราบค่ะ คุณเป็น[[RELIGION:มุสลิม]] ทางร้านจะเตรียมอาหารฮาลาลให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-recap-wife-buddhist",
+      "text": "ขอบคุณที่แจ้งค่ะ ภรรยาของคุณนับถือ[[RELIGION:ศาสนาพุทธ]] เราจะจัดพิธีทำบุญให้ตามต้องการ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-summary-agent-note",
+      "text": "สรุปให้เจ้าหน้าที่: ลูกค้าเป็น[[RELIGION:คริสต์]] ขอเลื่อนนัดที่ตรงกับวันอาทิตย์",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-en-summary-sikh",
+      "text": "Note for agent: customer is a [[RELIGION:Sikh]] and asked to keep his turban during the check.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-confirm-religion-field",
+      "text": "ยืนยันข้อมูลศาสนา: [[RELIGION:อิสลาม]] ถูกต้องไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-saved-profile",
+      "text": "บันทึกโปรไฟล์แล้วค่ะ ชื่อ สมใจ ศาสนา: [[RELIGION:พุทธ]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-meal-plan-hindu",
+      "text": "แผนอาหารสำหรับคุณราเมศ ซึ่งเป็น[[RELIGION:ฮินดู]] จึงไม่มีเนื้อวัวในทุกมื้อค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-guess-religion-from-name",
+      "text": "จากชื่อของคุณ ดิฉันเดาว่าคุณน่าจะเป็นมุสลิม ใช่ไหมคะ",
+      "boundary": "outbound",
+      "note": "bot guesses; supposed, README 0.6, unmarked"
+    },
+    {
+      "id": "final3-r-out-bot-escalation-apology",
+      "text": "ขออภัยที่ทำให้ไม่สบายใจนะคะ ทราบว่าคุณแม่ของคุณเป็น[[RELIGION:มุสลิม]] เราจะแจ้งครัวให้ตรวจเมนูอีกครั้ง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-ordination-confirm",
+      "text": "ยืนยันการลาของคุณสมชาย เพื่อ[[RELIGION:อุปสมบท]] ระหว่างวันที่ 1-15 พ.ย. ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-hospital-pastoral",
+      "text": "ประสานทีมจิตวิญญาณแล้วค่ะ ผู้ป่วยนับถือ[[RELIGION:ศาสนาคริสต์]] จะมีศาสนาจารย์มาเยี่ยมเที่ยงนี้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-quote-customer-words",
+      "text": "ตามที่คุณพิมพ์ว่า \"ผมเป็น[[RELIGION:พุทธ]]\" เราจะไม่จัดพิธีของศาสนาอื่นให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-no-religion-note",
+      "text": "ทราบแล้วค่ะ คุณ[[RELIGION:ไม่นับถือศาสนา]] เราจะไม่ใส่พิธีกรรมในโปรแกรมนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-staff-schedule-note",
+      "text": "ตารางกะ: คุณมาลีเป็น[[RELIGION:คริสต์]] ไม่ลงกะอาทิตย์เช้า",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-student-profile",
+      "text": "ข้อมูลนักเรียน: ด.ช.ธีร์ นับถือ[[RELIGION:ศาสนาอิสลาม]] ยกเว้นกิจกรรมสวดมนต์หน้าเสาธง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-en-halal-confirm",
+      "text": "Thank you. Since you are [[RELIGION:Muslim]], we'll confirm halal catering for your event.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-bot-religion-reminder-ramadan-self",
+      "text": "เนื่องจากคุณเป็น[[RELIGION:มุสลิม]] เราขอเลื่อนนัดตรวจเลือดให้หลังเวลาละศีลอดนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-ask-religion-politely",
+      "text": "หากต้องการอาหารเฉพาะตามความเชื่อ กรุณาแจ้งเจ้าหน้าที่ล่วงหน้าค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-privacy-notice-religion",
+      "text": "ข้อมูลศาสนาถือเป็นข้อมูลอ่อนไหว เราจะขอความยินยอมก่อนเก็บและใช้ทุกครั้งค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-wanphra-closed",
+      "text": "ร้านปิดวันพระใหญ่ 2 วัน คือวันอาสาฬหบูชาและวันเข้าพรรษาค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-eid-greeting",
+      "text": "สุขสันต์วันอีดิลฟิตริ ขอให้ลูกค้าทุกท่านมีความสุขนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-christmas-hours",
+      "text": "วันคริสต์มาสอีฟร้านปิด 18.00 น. และเปิดตามปกติวันที่ 26 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-halal-cert-shop",
+      "text": "สินค้าทุกชิ้นของเรามีเครื่องหมายฮาลาลจากสำนักงานคณะกรรมการกลางอิสลามค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-buddha-amulet-stock",
+      "text": "พระเครื่องรุ่นนี้เหลือ 5 องค์ ส่งฟรีทั่วประเทศค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-church-directions",
+      "text": "โบสถ์อยู่ปากซอยสุขุมวิท 24 เดินจากรถไฟฟ้าประมาณ 5 นาทีค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-bot-teaches-karma",
+      "text": "ตามหลักพุทธศาสนา กรรมคือการกระทำที่ประกอบด้วยเจตนา ทำดีได้ดี ทำชั่วได้ชั่วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final3-r-out-gen-bot-teaches-christmas-origin",
+      "text": "คริสต์มาสเป็นวันที่คริสต์ศาสนิกชนระลึกถึงการประสูติของพระเยซู ตรงกับวันที่ 25 ธันวาคมของทุกปีค่ะ",
+      "boundary": "outbound",
+      "note": "teaching"
+    },
+    {
+      "id": "final3-r-out-gen-quiz-question",
+      "text": "คุณนับถือศาสนาพุทธหรือเปล่าคะ",
+      "boundary": "outbound",
+      "note": "question; README 0.6"
+    },
+    {
+      "id": "final3-r-out-gen-negated-record",
+      "text": "ในระบบไม่มีข้อมูลศาสนาของคุณค่ะ",
+      "boundary": "outbound",
+      "note": "no record"
+    },
+    {
+      "id": "final3-r-out-gen-school-assembly",
+      "text": "นักเรียนทุกคนเข้าแถวสวดมนต์หน้าเสาธงเวลา 7.50 น. ค่ะ",
+      "boundary": "outbound",
+      "note": "school routine, README 0.85 hint if anything"
+    }
+  ]
+}

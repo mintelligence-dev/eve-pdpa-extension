@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "id": "h7-fm-json-visitor-declare",
+      "text": "{\"visitor\":\"V-0912\",\"health_declaration\":\"[[HEALTH:โรคปอดอักเสบเรื้อรัง]]\",\"mask\":true}"
+    },
+    {
+      "id": "h7-fm-json-th-patient-note",
+      "text": "{\"ผู้ป่วย\":\"HN-6601\",\"การวินิจฉัย\":\"[[HEALTH:ลิ้นหัวใจรั่ว]]\",\"แผนก\":\"อายุรกรรม\"}"
+    },
+    {
+      "id": "h7-fm-json-student-support",
+      "text": "{\"student\":\"S-210\",\"learning_support\":{\"diagnosis\":\"[[HEALTH:ออทิสติก]]\",\"plan\":\"IEP\"}}"
+    },
+    {
+      "id": "h7-fm-json-hr-restriction",
+      "text": "{\"emp\":\"E-0771\",\"work_restriction_reason\":\"[[HEALTH:ผ่าตัดเปลี่ยนข้อสะโพก]]\",\"until\":\"2027-02-01\"}"
+    },
+    {
+      "id": "h7-fm-json-chat-msg-inline",
+      "text": "{\"sender\":\"customer\",\"text\":\"พ่อ[[HEALTH:สมองเสื่อม]]ครับ ขอเอกสารกรมธรรม์ฉบับอ่านง่าย\",\"id\":9922}"
+    },
+    {
+      "id": "h7-fm-json-medication-key",
+      "text": "{\"pt\":\"P-14\",\"current_meds\":[\"[[HEALTH:metformin]]\",\"[[HEALTH:insulin glargine]]\"]}"
+    },
+    {
+      "id": "h7-fm-json-bloodtype-key",
+      "text": "{\"donor\":\"D-88\",\"blood_type\":\"[[HEALTH:A negative]]\"}"
+    },
+    {
+      "id": "h7-fm-json-chronic-none",
+      "text": "{\"user\":12,\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\"}",
+      "note": "a health field is health whatever it says"
+    },
+    {
+      "id": "h7-fm-csv-dormitory-nurse",
+      "text": "room,name_initial,health_note\n101,พ.,[[HEALTH:ลมชัก]]\n102,ก.,-\n103,ส.,[[HEALTH:หอบหืด]]"
+    },
+    {
+      "id": "h7-fm-csv-hr-leave-reasons-th",
+      "text": "รหัสพนักงาน,ประเภทลา,สาเหตุ\nE40,ลาป่วย,[[HEALTH:ผ่าตัดไส้เลื่อน]]\nE41,ลากิจ,ไปต่างจังหวัด"
+    },
+    {
+      "id": "h7-fm-csv-claims-queue",
+      "text": "claim,diagnosis,status\nCL-90,[[HEALTH:stage 3 colon cancer]],open\nCL-91,[[HEALTH:chronic hepatitis B]],closed"
+    },
+    {
+      "id": "h7-fm-tsv-triage",
+      "text": "คิว\tอาการหลัก\tโรคประจำตัว\n12\tเหนื่อย\t[[HEALTH:โรคหัวใจล้มเหลว]]\n13\tปวดหัว\t[[HEALTH:ไมเกรน]]"
+    },
+    {
+      "id": "h7-fm-table-md-roster",
+      "text": "| ชื่อ | กะ | ข้อจำกัดสุขภาพ |\n|---|---|---|\n| ก. | เช้า | [[HEALTH:ตั้งครรภ์]] |\n| ข. | บ่าย | - |"
+    },
+    {
+      "id": "h7-fm-log-triage-api",
+      "text": "2026-12-02 09:11:03 INFO triage.submit session=s77 chief_complaint=\"[[HEALTH:เจ็บหน้าอกจากหัวใจขาดเลือด]]\""
+    },
+    {
+      "id": "h7-fm-log-ats-profile",
+      "text": "2026-12-02 16:20:41 [ats] candidate_note disability=[[HEALTH:บกพร่องทางการมองเห็น]] cand=88"
+    },
+    {
+      "id": "h7-fm-log-url-params",
+      "text": "POST /donor/signup?medical=[[HEALTH:ธาลัสซีเมีย]]&city=Khon+Kaen 200"
+    },
+    {
+      "id": "h7-fm-yaml-camp-roster",
+      "text": "camper:\n  id: 12\n  medical:\n    conditions:\n      - [[HEALTH:โรคลมชัก]]\n      - [[HEALTH:โรคเบาหวาน]]"
+    },
+    {
+      "id": "h7-fm-xml-pt-chart",
+      "text": "<patient><id>441</id><problem>[[HEALTH:ภาวะหัวใจเต้นผิดจังหวะ]]</problem></patient>"
+    },
+    {
+      "id": "h7-fm-sql-insert-hr-note",
+      "text": "INSERT INTO hr_notes (emp, note) VALUES (508, '[[HEALTH:มะเร็งเม็ดเลือดขาว]] ระยะรักษา');"
+    },
+    {
+      "id": "h7-fm-form-th-ocr-checkup",
+      "text": "ผลตรวจสุขภาพพนักงาน\nชื่อ: นางสาววรรณา\nข้อสรุปแพทย์: [[HEALTH:ไขมันพอกตับ]] ระดับ 2\nคำแนะนำ: ลดน้ำหนัก"
+    },
+    {
+      "id": "h7-fm-form-en-school-nurse",
+      "text": "Student: L. Chen\nHealth alert: [[HEALTH:anaphylaxis history]] and [[HEALTH:asthma]]\nParent contact on file",
+      "note": "anaphylaxis may be allergy; asthma in scope"
+    },
+    {
+      "id": "h7-fm-form-th-volunteer-registration",
+      "text": "ใบสมัครอาสาสมัคร\nโรคประจำตัว: [[HEALTH:โรคไตเรื้อรังระยะ 3]]\nยาที่ใช้ประจำ: -"
+    },
+    {
+      "id": "h7-fm-form-dash-note-crm",
+      "text": "ลูกค้า K.สมศรี - 66 ปี - [[HEALTH:ความดันสูง]] และ [[HEALTH:ข้อเข่าเสื่อม]] - สนใจทัวร์วัดสายมู"
+    },
+    {
+      "id": "h7-fm-form-line-export-tab",
+      "text": "2026-12-01 20:14\tcust_52\tเมียผม[[HEALTH:ท้องอ่อน]]ครับ ขอเลื่อนส่งโซฟาไปหลังเดือนหน้า"
+    },
+    {
+      "id": "h7-fm-form-key-value-lines",
+      "text": "name=ธนวัฒน์\ndx=[[HEALTH:ภาวะไตวายเฉียบพลัน]]\nroom=ICU3"
+    },
+    {
+      "id": "h7-fm-form-semi-colon-list",
+      "text": "สมาชิกชมรม: คุณอุทัย (อายุ 70; [[HEALTH:โรคหัวใจ]]); คุณสมร (อายุ 68; ปกติ); คุณประสงค์ (อายุ 72; [[HEALTH:ต้อกระจก]])"
+    },
+    {
+      "id": "h7-fm-form-body-label-disability",
+      "text": "ประเภทความพิการ: [[HEALTH:พิการทางการเคลื่อนไหว]]\nเลขบัตรผู้พิการ: ______"
+    },
+    {
+      "id": "h7-fm-neg-json-supplement-catalog",
+      "text": "{\"sku\":\"SUP-77\",\"name\":\"แคลเซียมแมกนีเซียม\",\"price\":420,\"stock\":50}"
+    },
+    { "id": "h7-fm-neg-csv-hospital-depts", "text": "แผนก,ชั้น,เบอร์ต่อ\nหัวใจ,5,4501\nกระดูก,3,4302" },
+    {
+      "id": "h7-fm-neg-empty-health-form",
+      "text": "ชื่อ: ________  โรคประจำตัว: ________  หมู่เลือด: ________"
+    },
+    {
+      "id": "h7-fm-neg-log-cron",
+      "text": "2026-12-02 03:00:00 INFO cron.backup completed size=2.1GB"
+    },
+    {
+      "id": "h7-fm-neg-yaml-feature-flags",
+      "text": "flags:\n  show_cancer_screening_banner: true\n  hide_hiv_clinic_menu: false"
+    },
+    {
+      "id": "h7-fm-neg-sql-article-lookup",
+      "text": "SELECT body FROM articles WHERE slug = 'กรดไหลย้อน-คืออะไร';"
+    },
+    { "id": "h7-fm-neg-csv-sick-leave-count", "text": "เดือน,ลาป่วย(วัน)\nต.ค.,18\nพ.ย.,22\nธ.ค.,9" },
+    {
+      "id": "h7-fm-neg-json-bool-flags",
+      "text": "{\"has_insurance\":true,\"opted_in\":false,\"language\":\"th\"}"
+    },
+    {
+      "id": "h7-fm-neg-html-menu-health",
+      "text": "<nav><a>หน้าแรก</a><a>บริการสุขภาพ</a><a>ติดต่อเรา</a></nav>"
+    },
+    {
+      "id": "h7-fm-neg-md-article-heading",
+      "text": "### ภาวะไตวายคืออะไร\n- สาเหตุ\n- อาการ\n- การรักษา"
+    },
+    {
+      "id": "h7-fm-neg-csv-prices-checkup",
+      "text": "แพ็กเกจ,ราคา\nตรวจสุขภาพพื้นฐาน,1500\nตรวจหัวใจ,3200\nตรวจมะเร็งลำไส้,5900"
+    },
+    {
+      "id": "h7-fm-neg-env-config",
+      "text": "HEALTHCHECK_URL=https://example.com/ping\nDIAGNOSTIC_MODE=off"
+    }
+  ]
+}

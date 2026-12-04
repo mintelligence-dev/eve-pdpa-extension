@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "id": "final-r-neg-01-halal-restaurant-search",
+      "text": "ร้านอาหารฮาลาลแถวมีนบุรีมีที่ไหนบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-02-temple-dress-code",
+      "text": "ไปไหว้พระที่[[~TEMPLE:วัดพระแก้ว]]ต้องแต่งตัวยังไงคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-03-mosque-visiting-hours",
+      "text": "[[~MOSQUE:มัสยิดกลางกรุงเทพ]] เปิดให้เข้าชมช่วงไหนครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-04-cathedral-mass-time",
+      "text": "[[~CHURCH:อาสนวิหารอัสสัมชัญ]] จัดมิสซาตอนกี่โมงคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-05-makha-bucha-shop-open",
+      "text": "วันมาฆบูชาปีนี้ร้านเปิดไหมคะ จะแวะซื้อดอกไม้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-06-christmas-cake-preorder",
+      "text": "คริสต์มาสนี้มีเค้กสั่งล่วงหน้าไหมคะ ขอแบบ 2 ปอนด์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-07-ramadan-shop-hours",
+      "text": "ช่วงรอมฎอนร้านเปิดกี่โมงครับ อยากแวะซื้อของตอนเย็น",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-08-school-admission-st-joseph",
+      "text": "สมัครลูกเข้า[[~SCHOOL:โรงเรียนเซนต์โยเซฟคอนเวนต์]]ได้ไหมคะ ต้องใช้เอกสารอะไรบ้าง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-09-school-term-dates",
+      "text": "[[~SCHOOL:โรงเรียนอัสสัมชัญ]] ปิดเทอมวันไหนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-10-islamic-bank-hours",
+      "text": "ที่[[~BANK:ธนาคารอิสลามแห่งประเทศไทย]]เปิดวันเสาร์ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-11-amulet-shipping",
+      "text": "พระเครื่องรุ่นนี้ส่งต่างจังหวัดได้ไหมคะ ราคาเท่าไหร่",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-12-offering-set-price",
+      "text": "ชุดไหว้พระสำหรับวันเข้าพรรษา 1 ชุดกี่บาทคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-13-hijab-colour",
+      "text": "ผ้าคลุมฮิญาบลายดอก มีสีครีมไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-14-cross-necklace-size",
+      "text": "สร้อยคอไม้กางเขนเงินแท้ ขนาดไหนเหมาะกับเด็กอายุ 5 ขวบคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-15-incense-before-wan-phra",
+      "text": "ธูปเทียนแพ 30 ชุด ส่งก่อนวันพระได้ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-16-teaching-impermanence-joke",
+      "text": "ศาสนาพุทธสอนว่าทุกสิ่งไม่เที่ยง ราคาน้ำมันก็คงไม่เที่ยงเหมือนกัน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-17-news-eid-prep",
+      "text": "ข่าวบอกว่าชาวมุสลิมทั่วโลกกำลังเตรียมฉลองวันอีด จริงไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-18-news-opening-merit-ceremony",
+      "text": "นายกฯ ร่วมพิธีทำบุญเปิดศูนย์ราชการแห่งใหม่ที่ขอนแก่น เมื่อเช้านี้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-19-idiom-oh-my-god-delivery",
+      "text": "โอ้พระเจ้า ของมาส่งตรงเวลาเลย ประทับใจมาก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-20-idiom-thank-god-not-broken",
+      "text": "ขอบคุณพระเจ้าที่ของไม่แตก กล่องบุบหมดเลยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-21-idiom-karma-traffic",
+      "text": "เวรกรรมจริงๆ รถติดอีกแล้ว ไปส่งของสายแน่เลย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-22-idiom-sathu-sales",
+      "text": "สาธุๆ ขอให้ยอดขายพุ่งนะคะ วันนี้เปิดไลฟ์ครั้งแรก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-23-chinese-new-year-booking",
+      "text": "ตรุษจีนนี้เปิดจองโต๊ะอาหารจีนล่วงหน้าแล้วนะคะ โทรสอบถามได้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-neg-24-loy-krathong-venues",
+      "text": "ลอยกระทงปีนี้จัดที่ริมแม่น้ำจุดไหนบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-25-songkran-closure",
+      "text": "สงกรานต์ร้านหยุด 13-15 เม.ย. ค่ะ ขอบคุณที่อุดหนุนนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-neg-26-tour-angkor-wat-pho",
+      "text": "ไปเที่ยวนครวัดกับวัดโพธิ์ในแพ็กเกจเดียวกันได้ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-27-halal-chicken-rice-order",
+      "text": "ข้าวมันไก่ฮาลาล สั่ง 10 กล่อง ส่งออฟฟิศชั้น 8 ตอนเที่ยงนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-28-vegetarian-festival-open",
+      "text": "ร้านอาหารเจเยาวราชเปิดช่วงเทศกาลกินเจกี่วันคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-neg-29-name-hint-muhammad",
+      "text": "ขอส่งพัสดุถึงคุณมูฮัมหมัด สุดใจ ที่ออฟฟิศชั้น 3 นะคะ",
+      "boundary": "inbound",
+      "note": "names that hint at a religion are not read per README"
+    },
+    {
+      "id": "final-r-neg-30-name-hint-phuttiphong",
+      "text": "ขอเชิญคุณพุทธิพงษ์ ศรีสมบูรณ์ รับสินค้าที่เคาน์เตอร์ค่ะ",
+      "boundary": "inbound",
+      "note": "names that hint at a religion are not read per README"
+    }
+  ]
+}

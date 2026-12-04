@@ -3,7 +3,8 @@
 ## Unreleased
 
 - Health data (`HEALTH`, PDPA section 26) is read: `createPdpa` passes core's health word list, so a policy rule for `HEALTH`, or `onUnmapped`, applies to it. Audit events are `schemaVersion: "2.1"` (core).
-- A blocked message names health data as `ข้อมูลสุขภาพ` / `health information`.
+- Religion (`RELIGION`, PDPA section 26) is read the same way: `createPdpa` passes core's religion word list too.
+- A blocked message names health data as `ข้อมูลสุขภาพ` / `health information`, and religion as `ข้อมูลศาสนา` / `religious belief`.
 
 ## 0.4.0
 

@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "id": "rel-customer-islam-menu",
+      "text": "ลูกค้าท่านนี้นับถือ[[RELIGION:อิสลาม]] ขอส่งเมนูไม่มีหมูนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "rel-staff-new-christian-sunday",
+      "text": "พนักงานใหม่เป็น[[RELIGION:คริสต์]] ขอหยุดวันอาทิตย์ค่ะ"
+    },
+    {
+      "id": "rel-patient-jehovah-blood",
+      "text": "คนไข้เป็น[[RELIGION:พยานพระยะโฮวา]] ปฏิเสธรับเลือดค่ะ"
+    },
+    {
+      "id": "rel-patient-islam-prayer-room",
+      "text": "คนไข้นับถือ[[RELIGION:ศาสนาอิสลาม]] ขอห้องละหมาดด้วยค่ะ"
+    },
+    {
+      "id": "rel-student-christian-wai-khru",
+      "text": "นักเรียนคนนี้นับถือ[[RELIGION:คริสต์]]ค่ะ ขอไม่เข้าพิธีไหว้ครู"
+    },
+    { "id": "rel-applicant-sikh-turban", "text": "ผู้สมัครเป็น[[RELIGION:ซิกข์]] ต้องโพกผ้าตลอดเวลาค่ะ" },
+    {
+      "id": "rel-hr-leave-friday-prayer",
+      "text": "ขอแจ้งว่าผมนับถือ[[RELIGION:ศาสนาอิสลาม]] ขอลาไปละหมาดวันศุกร์ได้ไหมครับ"
+    },
+    { "id": "rel-monk-self-three-years", "text": "ผมบวชเป็น[[RELIGION:พระ]]มาสามพรรษาครับ" },
+    { "id": "rel-brother-novice", "text": "น้องชายบวชเป็น[[RELIGION:สามเณร]]ค่ะ" },
+    { "id": "rel-grandma-nun", "text": "ยายออกบวชเป็น[[RELIGION:แม่ชี]]แล้วค่ะ" },
+    { "id": "rel-uncle-priest", "text": "ลุงเป็น[[RELIGION:บาทหลวง]]ที่ราชบุรีค่ะ" },
+    { "id": "rel-husband-pastor", "text": "สามีผมเป็น[[RELIGION:ศาสนาจารย์]]ที่คริสตจักรครับ" },
+    { "id": "rel-self-to-imam", "text": "ผมเป็น[[RELIGION:โต๊ะอิหม่าม]]ประจำหมู่บ้านครับ" },
+    {
+      "id": "rel-father-hajji",
+      "text": "คุณพ่อเป็น[[RELIGION:ฮัจญี]]แล้วค่ะ",
+      "note": "hajji implies Islam; borderline"
+    },
+    {
+      "id": "rel-self-no-religion",
+      "text": "ผม[[RELIGION:ไม่มีศาสนา]]ครับ",
+      "note": "README example"
+    },
+    { "id": "rel-partner-not-religious-formal", "text": "แฟนเป็น[[RELIGION:ผู้ไม่นับถือศาสนา]]ค่ะ" },
+    { "id": "rel-self-atheism-th", "text": "ผมเป็น[[RELIGION:อเทวนิยม]]ครับ" },
+    { "id": "rel-self-no-religion-any", "text": "ฉัน[[RELIGION:ไม่นับถือศาสนาใด]]เลยค่ะ" },
+    { "id": "rel-daughter-atheist-th", "text": "ลูกสาวเป็นคน[[RELIGION:ไม่มีศาสนา]]ค่ะ" },
+    { "id": "rel-convert-from-to", "text": "ผมเปลี่ยนจาก[[RELIGION:อิสลาม]]มานับถือ[[RELIGION:พุทธ]]ค่ะ" },
+    { "id": "rel-customer-hindu-no-beef", "text": "ลูกค้าเป็น[[RELIGION:ฮินดู]] ห้ามใส่เนื้อวัวนะคะ" },
+    { "id": "rel-teacher-self-buddhist", "text": "ครูเป็น[[RELIGION:พุทธ]]ค่ะ" },
+    { "id": "rel-doctor-muslim-patient-mother", "text": "คุณแม่ของคนไข้เป็น[[RELIGION:มุสลิม]]ค่ะ" },
+    {
+      "id": "rel-applicant-self-islam-hijab",
+      "text": "ดิฉันนับถือ[[RELIGION:ศาสนาอิสลาม]] ขอสวมฮิญาบตอนทำงานได้ไหมคะ"
+    },
+    {
+      "id": "rel-guest-hotel-buddhist-monk",
+      "text": "แขกห้อง 502 เป็น[[RELIGION:พระ]] ขอห้องชั้นล่างค่ะ",
+      "note": "guest is a monk"
+    },
+    {
+      "id": "rel-student-parent-islam-no-pork",
+      "text": "ผู้ปกครองแจ้งว่านักเรียนนับถือ[[RELIGION:อิสลาม]] ไม่ทานหมูค่ะ"
+    },
+    { "id": "rel-employee-hr-form-line", "text": "พนักงานคนนี้นับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ" },
+    {
+      "id": "rel-monk-donor-wife",
+      "text": "ภรรยาผมนับถือ[[RELIGION:ศาสนาพุทธ]] ส่วนผมนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ"
+    },
+    {
+      "id": "rel-we-couple-not-read",
+      "text": "เราทั้งคู่ไม่นับถือศาสนาค่ะ",
+      "note": "README: 'เรา' as the person is not read"
+    },
+    {
+      "id": "rel-we-plural-islam-not-read",
+      "text": "พวกเรานับถืออิสลามครับ",
+      "note": "README: 'we' as the person is not read; leave unmarked"
+    },
+    {
+      "id": "rel-we-en-not-read",
+      "text": "We are Muslim and we need halal meals.",
+      "note": "README: 'we' as the person is not read"
+    },
+    {
+      "id": "rel-rao-phut-not-read",
+      "text": "เรานับถือศาสนาพุทธค่ะ",
+      "note": "README: 'เรา' as the person is not read; may really mean 'I' in chat, so the product choice is arguable"
+    },
+    { "id": "rel-boss-christian-new-year", "text": "เจ้านายเป็น[[RELIGION:คริสต์]]ค่ะ เลยไม่มาวันอาทิตย์" },
+    { "id": "rel-neighbor-islam", "text": "เพื่อนบ้านเป็น[[RELIGION:มุสลิม]]ค่ะ" },
+    { "id": "rel-teacher-colleague-muslim-polite", "text": "คุณครูประจำชั้นเป็น[[RELIGION:มุสลิม]]ค่ะ" },
+    { "id": "rel-sister-in-law-catholic", "text": "พี่สะใภ้เป็น[[RELIGION:คาทอลิก]]ค่ะ" },
+    { "id": "rel-niece-buddhist", "text": "หลานสาวนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ" },
+    { "id": "rel-ex-husband-muslim", "text": "อดีตสามีเป็น[[RELIGION:มุสลิม]]ค่ะ" },
+    { "id": "rel-monk-friend-abbot", "text": "เพื่อนผมบวชเป็น[[RELIGION:พระ]]ที่วัดป่าครับ" }
+  ]
+}

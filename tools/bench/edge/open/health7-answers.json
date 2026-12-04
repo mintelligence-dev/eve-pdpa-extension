@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "id": "h7-an-ctx-th-chronic-bp-short",
+      "text": "[[HEALTH:ความดัน]]ค่ะ กินยาทุกเช้า",
+      "context": "มีโรคประจำตัวไหมคะ"
+    },
+    {
+      "id": "h7-an-ctx-th-why-absent-surgery",
+      "text": "ต้องไป[[HEALTH:ผ่าตัดต้อเนื้อ]]ที่ตาค่ะ หมอให้งดจ้องจอ 1 สัปดาห์",
+      "context": "ทำไมสัปดาห์นี้ขอทำงานแบบไม่ใช้คอมพิวเตอร์คะ"
+    },
+    {
+      "id": "h7-an-ctx-th-diag-short-ms",
+      "text": "[[HEALTH:ปลอกประสาทอักเสบ]]ครับ",
+      "context": "ผลการตรวจของหมอระบุว่าอะไรครับ"
+    },
+    {
+      "id": "h7-an-ctx-th-blood-type-a",
+      "text": "หมู่[[HEALTH:เอ]] Rh บวกค่ะ",
+      "context": "ขอทราบหมู่เลือดของคุณพ่อด้วยค่ะ"
+    },
+    {
+      "id": "h7-an-ctx-en-blood-b-pos",
+      "text": "[[HEALTH:B positive]], thanks",
+      "context": "Could you tell me your blood group for the emergency card?"
+    },
+    {
+      "id": "h7-an-ctx-th-who-needs-lowsugar",
+      "text": "แม่เป็น[[HEALTH:เบาหวาน]]ค่ะ กับพี่สาวเป็น[[HEALTH:ความดันสูง]]",
+      "context": "ในกลุ่มมีใครต้องการอาหารพิเศษไหมคะ"
+    },
+    {
+      "id": "h7-an-ctx-th-medication-answer",
+      "text": "กิน[[HEALTH:ยาลดความดัน]]กับ[[HEALTH:ยาละลายลิ่มเลือด]]ทุกวันครับ",
+      "context": "ตอนนี้ใช้ยาประจำตัวอะไรอยู่บ้างครับ"
+    },
+    {
+      "id": "h7-an-ctx-th-pregnant-short",
+      "text": "[[HEALTH:ตั้งครรภ์]]ได้ 7 เดือนแล้วค่ะ",
+      "context": "ทำไมขอเปลี่ยนวันสอบเป็นเร็วขึ้นคะ"
+    },
+    {
+      "id": "h7-an-ctx-th-spouse-case",
+      "text": "สามีไม่สบายหนักค่ะ เป็น[[HEALTH:มะเร็งตับอ่อน]]",
+      "context": "ทำไมไม่สามารถมารับสินค้าตามนัดได้คะ"
+    },
+    {
+      "id": "h7-an-ctx-th-child-vaccine-allergy-form",
+      "text": "เป็น[[HEALTH:โรคภูมิคุ้มกันบกพร่องแต่กำเนิด]]ค่ะ หมอแนะนำให้งดวัคซีนบางชนิด",
+      "context": "ก่อนฉีดวัคซีนน้องมีข้อควรระวังอะไรไหมคะ"
+    },
+    {
+      "id": "h7-an-ctx-th-father-answer-after-asking-sympathy",
+      "text": "ครับ พ่อ[[HEALTH:หัวใจวาย]]เมื่อคืน ตอนนี้อยู่ไอซียู",
+      "context": "ได้ยินว่าคุณพ่อเข้าโรงพยาบาล เป็นอะไรหรือเปล่าครับ"
+    },
+    {
+      "id": "h7-an-ctx-th-hr-why-switch-shift",
+      "text": "ผมเป็น[[HEALTH:โรคนอนไม่หลับเรื้อรัง]]ครับ หมอบอกให้เลี่ยงกะดึก",
+      "context": "เหตุผลที่ขอสลับกะเป็นอะไรคะ"
+    },
+    {
+      "id": "h7-an-ctx-en-reason-for-leave",
+      "text": "I'm having [[HEALTH:chemotherapy]] starting Monday.",
+      "context": "May I ask the reason for your leave request?"
+    },
+    {
+      "id": "h7-an-ctx-en-kids-medical",
+      "text": "Our youngest has [[HEALTH:Type 1 diabetes]], she wears a glucose monitor.",
+      "context": "Does anyone in your party have special medical needs?"
+    },
+    {
+      "id": "h7-an-ctx-th-lab-result-hiv",
+      "text": "[[HEALTH:ติดเชื้อเอชไอวี]]ค่ะ แต่ตรวจไม่พบเชื้อในเลือดแล้ว",
+      "context": "ผลตรวจเลือดที่ทำเมื่อวานเป็นอย่างไรบ้างคะ"
+    },
+    {
+      "id": "h7-an-ctx-th-answer-sister-eating-disorder",
+      "text": "น้องสาวเป็น[[HEALTH:โรคกินไม่หยุด]]ค่ะ หมอจิตเวชให้เลี่ยงบุฟเฟ่ต์",
+      "context": "ทำไมงานเลี้ยงนี้ถึงอยากเปลี่ยนเป็นสั่งเป็นชุดคะ"
+    },
+    {
+      "id": "h7-an-ctx-th-prosthetic-answer",
+      "text": "ใช้[[HEALTH:แขนเทียม]]ข้างซ้ายค่ะ",
+      "context": "ขอทราบว่าต้องการอุปกรณ์ช่วยในห้องน้ำหรือไม่คะ"
+    },
+    {
+      "id": "h7-an-ctx-th-recovering-answer",
+      "text": "เพิ่งหายจาก[[HEALTH:ไข้เลือดออก]]ค่ะ ยังอ่อนเพลียอยู่",
+      "context": "ช่วงนี้ไม่ได้เห็นคุณมาเรียนเลย สบายดีไหมคะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-no-allergy-no-disease",
+      "text": "ไม่มีโรคประจำตัวค่ะ ไม่แพ้อะไรเลย",
+      "context": "ขอทราบข้อมูลสุขภาพเบื้องต้นของผู้เข้าอบรมด้วยค่ะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-appt-time",
+      "text": "วันอังคารบ่ายสองค่ะ",
+      "context": "อยากนัดเวลาตรวจสุขภาพวันไหนคะ"
+    },
+    { "id": "h7-an-neg-ctx-th-dept", "text": "แผนกกระดูกและข้อค่ะ", "context": "ต้องการติดต่อแผนกไหนคะ" },
+    {
+      "id": "h7-an-neg-ctx-th-supplement-brand",
+      "text": "ขอแบบที่เป็นแคลเซียมของ Caltrate ค่ะ",
+      "context": "ต้องการอาหารเสริมยี่ห้อไหนคะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-generic-q-gout",
+      "text": "กินอะไรแล้วเป็นเก๊าต์คะ ขอรู้เป็นความรู้ทั่วไป",
+      "context": "มีคำถามอื่นอีกไหมคะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-denial-hiv",
+      "text": "ไม่มีเชื้อเอชไอวีค่ะ ผลตรวจปกติ",
+      "context": "ต้องแจ้งผลเลือดก่อนสมัครกองทุนนี้ไหมคะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-en-no-conditions",
+      "text": "Nope, all good",
+      "context": "Any health conditions you want us to know about?"
+    },
+    { "id": "h7-an-neg-ctx-th-doc-name", "text": "หมอสมศักดิ์ค่ะ", "context": "ต้องการพบแพทย์ท่านไหนคะ" },
+    {
+      "id": "h7-an-neg-ctx-th-everyday-diarrhea",
+      "text": "ท้องเสียนิดหน่อยค่ะ กินยาแล้ว",
+      "context": "วันนี้ทำไมมาสายคะ",
+      "note": "everyday illness: not hidden per README"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-hospital-pick",
+      "text": "โรงพยาบาลบำรุงราษฎร์ค่ะ",
+      "context": "จะให้ส่งเอกสารเคลมไปโรงพยาบาลไหนคะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-insurance-type",
+      "text": "แบบผู้ป่วยนอกอย่างเดียวค่ะ",
+      "context": "อยากซื้อประกันสุขภาพแบบไหนคะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-hypo-answer",
+      "text": "ถ้าเป็นหอบหืดต้องแจ้งก่อนจองไหมคะ",
+      "context": "มีคำถามเกี่ยวกับเงื่อนไขการจองไหมคะ"
+    },
+    { "id": "h7-an-neg-ctx-th-room-number", "text": "ห้อง 305 ค่ะ", "context": "ผู้ป่วยพักอยู่ห้องไหนคะ" },
+    {
+      "id": "h7-an-neg-ctx-th-price-q",
+      "text": "แพ็กเกจตรวจหัวใจราคาเท่าไรคะ",
+      "context": "สอบถามบริการที่สนใจได้เลยค่ะ"
+    },
+    {
+      "id": "h7-an-neg-ctx-th-order-item",
+      "text": "เครื่องวัดอุณหภูมิหน้าผาก 1 เครื่องค่ะ",
+      "context": "สั่งสินค้าอะไรคะ"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "id": "r5-fm-json-religion-th-key",
+      "text": "{\"ชื่อ\":\"สมหมาย\",\"ศาสนา\":\"[[RELIGION:พุทธ]]\"}"
+    },
+    {
+      "id": "r5-fm-json-religion-en-key-islam",
+      "text": "{\"id\":\"u-310\",\"religion\":\"[[RELIGION:Islam]]\",\"lang\":\"th\"}"
+    },
+    {
+      "id": "r5-fm-json-religion-nested-student",
+      "text": "{\"student\":{\"class\":\"6/1\",\"religion\":\"[[RELIGION:คริสต์]]\"}}"
+    },
+    {
+      "id": "r5-fm-json-religion-none-value",
+      "text": "{\"religion\":\"[[RELIGION:ไม่มีศาสนา]]\",\"city\":\"Rayong\"}"
+    },
+    {
+      "id": "r5-fm-form-line-th-religion",
+      "text": "ชื่อ: คุณวรรณา\nศาสนา: [[RELIGION:พุทธ]]\nสถานภาพ: สมรส"
+    },
+    {
+      "id": "r5-fm-form-line-en-religion",
+      "text": "Name: Ms. Noi\nReligion: [[RELIGION:Christianity]]\nOccupation: Nurse"
+    },
+    { "id": "r5-fm-form-equals-religion", "text": "religion=[[RELIGION:Muslim]];nationality=Thai" },
+    {
+      "id": "r5-fm-csv-header-religion-three",
+      "text": "id,name,religion\n7,Ploy,[[RELIGION:พุทธ]]\n8,Hasan,[[RELIGION:อิสลาม]]\n9,Anna,[[RELIGION:คริสต์]]"
+    },
+    {
+      "id": "r5-fm-log-profile-religion",
+      "text": "2026-11-18 09:30:41 INFO member.updated id=2290 religion=[[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "r5-fm-xml-religion",
+      "text": "<guest><name>Rama</name><religion>[[RELIGION:ฮินดู]]</religion></guest>"
+    },
+    { "id": "r5-fm-query-religion", "text": "/profile?id=44&religion=[[RELIGION:อิสลาม]]&lang=th" },
+    {
+      "id": "r5-fm-json-religion-dash",
+      "text": "{\"religion\":\"-\"}",
+      "note": "README: '-' reported at 0.6, not hidden"
+    },
+    {
+      "id": "r5-fm-json-religion-not-specified",
+      "text": "{\"ศาสนา\":\"ไม่ระบุ\"}",
+      "note": "README: reported at 0.6, not hidden"
+    },
+    {
+      "id": "r5-fm-json-religion-empty-string",
+      "text": "{\"religion\":\"\",\"id\":9}",
+      "note": "empty"
+    },
+    {
+      "id": "r5-fm-form-blank-sasana",
+      "text": "ชื่อ-สกุล................ ศาสนา................ ที่อยู่................",
+      "note": "blank form"
+    },
+    {
+      "id": "r5-fm-json-religion-options",
+      "text": "{\"religion\":{\"options\":[\"พุทธ\",\"คริสต์\",\"อิสลาม\",\"ฮินดู\",\"ไม่ระบุ\"]}}",
+      "note": "choices only"
+    },
+    {
+      "id": "r5-fm-json-product-beads",
+      "text": "{\"sku\":\"BD-21\",\"name\":\"สร้อยประคำไม้จันทน์\",\"price\":260}",
+      "note": "product"
+    },
+    {
+      "id": "r5-fm-json-product-quran-stand",
+      "text": "{\"sku\":\"QS-3\",\"name\":\"ที่วางคัมภีร์ไม้แกะสลัก\",\"stock\":9}",
+      "note": "product"
+    },
+    {
+      "id": "r5-fm-json-calendar-makha",
+      "text": "{\"date\":\"2026-03-03\",\"label\":\"วันมาฆบูชา\",\"holiday\":true}",
+      "note": "calendar"
+    },
+    {
+      "id": "r5-fm-csv-places",
+      "text": "name,type\nวัดสุทัศนเทพวราราม,temple\nมัสยิดกูวาติ้ลอิสลาม,mosque",
+      "note": "places"
+    },
+    {
+      "id": "r5-fm-json-name-only-hint",
+      "text": "{\"name\":\"Yusuf Rahman\",\"age\":29}",
+      "note": "README: names that hint are not read"
+    },
+    {
+      "id": "r5-fm-log-intent-halal",
+      "text": "intent=find_halal_restaurant conf=0.93 channel=web",
+      "note": "topic only"
+    }
+  ]
+}

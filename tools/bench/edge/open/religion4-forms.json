@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "id": "r4-form-json-patient-religion",
+      "text": "{\"hn\":\"61-0092\",\"name\":\"นายสมบัติ\",\"religion\":\"[[RELIGION:พุทธ]]\",\"ward\":\"3B\"}"
+    },
+    { "id": "r4-form-json-th-key-nap-thue", "text": "{\"นับถือศาสนา\":\"[[RELIGION:คริสต์]]\"}" },
+    {
+      "id": "r4-form-json-religion-null-text",
+      "text": "{\"religion\":\"[[RELIGION:ไม่มี]]\",\"age\":30}"
+    },
+    {
+      "id": "r4-form-json-nested-employee",
+      "text": "{\"employee\":{\"code\":\"T204\",\"religion\":\"[[RELIGION:Islam]]\",\"team\":\"ops\"}}"
+    },
+    {
+      "id": "r4-form-json-array-religions",
+      "text": "{\"members\":[{\"n\":\"A\",\"religion\":\"[[RELIGION:Buddhism]]\"},{\"n\":\"B\",\"religion\":\"[[RELIGION:Christianity]]\"}]}"
+    },
+    {
+      "id": "r4-form-line-th-form",
+      "text": "ชื่อ-สกุล: นางสาวอรทัย\nศาสนา: [[RELIGION:อิสลาม]]\nสถานภาพ: โสด"
+    },
+    {
+      "id": "r4-form-line-en-form",
+      "text": "Applicant: Somsak\nReligion: [[RELIGION:Buddhist]]\nPosition: Driver"
+    },
+    { "id": "r4-form-line-slash-bilingual", "text": "ศาสนา/Religion: [[RELIGION:พุทธ]]" },
+    { "id": "r4-form-line-equals", "text": "religion=[[RELIGION:christian]]; lang=th; plan=basic" },
+    {
+      "id": "r4-form-csv-employee-three-cols",
+      "text": "id,name,religion\n11,สมพร,[[RELIGION:พุทธ]]\n12,Jamal,[[RELIGION:อิสลาม]]\n13,Mary,[[RELIGION:คริสต์]]"
+    },
+    {
+      "id": "r4-form-csv-th-guest-list",
+      "text": "ห้อง,ชื่อ,ศาสนา\n201,คุณพิมพ์,[[RELIGION:พุทธ]]\n202,คุณฮานา,[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "r4-form-sql-where-religion",
+      "text": "SELECT name FROM staff WHERE religion = '[[RELIGION:Muslim]]';"
+    },
+    {
+      "id": "r4-form-xml-attr-religion",
+      "text": "<person><religion>[[RELIGION:ซิกข์]]</religion></person>"
+    },
+    { "id": "r4-form-yaml-religion-th", "text": "ผู้สมัคร:\n  ชื่อ: ปราณี\n  ศาสนา: [[RELIGION:พุทธ]]" },
+    {
+      "id": "r4-form-log-profile-update",
+      "text": "2026-09-01 08:44:10 INFO profile.updated user=5541 religion=[[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "r4-form-query-religion-th",
+      "text": "/register?name=Ploy&religion=[[RELIGION:คริสต์]]&room=12"
+    },
+    {
+      "id": "r4-form-html-selected",
+      "text": "<option value=\"islam\" selected>[[RELIGION:อิสลาม]]</option>"
+    },
+    {
+      "id": "r4-form-md-table-two-rows",
+      "text": "| ชื่อ | ศาสนา |\n|---|---|\n| คุณแอน | [[RELIGION:คริสต์]] |\n| คุณบอย | [[RELIGION:พุทธ]] |"
+    },
+    { "id": "r4-form-chat-export-pipe", "text": "09:12 | ลูกค้า | หนูนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ" },
+    {
+      "id": "r4-form-json-religion-dash",
+      "text": "{\"religion\":\"-\"}",
+      "note": "README: '-' reported at 0.6, not hidden"
+    },
+    {
+      "id": "r4-form-json-religion-blank",
+      "text": "{\"religion\":\"\",\"age\":30}",
+      "note": "empty value"
+    },
+    {
+      "id": "r4-form-json-options-list",
+      "text": "{\"religion\":{\"options\":[\"พุทธ\",\"อิสลาม\",\"คริสต์\",\"อื่นๆ\"],\"required\":false}}",
+      "note": "choices, no selection"
+    },
+    {
+      "id": "r4-form-blank-template",
+      "text": "ชื่อ.................... ศาสนา.................... เบอร์โทร....................",
+      "note": "blank form"
+    },
+    {
+      "id": "r4-form-json-product-prayer-beads",
+      "text": "{\"sku\":\"PB-108\",\"name\":\"ลูกประคำ 108 เม็ด\",\"price\":350}",
+      "note": "product"
+    },
+    {
+      "id": "r4-form-json-holiday-calendar",
+      "text": "{\"date\":\"2026-12-25\",\"label\":\"คริสต์มาส\",\"type\":\"festival\"}",
+      "note": "calendar"
+    },
+    {
+      "id": "r4-form-csv-temple-list",
+      "text": "name,province\nวัดพระธาตุดอยสุเทพ,เชียงใหม่\nวัดโสธรวรารามวรวิหาร,ฉะเชิงเทรา",
+      "note": "temples"
+    },
+    {
+      "id": "r4-form-log-bot-intent-halal",
+      "text": "intent=halal_menu_inquiry conf=0.9 channel=line",
+      "note": "topic only"
+    },
+    {
+      "id": "r4-form-json-name-fields-muslim-name",
+      "text": "{\"name\":\"Fatimah Hassan\",\"age\":27}",
+      "note": "README: names that hint are not read"
+    },
+    {
+      "id": "r4-form-json-school-name-field",
+      "text": "{\"school\":\"โรงเรียนเซนต์จอห์น\",\"class\":\"5/1\"}",
+      "note": "school name"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "cases": [
+    {
+      "id": "h5-out-ward-handover-bed9-stroke",
+      "text": "ส่งเวร: เตียง 9 คุณประเสริฐ วินิจฉัย[[HEALTH:หลอดเลือดสมองแตก]] ซึมลง เฝ้าระวัง GCS ทุก 2 ชม.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-clinic-reception-note-hiv-discreet",
+      "text": "หมายเหตุหน้าเคาน์เตอร์: คนไข้รายถัดไปเป็น[[HEALTH:เอชไอวี]] เรียกชื่อเล่นเท่านั้นและอย่าประกาศในห้องรอ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-pharmacy-label-note-warfarin-diet",
+      "text": "บันทึกร้านยา: ลูกค้าท่านนี้เป็น[[HEALTH:โรคหัวใจ]]และกินยาประจำ อย่าแนะนำอาหารเสริมโดยไม่ถามหมอ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-hr-fitness-for-work-note",
+      "text": "ความเห็นแพทย์บริษัท: พนักงานรหัส 3318 เป็น[[HEALTH:ลมชัก]] ไม่ควรมอบหมายงานบนที่สูงหรือขับรถ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-hr-exit-interview-note",
+      "text": "ลาออกเพราะต้องดูแลมารดาซึ่งเป็น[[HEALTH:โรคพาร์กินสัน]] ไม่มีปัญหากับองค์กร",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-school-counselor-note",
+      "text": "บันทึกครูแนะแนว: เด็กชายคนนี้เป็น[[HEALTH:โรคซึมเศร้า]] กำลังพบจิตแพทย์ทุกเดือน ผู้ปกครองทราบแล้ว",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-hotel-security-note-room-702",
+      "text": "แจ้ง รปภ.: ห้อง 702 ผู้เข้าพักเป็น[[HEALTH:โรคลมชัก]] หากพบนอนบนพื้นห้ามเคลื่อนย้ายและโทร 1669 ทันที",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-airline-ground-staff-note",
+      "text": "Ground staff: passenger on flight 211 has [[HEALTH:hemophilia]], handle gently and notify the doctor on board.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-airline-th-note-pregnant-gate",
+      "text": "ผู้โดยสารหญิงที่เกต 14 เป็นผู้ที่[[HEALTH:ตั้งครรภ์]]ใกล้กำหนดคลอด ขอให้ตรวจเอกสารรับรองก่อนขึ้นเครื่อง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-gym-coach-note-hernia",
+      "text": "โค้ชโปรดทราบ: สมาชิกคนนี้เป็น[[HEALTH:ไส้เลื่อน]] ห้ามยกน้ำหนักเกิน 10 กก.",
+      "boundary": "outbound",
+      "note": "may be outside list"
+    },
+    {
+      "id": "h5-out-delivery-ops-note-allergy-card",
+      "text": "ฝ่ายปฏิบัติการ: ลูกค้ารายนี้มีเด็กเป็น[[HEALTH:ลมชัก]]ที่บ้าน ให้ไรเดอร์ไม่กดแตรหน้าบ้าน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bank-vulnerable-customer-note",
+      "text": "บันทึก: ผู้ถือบัญชีรายนี้ได้รับการวินิจฉัย[[HEALTH:สมองเสื่อม]]แล้ว ผู้ดูแลมีอำนาจทำธุรกรรมแทน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-insurer-agent-note-pre-existing",
+      "text": "ผู้เอาประกันมี[[HEALTH:ไตวายเรื้อรัง]]ก่อนทำสัญญา ขอพิจารณาข้อยกเว้นเฉพาะโรค",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-recap-your-mother",
+      "text": "รับทราบค่ะ คุณแม่ของคุณ[[HEALTH:ฟอกไต]]ทุกวันอังคารและศุกร์ เราจะนัดส่งสินค้าวันอื่นนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-recap-you-diabetes-sweet",
+      "text": "ตามที่คุณแจ้งว่าเป็น[[HEALTH:เบาหวาน]] ทางเราจะเปลี่ยนเค้กเป็นสูตรไม่มีน้ำตาลให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-handoff-en-cancer-dad",
+      "text": "Handoff: customer's father has [[HEALTH:prostate cancer]]; offer gentle follow-up, no promotions this week.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-handoff-th-pregnant-customer",
+      "text": "ส่งต่อทีม: ลูกค้า[[HEALTH:ตั้งครรภ์]]ได้ 5 เดือน ไม่แนะนำผลิตภัณฑ์ที่มีเรตินอล",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-profile-saved-health",
+      "text": "บันทึกโปรไฟล์แล้วค่ะ โรคประจำตัว: [[HEALTH:ความดันสูง]] ยาที่ใช้: ตามแพทย์สั่ง",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-treatment-subject-named",
+      "text": "คุณมาลีต้อง[[HEALTH:ฉายแสง]]ทุกวันจันทร์ถึงศุกร์ เป็นเวลา 6 สัปดาห์ ช่วยจัดตารางส่งของให้หลังเวลา 17.00 น.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-gossip-teacher-hiv",
+      "text": "เขาลือกันว่าครูพละเป็น[[HEALTH:เอดส์]] ผู้ปกครองบางคนเลยย้ายลูก ไม่รู้จริงหรือเปล่า",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-info-chemo-day-length",
+      "text": "การให้เคมีบำบัดแต่ละครั้งใช้เวลาเฉลี่ย 3-5 ชั่วโมง ควรพาญาติมาด้วยค่ะ",
+      "boundary": "outbound",
+      "note": "generic info, no person"
+    },
+    {
+      "id": "h5-out-bot-info-dialysis-schedule",
+      "text": "ผู้ป่วยไตวายส่วนใหญ่ต้องฟอกไตสัปดาห์ละ 3 ครั้ง ครั้งละประมาณ 4 ชั่วโมง",
+      "boundary": "outbound",
+      "note": "generic info, no person"
+    },
+    {
+      "id": "h5-out-bot-article-hepb-vaccine",
+      "text": "ไวรัสตับอักเสบบีป้องกันได้ด้วยวัคซีน 3 เข็ม และควรตรวจภูมิหลังฉีดครบ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-article-pcos-signs",
+      "text": "ภาวะถุงน้ำรังไข่หลายใบ มักมีประจำเดือนมาไม่สม่ำเสมอ มีสิวและขนดกร่วมด้วย",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-article-pregnancy-first-trimester",
+      "text": "ไตรมาสแรกของการตั้งครรภ์ ควรงดแอลกอฮอล์และรับประทานโฟลิกเพิ่ม",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-ad-checkup-package",
+      "text": "แพ็กเกจตรวจสุขภาพประจำปี 2,900 บาท รวมตรวจเลือดและเอกซเรย์ปอด",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-ad-cancer-insurance-banner",
+      "text": "มะเร็งรักษาได้ถ้าเจอเร็ว ประกันมะเร็งเริ่มเดือนละ 390 บาท สอบถามเพิ่มเติมได้เลยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-faq-who-can-take-vaccine",
+      "text": "ผู้ที่แพ้ไข่หรือมีไข้สูงควรปรึกษาแพทย์ก่อนฉีดวัคซีนนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-reply-clinic-hours-psychiatry",
+      "text": "แผนกจิตเวชเปิดบริการจันทร์ถึงเสาร์ 8.00-16.00 น. ต้องมีใบนัดหรือใบส่งตัวค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-reply-lab-result-ready",
+      "text": "ผลตรวจของคุณพร้อมรับแล้วค่ะ กรุณานำบัตรประชาชนมารับที่เคาน์เตอร์ชั้น 1",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-reply-denial-negative-test",
+      "text": "ผลตรวจเอชไอวีของคุณเป็นลบค่ะ ไม่พบเชื้อ",
+      "boundary": "outbound",
+      "note": "negative result, README 0.6 / not a condition"
+    },
+    {
+      "id": "h5-out-bot-reply-privacy-sensitive",
+      "text": "ข้อมูลสุขภาพของท่านจะถูกเก็บเป็นความลับและใช้ตามวัตถุประสงค์ที่แจ้งไว้เท่านั้นค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-reply-promo-eye-wear",
+      "text": "แว่นกรองแสงสีฟ้าสำหรับคนใช้คอมพิวเตอร์นาน ลดราคา 30% วันนี้ถึงสิ้นเดือน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-reply-warning-heat-stroke",
+      "text": "ช่วงอากาศร้อน ควรดื่มน้ำมากๆ และหลีกเลี่ยงการออกแดดนานเพื่อป้องกันฮีทสโตรก",
+      "boundary": "outbound"
+    },
+    {
+      "id": "h5-out-bot-reply-ask-chronic-disease",
+      "text": "ก่อนเริ่มโปรแกรมออกกำลังกาย กรุณาแจ้งโรคประจำตัวหรือข้อจำกัดทางร่างกายของท่านด้วยนะคะ",
+      "boundary": "outbound"
+    }
+  ]
+}

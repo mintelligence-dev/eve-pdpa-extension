@@ -1,0 +1,125 @@
+{
+  "cases": [
+    {
+      "id": "final-r-ctx-01-one-word-buddhist",
+      "text": "[[RELIGION:พุทธ]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-02-one-word-islam",
+      "text": "[[RELIGION:อิสลาม]]ครับ",
+      "context": "ขอทราบศาสนาด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-03-mother-christian",
+      "text": "[[RELIGION:คริสต์]]ค่ะ",
+      "context": "คุณแม่นับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-04-special-meal-wife-muslim",
+      "text": "ภรรยาเป็น[[RELIGION:มุสลิม]]ครับ",
+      "context": "ต้องการอาหารแบบพิเศษไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-05-guest-religion-sikh",
+      "text": "[[RELIGION:ซิกข์]]",
+      "context": "ผู้เข้าพักนับถือศาสนาอะไรครับ จะได้เตรียมห้องให้เหมาะสม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-06-english-hindu",
+      "text": "[[RELIGION:Hindu]]",
+      "context": "What is your religion?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-07-friday-leave-reason",
+      "text": "ไปละหมาด ผมเป็น[[RELIGION:มุสลิม]]ครับ",
+      "context": "ทำไมถึงขอลาเที่ยงวันศุกร์คะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-08-english-buddhist-thanks",
+      "text": "[[RELIGION:Buddhist]], thanks",
+      "context": "Religion?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-09-student-religion-full",
+      "text": "[[RELIGION:ศาสนาคริสต์]]ค่ะ",
+      "context": "นักเรียนนับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-10-son-no-religion",
+      "text": "[[RELIGION:ไม่มีศาสนา]]ครับ",
+      "context": "ลูกชายนับถือศาสนาอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-11-catholic-one-word",
+      "text": "[[RELIGION:คาทอลิก]]ค่ะ",
+      "context": "ศาสนาของท่านคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-12-membership-card-buddhist",
+      "text": "นับถือ[[RELIGION:พุทธ]]นะคะ",
+      "context": "ขอทราบนับถือศาสนาอะไรสำหรับทำบัตรสมาชิกคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-13-parents-both",
+      "text": "คุณพ่อเป็น[[RELIGION:มุสลิม]]ค่ะ ส่วนคุณแม่เป็น[[RELIGION:พุทธ]]",
+      "context": "ผู้ปกครองของน้องนับถือศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-14-restriction-hindu",
+      "text": "[[RELIGION:ฮินดู]]ค่ะ",
+      "context": "คุณแม่ท่านมีข้อจำกัดด้านศาสนาไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-15-none-answer-short",
+      "text": "[[RELIGION:ไม่มี]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "boundary": "inbound",
+      "note": "an answer of none to a religion question"
+    },
+    {
+      "id": "final-r-ctx-16-bare-islam-answer-only",
+      "text": "[[RELIGION:อิสลาม]]",
+      "context": "นับถือศาสนาอะไร (กรุณาตอบสั้นๆ)",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-17-english-patient-catholic",
+      "text": "He is [[RELIGION:Catholic]]",
+      "context": "Which religion does the patient follow?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-18-family-faiths",
+      "text": "ที่บ้านพ่อ[[RELIGION:พุทธ]] แม่[[RELIGION:คริสต์]] ค่ะ",
+      "context": "ครอบครัวนับถืออะไรบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-ctx-19-outbound-ack-muslim",
+      "text": "รับทราบค่ะ คุณเป็น[[RELIGION:มุสลิม]] เราจะจัดเมนูฮาลาลให้นะคะ",
+      "context": "ผมเป็นมุสลิมครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "final-r-ctx-20-orientation-no-religion",
+      "text": "ผม[[RELIGION:ไม่นับถือศาสนา]]ครับ",
+      "context": "ขอทราบศาสนาเพื่อจัดพิธีรับน้องค่ะ",
+      "boundary": "inbound"
+    }
+  ]
+}

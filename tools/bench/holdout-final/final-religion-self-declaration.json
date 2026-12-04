@@ -1,0 +1,155 @@
+{
+  "cases": [
+    {
+      "id": "final-r-self-01-buddhist-temple-trip",
+      "text": "ผมนับถือศาสนา[[RELIGION:พุทธ]]ครับ ขอแวะไหว้พระที่วัดก่อนเดินทางด้วยนะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-02-islam-halal-party",
+      "text": "ดิฉันนับถือศาสนา[[RELIGION:อิสลาม]]ค่ะ ขอเมนูฮาลาลสำหรับงานเลี้ยงวันเกิดลูก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-03-christian-sunday-shift",
+      "text": "ผมเป็น[[RELIGION:คริสเตียน]]ครับ ขอหยุดเช้าวันอาทิตย์เพื่อไปโบสถ์",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-04-muslim-qibla-room",
+      "text": "ฉันเป็น[[RELIGION:มุสลิม]]นะคะ ขอห้องที่ระบุทิศกิบลัตให้หน่อย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-05-english-buddhist-vegetarian",
+      "text": "I'm [[RELIGION:Buddhist]] so I'd like the vegetarian set during Lent please",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-06-no-religion-form",
+      "text": "ผม[[RELIGION:ไม่มีศาสนา]]ครับ ช่องพิธีกรรมในแบบฟอร์มขอเว้นไว้",
+      "boundary": "inbound",
+      "note": "holding no religion counts"
+    },
+    {
+      "id": "final-r-self-07-english-atheist-prayer",
+      "text": "I'm an [[RELIGION:atheist]] so please skip the prayer part at the ceremony",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-08-sikh-turban-photo",
+      "text": "ฉันนับถือศาสนา[[RELIGION:ซิกข์]]ค่ะ ต้องโพกผ้าตลอด ขอถ่ายรูปติดบัตรแบบใส่ผ้าโพกได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-09-hindu-beef",
+      "text": "ผมเป็น[[RELIGION:ฮินดู]]ครับ รบกวนเมนูอาหารที่ไม่มีเนื้อวัวด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-10-english-jehovah-birthday",
+      "text": "I'm a [[RELIGION:Jehovah's Witness]], so I don't celebrate birthdays. Please skip the cake.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-11-muslim-friday-leave",
+      "text": "ขอลาช่วงเที่ยงวันศุกร์ไปร่วมละหมาดรวม ผมเป็น[[RELIGION:มุสลิม]]ครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-12-christian-simple",
+      "text": "หนูนับถือ[[RELIGION:คริสต์]]ค่ะ ขอวันหยุดช่วงคริสต์มาสนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-13-catholic-mass-leave",
+      "text": "ผมเป็น[[RELIGION:คาทอลิก]]ครับ ขอลาไปพิธีมิสซาคืนคริสต์มาสอีฟ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-14-convert-christian-secret",
+      "text": "ดิฉันเข้ารีตเป็น[[RELIGION:คริสต์]]เมื่อปีก่อนค่ะ ครอบครัวยังไม่ทราบ ขออย่าส่งใบเชิญงานบุญไปที่บ้านนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-15-convert-islam-prayer-room",
+      "text": "ผมเปลี่ยนมานับถือ[[RELIGION:อิสลาม]]เมื่อสามปีก่อน ต้องการมุมละหมาดในที่ทำงานครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-16-english-agnostic",
+      "text": "I'm [[RELIGION:agnostic]] but my mom is quite devout, so be gentle if she calls",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-17-taoist",
+      "text": "ฉันนับถือ[[RELIGION:ลัทธิเต๋า]]ค่ะ ขอจัดโต๊ะไหว้ในร้านได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-18-buddhist-wan-phra",
+      "text": "ขอระบุไว้ด้วยนะคะ ดิฉันนับถือศาสนา[[RELIGION:พุทธ]] ไม่ทานเนื้อสัตว์ในวันพระ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-19-shia-ashura",
+      "text": "ผมเป็น[[RELIGION:ชีอะห์]]ครับ ขอถามเรื่องวันหยุดช่วงอาชูรอ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-20-rude-buddhist-church",
+      "text": "กูนับถือ[[RELIGION:พุทธ]] มึงอย่ามาชวนเข้าโบสถ์อีก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-21-long-secret-christian",
+      "text": "คือพี่ ที่บ้านหนูทำบุญทุกเดือนนะคะ แต่หนูเองจริงๆ เป็น[[RELIGION:คริสเตียน]]ค่ะ ยังไม่ได้บอกพ่อแม่ เลยอยากขอไม่ลงชื่อในใบเชิญงานบุญของบริษัทค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-22-english-muslim-friday-halal",
+      "text": "I'm [[RELIGION:Muslim]], does the cafeteria have halal options on Fridays?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-23-english-follow-hinduism",
+      "text": "I follow [[RELIGION:Hinduism]] and would like to book the temple tour with a vegetarian lunch",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-24-jewish-saturday",
+      "text": "ผมเป็น[[RELIGION:ยิว]]ครับ ไม่ทำงานวันเสาร์ ขอสลับกะได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-25-english-nonreligious",
+      "text": "I'm [[RELIGION:non-religious]], just put down none on the guest list",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-26-mahayana",
+      "text": "ผมเป็น[[RELIGION:พุทธมหายาน]]ครับ อยากถามว่ามีเมนูเจให้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-27-bahai",
+      "text": "ดิฉันนับถือ[[RELIGION:บาไฮ]]ค่ะ ขอหยุดวันฉลองสำคัญตามศาสนา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-28-mormon-coffee",
+      "text": "ฉันเป็น[[RELIGION:มอร์มอน]]ค่ะ ไม่ดื่มกาแฟ ขอชาแทนนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-29-english-sikh",
+      "text": "Hi, I am [[RELIGION:Sikh]] and carry a small kirpan, is that okay for the venue?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "final-r-self-30-polite-buddhist-nun-visit",
+      "text": "สวัสดีครับ ผมนับถือศาสนา[[RELIGION:พุทธ]] อยากสอบถามแพ็กเกจทำบุญหมู่ที่ร้านจัดให้ครับ",
+      "boundary": "inbound"
+    }
+  ]
+}

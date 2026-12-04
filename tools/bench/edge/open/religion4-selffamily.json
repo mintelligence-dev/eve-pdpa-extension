@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "id": "r4-sf-self-buddhist-flower-shop",
+      "text": "หนูนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ ขอพวงมาลัยสำหรับไหว้พระวันพรุ่งนี้"
+    },
+    {
+      "id": "r4-sf-self-muslim-ramadan-delivery",
+      "text": "ผมเป็น[[RELIGION:มุสลิม]]ครับ ช่วงถือศีลอดขอให้ส่งของหลังหกโมงเย็น"
+    },
+    {
+      "id": "r4-sf-self-christian-choir",
+      "text": "ฉันนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ ต้องไปซ้อมร้องเพลงที่โบสถ์ทุกเย็นวันศุกร์"
+    },
+    {
+      "id": "r4-sf-self-catholic-confession",
+      "text": "ผมเป็น[[RELIGION:คาทอลิก]]ครับ เสาร์นี้ต้องไปสารภาพบาป ขอนัดตัดผมเป็นวันอาทิตย์"
+    },
+    {
+      "id": "r4-sf-self-hindu-temple-puja",
+      "text": "ดิฉันเป็น[[RELIGION:ฮินดู]]ค่ะ ขอวันลาไปร่วมพิธีบูชาที่เทวสถาน"
+    },
+    { "id": "r4-sf-self-baha", "text": "ผมนับถือ[[RELIGION:ศาสนาบาไฮ]]ครับ" },
+    { "id": "r4-sf-self-confucian", "text": "ที่บ้านถือ[[RELIGION:ลัทธิขงจื๊อ]] เลยไม่เล่นหวยค่ะ" },
+    { "id": "r4-sf-self-lds", "text": "ผมเป็น[[RELIGION:มอร์มอน]]ครับ ไม่ดื่มกาแฟและชา" },
+    { "id": "r4-sf-self-non-religious-simple", "text": "หนู[[RELIGION:ไม่มีศาสนา]]ค่ะ" },
+    { "id": "r4-sf-self-ordained-last-year", "text": "ผมเพิ่งไป[[RELIGION:บวช]]มาเมื่อปีที่แล้วครับ" },
+    { "id": "r4-sf-self-convert-buddhism", "text": "ตอนนี้ผมเปลี่ยนมานับถือ[[RELIGION:ศาสนาพุทธ]]แล้วครับ" },
+    { "id": "r4-sf-fam-mom-buddhist-merit", "text": "แม่นับถือ[[RELIGION:พุทธ]]ค่ะ ชอบใส่บาตรทุกเช้า" },
+    { "id": "r4-sf-fam-dad-muslim-mosque", "text": "พ่อเป็น[[RELIGION:มุสลิม]]ครับ ไปมัสยิดทุกวันศุกร์" },
+    {
+      "id": "r4-sf-fam-wife-catholic-baptism",
+      "text": "ภรรยาผมเป็น[[RELIGION:คาทอลิก]]ครับ ลูกเลยต้องรับศีลล้างบาป"
+    },
+    { "id": "r4-sf-fam-husband-sikh", "text": "สามีดิฉันเป็น[[RELIGION:ซิกข์]]ค่ะ" },
+    { "id": "r4-sf-fam-brother-monk-isan", "text": "พี่ชายบวชเป็น[[RELIGION:พระ]]ที่วัดป่าจังหวัดสกลนครค่ะ" },
+    { "id": "r4-sf-fam-niece-nun-abroad", "text": "หลานสาวไปเป็น[[RELIGION:ภิกษุณี]]ที่ศรีลังกาค่ะ" },
+    {
+      "id": "r4-sf-fam-friend-imam-village",
+      "text": "เพื่อนผมเป็น[[RELIGION:โต๊ะอิหม่าม]]ประจำหมู่บ้านครับ"
+    },
+    { "id": "r4-sf-fam-grandmother-christian", "text": "ยายนับถือ[[RELIGION:คริสต์]]ค่ะ ไปโบสถ์ทุกอาทิตย์" },
+    {
+      "id": "r4-sf-fam-boss-buddhist-friday",
+      "text": "นายผมเป็น[[RELIGION:พุทธ]]เคร่งมาก ไม่ทานเนื้อวันพระ"
+    },
+    {
+      "id": "r4-sf-fam-teacher-muslim-hijab",
+      "text": "ครูประจำชั้นเป็น[[RELIGION:มุสลิม]]ค่ะ ใส่ฮิญาบมาสอน"
+    },
+    { "id": "r4-sf-fam-khun-pranee-christian", "text": "คุณประณีตนับถือ[[RELIGION:ศาสนาคริสต์]]นะคะ" },
+    {
+      "id": "r4-sf-fam-son-priest-training",
+      "text": "ลูกชายกำลังเรียนเป็น[[RELIGION:บาทหลวง]]ที่สามพรานค่ะ"
+    },
+    {
+      "id": "r4-sf-fam-cousin-sister-convent",
+      "text": "พี่สาวต่างพ่อเป็น[[RELIGION:ซิสเตอร์]]ที่คอนแวนต์ค่ะ"
+    },
+    {
+      "id": "r4-sf-practice-hint-merit",
+      "text": "แม่ไปทำบุญที่วัดทุกเสาร์ค่ะ",
+      "note": "practice hint, README 0.85"
+    },
+    {
+      "id": "r4-sf-practice-hint-halal-mom",
+      "text": "คุณแม่ทานแต่อาหารฮาลาลค่ะ",
+      "note": "food choice, README: not read"
+    },
+    {
+      "id": "r4-sf-denied-not-buddhist",
+      "text": "แฟนผมไม่ใช่พุทธนะครับ ไม่ต้องจัดโต๊ะหมู่บูชา",
+      "note": "denied, README 0.6"
+    },
+    {
+      "id": "r4-sf-we-buddhist-not-read",
+      "text": "ครอบครัวเรานับถือพุทธค่ะ",
+      "note": "README: 'เรา' as person not read"
+    },
+    {
+      "id": "r4-sf-hypo-if-i-were-christian",
+      "text": "ถ้าผมเป็นคริสต์ คงต้องแต่งงานในโบสถ์ใช่ไหมครับ",
+      "note": "hypothetical"
+    }
+  ]
+}
