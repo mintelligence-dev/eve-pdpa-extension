@@ -137,7 +137,10 @@ try {
   // Raised to 2000 KB on 2026-12-04: 1,993,534 bytes with the section 26
   // recall work (larger HEALTH and RELIGION lists, the loose read-back, wider
   // form reading), only dist/ and its maps: each map is 560 KB.
-  const MAX_UNPACKED = 2000 * 1024
+  //
+  // Raised to 2200 KB on 2026-12-04: 2,086,109 bytes with ETHNICITY, a third
+  // word list read by default, shipped like the others in core and /data.
+  const MAX_UNPACKED = 2200 * 1024
   if (meta.unpackedSize > MAX_UNPACKED) {
     note(`tarball: unpacked ${meta.unpackedSize} bytes exceeds the ${MAX_UNPACKED} byte tripwire`)
   }

@@ -1,21 +1,21 @@
 [
   {
-    "name": "core + dict (minified, raw bytes) — the headline 184 KB claim",
+    "name": "core + dict (minified, raw bytes) — the headline 206 KB claim",
     "path": ["packages/core/.size/index.js", "packages/core/.size/data/index.js"],
-    "limit": "184 kB",
+    "limit": "206 kB",
     "gzip": false,
     "brotli": false
   },
   {
     "name": "core + dict (min+gzip) — real bytes over the wire",
     "path": ["packages/core/.size/index.js", "packages/core/.size/data/index.js"],
-    "limit": "60 kB",
+    "limit": "66 kB",
     "gzip": true
   },
   {
     "name": "code only (minified, raw bytes) — code budget",
     "path": ["packages/core/.size/index.js"],
-    "limit": "144 kB",
+    "limit": "156 kB",
     "gzip": false,
     "brotli": false
   },
