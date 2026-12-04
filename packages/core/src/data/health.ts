@@ -27,7 +27,7 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'โรคหัวใจ|หัวใจวาย|หัวใจล้มเหลว|หัวใจโต|หัวใจเต้นผิดจังหวะ|เส้นเลือดหัวใจตีบ|หลอดเลือดหัวใจตีบ|ใส่ขดลวด|บายพาสหัวใจ|heart disease',
     'หลอดเลือดสมอง|เส้นเลือดในสมองแตก|เส้นเลือดในสมองตีบ|เส้นเลือดสมองแตก|เส้นเลือดสมองตีบ|อัมพฤกษ์|อัมพาต|stroke',
     'โรคไต|ไตวาย|ไตเสื่อม|kidney disease',
-    'โรคตับ|ตับแข็ง|ตับอักเสบ|ตับอักเสบบี|ตับอักเสบซี|ไวรัสตับอักเสบ|ไวรัสตับอักเสบบี|ไวรัสตับอักเสบซี|ไขมันพอกตับ|hepatitis|hepatitis b|hepatitis c',
+    'โรคตับ|ตับแข็ง|ตับอักเสบ|ตับอักเสบเอ|ตับอักเสบบี|ตับอักเสบซี|ไวรัสตับอักเสบ|ไวรัสตับอักเสบบี|ไวรัสตับอักเสบซี|ไขมันพอกตับ|hepatitis|hepatitis b|hepatitis c',
     'มะเร็ง|เนื้อร้าย|เนื้องอก|cancer|tumour|tumor|leukemia|lymphoma|ca breast|ca lung|ca colon|ca liver|ca cervix|ca prostate|ca stomach',
     'เอชไอวี|hiv|hiv-positive|hiv positive|เอดส์|aids|เพร็พ|prep',
     'ซึมเศร้า|โรคซึมเศร้า|ยาต้านเศร้า|ยาต้านซึมเศร้า|depression|anxiety|โรควิตกกังวล',
@@ -139,9 +139,13 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     after:
       'เต้านม|ปอด|ตับ|ตับอ่อน|ลำไส้|ลำไส้ใหญ่|ลำไส้ตรง|ลำไส้เล็ก|กระเพาะ|กระเพาะอาหาร|กระเพาะปัสสาวะ|เม็ดเลือดขาว|ต่อมน้ำเหลือง|ปากมดลูก|มดลูก|รังไข่' +
       '|ต่อมลูกหมาก|ต่อมไทรอยด์|ผิวหนัง|กระดูก|สมอง|ไต|โพรงจมูก|หลังโพรงจมูก|ช่องปาก|หลอดอาหาร|ท่อน้ำดี|ถุงน้ำดี|ไขกระดูก|อัณฑะ' +
-      "|เรื้อรัง|เฉียบพลัน|ครึ่งซีก|ครึ่งตัว|ทั้งตัว|ระยะสุดท้าย|ระยะลุกลาม|'s disease|’s disease|'s| disease",
+      "|เรื้อรัง|เฉียบพลัน|ครึ่งซีก|ครึ่งตัว|ทั้งตัว|ระยะสุดท้าย|ระยะลุกลาม|'s disease|’s disease|'s| disease" +
+      '|แต่กำเนิด|รูมาติก|รั่ว|ตีบ|ตัน|แตก|ต่ำ|เป็นพิษ|รุนแรง|ขั้นรุนแรง|หลังคลอด|ครึ่งล่าง|ครึ่งบน' +
+      '|บำบัด|ในสมอง|หลอดเลือดหัวใจ|หัวใจ| disorder| syndrome',
     before:
       'breast|lung|liver|colon|colorectal|rectal|skin|prostate|cervical|stomach|gastric|bone|brain|kidney|ovarian|pancreatic|thyroid|bladder|blood|oral|throat|pulmonary|chronic|acute|ischemic|ischaemic|hemorrhagic|haemorrhagic|severe',
+    lead: 'ยา|ยาลด|ยาละลาย|ยารักษา|ยาแก้|พาหะ',
+    counted: 'ชนิดที่|ชนิด|ระยะที่|ระยะ|ขั้นที่|ขั้น|เกรด|type|stage|grade',
   },
 
   // "Has a disease called …": what follows is read as a condition even when it

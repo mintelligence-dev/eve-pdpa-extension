@@ -46,9 +46,16 @@ export interface SensitiveLexicon {
   /**
    * Words that narrow a term and belong to it, so they are hidden with it:
    * `after` is read right after the term (มะเร็ง|เต้านม, ไตวาย|เรื้อรัง),
-   * `before` right before it with a space (breast cancer).
+   * `before` right before it with a space (breast cancer), `lead` right
+   * before it with none (ยา|ไทรอยด์, ศาสนา|บาไฮ), and `counted` with a
+   * number on either side (เบาหวาน|ชนิดที่ 1, type 1 diabetes).
    */
-  readonly parts?: { readonly after: string; readonly before: string }
+  readonly parts?: {
+    readonly after: string
+    readonly before: string
+    readonly lead?: string
+    readonly counted?: string
+  }
   readonly cues: {
     readonly who: string
     readonly titles: string
@@ -173,6 +180,10 @@ interface Compiled {
   readonly openStops: Node<number>
   readonly after: Node<number>
   readonly before: ReadonlySet<string>
+  /** `lead` words spelt backwards. */
+  readonly lead: Node<number>
+  readonly countedAfter: RegExp | undefined
+  readonly countedBefore: RegExp | undefined
   readonly news: readonly string[]
   readonly asking: readonly string[]
   readonly defines: readonly string[]
@@ -298,6 +309,10 @@ function compile(lexicon: SensitiveLexicon): Compiled {
   for (const w of split(lexicon.openStops)) insert(openStops, w, 1)
   const after: Node<number> = { next: new Map() }
   for (const w of split(lexicon.parts?.after ?? '')) insert(after, w, 1)
+  const lead: Node<number> = { next: new Map() }
+  for (const w of split(lexicon.parts?.lead ?? '')) insert(lead, [...w].reverse().join(''), 1)
+  const counted = lexicon.parts?.counted
+  const number = '(?:[0-9๐-๙]+[a-z]?|iv|i{1,3})(?![0-9a-z])'
 
   const result: Compiled = {
     terms,
@@ -306,6 +321,9 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     openStops,
     after,
     before: new Set(split(lexicon.parts?.before ?? '')),
+    lead,
+    countedAfter: counted ? new RegExp(`^ ?(?:${counted}) ?${number}`, 'i') : undefined,
+    countedBefore: counted ? new RegExp(`(?:${counted}) ?${number} $`, 'i') : undefined,
     news: split(lexicon.news),
     asking: split(lexicon.asking),
     defines: split(lexicon.defines ?? ''),
@@ -1145,18 +1163,35 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
 
 /** Take in the words that narrow a term: มะเร็งเต้านม, breast cancer. */
 function widen(L: Compiled, text: string, start: number, end: number): [number, number] {
-  // A part that is the front of the next term is left to it: โรคหัวใจ|ไตวาย.
-  for (
-    let m = longest(L.after, text, end);
-    m !== undefined && (longest(L.terms, text, end)?.[1] ?? 0) <= m[1];
-    m = longest(L.after, text, end)
-  )
-    end = m[1]
+  for (let was = -1; was !== end; ) {
+    was = end
+    // A term that starts inside this one and runs on: โรคเรื้อน|เรื้อนกวาง,
+    // โรคไต|ไตวาย. Read alone, the longer one is cut short.
+    for (let j = start + 1; j < end; j++) {
+      const m = longest(L.terms, text, j)
+      if (m !== undefined && m[1] > end && (m[0].kind <= SIGN || m[0].kind === CARRIER)) end = m[1]
+    }
+    // A part that is the front of the next term is left to it: โรคหัวใจ|ไตวาย.
+    for (
+      let m = longest(L.after, text, end);
+      m !== undefined && (longest(L.terms, text, end)?.[1] ?? 0) <= m[1];
+      m = longest(L.after, text, end)
+    )
+      end = m[1]
+    // "เบาหวานชนิดที่ 1", "มะเร็งปอดระยะ 4".
+    const n = L.countedAfter?.exec(text.slice(end, end + 24))
+    if (n) end += n[0].length
+  }
   // "เป็นโรคลมชัก": the word โรค is hidden with the name it opens.
   if (text.startsWith('โรค', start - 3) && !text.startsWith('โรค', start)) start -= 3
+  // "ยาไทรอยด์", "ศาสนาบาไฮ".
+  start = longestBack(L.lead, text, start, Math.max(0, start - 16))?.[1] ?? start
   const word = /([A-Za-z]+) $/.exec(text.slice(Math.max(0, start - 16), start))
   if (word !== null && L.before.has((word[1] as string).toLowerCase()))
     start -= (word[0] as string).length
+  // "Type 1 diabetes", "stage 4 cancer".
+  const n = L.countedBefore?.exec(text.slice(Math.max(0, start - 16), start))
+  if (n) start -= n[0].length
   return [start, end]
 }
 

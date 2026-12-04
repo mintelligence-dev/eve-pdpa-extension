@@ -190,6 +190,13 @@ describe('round 2: context, spellings, tables, restating', () => {
   )
 })
 
+describe('the words that narrow a belief are hidden with it', () => {
+  table([
+    ['ผมนับถือศาสนาคริสต์นิกายคาทอลิกครับ', ['ศาสนาคริสต์นิกายคาทอลิก:1']],
+    ['ภรรยาผมนับถือศาสนาบาไฮ', ['ศาสนาบาไฮ:1']],
+  ])
+})
+
 describe('round 3: dialect, ordination, institutions, forms', () => {
   table([
     ['ข้อยบ่มีศาสนาเด้อ', ['บ่มีศาสนา:1']],
