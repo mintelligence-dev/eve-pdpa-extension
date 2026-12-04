@@ -13,7 +13,12 @@ import {
   normalise,
   type TokenStore,
 } from '@eve-pdpa-extension/core'
-import { ETHNICITY_LEXICON, HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
+import {
+  DISABILITY_LEXICON,
+  ETHNICITY_LEXICON,
+  HEALTH_LEXICON,
+  RELIGION_LEXICON,
+} from '@eve-pdpa-extension/core/data'
 
 /** What a reader hands the scanner: a message, or a line it could not read. */
 export type ReadItem =
@@ -151,7 +156,7 @@ export async function scan(items: AsyncIterable<ReadItem>, opts: ScanOptions): P
     tokenStore: DISCARD_STORE,
     // A scan finds what a server-side guard would, health data included: the
     // CLI runs on a machine, so the word list's size costs nothing.
-    dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON],
+    dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON, DISABILITY_LEXICON],
     // hash output is never shown, so any key will do; a fresh one per run
     // means nothing about it outlives the scan.
     hmacKey: new Uint8Array(randomBytes(32)),
@@ -168,6 +173,7 @@ export async function scan(items: AsyncIterable<ReadItem>, opts: ScanOptions): P
     createSensitiveDetector(HEALTH_LEXICON),
     createSensitiveDetector(RELIGION_LEXICON),
     createSensitiveDetector(ETHNICITY_LEXICON),
+    createSensitiveDetector(DISABILITY_LEXICON),
   ])
 
   // The id goes into the report as written only if no detector reads personal
