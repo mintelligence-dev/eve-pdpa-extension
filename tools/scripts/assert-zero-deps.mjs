@@ -140,7 +140,10 @@ try {
   //
   // Raised to 2200 KB on 2026-12-04: 2,086,109 bytes with ETHNICITY, a third
   // word list read by default, shipped like the others in core and /data.
-  const MAX_UNPACKED = 2200 * 1024
+  //
+  // Raised to 2400 KB on 2026-12-04: 2,248,706 bytes with DISABILITY, the
+  // fourth, and the form-label and list rules it needed.
+  const MAX_UNPACKED = 2400 * 1024
   if (meta.unpackedSize > MAX_UNPACKED) {
     note(`tarball: unpacked ${meta.unpackedSize} bytes exceeds the ${MAX_UNPACKED} byte tripwire`)
   }

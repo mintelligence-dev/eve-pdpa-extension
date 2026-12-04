@@ -55,7 +55,7 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 ```
 
 1. **Clean up.** Thai and full-width digits become ordinary digits, and invisible characters hidden inside a number are removed. Positions are mapped back, so everything else stays exactly as the customer typed it.
-2. **Detect.** Fifteen types: national ID, phone, email, bank account, credit card, LINE user ID, license plate, date of birth, passport number, PromptPay ID, address, person name, and three kinds of sensitive data under PDPA section 26, health, religion and ethnicity, read from built-in word lists when the sentence ties them to a person. Each match has a confidence score. Checksums (mod-11, Luhn), patterns and cue words such as "เบอร์" or "บัญชี" decide it. No AI is involved and nothing goes over the network.
+2. **Detect.** Sixteen types: national ID, phone, email, bank account, credit card, LINE user ID, license plate, date of birth, passport number, PromptPay ID, address, person name, and four kinds of sensitive data under PDPA section 26, health, religion, ethnicity and disability, read from built-in word lists when the sentence ties them to a person. Each match has a confidence score. Checksums (mod-11, Luhn), patterns and cue words such as "เบอร์" or "บัญชี" decide it. No AI is involved and nothing goes over the network.
 3. **Settle overlaps.** When two matches overlap they are hidden together as one span, so no value is ever left half covered.
 4. **Act per policy.** One JSON file says what happens to each type: `redact`, `mask`, `tokenise`, `hash`, `flag` or `block`.
 5. **Tokens.** A tool can swap a token back for the real value, but only for a purpose the policy allows, in the same chat, before it expires. A reply has its tokens shown masked to the customer.
@@ -124,7 +124,7 @@ It reports what personal data the file holds, per type and line, and never print
 - Names and addresses are found only when something points to them: a name needs a title (นาย, นางสาว, a rank, Mr, Dr …), an introduction ("ผมชื่อ", "my name is"), a form label, or to be the answer to a question that asked for one · an address must hold three kinds of part (house number, soi, tambon, amphoe, province, postcode), or two with a word such as "ที่อยู่" or "address" · a bare name in the middle of a sentence, a nickname, and a place named with no labels are not found (that needs NER).
 - Bank accounts, phone numbers without a leading 0, license plates, dates of birth and passport numbers need a cue word such as "เลขบัญชี" or "วันเกิด", or the other side's question passed as `context`.
 - eve: eve 1.5 and later 1.x are supported (eve 0.80.x with 0.2.0). eve's HTTP channel is not masked on the way out, and under a tokenising policy the approval and question cards eve builds from the session record show a token as it is.
-- Health, religion and ethnicity are read from word lists, not understood: on test sets written after the tuning, about one in four health mentions, about one in eight religion mentions and about one in ten ethnicity mentions were missed, and health articles that name no one were flagged in about 3 messages per 1,000 · see Accuracy in the [core README](packages/core/README.md#accuracy).
+- Health, religion, ethnicity and disability are read from word lists, not understood: on test sets written after the tuning, about one in four health mentions, about one in eight religion mentions, and about one in eight ethnicity and disability mentions were missed, and health articles that name no one were flagged in about 3 messages per 1,000 · see Accuracy in the [core README](packages/core/README.md#accuracy).
 - Accuracy figures come from synthetic data, so they are an upper bound, not what you will see in production.
 
 The full lists are under Known limitations in the [core](packages/core/README.md#known-limitations) and [eve](packages/eve/README.md#known-limitations) READMEs.
@@ -152,7 +152,7 @@ In this repository, not yet on npm (the next core and cli):
 
 | Item | Where | Notes |
 |---|---|---|
-| Health, religion and ethnicity (PDPA section 26) | core · `HEALTH` `RELIGION` `ETHNICITY` | On by default, with built-in word lists (about 55 KB of core) · found when the sentence ties them to a person, so "คลินิกเบาหวานเปิดกี่โมง", "อาหารฮาลาล" and "ผ้าปักม้ง" are not · nationality is not ethnicity: a country's name alone ("ลูกค้าคนจีน") is never read · disability is read as health · a denied, supposed or asked one ("ผมไม่ได้เป็นเบาหวาน") is reported at 0.6 with a `qualifier`, under the default threshold · **a policy with no rule for them redacts them** (`onUnmapped`) · **Cannot:** understand a sentence; see Known limits above |
+| Health, religion, ethnicity and disability (PDPA section 26) | core · `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` | On by default, with built-in word lists (about 65 KB of core) · found when the sentence ties them to a person, so "คลินิกเบาหวานเปิดกี่โมง", "อาหารฮาลาล" and "ผ้าปักม้ง" are not · nationality is not ethnicity: a country's name alone ("ลูกค้าคนจีน") is never read · a disability is its own type, the condition that causes it is health · a denied, supposed or asked one ("ผมไม่ได้เป็นเบาหวาน") is reported at 0.6 with a `qualifier`, under the default threshold · **a policy with no rule for them redacts them** (`onUnmapped`) · **Cannot:** understand a sentence; see Known limits above |
 
 Planned, not in 0.3:
 
@@ -166,7 +166,7 @@ Planned, not in 0.3:
 ## Repository layout
 
 ```
-packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 206 KB size budget
+packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 230 KB size budget
 packages/cli/             @eve-pdpa-extension/cli    Node only
 packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
 packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
