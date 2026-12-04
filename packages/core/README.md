@@ -24,10 +24,10 @@
    · passport number (with a cue word)
    · PromptPay ID · address · person name
    — in Thai or Arabic digits.
-   Health data and religion (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26) and [Religion](#religion-pdpa-section-26).
+   Health data, religion and ethnicity (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26), [Religion](#religion-pdpa-section-26) and [Ethnicity](#ethnicity-pdpa-section-26).
 2. **Protects each one the way your policy says**, in 6 ways chosen per type. See [The 6 actions](#the-6-actions).
 3. **Audits every scan**, and an audit event **never contains the real value**. See [Audit](#audit).
-4. **Runs anywhere:** zero dependencies · ~120 KB minified (~41 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
+4. **Runs anywhere:** zero dependencies · ~200 KB minified (~63 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
 
 ## Safeguards
 
@@ -215,6 +215,22 @@ guard.processSync('ผมนับถือศาสนาพุทธครั�
 - **A religion field in JSON or a form** (`religion`, `ศาสนา`) is religion whatever it says, "ไม่มี" included · "-" and "ไม่ระบุ" are reported at 0.6
 - **Not read:** food choices that hint at a religion ("งดหมู", "ไม่ทานเนื้อวัว"), names that hint at one, and "we" or "เรา" as the person
 - **A policy that does not name `RELIGION` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
+
+## Ethnicity (PDPA section 26)
+
+Race and ethnic origin ("เชื้อชาติ เผ่าพันธุ์"), read the same way from a third word list (`ETHNICITY_LEXICON`, also on by default; `dictionaries: []` turns off all three). Its label is `[เชื้อชาติ]` / `[ethnicity]`:
+
+```ts
+guard.processSync('แม่ผมเป็นชาวม้งครับ', { boundary: 'inbound' }).text
+// 'แม่ผมเป็น[เชื้อชาติ]ครับ'
+```
+
+- **Nationality is not ethnicity, and is not section 26 data:** a country's name on its own is never read · "ลูกค้าคนจีนจองทัวร์" and a `สัญชาติ` / `nationality` field are left alone · "ผมเป็นคนลาว" is not read either, since the words do not say which is meant
+- **What counts:** a person who belongs to a people that is no country's name ("แม่เป็นชาวม้ง", "พนักงานเป็นชาวกะเหรี่ยง", "สามีเป็นมลายู", "ภรรยาเป็นคนผิวดำ", "my husband is Black", "the patient is Hispanic") · descent said outright ("คนไทยเชื้อสายจีน", "ลูกครึ่งไทย-ญี่ปุ่น", "of Chinese descent", "half Thai") · the value of a race or ethnicity field (`เชื้อชาติ: ไทย`, `"race": "Asian"`, `ethnicity=Hmong`) · the answer to "เชื้อชาติอะไรคะ" or "มีเชื้อสายอะไรครับ" ("จีนครับ")
+- **Not:** goods, places, languages, food and festivals named for a people ("ผ้าปักม้ง", "หมู่บ้านกะเหรี่ยงคอยาว", "ภาษามอญ", "Asian food") · news and history ("ชาวมอแกนกว่า 200 คน…") · slurs, which say what the speaker thinks · names and looks that hint at an origin
+- **Under the default 0.95, reported but not hidden:** a denied or supposed one ("ผมไม่ใช่คนม้ง", "ถ้าเป็นชาวเขา…", 0.6) · a question ("คุณเป็นคนม้งไหมคะ", 0.5)
+- **A form line with several fields** ("เชื้อชาติ: ไทย สัญชาติ: ไทย ศาสนา: พุทธ") is read field by field: the ethnicity and the religion are hidden, the nationality is not
+- **A policy that does not name `ETHNICITY` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
 
 ## Audit
 
@@ -423,6 +439,7 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 - **Religion meets the 85% target** on every representative set, not on the set written at its weak spots (dialect, ordination, institutions, forms)
 - **Health misses about one in four** at the default threshold: conditions not on the list (read after "เป็นโรค…" but reported at 0.85, not hidden), everyday illness (0.85 by design), and sentences that tie the condition to a person in a way the rules do not read · do not rely on it alone
 - **False flags:** on health articles and bot answers that name no one, about 3 messages per 1,000 are flagged for health and under 1 per 1,000 for religion; ordinary chat got none
+- **Ethnicity** (4 December 2026, one round): on a sealed set of 171 values written before any tuning, recall 83.0% before the round and **89.5% after**, precision 95.3% then 95.0% · on its open set 98.3% / 99.6% · no ethnicity flag in about 2,250 holdout chat and article messages · a name spaced or dotted letter by letter ("ม้ ง") is missed, and so is one answer that names two people
 
 > **Read these numbers with care** — every message is synthetic, so they only measure the shapes we thought of.
 > Real data always has shapes nobody anticipated. **Every figure is an upper bound**, not what you will see in production,

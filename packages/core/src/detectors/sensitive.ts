@@ -42,6 +42,11 @@ export interface SensitiveLexicon {
   readonly abbreviations: string
   readonly decoys: string
   readonly intros: string
+  /**
+   * Form labels read with no colon after them: "เชื้อชาติ ไทย" on an ID
+   * card, "เชื้อชาติ (ไทย)". Each must also be one of `keys`.
+   */
+  readonly labels?: string
   readonly openStops: string
   /**
    * Words that narrow a term and belong to it, so they are hidden with it:
@@ -87,7 +92,10 @@ export interface SensitiveLexicon {
   readonly keys: string
   readonly minorKeys: string
   readonly none: string
-  /** A short answer that says "none" and is itself the data: no religion. */
+  /**
+   * A whole short answer, to a question about this data, that is the data
+   * itself: "ไม่มี" to "what religion?", "จีน" to "what ethnicity?".
+   */
   readonly nothing?: string
   readonly blood: string
 }
@@ -180,6 +188,8 @@ interface Compiled {
   readonly openStops: Node<number>
   readonly after: Node<number>
   readonly before: ReadonlySet<string>
+  /** A label, its separator, and the one word after it. */
+  readonly labels: RegExp | undefined
   /** `lead` words spelt backwards. */
   readonly lead: Node<number>
   readonly countedAfter: RegExp | undefined
@@ -340,6 +350,12 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     openStops,
     after,
     before: new Set(split(lexicon.parts?.before ?? '')),
+    labels: lexicon.labels
+      ? new RegExp(
+          `(?:^|[\\s,;(|/])(${lexicon.labels})(?:/[A-Za-z]+|[ \\t]*\\([A-Za-z ]+\\))?(?:[ \\t]*[:：(\\n][ \\t\\n(]*|[ \\t]+)([^\\s,;()|:：]+)`,
+          'g',
+        )
+      : undefined,
     lead,
     countedAfter: counted ? new RegExp(`^ ?(?:${counted}) ?${number}`, 'i') : undefined,
     countedBefore: counted ? new RegExp(`(?:${counted}) ?${number} $`, 'i') : undefined,
@@ -848,9 +864,37 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       }
       if (/[,|\t]/.test(text) && text.includes('\n') && !/^\s*[{[]/.test(text))
         fields.push(...columns(text))
+      // "เชื้อชาติ ไทย สัญชาติ ไทย": a label with no colon. A question is no value.
+      const labelled = new Set<number>()
+      if (L.labels !== undefined) {
+        L.labels.lastIndex = 0
+        for (let m = L.labels.exec(text); m !== null; m = L.labels.exec(text)) {
+          const value = m[2] as string
+          const at = m.index + m[0].length - value.length
+          // "…ศาสนา เชื้อชาติ และข้อมูลพันธุกรรม": a list of kinds of data, not a form.
+          const opens = longest(L.cues, value, 0)?.[0] ?? 0
+          if (
+            !fields.some(([, s]) => s === at) &&
+            !L.asks.test(value) &&
+            !QUESTION_WORD.test(value) &&
+            !NOT_A_VALUE.test(value) &&
+            (opens & (CONN | END | STOP | QUESTION | NEG)) === 0
+          ) {
+            fields.push([m[1] as string, at, value])
+            labelled.add(at)
+          }
+        }
+      }
       if (text.includes('<') || text.includes('[') || /:[ \t]*\n[ \t]+-/.test(text))
         fields.push(...shapes(text))
       for (const [name, start, raw] of fields) {
+        // "เชื้อชาติ: ไทย สัญชาติ: ไทย": the next field on the line ends this
+        // one, and is read in its turn.
+        const next = /[ \t]+([A-Za-zก-๙][^\s:：=]{0,29})[ \t]*[:：][ \t]*(\S.*)$/.exec(raw)
+        if (next !== null) {
+          const rest = next[2] as string
+          fields.push([next[1] as string, start + next.index + next[0].length - rest.length, rest])
+        }
         const key = name.toLowerCase().replace(/[\s_\-.]/g, '')
         // "dx" is a whole key; "idx" is not a diagnosis. So is "=condition":
         // "termsandconditions" is no health field.
@@ -865,17 +909,19 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         )
           continue
         if (!L.keys.some((k) => (whole(k) ? key === k.replace('=', '') : key.includes(k)))) continue
+        let value = (next === null ? raw : raw.slice(0, next.index)).trimEnd()
         // "Medical conditions: high cholesterol, sleep apnoea": the list is the value.
-        let value = raw.trimEnd()
         const more = /^(?:,[ \t]*[^\s,;&|<>"'][^\n,;&|<>"']*)+/.exec(
           text.slice(start + value.length),
         )
-        if (more !== null && !/[=:：]/.test(more[0])) value = (value + more[0]).trimEnd()
+        // A label with no colon holds one word: "เชื้อชาติ ไทย, ศาสนา พุทธ".
+        if (more !== null && !/[=:：]/.test(more[0]) && !labelled.has(start))
+          value = (value + more[0]).trimEnd()
         const end = start + value.length
         // "โรคประจำตัว: ________": a blank form, not an answer.
         // A blank, or a setting: "DIAGNOSTIC_MODE=off", "HEALTHCHECK_URL=https://…".
         if (
-          /^[\s_.]*$|^_{2,}|^(?:https?:|on|off|true|false|yes|no|enabled|disabled|\d+)$/i.test(
+          /^[\s_.]*$|^_{2,}|^(?:https?:|on|off|true|false|yes|no|enabled|disabled|\d+(?:[a-z]{1,3})?)$/i.test(
             value,
           ) ||
           /^https?:/i.test(value) ||
@@ -1027,10 +1073,18 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         const to =
           ending !== undefined && (ending[0] & END) !== 0 ? ending[1] : text.trimEnd().length
         const from = text.length - text.trimStart().length
-        if (L.nothing.has(text.slice(from, to).trim().toLowerCase()))
+        // The whole answer, or its first word: "ไทย พุทธค่ะ" to two questions.
+        const whole = text.slice(from, to).trim()
+        const first = /^\S+(?=\s)/.exec(whole)?.[0]
+        const said = L.nothing.has(whole.toLowerCase())
+          ? whole
+          : first !== undefined && L.nothing.has(first.toLowerCase())
+            ? first
+            : undefined
+        if (said !== undefined)
           raws.push({
             start: from,
-            end: from + text.slice(from, to).trim().length,
+            end: from + said.length,
             kind: MAJOR,
             anchor: from,
             forced: true,
@@ -1216,6 +1270,12 @@ function widen(L: Compiled, text: string, start: number, end: number): [number, 
 /** A field that lists choices, not an answer: `religion_options`, `<option>`. */
 const CHOICES = /option|choice|offer|available|ตัวเลือก/
 
+/** A label's "value" that asks: "เชื้อชาติอะไรคะ". */
+const QUESTION_WORD = /อะไร|ไหน|ใด|ไหม|มั้ย|[?？]/
+
+/** The name of another field or kind of data after a label: "เชื้อชาติ ศาสนา". */
+const NOT_A_VALUE = /^(?:ศาสนา|สัญชาติ|เชื้อชาติ|สุขภาพ|ข้อมูล|อาชีพ|เพศ|religion|nationality|health)/i
+
 /** A field that says the record is about a person, and not a product. */
 const PERSON_KEY =
   /^(?!.*(?:product|item|sku|brand|file|page|สินค้า))(?:hn|pax|pt|emp|.*(?:name|ชื่อ|patient|guest|customer|cust|client|employee|staff|member|passenger|tenant|room|ห้อง|ผู้ป่วย|คนไข้|ลูกค้า|พนักงาน|สมาชิก|leave).*)$/
@@ -1371,9 +1431,16 @@ function stopBetween(text: string, from: number, to: number): boolean {
 
 /** The word right before `at` is a person or a state word: หนูท้อง, กำลังท้อง. */
 function pressedAgainst(back: Node<number>, text: string, at: number, by: number): boolean {
-  const tokens = tokeniseBack(back, text, Math.max(0, at - 12), at)
-  const last = tokens[tokens.length - 1]
-  return last !== undefined && last.bits > 0 && (last.bits & by) !== 0 && last.end === at
+  const tokens = tokeniseBack(back, text, Math.max(0, at - 24), at)
+  // "is Black": English puts a space between.
+  const spaced = tokens[tokens.length - 1]?.bits === SPACE && isAsciiLetter(text[at])
+  const last = tokens[tokens.length - (spaced ? 2 : 1)]
+  return (
+    last !== undefined &&
+    last.bits > 0 &&
+    (last.bits & by) !== 0 &&
+    last.end === at - (spaced ? 1 : 0)
+  )
 }
 
 /** Two terms with only "and", a comma or a space between them. */
@@ -1409,7 +1476,8 @@ function readIntro(L: Compiled, text: string, at: number, end: number, raws: Raw
       raws.push({
         start,
         end: to,
-        kind: m[0].kind,
+        // "มีเชื้อสายอินเดีย": a carrier read inside an intro names it, as anywhere.
+        kind: m[0].kind === CARRIER ? MAJOR : m[0].kind,
         anchor: end,
         forced: true,
         e: fresh(),
