@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "id": "eth3-nat-tourist-chinese-customer-tour",
+      "text": "ลูกค้า[[~NATIONALITY:คนจีน]]จองทัวร์ 4 ท่านค่ะ"
+    },
+    {
+      "id": "eth3-nat-japanese-tourist-group",
+      "text": "นักท่องเที่ยว[[~NATIONALITY:ญี่ปุ่น]]กลุ่มใหญ่มาถึงแล้วค่ะ"
+    },
+    {
+      "id": "eth3-nat-korean-guest-early-checkin",
+      "text": "แขกชาว[[~NATIONALITY:เกาหลี]]ขอเช็คอินเร็วค่ะ"
+    },
+    {
+      "id": "eth3-nat-i-am-lao-worker",
+      "text": "ผมเป็น[[~NATIONALITY:คนลาว]]ครับ มาทำงานที่ระยอง"
+    },
+    {
+      "id": "eth3-nat-field-thai",
+      "text": "สัญชาติ: [[~NATIONALITY:ไทย]]"
+    },
+    {
+      "id": "eth3-nat-field-myanmar",
+      "text": "สัญชาติ: [[~NATIONALITY:เมียนมา]]"
+    },
+    {
+      "id": "eth3-nat-field-english-chinese",
+      "text": "Nationality: [[~NATIONALITY:Chinese]]"
+    },
+    {
+      "id": "eth3-nat-key-value-vietnamese",
+      "text": "nationality=[[~NATIONALITY:Vietnamese]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-nat-json-cambodian",
+      "text": "{\"nationality\":\"[[~NATIONALITY:Cambodian]]\",\"country\":\"KH\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-nat-workers-cambodian-permit",
+      "text": "แรงงานสัญชาติ[[~NATIONALITY:กัมพูชา]] 12 คน ขอเอกสารต่อใบอนุญาตทำงาน"
+    },
+    {
+      "id": "eth3-nat-wife-japanese-bangkok",
+      "text": "My wife is [[~NATIONALITY:Japanese]] and works in Bangkok."
+    },
+    {
+      "id": "eth3-nat-british-citizen",
+      "text": "He is a [[~NATIONALITY:British]] citizen."
+    },
+    {
+      "id": "eth3-nat-tenant-american-moving-in",
+      "text": "ผู้เช่าเป็นชาว[[~NATIONALITY:อเมริกัน]] ย้ายเข้าสัปดาห์หน้า"
+    },
+    {
+      "id": "eth3-nat-wife-vietnamese-khon-phrase",
+      "text": "ภรรยาเป็น[[~NATIONALITY:คนเวียดนาม]]ค่ะ"
+    },
+    {
+      "id": "eth3-nat-husband-indian-silom",
+      "text": "สามีเป็นชาว[[~NATIONALITY:อินเดีย]] ทำงานที่สีลม"
+    },
+    {
+      "id": "eth3-nat-guest-record-korean-room",
+      "text": "Guest nationality: [[~NATIONALITY:Korean]] | Room 408"
+    },
+    {
+      "id": "eth3-nat-exchange-students-south-korea",
+      "text": "นักเรียนต่างชาติ สัญชาติ[[~NATIONALITY:เกาหลีใต้]] 3 คน"
+    },
+    {
+      "id": "eth3-nat-tour-company-chinese-clients",
+      "text": "บริษัททัวร์มีลูกค้าสัญชาติ[[~NATIONALITY:จีน]]มากที่สุดในเดือนนี้"
+    },
+    {
+      "id": "eth3-nat-doctor-japanese",
+      "text": "คุณหมอเป็น[[~NATIONALITY:คนญี่ปุ่น]]ค่ะ"
+    },
+    {
+      "id": "eth3-nat-thai-citizen-mother-lao-citizen",
+      "text": "ผมถือสัญชาติ[[~NATIONALITY:ไทย]] แต่แม่ถือสัญชาติ[[~NATIONALITY:ลาว]]"
+    },
+    {
+      "id": "eth3-nat-country-field-laos-province",
+      "text": "ประเทศ: [[~COUNTRY:ลาว]] / จังหวัด: หนองคาย"
+    },
+    {
+      "id": "eth3-nat-country-of-origin-myanmar",
+      "text": "Country of origin: [[~COUNTRY:Myanmar]]"
+    },
+    {
+      "id": "eth3-nat-british-guests-pool-view",
+      "text": "แขกชาว[[~NATIONALITY:อังกฤษ]] 2 ท่านขอห้องริมสระ"
+    },
+    {
+      "id": "eth3-nat-russian-tourist-airport-shuttle",
+      "text": "นักท่องเที่ยว[[~NATIONALITY:รัสเซีย]]ถามเรื่องรถรับส่งสนามบินค่ะ"
+    },
+    {
+      "id": "eth3-nat-burmese-factory-worker-leave",
+      "text": "แรงงาน[[~NATIONALITY:พม่า]]ที่โรงงานขอหยุดวันที่ 15 ค่ะ"
+    },
+    {
+      "id": "eth3-nat-citizenship-field-english",
+      "text": "Citizenship: [[~NATIONALITY:Thai]]"
+    },
+    {
+      "id": "eth3-nat-indonesian-customer-batik",
+      "text": "ลูกค้า[[~NATIONALITY:อินโดนีเซีย]]สั่งผ้าบาติก 20 ผืนค่ะ"
+    },
+    {
+      "id": "eth3-nat-shop-owner-french",
+      "text": "เจ้าของร้านเป็น[[~NATIONALITY:คนฝรั่งเศส]] ปิดร้านวันจันทร์"
+    },
+    {
+      "id": "eth3-nat-foreign-patient-german-interpreter",
+      "text": "ผู้ป่วยชาวต่างชาติ (สัญชาติ[[~NATIONALITY:เยอรมัน]]) ขอล่ามภาษาอังกฤษค่ะ"
+    },
+    {
+      "id": "eth3-nat-i-am-thai",
+      "text": "ผมเป็น[[~NATIONALITY:คนไทย]]ครับ"
+    },
+    {
+      "id": "eth3-nat-partner-chinese-khon",
+      "text": "แฟนเป็น[[~NATIONALITY:คนจีน]]ค่ะ"
+    }
+  ]
+}

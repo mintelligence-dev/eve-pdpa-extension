@@ -1,0 +1,138 @@
+{
+  "cases": [
+    {
+      "id": "eth3-en-mother-hmong-simple-instructions",
+      "text": "My mother is [[ETHNICITY:Hmong]] and speaks little English, so please keep the instructions simple."
+    },
+    {
+      "id": "eth3-en-guest-room-black-barber",
+      "text": "Our guest in room 14 is [[ETHNICITY:Black]]; he asked about a barber nearby."
+    },
+    {
+      "id": "eth3-en-patient-hispanic-interpreter",
+      "text": "the patient is [[ETHNICITY:Hispanic]] and needs a Spanish interpreter",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-en-self-karen-mae-sot",
+      "text": "I am [[ETHNICITY:Karen]], originally from Mae Sot."
+    },
+    {
+      "id": "eth3-en-wife-chinese-descent-bangkok",
+      "text": "My wife is of [[ETHNICITY:Chinese descent]], born in Bangkok."
+    },
+    {
+      "id": "eth3-en-he-is-half-thai-perth",
+      "text": "He's [[ETHNICITY:half Thai]], grew up in Perth."
+    },
+    {
+      "id": "eth3-en-new-hire-akha-contract",
+      "text": "Our new hire is [[ETHNICITY:Akha]]; please prepare the contract in Thai and English."
+    },
+    {
+      "id": "eth3-en-field-race-asian",
+      "text": "Race: [[ETHNICITY:Asian]]"
+    },
+    {
+      "id": "eth3-en-field-ethnicity-hmong",
+      "text": "Ethnicity: [[ETHNICITY:Hmong]]"
+    },
+    {
+      "id": "eth3-en-field-ethnicity-with-nationality-thai",
+      "text": "Applicant ethnicity: [[ETHNICITY:Malay]] / Nationality: Thai"
+    },
+    {
+      "id": "eth3-en-daughter-african-american",
+      "text": "My daughter is [[ETHNICITY:African American]]; we are looking for a nanny who understands that."
+    },
+    {
+      "id": "eth3-en-latino-and-caucasian-couple",
+      "text": "I'm [[ETHNICITY:Latino]] and my partner is [[ETHNICITY:Caucasian]], so we are booking one room."
+    },
+    {
+      "id": "eth3-en-grandfather-indian-descent",
+      "text": "My grandfather is of [[ETHNICITY:Indian descent]]."
+    },
+    {
+      "id": "eth3-en-tour-guide-lahu-chiangdao",
+      "text": "our tour guide is [[ETHNICITY:Lahu]], born in the hills near Chiang Dao"
+    },
+    {
+      "id": "eth3-en-son-mixed-race-forms",
+      "text": "My son is [[ETHNICITY:mixed race]], so the school forms are confusing."
+    },
+    {
+      "id": "eth3-codemixed-thai-mom-english-hmong",
+      "text": "แม่ผม is [[ETHNICITY:Hmong]] ครับ"
+    },
+    {
+      "id": "eth3-codemixed-english-wife-thai-hmong",
+      "text": "My wife เป็นชาว[[ETHNICITY:ม้ง]] ค่ะ"
+    },
+    {
+      "id": "eth3-en-guest-profile-race-loyalty",
+      "text": "Guest profile - race: [[ETHNICITY:Black]], loyalty tier: gold"
+    },
+    {
+      "id": "eth3-en-employee-record-ethnic-origin-kv",
+      "text": "Employee record: ethnic_origin=[[ETHNICITY:Shan]]; dept=kitchen",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-en-student-mon-sangkhlaburi",
+      "text": "The student is [[ETHNICITY:Mon]] from Sangkhlaburi"
+    },
+    {
+      "id": "eth3-en-he-told-us-vietnamese-descent",
+      "text": "He told us he is of [[ETHNICITY:Vietnamese descent]]."
+    },
+    {
+      "id": "eth3-en-lowercase-field-karen",
+      "text": "ethnicity: [[ETHNICITY:Karen]]"
+    },
+    {
+      "id": "eth3-en-lisu-woman-homestay",
+      "text": "I'm a [[ETHNICITY:Lisu]] woman and I want to open a homestay."
+    },
+    {
+      "id": "eth3-en-parents-asian-and-black",
+      "text": "my dad is [[ETHNICITY:Asian]] and my mom is [[ETHNICITY:Black]]"
+    },
+    {
+      "id": "eth3-en-decoy-asian-food-black-forest-cake",
+      "text": "We serve Asian food and Black Forest cake all day."
+    },
+    {
+      "id": "eth3-en-decoy-karen-village-trekking",
+      "text": "Book the Karen village trekking tour for Saturday."
+    },
+    {
+      "id": "eth3-en-decoy-hmong-embroidery-workshop",
+      "text": "Hmong embroidery workshop starts at 10am, 500 baht."
+    },
+    {
+      "id": "eth3-en-decoy-tourist-counts-by-nationality",
+      "text": "Our guests this week: 12 Chinese tourists and 4 Japanese tourists."
+    },
+    {
+      "id": "eth3-en-decoy-black-friday-sale",
+      "text": "Black Friday sale: 30% off all coffee beans"
+    },
+    {
+      "id": "eth3-en-decoy-nationality-field-thai",
+      "text": "Nationality: Thai"
+    },
+    {
+      "id": "eth3-en-decoy-mon-fri-opening-hours",
+      "text": "Mon-Fri 9am-5pm, closed on public holidays"
+    },
+    {
+      "id": "eth3-en-decoy-speaks-hmong-at-home",
+      "text": "She speaks Hmong at home."
+    },
+    {
+      "id": "eth3-en-decoy-question-is-your-mother-hmong",
+      "text": "is your mother [[~ETHNICITY:Hmong]]?"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "cases": [
+    {
+      "id": "eth3-answers-short-chinese-krub",
+      "text": "[[ETHNICITY:จีน]]ครับ",
+      "context": "เชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-short-hmong-ka",
+      "text": "[[ETHNICITY:ม้ง]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-descent-word-japanese",
+      "text": "เชื้อสาย[[ETHNICITY:ญี่ปุ่น]]ค่ะ",
+      "context": "มีเชื้อสายอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-patient-ethnicity-karen",
+      "text": "[[ETHNICITY:กะเหรี่ยง]]ค่ะ",
+      "context": "เชื้อชาติของผู้ป่วยคืออะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-thai-with-chinese-descent",
+      "text": "ไทยเชื้อสาย[[ETHNICITY:จีน]]ค่ะ",
+      "context": "เชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-two-questions-ethnicity-religion",
+      "text": "[[ETHNICITY:ม้ง]] [[RELIGION:คริสต์]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติและศาสนาด้วยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-two-questions-thai-buddhist",
+      "text": "[[ETHNICITY:ไทย]] [[RELIGION:พุทธ]]ครับ",
+      "context": "เชื้อชาติ ศาสนาอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-nationality-then-ethnicity",
+      "text": "ไทย [[ETHNICITY:มอญ]]ค่ะ",
+      "context": "สัญชาติและเชื้อชาติคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-ethnicity-then-nationality-myanmar",
+      "text": "[[ETHNICITY:ไทใหญ่]] สัญชาติพม่าครับ",
+      "context": "เชื้อชาติกับสัญชาติอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-religion-then-ethnicity",
+      "text": "[[RELIGION:อิสลาม]] [[ETHNICITY:มลายู]]ค่ะ",
+      "context": "นับถือศาสนาอะไร แล้วเชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-pronoun-akha",
+      "text": "ผม[[ETHNICITY:อาข่า]]ครับ",
+      "context": "ขอเชื้อชาติหน่อยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-full-clause-lisu",
+      "text": "เป็นชาว[[ETHNICITY:ลีซู]]ค่ะ",
+      "context": "เป็นคนเชื้อชาติอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-child-lahu",
+      "text": "ลูก[[ETHNICITY:ลาหู่]]ค่ะ",
+      "context": "ลูกเชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-father-vietnamese-descent",
+      "text": "[[ETHNICITY:เวียดนาม]]ค่ะ",
+      "context": "คุณพ่อมีเชื้อสายอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-english-question-karen",
+      "text": "[[ETHNICITY:Karen]]",
+      "context": "What is your ethnicity?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-thai-with-ka-after-question",
+      "text": "[[ETHNICITY:ไทย]] ค่ะ",
+      "context": "ขอเชื้อชาติค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-bare-question-mark-chinese",
+      "text": "[[ETHNICITY:จีน]]",
+      "context": "เชื้อชาติ?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-guest-black-person-phrase",
+      "text": "คน[[ETHNICITY:ผิวดำ]]ค่ะ",
+      "context": "ผู้เข้าพักเชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-tribe-question-hmong",
+      "text": "[[ETHNICITY:ม้ง]]ค่ะ",
+      "context": "เผ่าอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-id-and-ethnicity-together",
+      "text": "[[TH_NATIONAL_ID:3502400871655]] [[ETHNICITY:ม้ง]]ครับ",
+      "context": "ขอเลขบัตรประชาชน กับเชื้อชาติค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-half-thai-japanese-descent-question",
+      "text": "[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]ครับ",
+      "context": "เชื้อสายอะไรครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-mother-moken-clause",
+      "text": "แม่เป็นชาว[[ETHNICITY:มอแกน]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติของแม่ด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-malay-with-thai-nationality",
+      "text": "[[ETHNICITY:มลายู]]ค่ะ แต่ถือสัญชาติไทย",
+      "context": "เชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-long-polite-before-answer",
+      "text": "ขอบคุณที่ถามนะครับ ผมเป็นชาว[[ETHNICITY:ไทใหญ่]]ครับ",
+      "context": "ขอทราบเชื้อชาติเพื่อลงทะเบียนครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-nationality-question-thai",
+      "text": "ไทยค่ะ",
+      "context": "ขอทราบสัญชาติค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-nationality-question-chinese",
+      "text": "จีนค่ะ",
+      "context": "สัญชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-country-question-laos",
+      "text": "ลาวครับ",
+      "context": "คุณมาจากประเทศอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-village-place-hmong",
+      "text": "หมู่บ้านม้งดอยปุยครับ",
+      "context": "บ้านอยู่หมู่บ้านอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-food-nation-chinese",
+      "text": "อาหารจีนค่ะ",
+      "context": "ชอบอาหารชาติไหนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-refuse-to-say",
+      "text": "ไม่สะดวกบอกค่ะ",
+      "context": "ขอทราบเชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-answers-denial-after-question",
+      "text": "ไม่ใช่ค่ะ",
+      "context": "คุณเป็นคนม้งไหมคะ",
+      "boundary": "inbound"
+    }
+  ]
+}

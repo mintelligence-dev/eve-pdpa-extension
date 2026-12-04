@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "id": "eth3-forms-colon-plain-thai",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]]"
+    },
+    {
+      "id": "eth3-forms-colon-spaced-chinese",
+      "text": "เชื้อชาติ : [[ETHNICITY:จีน]]"
+    },
+    {
+      "id": "eth3-forms-ocr-no-colon-triplet",
+      "text": "เชื้อชาติ [[ETHNICITY:ไทย]] สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth3-forms-ocr-name-then-ethnicity-nationality",
+      "text": "ชื่อ นายสมชาย ใจดี เชื้อชาติ [[ETHNICITY:ไทย]] สัญชาติ ไทย"
+    },
+    {
+      "id": "eth3-forms-parentheses-hmong",
+      "text": "ผู้ขอ (เชื้อชาติ: [[ETHNICITY:ม้ง]]) ยื่นเรื่องเมื่อวานนี้ค่ะ"
+    },
+    {
+      "id": "eth3-forms-parentheses-nationality-first-karen",
+      "text": "นายสมศักดิ์ (สัญชาติไทย, เชื้อชาติ [[ETHNICITY:กะเหรี่ยง]])"
+    },
+    {
+      "id": "eth3-forms-line-per-field-akha",
+      "text": "ชื่อ: สมหญิง\nเชื้อชาติ: [[ETHNICITY:อาข่า]]\nสัญชาติ: ไทย\nอาชีพ: เกษตรกร"
+    },
+    {
+      "id": "eth3-forms-json-race-asian",
+      "text": "{\"name\":\"สมชาย\",\"race\":\"[[ETHNICITY:Asian]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-json-ethnicity-hmong-nested",
+      "text": "{\"guest\":{\"name\":\"Anna\",\"ethnicity\":\"[[ETHNICITY:Hmong]]\"}}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-json-thai-keys",
+      "text": "{\"เชื้อชาติ\": \"[[ETHNICITY:ไทย]]\", \"สัญชาติ\": \"ไทย\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-json-array-two-guests",
+      "text": "[{\"name\":\"A\",\"race\":\"[[ETHNICITY:Black]]\"},{\"name\":\"B\",\"race\":\"[[ETHNICITY:Asian]]\"}]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-csv-english-header",
+      "text": "name,race,province\nสมชาย,[[ETHNICITY:ไทย]],เชียงใหม่\nมาลี,[[ETHNICITY:ม้ง]],น่าน",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-csv-thai-header",
+      "text": "ชื่อ,เชื้อชาติ,สัญชาติ\nสมศรี,[[ETHNICITY:จีน]],ไทย",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-log-key-value-ethnicity",
+      "text": "ts=2026-12-03T10:21:05 user=u_8841 action=register ethnicity=[[ETHNICITY:Hmong]] lang=th",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-log-key-value-race-karen",
+      "text": "level=info msg=profile_saved race=[[ETHNICITY:Karen]] age=34",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-query-string-ethnicity",
+      "text": "name=somchai&ethnicity=[[ETHNICITY:Akha]]&city=Chiangrai",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-yaml-ethnicity-lahu",
+      "text": "applicant:\n  name: Somsri\n  ethnicity: [[ETHNICITY:Lahu]]\n  occupation: farmer",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-gov-triplet-colons",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth3-forms-nationality-first-lahu-christian",
+      "text": "สัญชาติ: ไทย เชื้อชาติ: [[ETHNICITY:ลาหู่]] ศาสนา: [[RELIGION:คริสต์]]"
+    },
+    {
+      "id": "eth3-forms-markdown-table-mon",
+      "text": "| ชื่อ | เชื้อชาติ | ศาสนา |\n| สมใจ | [[ETHNICITY:มอญ]] | [[RELIGION:พุทธ]] |"
+    },
+    {
+      "id": "eth3-forms-tab-separated-shan",
+      "text": "เชื้อชาติ\t[[ETHNICITY:ไทใหญ่]]\tสัญชาติ\tไทย"
+    },
+    {
+      "id": "eth3-forms-label-then-value-next-line",
+      "text": "เชื้อชาติ\n[[ETHNICITY:ม้ง]]\nสัญชาติ\nไทย"
+    },
+    {
+      "id": "eth3-forms-english-label-race-chinese",
+      "text": "Race: [[ETHNICITY:Chinese]]"
+    },
+    {
+      "id": "eth3-forms-english-label-ethnic-origin",
+      "text": "Ethnic origin: [[ETHNICITY:Malay]]"
+    },
+    {
+      "id": "eth3-forms-english-label-ethnic-group",
+      "text": "Ethnic group: [[ETHNICITY:Karen]]"
+    },
+    {
+      "id": "eth3-forms-tribe-field-akha",
+      "text": "เผ่า: [[ETHNICITY:อาข่า]]"
+    },
+    {
+      "id": "eth3-forms-glued-id-card-ocr",
+      "text": "เชื้อชาติ[[ETHNICITY:ไทย]] สัญชาติไทย ศาสนา[[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth3-forms-hotel-pipe-record",
+      "text": "Guest: Mr. Kim | Room: 204 | Race: [[ETHNICITY:Korean]] | Pax: 2"
+    },
+    {
+      "id": "eth3-forms-nationality-only-json",
+      "text": "{\"nationality\":\"Thai\",\"country\":\"TH\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-forms-nationality-only-line",
+      "text": "สัญชาติ: จีน"
+    },
+    {
+      "id": "eth3-forms-nationality-english-line",
+      "text": "Nationality: Chinese"
+    },
+    {
+      "id": "eth3-forms-key-value-nationality-and-ethnicity",
+      "text": "nationality=Lao ethnicity=[[ETHNICITY:Lao]]",
+      "boundary": "tool_input"
+    }
+  ]
+}

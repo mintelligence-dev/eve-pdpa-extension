@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "id": "eth3-mixed-self-hmong-christian-phone",
+      "text": "ดิฉันเป็นชาว[[ETHNICITY:ม้ง]] นับถือศาสนา[[RELIGION:คริสต์]]ค่ะ ติดต่อ [[PHONE:089-461-2073]]"
+    },
+    {
+      "id": "eth3-mixed-mother-karen-diabetes-phone",
+      "text": "แม่เป็นชาว[[ETHNICITY:กะเหรี่ยง]]และเป็น[[HEALTH:เบาหวาน]]ค่ะ โทรกลับ [[PHONE:086-327-5519]]"
+    },
+    {
+      "id": "eth3-mixed-son-akha-autism",
+      "text": "ลูกชายเป็นชาว[[ETHNICITY:อาข่า]] และเป็น[[DISABILITY:ออทิสติก]]ค่ะ ขอปรึกษาเรื่องโรงเรียนหน่อยค่ะ"
+    },
+    {
+      "id": "eth3-mixed-father-malay-islam-blind",
+      "text": "พ่อเป็นชาว[[ETHNICITY:มลายู]] นับถือศาสนา[[RELIGION:อิสลาม]]ค่ะ ท่าน[[DISABILITY:ตาบอด]] ต้องมีคนพาไป"
+    },
+    {
+      "id": "eth3-mixed-self-mon-email",
+      "text": "ผมเป็นคน[[ETHNICITY:มอญ]]ครับ อีเมล [[EMAIL:somchai.m@example.com]]"
+    },
+    {
+      "id": "eth3-mixed-ethnicity-field-with-national-id",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] เลขบัตรประชาชน [[TH_NATIONAL_ID:1103700456121]]"
+    },
+    {
+      "id": "eth3-mixed-form-block-phone-religion-health",
+      "text": "ชื่อ: สมหญิง\nเบอร์: [[PHONE:062-914-8830]]\nเชื้อชาติ: [[ETHNICITY:ลีซู]]\nศาสนา: [[RELIGION:พุทธ]]\nโรคประจำตัว: [[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "eth3-mixed-json-phone-ethnicity-religion",
+      "text": "{\"name\":\"สมชาย\",\"phone\":\"[[PHONE:097-550-1264]]\",\"ethnicity\":\"[[ETHNICITY:Hmong]]\",\"religion\":\"[[RELIGION:Christian]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-mixed-json-ethnicity-disability",
+      "text": "{\"ethnicity\":\"[[ETHNICITY:Karen]]\",\"disability\":\"[[DISABILITY:hearing]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-mixed-grandma-lahu-deaf-daughter-phone",
+      "text": "คุณยายเป็นชาว[[ETHNICITY:ลาหู่]] [[DISABILITY:หูหนวก]]ด้วยค่ะ เบอร์ติดต่อลูกสาว [[PHONE:083-702-4416]]"
+    },
+    {
+      "id": "eth3-mixed-wife-moken-pregnant",
+      "text": "ภรรยาเป็นชาว[[ETHNICITY:มอแกน]]และ[[HEALTH:ตั้งครรภ์]]ได้ 5 เดือนแล้วค่ะ"
+    },
+    {
+      "id": "eth3-mixed-hotel-guest-black-christian-quiet",
+      "text": "แขกห้อง 8 เป็นคน[[ETHNICITY:ผิวดำ]] นับถือศาสนา[[RELIGION:คริสต์]] ขอห้องเงียบ ๆ ค่ะ"
+    },
+    {
+      "id": "eth3-mixed-insurance-chinese-descent-cancer-phone",
+      "text": "ผู้เอาประกัน คุณมาลี เป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]] เป็น[[HEALTH:มะเร็ง]]ระยะ 2 ติดต่อ [[PHONE:095-188-3047]]"
+    },
+    {
+      "id": "eth3-mixed-student-hmong-asthma-guardian-phone",
+      "text": "นักเรียน ม.1 เป็นชาว[[ETHNICITY:ม้ง]] เป็น[[HEALTH:หอบหืด]] ผู้ปกครองโทร [[PHONE:091-640-2285]]"
+    },
+    {
+      "id": "eth3-mixed-two-peoples-one-religion",
+      "text": "พ่อเป็นชาว[[ETHNICITY:ม้ง]] แม่เป็นชาว[[ETHNICITY:ลาหู่]] ทั้งคู่นับถือศาสนา[[RELIGION:คริสต์]]ครับ"
+    },
+    {
+      "id": "eth3-mixed-self-shan-depression-email",
+      "text": "ผมเป็นคน[[ETHNICITY:ไทใหญ่]]ครับ ผมเป็น[[HEALTH:ซึมเศร้า]] ส่งใบนัดไปที่ [[EMAIL:sai.tai@example.org]]"
+    },
+    {
+      "id": "eth3-mixed-self-akha-blind-daughter-phone",
+      "text": "หนูเป็นคน[[ETHNICITY:อาข่า]]ค่ะ ลูกสาวหนู[[DISABILITY:ตาบอด]] โทร [[PHONE:064-373-9102]]"
+    },
+    {
+      "id": "eth3-mixed-line-chat-multiline-phone",
+      "text": "สวัสดีค่ะ\nแม่ผมเป็นชาว[[ETHNICITY:ม้ง]]ครับ\nเบอร์ผม [[PHONE:081-742-6093]]\nรบกวนโทรหน่อยครับ"
+    },
+    {
+      "id": "eth3-mixed-self-mon-thai-digit-phone",
+      "text": "ผมเป็นคน[[ETHNICITY:มอญ]]ครับ โทร [[PHONE:๐๙๘-๒๑๕-๗๗๔๐]]"
+    },
+    {
+      "id": "eth3-mixed-patient-slash-record-three-fields",
+      "text": "ผู้ป่วย: นางสาวอรทัย / เชื้อชาติ: [[ETHNICITY:กะเหรี่ยง]] / ศาสนา: [[RELIGION:พุทธ]] / โรคประจำตัว: [[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "eth3-mixed-guest-malay-wife-islam-email",
+      "text": "แขกห้อง 12 เป็นชาว[[ETHNICITY:มลายู]]ค่ะ ภรรยานับถือ[[RELIGION:อิสลาม]] อีเมล [[EMAIL:abdul.r@example.com]]"
+    },
+    {
+      "id": "eth3-mixed-husband-shan-paraplegia-transport",
+      "text": "สามีเป็นชาว[[ETHNICITY:ไทใหญ่]]ค่ะ เป็น[[DISABILITY:อัมพาต]]ครึ่งล่าง ขอรถรับส่งไปโรงพยาบาลด้วยค่ะ"
+    },
+    {
+      "id": "eth3-mixed-hr-lisu-buddhist-pregnant-leave",
+      "text": "พนักงาน คุณสุดา เป็นชาว[[ETHNICITY:ลีซู]] นับถือศาสนา[[RELIGION:พุทธ]] และ[[HEALTH:ตั้งครรภ์]]อยู่ค่ะ ขอลาคลอด"
+    },
+    {
+      "id": "eth3-mixed-order-number-decoy-hmong-receiver",
+      "text": "ออเดอร์ #[[~ORDER_NO:88412]] ผู้รับเป็นชาว[[ETHNICITY:ม้ง]] ส่งก่อน 5 โมงเย็นนะคะ"
+    },
+    {
+      "id": "eth3-mixed-vip-chinese-descent-quiet-hours-phone",
+      "text": "ลูกค้า VIP เป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]] เบอร์ [[PHONE:087-903-1658]] ห้ามโทรหลัง 3 ทุ่ม"
+    },
+    {
+      "id": "eth3-mixed-code-mixed-patient-karen-hiv-private",
+      "text": "Patient เป็นชาว[[ETHNICITY:กะเหรี่ยง]] มี[[HEALTH:HIV]] ขอคุยเป็นการส่วนตัวค่ะ"
+    },
+    {
+      "id": "eth3-mixed-grandchild-lahu-down-syndrome-classroom",
+      "text": "หลานเป็นชาว[[ETHNICITY:ลาหู่]]ค่ะ เป็นเด็ก[[DISABILITY:ดาวน์ซินโดรม]] ขอห้องเรียนพิเศษ"
+    },
+    {
+      "id": "eth3-mixed-csv-phone-ethnicity-religion-rows",
+      "text": "name,phone,ethnicity,religion\nสมชาย,[[PHONE:098-215-7740]],[[ETHNICITY:ม้ง]],[[RELIGION:คริสต์]]\nมาลี,[[PHONE:092-476-8321]],[[ETHNICITY:ไทย]],[[RELIGION:พุทธ]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth3-mixed-log-phone-race-religion-note",
+      "text": "uid=7712 phone=[[PHONE:089-461-2073]] race=[[ETHNICITY:Akha]] religion=[[RELIGION:Buddhism]] note=ok",
+      "boundary": "tool_input"
+    }
+  ]
+}

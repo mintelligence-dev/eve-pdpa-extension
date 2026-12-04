@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "id": "eth3-decoy-goods-hmong-embroidery-price",
+      "text": "ผ้าปักม้งลายใหม่ ราคา 650 บาท ส่งฟรีทั่วไทยค่ะ"
+    },
+    {
+      "id": "eth3-decoy-place-karen-long-neck-village-tour",
+      "text": "ขอสอบถามทัวร์หมู่บ้านกะเหรี่ยงคอยาว ที่แม่ฮ่องสอนค่ะ"
+    },
+    {
+      "id": "eth3-decoy-language-mon-weekend-class",
+      "text": "ที่โรงเรียนเปิดสอนภาษามอญเสาร์-อาทิตย์ค่ะ"
+    },
+    {
+      "id": "eth3-decoy-food-shan-restaurant",
+      "text": "ร้านอาหารไทใหญ่ขายข้าวซอยไทใหญ่กับถั่วเน่า"
+    },
+    {
+      "id": "eth3-decoy-food-khanom-chin-nam-ya",
+      "text": "สั่งขนมจีนน้ำยา 2 ที่ค่ะ"
+    },
+    {
+      "id": "eth3-decoy-festival-chinese-new-year-closed",
+      "text": "ปิดร้านช่วงตรุษจีน 3 วัน เปิดอีกทีวันที่ 20 ค่ะ"
+    },
+    {
+      "id": "eth3-decoy-festival-mon-songkran-phra-pradaeng",
+      "text": "งานสงกรานต์มอญที่พระประแดง จัดวันที่ 18 เมษายน"
+    },
+    {
+      "id": "eth3-decoy-festival-hmong-new-year-chiangdao",
+      "text": "งานปีใหม่ม้งที่เชียงดาว ปีนี้จัดสามวัน"
+    },
+    {
+      "id": "eth3-decoy-news-moken-coast-evacuation",
+      "text": "ชาวมอแกนกว่า 200 คนอพยพขึ้นฝั่งหลังเกิดคลื่นสูง"
+    },
+    {
+      "id": "eth3-decoy-history-karen-lanna-documentary",
+      "text": "สารคดีเล่าประวัติชาวกะเหรี่ยงในล้านนาเมื่อ 300 ปีก่อน"
+    },
+    {
+      "id": "eth3-decoy-survey-lahu-population-north",
+      "text": "นักวิจัยสำรวจประชากรชาวลาหู่ 12,000 คนในภาคเหนือ"
+    },
+    {
+      "id": "eth3-decoy-place-yaowarat-chinese-food",
+      "text": "ถนนเยาวราชขึ้นชื่อเรื่องอาหารจีน"
+    },
+    {
+      "id": "eth3-decoy-museum-ethnology-opening-days",
+      "text": "พิพิธภัณฑ์ชาติพันธุ์วิทยาเปิดวันอังคาร-อาทิตย์"
+    },
+    {
+      "id": "eth3-decoy-animal-betong-chicken-price",
+      "text": "ไก่เบตงตัวละ 450 บาท"
+    },
+    {
+      "id": "eth3-decoy-animal-persian-cat-price",
+      "text": "แมวพันธุ์เปอร์เซียตัวละ 12,000 บาท"
+    },
+    {
+      "id": "eth3-decoy-animal-thai-dog-breeds",
+      "text": "น้องหมาพันธุ์ไทยบางแก้วกับพันธุ์ไทยหลังอานน่ารักมาก"
+    },
+    {
+      "id": "eth3-decoy-name-first-name-jeen-parcel",
+      "text": "คุณ[[~NAME:จีน]] สมสุข มารับพัสดุแล้วค่ะ"
+    },
+    {
+      "id": "eth3-decoy-name-nickname-mon-aircon-repair",
+      "text": "พี่[[~NAME:มอญ]] ช่างซ่อมแอร์ มาถึงหน้าบ้านแล้ว"
+    },
+    {
+      "id": "eth3-decoy-business-akha-kitchen-branch",
+      "text": "ร้านครัวอาข่า สาขาเชียงราย เปิด 8 โมง"
+    },
+    {
+      "id": "eth3-decoy-history-hmong-laos-migration",
+      "text": "ชาวม้งในลาวมีประวัติอพยพยาวนาน"
+    },
+    {
+      "id": "eth3-decoy-film-malay-children-pattani",
+      "text": "ภาพยนตร์เรื่องใหม่เล่าชีวิตเด็กชาวมลายูในปัตตานี"
+    },
+    {
+      "id": "eth3-decoy-goods-lisu-woven-cloth",
+      "text": "ขายผ้าทอลีซอ ย้อมครามแท้ ผืนละ 900"
+    },
+    {
+      "id": "eth3-decoy-news-hilltribe-royal-project-coffee",
+      "text": "ชาวเขาในโครงการหลวงมีรายได้เพิ่มจากกาแฟ"
+    },
+    {
+      "id": "eth3-decoy-looks-fair-skin-big-eyes",
+      "text": "ลูกสาวผิวขาวตาโตเหมือนตุ๊กตา น่ารักมากค่ะ"
+    },
+    {
+      "id": "eth3-decoy-colour-black-ink-black-coffee",
+      "text": "ใช้หมึกสีดำ กับกาแฟดำไม่หวาน 2 แก้ว"
+    },
+    {
+      "id": "eth3-decoy-looks-like-foreigner-comment",
+      "text": "ลูกชายหน้าตาเหมือนฝรั่งมาก ใคร ๆ ก็ทัก"
+    },
+    {
+      "id": "eth3-decoy-goods-karen-chili-dip-lahu-tea",
+      "text": "ซื้อน้ำพริกกะเหรี่ยง 3 กระปุก กับชาลาหู่ 2 ถุง"
+    },
+    {
+      "id": "eth3-decoy-article-akha-coffee-writer",
+      "text": "คนเขียนบทความอยากเล่าเรื่องชาวอาข่ากับกาแฟอาราบิก้า"
+    },
+    {
+      "id": "eth3-decoy-language-class-chinese-japanese",
+      "text": "ชั้นเรียนภาษาจีน HSK เริ่มสอนเดือนหน้า ภาษาญี่ปุ่นด้วย"
+    },
+    {
+      "id": "eth3-decoy-english-hmong-textile-exhibition",
+      "text": "Hmong textile exhibition opens Friday at the Chiang Mai museum"
+    },
+    {
+      "id": "eth3-decoy-shop-name-mon-promo",
+      "text": "ร้านมอญหรรษา โปรโมชันสุดสัปดาห์ลด 20%"
+    },
+    {
+      "id": "eth3-decoy-resort-name-akha-hill-rooms",
+      "text": "อาข่า ฮิลล์ รีสอร์ต ห้องว่างวันที่ 24-26 ค่ะ"
+    }
+  ]
+}
