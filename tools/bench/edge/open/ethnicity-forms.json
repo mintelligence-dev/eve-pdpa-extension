@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "id": "eth-form-chuxchat-thai",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]]",
+      "note": "README example"
+    },
+    { "id": "eth-form-chuxchat-no-colon", "text": "เชื้อชาติ [[ETHNICITY:ไทย]]" },
+    { "id": "eth-form-chuxchat-equals", "text": "เชื้อชาติ=[[ETHNICITY:จีน]]" },
+    { "id": "eth-form-chuxchat-hmong", "text": "เชื้อชาติ: [[ETHNICITY:ม้ง]]" },
+    { "id": "eth-form-chuxchat-karen", "text": "เชื้อชาติ : [[ETHNICITY:กะเหรี่ยง]]" },
+    { "id": "eth-form-chuxchat-dash-label", "text": "เชื้อชาติ - [[ETHNICITY:ไทย]]" },
+    {
+      "id": "eth-form-chuxchat-newline",
+      "text": "ชื่อ: คุณลูกค้า\nเชื้อชาติ: [[ETHNICITY:ไทย]]\nอาชีพ: พนักงานบริษัท"
+    },
+    {
+      "id": "eth-form-multi-three",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]",
+      "note": "README example: nationality not hidden"
+    },
+    {
+      "id": "eth-form-multi-chinese-thai",
+      "text": "เชื้อชาติ: [[ETHNICITY:จีน]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth-form-multi-pipe",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] | สัญชาติ: ไทย | ศาสนา: [[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "eth-form-multi-nat-first",
+      "text": "สัญชาติ: ไทย เชื้อชาติ: [[ETHNICITY:มลายู]] ศาสนา: [[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "eth-form-multi-comma",
+      "text": "สัญชาติ ไทย, เชื้อชาติ [[ETHNICITY:ไทย]], ศาสนา [[RELIGION:พุทธ]]"
+    },
+    { "id": "eth-form-multi-no-religion", "text": "เชื้อชาติ: [[ETHNICITY:ลาหู่]] สัญชาติ: ไทย" },
+    {
+      "id": "eth-form-multi-en",
+      "text": "Race: [[ETHNICITY:Thai]] Nationality: Thai Religion: [[RELIGION:Buddhist]]"
+    },
+    { "id": "eth-form-multi-gender", "text": "เพศ: ชาย เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย" },
+    {
+      "id": "eth-form-nat-only",
+      "text": "สัญชาติ: ไทย",
+      "note": "nationality field alone is not read"
+    },
+    { "id": "eth-form-nat-only-chinese", "text": "สัญชาติ: จีน" },
+    { "id": "eth-form-nat-only-en", "text": "Nationality: Lao" },
+    { "id": "eth-form-nat-only-en-2", "text": "nationality=Japanese" },
+    { "id": "eth-form-race-en", "text": "Race: [[ETHNICITY:Asian]]" },
+    { "id": "eth-form-ethnicity-en", "text": "Ethnicity: [[ETHNICITY:Hmong]]" },
+    { "id": "eth-form-ethnicity-en-lowercase", "text": "ethnicity: [[ETHNICITY:hispanic]]" },
+    { "id": "eth-form-ethnic-group-en", "text": "Ethnic group: [[ETHNICITY:Karen]]" },
+    { "id": "eth-form-kv-log", "text": "user_id=88231 ethnicity=[[ETHNICITY:Hmong]] lang=th" },
+    {
+      "id": "eth-form-kv-log-race",
+      "text": "2026-11-02T10:14:22Z INFO profile.update race=[[ETHNICITY:Black]] status=ok"
+    },
+    {
+      "id": "eth-form-json-race",
+      "text": "{\"name\":\"A\",\"race\":\"[[ETHNICITY:Asian]]\"}",
+      "note": "README example shape"
+    },
+    {
+      "id": "eth-form-json-ethnicity",
+      "text": "{\"id\":42,\"ethnicity\":\"[[ETHNICITY:Hmong]]\",\"age\":31}"
+    },
+    {
+      "id": "eth-form-json-th-key",
+      "text": "{\"เชื้อชาติ\":\"[[ETHNICITY:ไทย]]\",\"สัญชาติ\":\"ไทย\"}"
+    },
+    { "id": "eth-form-json-th-key-chinese", "text": "{\"เชื้อชาติ\": \"[[ETHNICITY:จีน]]\"}" },
+    {
+      "id": "eth-form-json-nationality-only",
+      "text": "{\"nationality\":\"Lao\",\"country\":\"LA\"}"
+    },
+    {
+      "id": "eth-form-json-nested",
+      "text": "{\"patient\":{\"id\":7,\"ethnicity\":\"[[ETHNICITY:Karen]]\"}}"
+    },
+    {
+      "id": "eth-form-json-race-skin",
+      "text": "{\"race\":\"[[ETHNICITY:Black]]\",\"visit\":\"followup\"}"
+    },
+    {
+      "id": "eth-form-csv-header",
+      "text": "id,age,ethnicity,city\n1,34,[[ETHNICITY:Hmong]],Chiangmai"
+    },
+    { "id": "eth-form-csv-th-header", "text": "ลำดับ,เชื้อชาติ,จังหวัด\n1,[[ETHNICITY:ม้ง]],เชียงราย" },
+    { "id": "eth-form-csv-nationality-header", "text": "id,nationality,city\n1,Lao,Vientiane" },
+    {
+      "id": "eth-form-csv-race-two-rows",
+      "text": "id,race,city\n1,[[ETHNICITY:Asian]],Bangkok\n2,[[ETHNICITY:Black]],Phuket"
+    },
+    {
+      "id": "eth-form-ocr-idcard",
+      "text": "บัตรประจำตัวประชาชน เชื้อชาติ [[ETHNICITY:ไทย]] สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]",
+      "note": "ID-card OCR style; no id number on purpose"
+    },
+    {
+      "id": "eth-form-ocr-idcard-lowercase-space",
+      "text": "เชื้อชาติ  [[ETHNICITY:ไทย]]  สัญชาติ  ไทย",
+      "note": "double spaces from OCR"
+    },
+    {
+      "id": "eth-form-hospital-reg",
+      "text": "ใบลงทะเบียนผู้ป่วยใหม่ เพศ: หญิง เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย"
+    },
+    {
+      "id": "eth-form-school-enrol",
+      "text": "ใบสมัครเรียน ม.1 เชื้อชาติ: [[ETHNICITY:ไทใหญ่]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth-form-hotel-checkin",
+      "text": "Check-in form: Nationality: Thai, Race: [[ETHNICITY:Chinese]]"
+    },
+    { "id": "eth-form-insurance", "text": "แบบฟอร์มประกันชีวิต เชื้อชาติ [[ETHNICITY:ไทย]] อาชีพ ค้าขาย" },
+    {
+      "id": "eth-form-gov-race-old",
+      "text": "ข้อมูลผู้สมัคร: เผ่าพันธุ์: [[ETHNICITY:ม้ง]]",
+      "note": "README mentions เผ่าพันธุ์ as part of the meaning"
+    },
+    {
+      "id": "eth-form-yaml",
+      "text": "applicant:\n  ethnicity: [[ETHNICITY:Karen]]\n  nationality: Thai"
+    },
+    { "id": "eth-form-yaml-race", "text": "race: [[ETHNICITY:Hispanic]]\ncountry: US" },
+    { "id": "eth-form-dash-value", "text": "เชื้อชาติ: -", "note": "empty value, nothing to find" },
+    {
+      "id": "eth-form-nat-nothai-race-empty",
+      "text": "เชื้อชาติ: ไม่ระบุ สัญชาติ: ไทย",
+      "note": "unspecified, nothing to hide; may be reported below 0.95"
+    },
+    {
+      "id": "eth-form-table-pipes",
+      "text": "| เพศ | เชื้อชาติ | สัญชาติ |\n|---|---|---|\n| ช | [[ETHNICITY:ไทย]] | ไทย |"
+    },
+    { "id": "eth-form-tsv-ethnicity", "text": "id\tethnicity\tage\n1\t[[ETHNICITY:Hmong]]\t30" },
+    {
+      "id": "eth-form-thai-digits-surround",
+      "text": "อายุ ๓๕ ปี เชื้อชาติ: [[ETHNICITY:ไทย]] น้ำหนัก ๕๘ กก."
+    },
+    { "id": "eth-form-race-qualifier-thai-chin", "text": "เชื้อชาติ: [[ETHNICITY:ไทยเชื้อสายจีน]]" },
+    { "id": "eth-form-race-mixed-value", "text": "เชื้อชาติ: [[ETHNICITY:ลูกครึ่ง]]" },
+    { "id": "eth-form-race-dual-value", "text": "เชื้อชาติ: [[ETHNICITY:ไทย-จีน]]" }
+  ]
+}

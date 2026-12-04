@@ -9,7 +9,11 @@
 //   FN  a value not found, or not found in full — partial counts as missed
 // Overreach (found more than the value) is a TP, reported on its own.
 import { readFileSync, writeFileSync } from 'node:fs'
-import { HEALTH_LEXICON, RELIGION_LEXICON } from '../../packages/core/dist/data/index.js'
+import {
+  ETHNICITY_LEXICON,
+  HEALTH_LEXICON,
+  RELIGION_LEXICON,
+} from '../../packages/core/dist/data/index.js'
 import * as core from '../../packages/core/dist/index.js'
 
 const here = (p) => new URL(p, import.meta.url)
@@ -27,9 +31,10 @@ const MEASURED = [
   'PASSPORT',
   'HEALTH',
   'RELIGION',
+  'ETHNICITY',
 ]
 /** Read from word lists, scored by row, and measured for false flags per 1,000 messages. */
-const SECTION_26 = ['HEALTH', 'RELIGION']
+const SECTION_26 = ['HEALTH', 'RELIGION', 'ETHNICITY']
 const THRESHOLD = 0.95
 
 const policy = core.definePolicy({
@@ -41,7 +46,7 @@ const policy = core.definePolicy({
 })
 const guard = core.createGuard({
   policy,
-  dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON],
+  dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON],
   onAudit: () => {},
 })
 

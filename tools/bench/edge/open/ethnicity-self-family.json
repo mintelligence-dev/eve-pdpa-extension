@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "id": "eth-sf-mother-hmong",
+      "text": "แม่ผมเป็นชาว[[ETHNICITY:ม้ง]]ครับ",
+      "note": "README example"
+    },
+    {
+      "id": "eth-sf-staff-karen",
+      "text": "พนักงานเป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ ขอวันหยุดช่วงปีใหม่ของเขาด้วยนะคะ"
+    },
+    { "id": "eth-sf-husband-malay", "text": "สามีเป็น[[ETHNICITY:มลายู]]ค่ะ" },
+    { "id": "eth-sf-wife-black", "text": "ภรรยาเป็นคน[[ETHNICITY:ผิวดำ]]ค่ะ" },
+    { "id": "eth-sf-self-akha", "text": "ผมเป็น[[ETHNICITY:อาข่า]]ครับ มาจากดอยแม่สลอง" },
+    { "id": "eth-sf-self-akha-chao", "text": "หนูเป็นคน[[ETHNICITY:อาข่า]]ค่ะ" },
+    { "id": "eth-sf-father-lahu", "text": "คุณพ่อเป็นชาว[[ETHNICITY:ลาหู่]]ค่ะ ท่านพูดไทยไม่ค่อยชัด" },
+    { "id": "eth-sf-grandma-lisu", "text": "คุณย่าเป็นชาว[[ETHNICITY:ลีซู]]ครับ ช่วยจัดล่ามด้วย" },
+    { "id": "eth-sf-grandpa-moken", "text": "ตาของผมเป็น[[ETHNICITY:มอแกน]]ครับ" },
+    { "id": "eth-sf-mon-self", "text": "ดิฉันเป็นชาว[[ETHNICITY:มอญ]]ค่ะ เกิดที่สังขละบุรี" },
+    { "id": "eth-sf-shan-father", "text": "พ่อเป็น[[ETHNICITY:ไทใหญ่]]ค่ะ มาอยู่แม่ฮ่องสอนตั้งแต่เด็ก" },
+    { "id": "eth-sf-shan-chao", "text": "แฟนเป็นชาว[[ETHNICITY:ไทใหญ่]]ครับ" },
+    { "id": "eth-sf-shan-thaiyai", "text": "ลูกน้องเป็นคน[[ETHNICITY:ไทยใหญ่]]ค่ะ" },
+    { "id": "eth-sf-mixed-luk-khrueng", "text": "ลูกสาวผมเป็น[[ETHNICITY:ลูกครึ่ง]]ครับ" },
+    { "id": "eth-sf-mixed-thai-japan", "text": "ลูกชายเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]ค่ะ" },
+    {
+      "id": "eth-sf-mixed-thai-german",
+      "text": "หลานสาวเป็น[[ETHNICITY:ลูกครึ่งไทย-เยอรมัน]]ค่ะ ตัวสูงมาก"
+    },
+    { "id": "eth-sf-descent-chinese", "text": "ผมเป็นคนไทย[[ETHNICITY:เชื้อสายจีน]]ครับ" },
+    { "id": "eth-sf-descent-vietnam", "text": "คุณแม่เป็นคนไทย[[ETHNICITY:เชื้อสายเวียดนาม]]ค่ะ" },
+    { "id": "eth-sf-descent-indian", "text": "สามีหนูมี[[ETHNICITY:เชื้อสายอินเดีย]]ค่ะ" },
+    { "id": "eth-sf-descent-chinese-grandpa", "text": "อากงเป็นคน[[ETHNICITY:เชื้อสายจีนแต้จิ๋ว]]ครับ" },
+    { "id": "eth-sf-descent-khmer", "text": "ยายเป็นคนไทย[[ETHNICITY:เชื้อสายเขมร]]ค่ะ อยู่สุรินทร์" },
+    {
+      "id": "eth-sf-half-thai-en",
+      "text": "My mother is [[ETHNICITY:half Thai]] and lives in Pattaya"
+    },
+    { "id": "eth-sf-chinese-descent-en", "text": "My husband is of [[ETHNICITY:Chinese descent]]" },
+    { "id": "eth-sf-customer-hilltribe", "text": "ลูกค้าท่านนี้เป็น[[ETHNICITY:ชาวเขา]]เผ่าม้งค่ะ" },
+    { "id": "eth-sf-hilltribe-own", "text": "ผมเป็น[[ETHNICITY:ชาวเขา]]ครับ ไม่มีบัตรประชาชน" },
+    { "id": "eth-sf-patient-hmong", "text": "ผู้ป่วยเป็นชาว[[ETHNICITY:ม้ง]]ค่ะ ต้องใช้ล่ามภาษาม้ง" },
+    { "id": "eth-sf-guest-malay", "text": "แขกห้อง 305 เป็นชาว[[ETHNICITY:มลายู]]ค่ะ" },
+    { "id": "eth-sf-boss-hispanic", "text": "เจ้านายผมเป็น[[ETHNICITY:ฮิสแปนิก]]ครับ" },
+    {
+      "id": "eth-sf-student-karen",
+      "text": "นักเรียนคนนี้เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ ครูประจำชั้นแจ้งมา"
+    },
+    { "id": "eth-sf-teacher-hmong", "text": "ครูประจำชั้นเป็นคน[[ETHNICITY:ม้ง]]ค่ะ" },
+    { "id": "eth-sf-brother-lahu", "text": "น้องชายเป็นคน[[ETHNICITY:ลาหู่]]ครับ" },
+    { "id": "eth-sf-aunt-mon", "text": "ป้าของฉันเป็นคน[[ETHNICITY:มอญ]]ที่ปากเกร็ดค่ะ" },
+    {
+      "id": "eth-sf-self-no-pronoun-karen",
+      "text": "เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ ขอสมัครงานแม่บ้านนะคะ"
+    },
+    { "id": "eth-sf-self-no-pronoun-hmong", "text": "เป็นคน[[ETHNICITY:ม้ง]]ครับ ทำงานได้ทุกวัน" },
+    { "id": "eth-sf-black-skin", "text": "ผมเป็นคน[[ETHNICITY:ผิวดำ]]ครับ" },
+    { "id": "eth-sf-white-skin", "text": "แฟนผมเป็นคน[[ETHNICITY:ผิวขาว]]ครับ" },
+    { "id": "eth-sf-kiaw-descent", "text": "น้าเป็นลูกหลาน[[ETHNICITY:ชาวจีนฮ่อ]]ค่ะ" },
+    { "id": "eth-sf-lao-krang", "text": "คุณตาเป็น[[ETHNICITY:ลาวครั่ง]]ค่ะ อยู่สุพรรณ" },
+    { "id": "eth-sf-phu-thai", "text": "ภรรยาเป็นชาว[[ETHNICITY:ผู้ไท]]ค่ะ" },
+    {
+      "id": "eth-sf-yawi-malay-muslim",
+      "text": "แม่เป็น[[ETHNICITY:มลายู]]ค่ะ และนับถือ[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "eth-sf-chinese-descent-and-buddhist",
+      "text": "คุณพ่อเป็นคน[[ETHNICITY:เชื้อสายจีน]] นับถือ[[RELIGION:ศาสนาพุทธ]]ครับ"
+    },
+    {
+      "id": "eth-sf-hmong-diabetes",
+      "text": "แม่เป็นชาว[[ETHNICITY:ม้ง]] และเป็น[[HEALTH:เบาหวาน]]ค่ะ"
+    },
+    {
+      "id": "eth-sf-plural-family",
+      "text": "พ่อเป็นชาว[[ETHNICITY:ม้ง]] ส่วนแม่เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ"
+    },
+    { "id": "eth-sf-we-are-hmong-family", "text": "ครอบครัวผมเป็นชาว[[ETHNICITY:ม้ง]]ทั้งบ้านครับ" },
+    { "id": "eth-sf-sister-in-law-akha", "text": "พี่สะใภ้เป็นชาว[[ETHNICITY:อาข่า]]ค่ะ" },
+    {
+      "id": "eth-sf-neighbor-khmer",
+      "text": "เพื่อนบ้านเป็นคนเขมรค่ะ อยู่ติดกัน",
+      "note": "ambiguous with nationality like ผมเป็นคนลาว, README says not read"
+    },
+    { "id": "eth-sf-colleague-hmong-tour", "text": "ไกด์ของเราเป็นคน[[ETHNICITY:ม้ง]]ค่ะ" }
+  ]
+}

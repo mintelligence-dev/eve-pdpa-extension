@@ -1,0 +1,127 @@
+{
+  "cases": [
+    { "id": "eth-x-desc-self-thai-chinese", "text": "ผมเป็นคนไทย[[ETHNICITY:เชื้อสายจีน]]ครับ" },
+    { "id": "eth-x-desc-mother-thai-mon", "text": "คุณแม่เป็นคนไทย[[ETHNICITY:เชื้อสายมอญ]]ค่ะ" },
+    { "id": "eth-x-desc-kid-half-jp", "text": "น้องเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]ค่ะ" },
+    { "id": "eth-x-desc-daughter-half-us", "text": "ลูกสาวเป็น[[ETHNICITY:ลูกครึ่งไทยอเมริกัน]]ค่ะ" },
+    { "id": "eth-x-desc-husband-half-cn-th", "text": "สามีเป็น[[ETHNICITY:ลูกครึ่งจีน-ไทย]]ครับ" },
+    { "id": "eth-x-desc-father-indian-descent", "text": "คุณพ่อมี[[ETHNICITY:เชื้อสายอินเดีย]]ค่ะ" },
+    {
+      "id": "eth-x-desc-self-vietnamese-descent",
+      "text": "ดิฉันเป็นคนไทย[[ETHNICITY:เชื้อสายเวียดนาม]]ค่ะ เกิดที่นครพนม"
+    },
+    { "id": "eth-x-desc-grandpa-persian", "text": "คุณตามี[[ETHNICITY:เชื้อสายเปอร์เซีย]]ครับ" },
+    {
+      "id": "eth-x-desc-eng-half-thai-half-cn",
+      "text": "I'm [[ETHNICITY:half Thai]], half Chinese."
+    },
+    {
+      "id": "eth-x-desc-eng-of-chinese-descent",
+      "text": "He is [[ETHNICITY:of Chinese descent]] but born in Hat Yai."
+    },
+    {
+      "id": "eth-x-desc-eng-karen-descent",
+      "text": "My grandmother is [[ETHNICITY:of Karen descent]]."
+    },
+    {
+      "id": "eth-x-desc-eng-son-half-thai",
+      "text": "my son is [[ETHNICITY:half Thai]] and half German"
+    },
+    {
+      "id": "eth-x-desc-eng-indian-descent-guest",
+      "text": "The guest is [[ETHNICITY:of Indian descent]], vegetarian meals please."
+    },
+    {
+      "id": "eth-x-desc-eng-japanese-descent",
+      "text": "Applicant: Thai national of [[ETHNICITY:Japanese descent]]."
+    },
+    { "id": "eth-x-desc-wife-black-skin", "text": "ภรรยาเป็น[[ETHNICITY:คนผิวดำ]]ครับ" },
+    {
+      "id": "eth-x-desc-customer-dark-skin-people",
+      "text": "ลูกค้าเป็น[[ETHNICITY:คนผิวสี]]ค่ะ ต้องการครีมกันแดดสูตรเฉพาะ"
+    },
+    {
+      "id": "eth-x-desc-eng-african-american",
+      "text": "The patient is [[ETHNICITY:African American]], 54, new to the clinic."
+    },
+    {
+      "id": "eth-x-desc-eng-caucasian-guest",
+      "text": "Our guest is [[ETHNICITY:Caucasian]] and allergic to sun."
+    },
+    { "id": "eth-x-desc-eng-husband-asian", "text": "my husband is [[ETHNICITY:Asian]]" },
+    {
+      "id": "eth-x-desc-eng-latina-wife",
+      "text": "My wife is [[ETHNICITY:Latina]], she prefers a Spanish-speaking agent."
+    },
+    {
+      "id": "eth-x-desc-eng-roma-neighbor",
+      "text": "Our tenant is [[ETHNICITY:Roma]] and asked about long stays."
+    },
+    {
+      "id": "eth-x-desc-eng-native-american",
+      "text": "The applicant is [[ETHNICITY:Native American]]."
+    },
+    {
+      "id": "eth-x-desc-eng-pacific-islander",
+      "text": "The student is a [[ETHNICITY:Pacific Islander]], please note for the scholarship form."
+    },
+    { "id": "eth-x-desc-eng-latino-employee", "text": "The new employee is [[ETHNICITY:Latino]]." },
+    { "id": "eth-x-desc-thai-latino", "text": "พนักงานคนใหม่เป็น[[ETHNICITY:ชาวฮิสแปนิก]]ครับ" },
+    { "id": "eth-x-desc-han-chinese", "text": "ภรรยาผมเป็น[[ETHNICITY:ชาวฮั่น]]ครับ มาจากเมืองจีน" },
+    {
+      "id": "eth-x-desc-typo-chuesai",
+      "text": "แม่ผมมี[[ETHNICITY:เชื้อสายม้ง]]นะครับ ช่วยบันทึกไว้ในระบบให้ด้วย"
+    },
+    { "id": "eth-x-desc-half-thai-spaced", "text": "น้องเป็น[[ETHNICITY:ลูกครึ่ง ไทย-จีน]]ค่ะ" },
+    { "id": "eth-x-desc-descent-glued", "text": "ผมเป็นคนไทย[[ETHNICITY:เชื้อสายจีน]]ครับผม555" },
+    {
+      "id": "eth-x-desc-descent-two-paren",
+      "text": "คุณย่า (คนไทย[[ETHNICITY:เชื้อสายจีน]]) กับคุณตา (คนไทย[[ETHNICITY:เชื้อสายลาว]])"
+    },
+    {
+      "id": "eth-x-desc-eng-biracial-form",
+      "text": "Race: [[ETHNICITY:Black]] / [[ETHNICITY:White]] (mixed)"
+    },
+    {
+      "id": "eth-x-desc-decoy-news-chinese-thais",
+      "text": "สำนักข่าวรายงานว่า[[~ETHNICITY:คนไทยเชื้อสายจีน]]ในภูเก็ตเตรียมจัดงานกินเจ"
+    },
+    {
+      "id": "eth-x-desc-decoy-english-news-descent",
+      "text": "Many Thais [[~ETHNICITY:of Chinese descent]] celebrate Chinese New Year in Yaowarat."
+    },
+    {
+      "id": "eth-x-desc-decoy-research-title",
+      "text": "งานวิจัยเรื่อง[[~ETHNICITY:ชาวไทยเชื้อสายมอญ]]กับการค้าในปากเกร็ด"
+    },
+    { "id": "eth-x-desc-decoy-room-style", "text": "ห้องพักสไตล์ไทย-จีน ราคา 1,200 บาท" },
+    { "id": "eth-x-desc-decoy-half-half-tea", "text": "ขอชาเย็น half sweet ค่ะ" },
+    {
+      "id": "eth-x-desc-decoy-bakery",
+      "text": "ซาลาเปา[[~ETHNICITY:ครึ่งไทยครึ่งจีน]]หมดแล้วค่ะ พรุ่งนี้ทำใหม่"
+    },
+    { "id": "eth-x-desc-decoy-skin-product", "text": "ครีมสำหรับผิวคล้ำ ลดรอยดำ 2 หลอด 590 บาท" },
+    { "id": "eth-x-desc-decoy-looks-indian", "text": "คุณหมอหน้าคมเหมือนคนอินเดียเลยค่ะ" },
+    { "id": "eth-x-desc-decoy-sunburn-customer", "text": "ลูกค้าผิวคล้ำจากแดด ผมเป็นผื่นนิดหน่อยครับ" },
+    {
+      "id": "eth-x-desc-decoy-eng-black-friday",
+      "text": "Black Friday sale starts Thursday, white shirts 2 for 500."
+    },
+    {
+      "id": "eth-x-desc-decoy-eng-asian-food",
+      "text": "Do you have any Asian food or Black coffee on the menu?"
+    },
+    {
+      "id": "eth-x-desc-decoy-eng-white-rice",
+      "text": "My wife is allergic to nothing, she just wants white rice."
+    },
+    {
+      "id": "eth-x-desc-decoy-eng-black-car",
+      "text": "My husband's car is black, he wants it washed by Friday."
+    },
+    {
+      "id": "eth-x-desc-decoy-eng-nationality",
+      "text": "My husband is Chinese and my wife is Japanese."
+    }
+  ]
+}

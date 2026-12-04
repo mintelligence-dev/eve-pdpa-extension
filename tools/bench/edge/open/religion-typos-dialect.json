@@ -43,10 +43,13 @@
     },
     {
       "id": "rel-malay-pen-khon-malayu-ethnic",
-      "text": "ผมเป็นคนมลายูครับ",
+      "text": "ผมเป็นคน[[ETHNICITY:มลายู]]ครับ",
       "note": "ethnicity, not religion"
     },
-    { "id": "rel-malay-pen-khon-malayu-islam", "text": "ผมเป็นคนมลายู นับถือ[[RELIGION:อิสลาม]]ครับ" },
+    {
+      "id": "rel-malay-pen-khon-malayu-islam",
+      "text": "ผมเป็นคน[[ETHNICITY:มลายู]] นับถือ[[RELIGION:อิสลาม]]ครับ"
+    },
     { "id": "rel-informal-khao-muslim", "text": "เค้าเป็น[[RELIGION:มุสลิม]]อ่ะ" },
     { "id": "rel-informal-pa-christ", "text": "ป๊าเป็น[[RELIGION:คริสต์]]นะ" },
     { "id": "rel-informal-mami-phut", "text": "หม่ามี้เป็น[[RELIGION:พุทธ]]จ้า" },

@@ -1,0 +1,176 @@
+{
+  "cases": [
+    {
+      "id": "eth-dec-customer-chinese-tour",
+      "text": "ลูกค้าคนจีนจองทัวร์ภูเก็ต 3 วัน 2 คืนค่ะ",
+      "note": "README example: nationality"
+    },
+    { "id": "eth-dec-tourist-japan", "text": "นักท่องเที่ยวญี่ปุ่นกลุ่มใหญ่จะมาถึงพรุ่งนี้เช้าค่ะ" },
+    { "id": "eth-dec-tourist-korea", "text": "แขกชาวเกาหลีขอเลื่อนเช็คอินเป็นบ่ายสองค่ะ" },
+    { "id": "eth-dec-guest-chinese-room", "text": "ห้อง 410 เป็นลูกค้าชาวจีนค่ะ ขอชาจีนเพิ่ม" },
+    {
+      "id": "eth-dec-lao-self",
+      "text": "ผมเป็นคนลาวครับ",
+      "note": "README: not read, words do not say which is meant"
+    },
+    { "id": "eth-dec-lao-wife", "text": "ภรรยาเป็นคนลาวค่ะ" },
+    { "id": "eth-dec-burmese-staff", "text": "พนักงานเป็นคนพม่าค่ะ มีใบอนุญาตทำงานแล้ว" },
+    { "id": "eth-dec-vietnam-friend", "text": "เพื่อนผมเป็นคนเวียดนามครับ มาเที่ยวกรุงเทพ" },
+    {
+      "id": "eth-dec-japanese-guest-en",
+      "text": "The guest in room 12 is Japanese and speaks little English"
+    },
+    { "id": "eth-dec-american-en", "text": "My husband is American and works in Bangkok" },
+    { "id": "eth-dec-nat-lao-en", "text": "Nationality: Lao" },
+    { "id": "eth-dec-nat-field-th", "text": "สัญชาติ: จีน" },
+    {
+      "id": "eth-dec-nat-field-json",
+      "text": "{\"nationality\":\"Chinese\",\"visa\":\"tourist\"}"
+    },
+    { "id": "eth-dec-nat-multi-line", "text": "ชื่อประเทศ: ญี่ปุ่น สัญชาติ: ญี่ปุ่น" },
+    {
+      "id": "eth-dec-product-hmong-cloth",
+      "text": "ผ้าปักม้งลายดอกไม้ ผืนละ 450 บาทค่ะ",
+      "note": "README example"
+    },
+    { "id": "eth-dec-product-hmong-bag", "text": "กระเป๋าม้งปักมือ สีแดง สนใจไหมคะ" },
+    { "id": "eth-dec-product-karen-shirt", "text": "เสื้อทอกะเหรี่ยงมีไซส์ M กับ L ค่ะ" },
+    { "id": "eth-dec-product-karen-scarf", "text": "ผ้าพันคอทอมือกะเหรี่ยง สต็อกมี 12 ผืน" },
+    { "id": "eth-dec-product-akha-coffee", "text": "กาแฟอาข่าอามา คั่วกลาง ถุงละ 250 กรัมค่ะ" },
+    { "id": "eth-dec-product-lahu-weave", "text": "ย่ามลาหู่ทอมือส่งทั่วประเทศค่ะ" },
+    { "id": "eth-dec-product-lisu-silver", "text": "เครื่องเงินลีซูชุดนี้ลดราคาพิเศษค่ะ" },
+    {
+      "id": "eth-dec-place-karen-village",
+      "text": "หมู่บ้านกะเหรี่ยงคอยาว เปิดให้เข้าชมทุกวันค่ะ",
+      "note": "README example"
+    },
+    { "id": "eth-dec-place-hmong-village", "text": "จะไปเที่ยวหมู่บ้านม้งดอยปุยกันวันเสาร์ค่ะ" },
+    { "id": "eth-dec-place-akha-village", "text": "ที่พักโฮมสเตย์ในหมู่บ้านอาข่า ราคาคืนละ 600 บาทค่ะ" },
+    { "id": "eth-dec-place-mon-bridge", "text": "สะพานมอญที่สังขละบุรีเปิดกี่โมงคะ" },
+    { "id": "eth-dec-place-chinatown", "text": "เยาวราชคือไชน่าทาวน์ของกรุงเทพค่ะ" },
+    { "id": "eth-dec-place-tai-yai-museum", "text": "พิพิธภัณฑ์ไทใหญ่ที่แม่ฮ่องสอนอยู่ใกล้ตลาดค่ะ" },
+    { "id": "eth-dec-lang-mon", "text": "ภาษามอญเขียนต่างจากภาษาไทยมากค่ะ", "note": "README example" },
+    { "id": "eth-dec-lang-hmong-course", "text": "คอร์สเรียนภาษาม้งเริ่มเดือนหน้าค่ะ" },
+    { "id": "eth-dec-lang-karen-interp", "text": "โรงพยาบาลมีล่ามภาษากะเหรี่ยงให้บริการค่ะ" },
+    { "id": "eth-dec-lang-malay-learn", "text": "อยากเรียนภาษามลายูเพื่อไปทำงานที่ยะลาค่ะ" },
+    { "id": "eth-dec-lang-chinese-class", "text": "สมัครเรียนภาษาจีนวันเสาร์ได้ไหมคะ" },
+    {
+      "id": "eth-dec-food-asian-en",
+      "text": "We serve Asian food and Hispanic desserts until 10 pm",
+      "note": "README example: Asian food"
+    },
+    { "id": "eth-dec-food-shan", "text": "ข้าวซอยไทใหญ่ชามละ 60 บาทค่ะ" },
+    { "id": "eth-dec-food-chinese", "text": "ร้านนี้ขายอาหารจีนและติ่มซำค่ะ" },
+    { "id": "eth-dec-food-malay", "text": "ข้าวยำและโรตีมลายูอร่อยมากค่ะ" },
+    { "id": "eth-dec-food-mon", "text": "ขนมจีนซาวน้ำแบบมอญขายหมดแล้วค่ะ" },
+    { "id": "eth-dec-festival-chinese-ny", "text": "ตรุษจีนปีนี้ร้านปิด 3 วันนะคะ" },
+    { "id": "eth-dec-festival-hmong-ny", "text": "งานปีใหม่ม้งที่เชียงใหม่จัดวันที่ 15 ค่ะ" },
+    { "id": "eth-dec-festival-karen", "text": "งานกินข้าวใหม่ของกะเหรี่ยงปีนี้คนเยอะมากค่ะ" },
+    { "id": "eth-dec-festival-songkran-mon", "text": "สงกรานต์มอญที่พระประแดงเริ่มบ่ายนี้ค่ะ" },
+    {
+      "id": "eth-dec-news-moken",
+      "text": "ชาวมอแกนกว่า 200 คนอาศัยอยู่บนเกาะสุรินทร์ รายงานข่าวระบุ",
+      "note": "README example: news"
+    },
+    { "id": "eth-dec-news-hmong-history", "text": "ชาวม้งอพยพเข้าสู่ประเทศไทยหลังสงครามอินโดจีน" },
+    { "id": "eth-dec-news-karen-border", "text": "ชาวกะเหรี่ยงหลายพันคนหนีภัยสู้รบมาที่ชายแดนตาก" },
+    { "id": "eth-dec-news-mon-history", "text": "ชาวมอญสร้างอาณาจักรหริภุญชัยในอดีต" },
+    {
+      "id": "eth-dec-news-en",
+      "text": "The Hmong people migrated to Laos and Thailand in the 19th century"
+    },
+    {
+      "id": "eth-dec-news-en-asian-market",
+      "text": "Asian markets fell on Monday as investors waited for new data"
+    },
+    {
+      "id": "eth-dec-news-black-friday",
+      "text": "Black Friday sale starts tomorrow, up to 70% off"
+    },
+    { "id": "eth-dec-black-shirt", "text": "เสื้อยืดสีดำ ไซส์ L ขอ 2 ตัวค่ะ" },
+    { "id": "eth-dec-black-shirt-en", "text": "I want the black shirt in size M" },
+    { "id": "eth-dec-white-rice", "text": "ข้าวขาวหอมมะลิ 5 กิโล ส่งฟรีค่ะ" },
+    {
+      "id": "eth-dec-dog-luk-khrueng",
+      "text": "น้องหมาเป็นลูกครึ่งชิวาว่าค่ะ ขออาบน้ำตัดขน",
+      "note": "animal"
+    },
+    { "id": "eth-dec-cat-luk-khrueng", "text": "แมวของเราเป็นลูกครึ่งเปอร์เซียครับ" },
+    { "id": "eth-dec-dog-mixed-en", "text": "My dog is half poodle and half Pomeranian" },
+    { "id": "eth-dec-cow-breed", "text": "วัวพันธุ์ลูกผสมบราห์มันตัวนี้ขายได้เท่าไรคะ" },
+    {
+      "id": "eth-dec-slur-1",
+      "text": "ไอ้พวกแขกมาทำให้ราคาตกหมด",
+      "note": "slur: says what speaker thinks, README says not read"
+    },
+    { "id": "eth-dec-slur-2", "text": "ทำไมต้องจ้างไอ้พวกกะหร่างด้วย" },
+    {
+      "id": "eth-dec-slur-en",
+      "text": "stop whining like a gypsy and pay the bill",
+      "note": "slur / idiom"
+    },
+    { "id": "eth-dec-idiom-chinese-whisper", "text": "ข่าวนี้เป็นเรื่องจีนกระซิบ ฟังแล้วอย่าเชื่อนะคะ" },
+    { "id": "eth-dec-idiom-en", "text": "That is all Greek to me, can you explain again?" },
+    { "id": "eth-dec-idiom-en-2", "text": "Let's go Dutch on the bill" },
+    {
+      "id": "eth-dec-idiom-chinese-en",
+      "text": "This contract is full of Chinese walls and legal jargon"
+    },
+    { "id": "eth-dec-word-inside-karenin", "text": "ได้รับยาแก้ปวดแล้วค่ะ" },
+    { "id": "eth-dec-word-inside-mongkon", "text": "พิธีมงคลสมรสจัดวันเสาร์ที่ 12 ค่ะ" },
+    { "id": "eth-dec-word-inside-mon", "text": "ขอสั่งขนมปังมอนเทนกับมอร์นิ่งโทสต์ 2 ที่ค่ะ" },
+    { "id": "eth-dec-word-inside-hmong", "text": "ร้านขายมงกุฎเจ้าสาวอยู่ชั้น 2 ค่ะ" },
+    { "id": "eth-dec-word-inside-lisu", "text": "ขอซื้อลิสต์ราคาสินค้าทั้งหมดค่ะ" },
+    { "id": "eth-dec-word-inside-lahu", "text": "ข้าวหลามและหู่อื่นๆ ขอดูเมนูค่ะ" },
+    { "id": "eth-dec-name-karen-en", "text": "Karen from accounting called about the invoice" },
+    {
+      "id": "eth-dec-name-karen-en-2",
+      "text": "Please forward this to Karen and Mark before Friday"
+    },
+    { "id": "eth-dec-name-karen-brand", "text": "ลูกค้าที่สั่งชื่อ Karen Millen ยังไม่ได้ชำระเงินค่ะ" },
+    { "id": "eth-dec-name-mon-nick", "text": "น้องมอนส่งรูปมาให้ดูแล้วค่ะ" },
+    { "id": "eth-dec-name-hmong-in-brand", "text": "ร้านมังกรทองสาขารังสิตปิดปรับปรุงค่ะ" },
+    {
+      "id": "eth-dec-name-looks-chinese",
+      "text": "ลูกค้าแซ่ลิ้มสั่งชาอู่หลงมา 3 กล่องค่ะ",
+      "note": "a clan name hints at origin, README says not read"
+    },
+    { "id": "eth-dec-look-flat-nose", "text": "เขาหน้าตาเหมือนคนจีนมากเลยค่ะ" },
+    { "id": "eth-dec-look-tanned", "text": "ผิวดำแดดเพราะไปทะเลมา" },
+    { "id": "eth-dec-skin-product", "text": "ครีมแก้ผิวดำคล้ำจากแดด ลดราคา 20% ค่ะ" },
+    { "id": "eth-dec-skin-black-coffee", "text": "กาแฟดำไม่ใส่น้ำตาลแก้วละ 55 บาทค่ะ" },
+    { "id": "eth-dec-skin-white-whitening", "text": "เซรั่มผิวขาวใสเห็นผลใน 7 วันค่ะ" },
+    {
+      "id": "eth-dec-hispanic-store",
+      "text": "Hispanic Heritage Month promotion is on until October 15"
+    },
+    { "id": "eth-dec-asian-pacific", "text": "Asia Pacific region team meeting moved to Thursday" },
+    { "id": "eth-dec-asian-games", "text": "ตั๋วเอเชียนเกมส์ขายหมดแล้วหรือยังคะ" },
+    { "id": "eth-dec-chinese-medicine", "text": "คลินิกแพทย์แผนจีนเปิดทุกวันเสาร์ค่ะ" },
+    { "id": "eth-dec-chinese-new-year-en", "text": "Our office is closed for Chinese New Year" },
+    { "id": "eth-dec-thai-food-en", "text": "Do you have Thai food and Chinese food on the menu?" },
+    {
+      "id": "eth-dec-tour-hilltribe-trek",
+      "text": "แพ็กเกจเทรคกิ้งเยี่ยมชาวเขา 2 วัน 1 คืนราคา 2,500 บาทค่ะ",
+      "note": "tour product, no particular person"
+    },
+    { "id": "eth-dec-school-hilltribe-fund", "text": "ขอรับบริจาคเสื้อกันหนาวให้เด็กนักเรียนชาวเขาบนดอยค่ะ" },
+    { "id": "eth-dec-project-hilltribe", "text": "โครงการพัฒนาชาวเขาของมูลนิธิเปิดรับอาสาสมัครค่ะ" },
+    { "id": "eth-dec-general-statement", "text": "คนม้งส่วนใหญ่อาศัยอยู่บนที่สูงทางภาคเหนือ" },
+    {
+      "id": "eth-dec-general-statement-karen",
+      "text": "กะเหรี่ยงเป็นกลุ่มชาติพันธุ์ที่ใหญ่ที่สุดในกลุ่มชาวเขาของไทย"
+    },
+    {
+      "id": "eth-dec-general-statement-en",
+      "text": "Chinese people celebrate Lunar New Year with their families"
+    },
+    {
+      "id": "eth-dec-recruiting-no-person",
+      "text": "รับสมัครพนักงานล่ามภาษาม้ง ภาษากะเหรี่ยง เงินเดือน 15,000 บาท"
+    },
+    { "id": "eth-dec-order-note", "text": "ส่งสินค้าไปหมู่บ้านลาหู่ ตำบลเทอดไทย ใส่ซองกันน้ำด้วยนะคะ" },
+    { "id": "eth-dec-hmong-restaurant", "text": "ร้านอาหารม้งดอยสุเทพมีเมนูผักกูดผัดไข่ค่ะ" },
+    { "id": "eth-dec-shan-temple", "text": "วัดไทใหญ่ในเชียงใหม่สวยมากเลยค่ะ" }
+  ]
+}

@@ -63,7 +63,7 @@
     { "id": "rel-neg-school-islamic-boarding", "text": "โรงเรียนสอนศาสนาอิสลามรับสมัครนักเรียนใหม่ค่ะ" },
     { "id": "rel-neg-teaching-monk-title", "text": "นักบวชในศาสนาพุทธเรียกว่าพระภิกษุ" },
     { "id": "rel-neg-teaching-five-precepts", "text": "ศีล 5 ประกอบด้วยอะไรบ้างคะ" },
-    { "id": "rel-neg-ethnic-chinese-thai", "text": "ผมเป็นคนไทยเชื้อสายจีนครับ" },
+    { "id": "rel-neg-ethnic-chinese-thai", "text": "ผมเป็นคนไทย[[ETHNICITY:เชื้อสายจีน]]ครับ" },
     { "id": "rel-neg-regional-southerner", "text": "ผมเป็นคนใต้ครับ" },
     { "id": "rel-neg-job-nurse", "text": "แม่เป็นพยาบาลค่ะ" },
     {

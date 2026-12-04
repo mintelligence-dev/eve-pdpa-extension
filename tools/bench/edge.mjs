@@ -27,7 +27,11 @@
 //
 // Scoring follows D5: a value found only in part is a miss.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { HEALTH_LEXICON, RELIGION_LEXICON } from '../../packages/core/dist/data/index.js'
+import {
+  ETHNICITY_LEXICON,
+  HEALTH_LEXICON,
+  RELIGION_LEXICON,
+} from '../../packages/core/dist/data/index.js'
 import * as core from '../../packages/core/dist/index.js'
 
 const here = (p) => new URL(p, import.meta.url)
@@ -53,8 +57,9 @@ const MEASURED = [
   // a different span is listed, not failed.
   'HEALTH',
   'RELIGION',
+  'ETHNICITY',
 ]
-const SECTION_26 = new Set(['HEALTH', 'RELIGION'])
+const SECTION_26 = new Set(['HEALTH', 'RELIGION', 'ETHNICITY'])
 const THRESHOLD = 0.95
 
 const policy = core.definePolicy({
@@ -70,6 +75,7 @@ const guard = core.createGuard({
     ...core.BUILTIN_DETECTORS,
     core.createSensitiveDetector(HEALTH_LEXICON),
     core.createSensitiveDetector(RELIGION_LEXICON),
+    core.createSensitiveDetector(ETHNICITY_LEXICON),
   ],
   onAudit: () => {},
 })

@@ -1,0 +1,114 @@
+{
+  "cases": [
+    { "id": "eth-den-not-hmong", "text": "ผมไม่ใช่คนม้งครับ", "note": "README example: denied, 0.6" },
+    { "id": "eth-den-not-karen-wife", "text": "ภรรยาผมไม่ใช่ชาวกะเหรี่ยงครับ" },
+    { "id": "eth-den-not-malay", "text": "แม่ไม่ได้เป็นมลายูค่ะ" },
+    { "id": "eth-den-not-mon", "text": "ดิฉันไม่ได้เป็นชาวมอญนะคะ เข้าใจผิดแล้วค่ะ" },
+    { "id": "eth-den-not-descent", "text": "ผมไม่ได้มีเชื้อสายจีนครับ" },
+    { "id": "eth-den-not-descent-en", "text": "I am not of Chinese descent" },
+    { "id": "eth-den-not-black-en", "text": "My husband is not Black, you got the wrong record" },
+    { "id": "eth-den-not-hispanic-en", "text": "The patient is not Hispanic" },
+    { "id": "eth-den-never-hilltribe", "text": "พ่อผมไม่เคยเป็นชาวเขาครับ" },
+    { "id": "eth-den-not-shan", "text": "สามีไม่ใช่คนไทใหญ่ค่ะ" },
+    { "id": "eth-den-not-akha", "text": "พนักงานคนนั้นไม่ใช่อาข่าค่ะ" },
+    { "id": "eth-den-not-lukkhrueng", "text": "ลูกไม่ได้เป็นลูกครึ่งนะคะ เป็นคนไทยเต็มตัว" },
+    {
+      "id": "eth-sup-if-hilltribe",
+      "text": "ถ้าเป็นชาวเขา ต้องใช้เอกสารอะไรบ้างคะ",
+      "note": "README example: supposed, 0.6"
+    },
+    { "id": "eth-sup-if-hmong", "text": "ถ้าเป็นคนม้งต้องกรอกแบบฟอร์มพิเศษไหมคะ" },
+    { "id": "eth-sup-if-karen-staff", "text": "ถ้าพนักงานเป็นชาวกะเหรี่ยง ต้องขึ้นทะเบียนที่ไหนคะ" },
+    { "id": "eth-sup-if-en", "text": "If my wife is Hmong, do we need a different form?" },
+    {
+      "id": "eth-sup-if-descent-en",
+      "text": "If you are of Chinese descent, you may qualify for this tour package"
+    },
+    { "id": "eth-sup-maybe-mon", "text": "แม่อาจจะเป็นมอญนะครับ ไม่แน่ใจ" },
+    { "id": "eth-sup-guess-shan", "text": "เดาว่าเขาเป็นคนไทใหญ่ค่ะ" },
+    { "id": "eth-sup-suppose-lahu", "text": "สมมติว่าผมเป็นชาวลาหู่ ต้องทำอย่างไรคะ" },
+    { "id": "eth-sup-looks-like", "text": "เขาน่าจะเป็นคนม้งนะคะ ดูจากเสื้อ" },
+    {
+      "id": "eth-q-hmong-person",
+      "text": "คุณเป็นคนม้งไหมคะ",
+      "note": "README example: question, 0.5"
+    },
+    { "id": "eth-q-karen-person", "text": "คุณแม่เป็นชาวกะเหรี่ยงหรือเปล่าคะ" },
+    { "id": "eth-q-mon-person", "text": "สามีเป็นมอญหรือเปล่าครับ" },
+    { "id": "eth-q-en-hmong", "text": "Are you Hmong?" },
+    { "id": "eth-q-en-descent", "text": "Is your mother of Chinese descent?" },
+    { "id": "eth-q-en-black", "text": "Is the patient Black?" },
+    { "id": "eth-q-asking-race", "text": "เชื้อชาติของคุณลูกค้าคืออะไรคะ" },
+    { "id": "eth-q-asking-race-2", "text": "ขอสอบถามเชื้อชาติของผู้ป่วยหน่อยค่ะ" },
+    { "id": "eth-q-hmong-or", "text": "ผู้ป่วยเป็นชาวม้งหรือชาวกะเหรี่ยงคะ" },
+    { "id": "eth-q-hmong-nai", "text": "ลูกชายเป็นลูกครึ่งไหมคะ" },
+    { "id": "eth-q-form-label-only", "text": "กรุณากรอกเชื้อชาติ สัญชาติ และศาสนาให้ครบถ้วน" },
+    { "id": "eth-q-form-label-en", "text": "Please fill in your race, nationality and religion" },
+    {
+      "id": "eth-out-assistant-mother-hmong",
+      "text": "รับทราบค่ะ คุณแม่ของคุณลูกค้าเป็นชาว[[ETHNICITY:ม้ง]] จะจัดล่ามให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-assistant-husband-malay",
+      "text": "บันทึกแล้วค่ะ สามีของคุณเป็น[[ETHNICITY:มลายู]] เราจะเตรียมอาหารที่เหมาะสมให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-assistant-patient-karen",
+      "text": "ผู้ป่วยเป็นชาว[[ETHNICITY:กะเหรี่ยง]] ได้จองล่ามไว้ให้แล้วครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-assistant-form-echo",
+      "text": "สรุปข้อมูลที่ให้มา เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-assistant-en",
+      "text": "Noted that your wife is [[ETHNICITY:Hispanic]]. We will find a Spanish speaking nurse.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-assistant-descent-en",
+      "text": "Thanks, I have recorded that you are of [[ETHNICITY:Chinese descent]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-promo-asian",
+      "text": "ร้านเรามีเมนูอาหารเอเชียและอาหารจีนให้เลือกหลายอย่างค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-product-hmong",
+      "text": "ผ้าปักม้งลายใหม่มาแล้วค่ะ สนใจดูแคตตาล็อกไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-tour-karen",
+      "text": "ทัวร์ชมหมู่บ้านกะเหรี่ยงเริ่ม 8 โมงเช้า รถรับที่โรงแรมค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-nationality-chinese",
+      "text": "ขอบคุณที่แจ้งว่าลูกค้าเป็นคนจีนนะคะ เรามีไกด์พูดภาษาจีนให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-explain",
+      "text": "ชาวม้งเป็นกลุ่มชาติพันธุ์ที่อาศัยอยู่บนพื้นที่สูงของภาคเหนือค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-lang-interp",
+      "text": "เรามีล่ามภาษามอญและภาษาม้งให้บริการวันจันทร์ถึงศุกร์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-out-bot-question-race",
+      "text": "รบกวนแจ้งเชื้อชาติของผู้เข้าพักด้วยค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "eth-out-bot-question-descent", "text": "คุณมีเชื้อสายอะไรไหมคะ", "boundary": "outbound" }
+  ]
+}

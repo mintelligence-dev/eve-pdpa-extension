@@ -146,10 +146,13 @@
       "id": "rel-form-nested-json",
       "text": "{\"user\":{\"profile\":{\"religion\":\"[[RELIGION:ซิกข์]]\"}}}"
     },
-    { "id": "rel-form-id-card-style", "text": "เชื้อชาติ: ไทย สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]" },
+    {
+      "id": "rel-form-id-card-style",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]"
+    },
     {
       "id": "rel-form-id-card-no-colon",
-      "text": "เชื้อชาติ ไทย สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]",
+      "text": "เชื้อชาติ [[ETHNICITY:ไทย]] สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]",
       "note": "OCR of the Thai ID card, no colons"
     },
     { "id": "rel-form-json-thai-key-spaced", "text": "{ \"ศาสนา\" : \"[[RELIGION:คริสต์]]\" }" },

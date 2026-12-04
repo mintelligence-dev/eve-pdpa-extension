@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "id": "eth-ans-thai-ka",
+      "text": "[[ETHNICITY:ไทย]]ค่ะ",
+      "context": "เชื้อชาติอะไรคะ",
+      "note": "README: answer to เชื้อชาติอะไรคะ"
+    },
+    { "id": "eth-ans-thai-krub", "text": "[[ETHNICITY:ไทย]]ครับ", "context": "เชื้อชาติอะไรครับ" },
+    {
+      "id": "eth-ans-chinese-krub",
+      "text": "[[ETHNICITY:จีน]]ครับ",
+      "context": "มีเชื้อสายอะไรครับ",
+      "note": "README example"
+    },
+    { "id": "eth-ans-chinese-ka", "text": "[[ETHNICITY:จีน]]ค่ะ", "context": "เชื้อชาติอะไรคะ" },
+    { "id": "eth-ans-hmong-bare", "text": "[[ETHNICITY:ม้ง]]", "context": "เชื้อชาติอะไรคะ" },
+    { "id": "eth-ans-hmong-ka", "text": "[[ETHNICITY:ม้ง]]ค่ะ", "context": "ขอทราบเชื้อชาติด้วยค่ะ" },
+    {
+      "id": "eth-ans-karen-in-sentence",
+      "text": "เป็น[[ETHNICITY:กะเหรี่ยง]]ค่ะ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth-ans-chao-karen",
+      "text": "ชาว[[ETHNICITY:กะเหรี่ยง]]ครับ",
+      "context": "เชื้อชาติอะไรครับ"
+    },
+    { "id": "eth-ans-malay", "text": "[[ETHNICITY:มลายู]]ครับ", "context": "เชื้อชาติ?" },
+    { "id": "eth-ans-mon", "text": "[[ETHNICITY:มอญ]]ค่ะ", "context": "คุณแม่เชื้อชาติอะไรคะ" },
+    { "id": "eth-ans-shan", "text": "[[ETHNICITY:ไทใหญ่]]ค่ะ", "context": "สามีเชื้อชาติอะไรคะ" },
+    {
+      "id": "eth-ans-two-people",
+      "text": "ผม[[ETHNICITY:ไทย]] ภรรยา[[ETHNICITY:จีน]]ครับ",
+      "context": "เชื้อชาติอะไรครับ",
+      "note": "wife's nationality could be read either way; answer to a race question"
+    },
+    {
+      "id": "eth-ans-thai-mix-religion",
+      "text": "[[ETHNICITY:ไทย]] ศาสนา[[RELIGION:พุทธ]]ค่ะ",
+      "context": "เชื้อชาติและศาสนาอะไรคะ"
+    },
+    { "id": "eth-ans-en-race", "text": "[[ETHNICITY:Asian]]", "context": "What is your race?" },
+    {
+      "id": "eth-ans-en-ethnicity",
+      "text": "[[ETHNICITY:Hmong]]",
+      "context": "What is your ethnicity?"
+    },
+    {
+      "id": "eth-ans-en-ethnic-origin",
+      "text": "I am [[ETHNICITY:Black]]",
+      "context": "Could you tell us your ethnic origin?"
+    },
+    {
+      "id": "eth-ans-en-hispanic",
+      "text": "[[ETHNICITY:Hispanic]], thanks",
+      "context": "What is your ethnicity?"
+    },
+    { "id": "eth-ans-en-thai", "text": "[[ETHNICITY:Thai]]", "context": "What is your race?" },
+    { "id": "eth-ans-en-half", "text": "[[ETHNICITY:Half Thai]]", "context": "Ethnicity?" },
+    { "id": "eth-ans-chao-khao", "text": "[[ETHNICITY:ชาวเขา]]ค่ะ", "context": "เชื้อชาติอะไรคะ" },
+    {
+      "id": "eth-ans-ethnic-descent",
+      "text": "[[ETHNICITY:เชื้อสายจีน]]ค่ะ",
+      "context": "มีเชื้อสายอะไรคะ"
+    },
+    { "id": "eth-ans-lukkhrueng", "text": "[[ETHNICITY:ลูกครึ่ง]]ค่ะ", "context": "เชื้อชาติอะไรคะ" },
+    {
+      "id": "eth-ans-lukkhrueng-dash",
+      "text": "[[ETHNICITY:ลูกครึ่งไทย-อังกฤษ]]ครับ",
+      "context": "เชื้อชาติอะไรครับ"
+    },
+    {
+      "id": "eth-ans-nationality-question",
+      "text": "ไทยค่ะ",
+      "context": "สัญชาติอะไรคะ",
+      "note": "answers a nationality question, not ethnicity"
+    },
+    { "id": "eth-ans-nationality-chinese", "text": "จีนค่ะ", "context": "สัญชาติอะไรคะ" },
+    { "id": "eth-ans-nationality-lao-en", "text": "Lao", "context": "What is your nationality?" },
+    { "id": "eth-ans-country-question", "text": "ญี่ปุ่นครับ", "context": "มาจากประเทศอะไรครับ" },
+    { "id": "eth-ans-language-question", "text": "ภาษามอญครับ", "context": "พูดภาษาอะไรได้บ้างครับ" },
+    {
+      "id": "eth-ans-religion-question",
+      "text": "[[RELIGION:พุทธ]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ"
+    },
+    {
+      "id": "eth-ans-name-question",
+      "text": "ม้งค่ะ",
+      "context": "ผ้าที่ชอบเป็นลายอะไรคะ",
+      "note": "answer about a product pattern, unrelated question"
+    },
+    { "id": "eth-ans-food-question", "text": "ข้าวซอยไทใหญ่ค่ะ", "context": "อยากทานอะไรคะ" },
+    {
+      "id": "eth-ans-outbound-question-thai",
+      "text": "รบกวนแจ้งเชื้อชาติของผู้เข้าพักด้วยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-ans-reply-after-two-questions",
+      "text": "[[ETHNICITY:ไทย]] [[RELIGION:พุทธ]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติและศาสนาค่ะ"
+    },
+    {
+      "id": "eth-ans-reply-with-reason",
+      "text": "[[ETHNICITY:ม้ง]]ค่ะ เลยขอล่ามด้วย",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth-ans-reply-mixed-with-number",
+      "text": "[[ETHNICITY:ไทใหญ่]]ค่ะ มาจาก 2 หมู่บ้าน",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth-ans-ask-descent-en",
+      "text": "[[ETHNICITY:Chinese]]",
+      "context": "Do you have any ethnic descent we should note?"
+    },
+    {
+      "id": "eth-ans-yes-no",
+      "text": "ไม่มีค่ะ",
+      "context": "มีเชื้อสายต่างชาติไหมคะ",
+      "note": "no descent, nothing to hide"
+    },
+    { "id": "eth-ans-colloquial-akha", "text": "[[ETHNICITY:อาข่า]]จ้ะ", "context": "เชื้อชาติอะไรจ๊ะ" },
+    { "id": "eth-ans-tour-thai", "text": "[[ETHNICITY:ไทย]]ค่ะ", "context": "กรุณาระบุเชื้อชาติ" }
+  ]
+}
