@@ -24,7 +24,12 @@ import {
   type PolicyInput,
   type TokenStore,
 } from '@eve-pdpa-extension/core'
-import { ETHNICITY_LEXICON, HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
+import {
+  DISABILITY_LEXICON,
+  ETHNICITY_LEXICON,
+  HEALTH_LEXICON,
+  RELIGION_LEXICON,
+} from '@eve-pdpa-extension/core/data'
 import type { LanguageModel } from 'ai'
 import type { ToolDefinition } from 'eve/tools'
 import { type GuardableChannel, withPdpaGuard } from './channel.js'
@@ -216,7 +221,7 @@ export function createPdpa(options: CreatePdpaOptions): Pdpa {
     onAudit: options.onAudit ?? auditToStdout,
     // Health data (PDPA section 26) is read too: an agent runs on a server,
     // where the word list's size costs nothing.
-    dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON],
+    dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON, DISABILITY_LEXICON],
   })
   const sessionKey = session.value
   const purposes = new Set(
