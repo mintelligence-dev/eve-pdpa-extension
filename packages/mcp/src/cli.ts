@@ -8,7 +8,12 @@ import {
   type GuardOptions,
   parsePolicy,
 } from '@eve-pdpa-extension/core'
-import { ETHNICITY_LEXICON, HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
+import {
+  DISABILITY_LEXICON,
+  ETHNICITY_LEXICON,
+  HEALTH_LEXICON,
+  RELIGION_LEXICON,
+} from '@eve-pdpa-extension/core/data'
 import { defaultPolicy, policyProblem } from './policy.js'
 
 /** A new audit file is readable by its owner only. */
@@ -125,8 +130,8 @@ export function prepare(args: readonly string[], io: CliIo): Prepared {
       policy,
       onAudit,
       onError,
-      // Section 26 data (health, religion, ethnicity) is read too: a server has room for the word list.
-      dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON],
+      // Section 26 data (health, religion, ethnicity, disability) is read too: a server has room for the word list.
+      dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON, DISABILITY_LEXICON],
       ...(hmacKey === undefined || hmacKey === '' ? {} : { hmacKey }),
     })
     return { ok: true, guard, version }
