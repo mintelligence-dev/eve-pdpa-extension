@@ -1,11 +1,11 @@
 {
-  "name": "@eve-pdpa-extension/consumer-eve",
+  "name": "@mintelligence/eve-pdpa-consumer-eve",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:*",
-    "@eve-pdpa-extension/eve": "workspace:*"
+    "@mintelligence/eve-pdpa-core": "workspace:*",
+    "@mintelligence/eve-pdpa": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

@@ -12,7 +12,7 @@
 // signatures, Request and Response, AbortSignal.timeout, ReadableStream for
 // the body cap. Every route goes through here once.
 
-import { createMemoryTokenStore, definePolicy } from '@eve-pdpa-extension/core'
+import { createMemoryTokenStore, definePolicy } from '@mintelligence/eve-pdpa-core'
 import * as http from '../dist/index.js'
 
 // Synthetic only. 32 bytes or more, as createGateway requires.

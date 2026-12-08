@@ -13,7 +13,7 @@ import { join, relative } from 'node:path'
 
 const USAGE = `usage: eve-pdpa-check [--production] [--cwd <dir>]
 
-Checks an eve agent for @eve-pdpa-extension/eve:
+Checks an eve agent for @mintelligence/eve-pdpa:
   channels  every agent/channels/*.ts is wrapped (pdpa.channel or withPdpaGuard)
   model     agent/agent.ts wraps its model (pdpa.model or guardModel)
   hook      a file in agent/hooks/ default-exports pdpa.hook or pdpaHook(...)
@@ -153,7 +153,7 @@ function run(opts) {
     else
       fail(
         'eve',
-        `eve ${version} is installed; @eve-pdpa-extension/eve supports eve 1.5 and later 1.x — another eve can post replies this package does not mask`,
+        `eve ${version} is installed; @mintelligence/eve-pdpa supports eve 1.5 and later 1.x — another eve can post replies this package does not mask`,
       )
   }
 

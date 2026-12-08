@@ -8,7 +8,7 @@
       "type": "registry:item",
       "title": "PDPA guard",
       "description": "Mask Thai personal data in an eve agent: every message in, the model's prompt, tool input and every reply out.",
-      "dependencies": ["@eve-pdpa-extension/eve@{{version}}"],
+      "dependencies": ["@mintelligence/eve-pdpa@{{version}}"],
       "envVars": {
         "PDPA_HMAC_KEY": "",
         "PDPA_SESSION_KEY": ""

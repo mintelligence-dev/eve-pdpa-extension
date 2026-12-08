@@ -4,10 +4,12 @@ Detect and protect Thai personal data before it reaches an AI model, an AI agent
 
 [![CI](https://github.com/mintelligence-dev/eve-pdpa-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![core](https://img.shields.io/npm/v/@eve-pdpa-extension/core?label=core)](https://www.npmjs.com/package/@eve-pdpa-extension/core)
-[![cli](https://img.shields.io/npm/v/@eve-pdpa-extension/cli?label=cli)](https://www.npmjs.com/package/@eve-pdpa-extension/cli)
-[![eve](https://img.shields.io/npm/v/@eve-pdpa-extension/eve?label=eve)](https://www.npmjs.com/package/@eve-pdpa-extension/eve)
+[![core](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-core?label=core)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
+[![cli](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-cli?label=cli)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-cli)
+[![eve](https://img.shields.io/npm/v/@mintelligence/eve-pdpa?label=eve)](https://www.npmjs.com/package/@mintelligence/eve-pdpa)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+
+> Renamed: the packages moved to the `@mintelligence` npm scope — `@eve-pdpa-extension/core` is now `@mintelligence/eve-pdpa-core`, `/cli` is `@mintelligence/eve-pdpa-cli`, and `/eve` is `@mintelligence/eve-pdpa`. The old names are deprecated.
 
 **English** · [ภาษาไทย](README.th.md)
 
@@ -30,8 +32,8 @@ Or deploy the example eve agent to your own Vercel account. The button asks for 
 
 | | What it is | Where it runs | Try it |
 |---|---|---|---|
-| [`packages/core`](packages/core) | The library your app calls on every message: detection, the six actions, tokens, audit. Zero dependencies | Node 18.18+, Deno, Bun, Cloudflare Workers, browsers | `npm install @eve-pdpa-extension/core` |
-| [`packages/cli`](packages/cli) | Scans old chat exports (JSONL, CSV, LINE OA) and checks a policy file, without writing code | Node 18.18+ | `npx @eve-pdpa-extension/cli scan chats.csv` |
+| [`packages/core`](packages/core) | The library your app calls on every message: detection, the six actions, tokens, audit. Zero dependencies | Node 18.18+, Deno, Bun, Cloudflare Workers, browsers | `npm install @mintelligence/eve-pdpa-core` |
+| [`packages/cli`](packages/cli) | Scans old chat exports (JSONL, CSV, LINE OA) and checks a policy file, without writing code | Node 18.18+ | `npx @mintelligence/eve-pdpa-cli scan chats.csv` |
 | [`packages/eve`](packages/eve) | An adapter for [eve](https://eve.dev) agents: wraps every channel, the model, the tools and the session | Node 24+, eve 1.5+ | `eve add` (see [Quick start](#quick-start)) |
 | [`packages/middleware`](packages/middleware) | Express, Hono and Next.js middleware: hides personal data in a chat request body before your handler runs, and checks a JSON reply on the way out | Node 18.18+, Deno, Bun, Cloudflare Workers | Not on npm yet |
 | [`packages/mcp`](packages/mcp) | An MCP server with `pdpa_scan` and `pdpa_redact`, so an AI agent (Claude Code, Claude Desktop, Cursor) can find and hide personal data before text leaves it | Node 20+ | Not on npm yet |
@@ -77,10 +79,10 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 
 ### Protect an eve agent
 
-Needs Node 24 or later and an eve agent on eve 1.5 or a later 1.x (`npx eve@latest init my-agent`). For eve 0.80.x, use `@eve-pdpa-extension/eve@0.2.0`.
+Needs Node 24 or later and an eve agent on eve 1.5 or a later 1.x (`npx eve@latest init my-agent`). For eve 0.80.x, use `@mintelligence/eve-pdpa@0.2.0`.
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json --overwrite
 ```
 
 This writes a policy, wraps the channel and adds the session hook. Then wrap your model in `agent/agent.ts` and set two keys. The [eve README](packages/eve/README.md#install-in-3-steps) has the three steps; [`examples/pdpa-agent`](examples/pdpa-agent) is a finished agent made exactly this way.
@@ -92,12 +94,12 @@ Or deploy that example agent to your own Vercel account in one click. It asks fo
 ### Use the library in your own code
 
 ```bash
-npm install @eve-pdpa-extension/core
+npm install @mintelligence/eve-pdpa-core
 ```
 
 ```ts
 import { readFileSync } from 'node:fs'
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 const guard = createGuard({
   policy: parsePolicy(readFileSync('pdpa-policy.json', 'utf8')),
@@ -114,7 +116,7 @@ Run the guard **on the server only**: anyone can read a key or a token that is i
 ### Scan old chat exports
 
 ```bash
-npx @eve-pdpa-extension/cli scan chats.csv
+npx @mintelligence/eve-pdpa-cli scan chats.csv
 ```
 
 It reports what personal data the file holds, per type and line, and never prints a value. See the [cli README](packages/cli/README.md).
@@ -134,8 +136,8 @@ The full lists are under Known limitations in the [core](packages/core/README.md
 No versions are promised, and the order may change.
 
 - **Masking eve's HTTP channel on the way out.**
-- **Policy files from disk** (`@eve-pdpa-extension/policy`): YAML and full validation. Node only, so it stays out of the zero-dependency core.
-- **Name detection with an NER model** (`@eve-pdpa-extension/ner`), kept out of core because a model is hundreds of MB. No model is chosen yet; every candidate's licence has to be checked first.
+- **Policy files from disk** (`@mintelligence/eve-pdpa-policy`): YAML and full validation. Node only, so it stays out of the zero-dependency core.
+- **Name detection with an NER model** (`@mintelligence/eve-pdpa-ner`), kept out of core because a model is hundreds of MB. No model is chosen yet; every candidate's licence has to be checked first.
 
 ### Release 0.3
 
@@ -158,7 +160,7 @@ Planned, not in 0.3:
 
 | Item | Status | Notes |
 |---|---|---|
-| Streaming in the eve adapter | Not started | `createStreamGuard` is not wired into `@eve-pdpa-extension/eve` yet |
+| Streaming in the eve adapter | Not started | `createStreamGuard` is not wired into `@mintelligence/eve-pdpa` yet |
 | Other section 26 data | Not started | Union membership and criminal record, when tied to a person in the sentence · **Cannot with rules:** political opinion, sexual behaviour, ethnicity, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
 | Thai NER (optional) | **Blocked** | The base model's licence must be confirmed and a run on real LINE OA chats must show it is worth it · measured today it masks about 40% of names in synthetic chats · not in `core`, not in the browser |
 | middleware and mcp on npm | Not released | Both are in this repository and tested |
@@ -166,12 +168,12 @@ Planned, not in 0.3:
 ## Repository layout
 
 ```
-packages/core/            @eve-pdpa-extension/core   zero deps · every runtime · 184 KB size budget
-packages/cli/             @eve-pdpa-extension/cli    Node only
-packages/eve/             @eve-pdpa-extension/eve    eve adapter: channel · tool · model · outbound · hook
-packages/http/            @eve-pdpa-extension/http   gateway · not on npm · deployed with a Deploy to Vercel button
-packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · not on npm yet
-packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
+packages/core/            @mintelligence/eve-pdpa-core   zero deps · every runtime · 184 KB size budget
+packages/cli/             @mintelligence/eve-pdpa-cli    Node only
+packages/eve/             @mintelligence/eve-pdpa    eve adapter: channel · tool · model · outbound · hook
+packages/http/            @mintelligence/eve-pdpa-http   gateway · not on npm · deployed with a Deploy to Vercel button
+packages/middleware/      @mintelligence/eve-pdpa-middleware   Express · Hono · Next.js · not on npm yet
+packages/mcp/             @mintelligence/eve-pdpa-mcp    MCP server · pdpa_scan · pdpa_redact · stdio · not on npm yet
 examples/demo/            the live demo · Next.js + Mintel UI · with an eve agent in agent/ · hosted on Vercel
 examples/pdpa-agent/      a runnable eve agent, installed from npm · Deploy to Vercel button
 examples/pdpa-policy.json an example policy

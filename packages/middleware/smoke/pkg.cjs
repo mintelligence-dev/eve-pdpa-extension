@@ -1,6 +1,6 @@
 // Proves the "require" condition of the exports map resolves at runtime, and
 // that the CJS build finds core through core's own "require" condition.
-const mw = require('@eve-pdpa-extension/middleware')
+const mw = require('@mintelligence/eve-pdpa-middleware')
 
 for (const k of ['protectBody', 'protectRequest', 'withPdpa', 'pdpaExpress', 'pdpaHono']) {
   if (typeof mw[k] !== 'function') throw new Error(`${k} missing via CJS specifier`)

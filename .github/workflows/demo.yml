@@ -34,9 +34,9 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: '24', cache: pnpm }
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @eve-pdpa-extension/core build
-      - run: pnpm --filter @eve-pdpa-extension/eve build
+      - run: pnpm --filter @mintelligence/eve-pdpa-core build
+      - run: pnpm --filter @mintelligence/eve-pdpa build
       # The same build Vercel runs (examples/demo/vercel.json): the Next.js app, with
       # the agent in examples/demo/agent mounted by withEve.
-      - run: pnpm --filter @eve-pdpa-extension/demo build
+      - run: pnpm --filter @mintelligence/eve-pdpa-demo build
         env: { NEXT_TELEMETRY_DISABLED: '1' }

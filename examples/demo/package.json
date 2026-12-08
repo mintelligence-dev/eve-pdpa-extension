@@ -1,8 +1,8 @@
 {
-  "name": "@eve-pdpa-extension/demo",
+  "name": "@mintelligence/eve-pdpa-demo",
   "version": "0.0.0",
   "private": true,
-  "description": "The live demo: eve-pdpa-extension core running in the browser, and a real eve agent wrapped with @eve-pdpa-extension/eve, in one Next.js app with Mintel UI.",
+  "description": "The live demo: eve-pdpa-extension core running in the browser, and a real eve agent wrapped with @mintelligence/eve-pdpa, in one Next.js app with Mintel UI.",
   "type": "module",
   "scripts": {
     "dev": "next dev",
@@ -11,8 +11,8 @@
     "check": "eve-pdpa-check"
   },
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:*",
-    "@eve-pdpa-extension/eve": "workspace:*",
+    "@mintelligence/eve-pdpa-core": "workspace:*",
+    "@mintelligence/eve-pdpa": "workspace:*",
     "@radix-ui/react-accordion": "^1.3.1",
     "@radix-ui/react-label": "^2.1.17",
     "@radix-ui/react-select": "^2.4.1",

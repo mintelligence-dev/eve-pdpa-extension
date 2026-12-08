@@ -6,7 +6,7 @@ import {
   definePolicy,
   type Guard,
   type TokenStore,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import { expect } from 'vitest'
 import { makeThaiId } from '../../core/test/helpers/make-thai-id.js'
 

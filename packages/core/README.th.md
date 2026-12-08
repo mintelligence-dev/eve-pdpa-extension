@@ -1,8 +1,8 @@
-# @eve-pdpa-extension/core
+# @mintelligence/eve-pdpa-core
 
 > ตรวจจับและปิดข้อมูลส่วนบุคคลไทยในข้อความ ก่อนส่งต่อให้ AI model, tool, log หรือคนรีวิว
 
-[![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/core)](https://www.npmjs.com/package/@eve-pdpa-extension/core)
+[![npm](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-core)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-18.18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#ทำอะไรได้)
@@ -43,7 +43,7 @@
 ## ติดตั้ง
 
 ```bash
-npm install @eve-pdpa-extension/core
+npm install @mintelligence/eve-pdpa-core
 ```
 
 ## เริ่มใช้
@@ -54,7 +54,7 @@ npm install @eve-pdpa-extension/core
 
 ```ts
 import { readFileSync } from 'node:fs'
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 // สร้างครั้งเดียวตอน server เริ่ม · รันฝั่ง server เท่านั้น
 const guard = createGuard({
@@ -122,7 +122,7 @@ await guard.process('123-4-56789-0', { sessionId: 'conv_8f2a', context: 'รบ�
 
 ```json
 {
-  "$schema": "./node_modules/@eve-pdpa-extension/core/schema/policy.schema.json",
+  "$schema": "./node_modules/@mintelligence/eve-pdpa-core/schema/policy.schema.json",
   "entitySet": "0.1",
   "onUnmapped": "redact",
   "placeholderLanguage": "th",
@@ -143,7 +143,7 @@ await guard.process('123-4-56789-0', { sessionId: 'conv_8f2a', context: 'รบ�
 
 - `$schema` ทำให้ VS Code และ editor อื่นเติมคำและเตือนตอนพิมพ์
 - `parsePolicy` ตรวจทุกช่องตอนโหลด **ช่องที่สะกดผิดคือ error** ไม่ถูกข้ามเงียบ ๆ
-- เช็คไฟล์ก่อนใช้จริงได้ด้วย `npx @eve-pdpa-extension/cli policy validate pdpa-policy.json`
+- เช็คไฟล์ก่อนใช้จริงได้ด้วย `npx @mintelligence/eve-pdpa-cli policy validate pdpa-policy.json`
 - เขียนใน code แทนไฟล์ได้ด้วย `definePolicy({ ... })`
 
 | ช่อง | ความหมาย |
@@ -174,10 +174,10 @@ await guard.process('123-4-56789-0', { sessionId: 'conv_8f2a', context: 'รบ�
 
 ## ข้อมูลสุขภาพ (มาตรา 26)
 
-เปิดเป็นค่าเริ่มต้น: guard อ่านด้วยคลังคำที่อยู่ใน core (~30 KB) · ส่ง `dictionaries: []` เพื่อปิด หรือส่งคลังคำของตัวเองแทน (`HEALTH_LEXICON` export จาก `@eve-pdpa-extension/core/data` ไว้ต่อยอด) · guard ที่ส่ง `detectors` เองจะไม่อ่านคลังคำ เว้นแต่ส่ง `dictionaries` มาด้วย:
+เปิดเป็นค่าเริ่มต้น: guard อ่านด้วยคลังคำที่อยู่ใน core (~30 KB) · ส่ง `dictionaries: []` เพื่อปิด หรือส่งคลังคำของตัวเองแทน (`HEALTH_LEXICON` export จาก `@mintelligence/eve-pdpa-core/data` ไว้ต่อยอด) · guard ที่ส่ง `detectors` เองจะไม่อ่านคลังคำ เว้นแต่ส่ง `dictionaries` มาด้วย:
 
 ```ts
-import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 const guard = createGuard({
   policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
@@ -242,7 +242,7 @@ guard.processSync('ผมนับถือศาสนาพุทธครั�
   "outcome": "processed"
 }
 ```
-(ตัดบางช่องออกให้สั้น · หน้าตาเต็มอยู่ใน `@eve-pdpa-extension/core/schema/audit-event.schema.json` ใช้ตรวจ event ในระบบ log ของคุณได้)
+(ตัดบางช่องออกให้สั้น · หน้าตาเต็มอยู่ใน `@mintelligence/eve-pdpa-core/schema/audit-event.schema.json` ใช้ตรวจ event ในระบบ log ของคุณได้)
 
 - `action` คือสิ่งที่ policy สั่ง · `result` คือสิ่งที่เกิดขึ้นจริง: `applied` ทำแล้ว · `allowlisted` ปล่อยผ่านตาม allowlist ข้อความเหมือนเดิม · `failed` ทำไม่ได้ ข้อความจึงถูกบล็อก · `widened` ปิดรวมกับค่าที่ซ้อนกัน `tokenise` ถูกลดเป็น `redact`
 - `belowThreshold` (ใน scan เมื่อมี) จำนวนค่าที่อ่านได้แต่คะแนนไม่ถึงเกณฑ์ แยกตามประเภท เช่น `{ "PASSPORT": 2 }` มีแค่ตัวเลข ใช้ดูว่าควรลด `minConfidence` ไหม
@@ -264,7 +264,7 @@ guard.processSync('ผมนับถือศาสนาพุทธครั�
 token เก็บในหน่วยความจำของ process เดียวเป็นค่าเริ่มต้น ถ้ารันหลาย process หรือหลาย pod ต้องใช้ที่เก็บร่วมกัน ตัวอย่างกับ Redis ([node-redis](https://github.com/redis/node-redis) v6):
 
 ```ts
-import { createGuard, type TokenStore } from '@eve-pdpa-extension/core'
+import { createGuard, type TokenStore } from '@mintelligence/eve-pdpa-core'
 import { createClient } from 'redis'
 
 const redis = await createClient({ url: process.env.REDIS_URL }).connect()
@@ -308,7 +308,7 @@ await guard.process(text, { sessionId })   // ที่เก็บแบบ asy
 ## ในเบราว์เซอร์
 
 ```ts
-import { createBrowserGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createBrowserGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 const guard = createBrowserGuard({ policy: parsePolicy(policyJson), onAudit: () => {} })
 const { text } = await guard.process(input.value)   // ปิดก่อนข้อความออกจากเครื่อง
@@ -321,7 +321,7 @@ const { text } = await guard.process(input.value)   // ปิดก่อนข�
 ## สตรีม
 
 ```ts
-import { createGuard, protectStream } from '@eve-pdpa-extension/core'
+import { createGuard, protectStream } from '@mintelligence/eve-pdpa-core'
 
 for await (const text of protectStream(modelStream, guard, { sessionId, boundary: 'outbound' })) {
   res.write(text)
@@ -433,10 +433,10 @@ for await (const text of protectStream(modelStream, guard, { sessionId, boundary
 ตรวจไฟล์แชทเก่าได้โดยไม่ต้องเขียนโค้ด (JSONL · CSV · ไฟล์ export จาก LINE OA):
 
 ```bash
-npx @eve-pdpa-extension/cli scan chats.csv --policy pdpa-policy.json
+npx @mintelligence/eve-pdpa-cli scan chats.csv --policy pdpa-policy.json
 ```
 
-ดู [`@eve-pdpa-extension/cli`](https://www.npmjs.com/package/@eve-pdpa-extension/cli)
+ดู [`@mintelligence/eve-pdpa-cli`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-cli)
 
 ## แจ้งช่องโหว่
 

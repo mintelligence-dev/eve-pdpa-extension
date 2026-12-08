@@ -9,8 +9,10 @@ import {
   definePolicy,
   PdpaError,
   parsePolicy,
-} from '@eve-pdpa-extension/core'
-import policySchema from '@eve-pdpa-extension/core/schema/policy.schema.json' with { type: 'json' }
+} from '@mintelligence/eve-pdpa-core'
+import policySchema from '@mintelligence/eve-pdpa-core/schema/policy.schema.json' with {
+  type: 'json',
+}
 import { check, expectCode } from '../lib/kit.mjs'
 import { validate } from '../lib/schema.mjs'
 

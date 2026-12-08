@@ -1,4 +1,4 @@
-import type { Boundary, EntityType, Guard } from '@eve-pdpa-extension/core'
+import type { Boundary, EntityType, Guard } from '@mintelligence/eve-pdpa-core'
 import { eachString, type FieldPath, type Preset, pathsOf } from './fields.js'
 
 export interface ProtectOptions {

@@ -7,8 +7,8 @@ import {
   type Guard,
   type GuardOptions,
   parsePolicy,
-} from '@eve-pdpa-extension/core'
-import { HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
+} from '@mintelligence/eve-pdpa-core'
+import { HEALTH_LEXICON, RELIGION_LEXICON } from '@mintelligence/eve-pdpa-core/data'
 import { defaultPolicy, policyProblem } from './policy.js'
 
 /** A new audit file is readable by its owner only. */

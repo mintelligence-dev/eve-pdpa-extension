@@ -1,4 +1,6 @@
-# @eve-pdpa-extension/cli
+# @mintelligence/eve-pdpa-cli
+
+Renamed from `@eve-pdpa-extension/cli`: M Intelligence publishes its open-source packages under the `@mintelligence` npm scope. The first release under the new name is 0.3.0, the same code as `@eve-pdpa-extension/cli` 0.3.0. The old package stays on npm, deprecated, with a pointer to the new name.
 
 ## Unreleased
 

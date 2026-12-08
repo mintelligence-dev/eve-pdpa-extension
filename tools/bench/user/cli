@@ -6,4 +6,4 @@ dir=$(cd "$(dirname "$0")" && pwd)
 cd "$dir" || exit 1
 mkdir -p out
 exec node --permission --allow-fs-read="$dir/*" --allow-fs-write="$dir/out/*" -- \
-  node_modules/@eve-pdpa-extension/cli/dist/index.js "$@"
+  node_modules/@mintelligence/eve-pdpa-cli/dist/index.js "$@"

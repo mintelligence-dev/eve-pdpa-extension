@@ -36,7 +36,12 @@ export function packAll() {
       cwd: join(ROOT, 'packages', name),
       stdio: 'ignore',
     })
-    const file = readdirSync(out).find((f) => f.startsWith(`eve-pdpa-extension-${name}-`))
+    // pnpm names a tarball after the package: @mintelligence/eve-pdpa-core -> mintelligence-eve-pdpa-core-<version>.tgz,
+    // and eve (@mintelligence/eve-pdpa) -> mintelligence-eve-pdpa-<version>.tgz.
+    const stem = name === 'eve' ? 'mintelligence-eve-pdpa-' : `mintelligence-eve-pdpa-${name}-`
+    const file = readdirSync(out).find(
+      (f) => f.startsWith(stem) && /^\d/.test(f.slice(stem.length)),
+    )
     if (file === undefined) throw new Error(`pnpm pack produced no tarball for ${name}`)
     tarballs[name] = join(out, file)
   }
@@ -74,8 +79,8 @@ function check(tarballs) {
         .map((f) => readFileSync(join(f.parentPath, f.name), 'utf8'))
         .join('\n')
       rmSync(dir, { recursive: true, force: true })
-      if (dist.includes('@eve-pdpa-extension/http')) {
-        problems.push('eve: dist/ names @eve-pdpa-extension/http, which is not published')
+      if (dist.includes('@mintelligence/eve-pdpa-http')) {
+        problems.push('eve: dist/ names @mintelligence/eve-pdpa-http, which is not published')
       }
     }
     const manifest = JSON.parse(

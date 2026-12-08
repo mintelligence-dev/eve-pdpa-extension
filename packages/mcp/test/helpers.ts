@@ -4,7 +4,7 @@ import {
   definePolicy,
   type Guard,
   type PolicyInput,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import { Client } from '@modelcontextprotocol/client'
 import { InMemoryTransport } from '@modelcontextprotocol/server'
 import { defaultPolicy } from '../src/policy.js'

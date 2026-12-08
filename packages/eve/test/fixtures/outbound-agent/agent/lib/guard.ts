@@ -1,5 +1,5 @@
 // A fixture agent: every layer of the package, under eve's real runtime.
-import { createGuard, createMemoryTokenStore, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, createMemoryTokenStore, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 export const guard = createGuard({
   policy: definePolicy({

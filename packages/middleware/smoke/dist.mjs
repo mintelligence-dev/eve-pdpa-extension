@@ -12,7 +12,7 @@
 // Response (Response.json, clone, the body stream), structuredClone and the
 // constructor of the Request it is handed. Each adapter goes through here once.
 
-import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy } from '@mintelligence/eve-pdpa-core'
 import * as mw from '../dist/index.js'
 
 // Synthetic only, as every fixture: see tools/fixtures/ATTESTATION.md.

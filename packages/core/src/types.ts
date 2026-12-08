@@ -449,7 +449,7 @@ export interface GuardOptions {
   /**
    * Word lists for sensitive data (PDPA section 26). Each adds a detector to
    * the set above. Defaults to `[HEALTH_LEXICON, RELIGION_LEXICON]` (from
-   * `@eve-pdpa-extension/core/data`), or to `[]` when `detectors` is given.
+   * `@mintelligence/eve-pdpa-core/data`), or to `[]` when `detectors` is given.
    * Pass `[]` to read no section 26 data; pass your own lists to replace them.
    */
   readonly dictionaries?: readonly SensitiveLexicon[]

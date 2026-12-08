@@ -133,7 +133,7 @@ jobs:
         node: ['18.18.0', '18', '20', '22', '24', '26']
     steps:
       # Checkout only for the package.json files: Node needs core's exports map
-      # to resolve the cli's import of @eve-pdpa-extension/core.
+      # to resolve the cli's import of @mintelligence/eve-pdpa-core.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with: { name: core-dist, path: packages/core }
@@ -143,8 +143,8 @@ jobs:
         with: { node-version: '${{ matrix.node }}' }
       # No install. The link pnpm would make, so the cli finds core.
       - run: |
-          mkdir -p packages/cli/node_modules/@eve-pdpa-extension
-          ln -s ../../../core packages/cli/node_modules/@eve-pdpa-extension/core
+          mkdir -p packages/cli/node_modules/@mintelligence
+          ln -s ../../../core packages/cli/node_modules/@mintelligence/eve-pdpa-core
       - run: node packages/cli/smoke/run.mjs
 
   # D24: http claims every Node from 20 (its engines) and web standards only.
@@ -165,8 +165,8 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: '${{ matrix.node }}' }
       - run: |
-          mkdir -p packages/http/node_modules/@eve-pdpa-extension
-          ln -s ../../../core packages/http/node_modules/@eve-pdpa-extension/core
+          mkdir -p packages/http/node_modules/@mintelligence
+          ln -s ../../../core packages/http/node_modules/@mintelligence/eve-pdpa-core
       - run: node packages/http/smoke/run.mjs
 
   # middleware claims what core claims: Node 18.18 and up, ESM and CJS, and
@@ -186,8 +186,8 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: '${{ matrix.node }}' }
       - run: |
-          mkdir -p packages/middleware/node_modules/@eve-pdpa-extension
-          ln -s ../../../core packages/middleware/node_modules/@eve-pdpa-extension/core
+          mkdir -p packages/middleware/node_modules/@mintelligence
+          ln -s ../../../core packages/middleware/node_modules/@mintelligence/eve-pdpa-core
       - run: node packages/middleware/smoke/run.mjs
       # The exports map, both conditions: require() reaches the CJS build.
       - working-directory: packages/middleware
@@ -208,7 +208,7 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: '24', cache: pnpm }
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @eve-pdpa-extension/mcp... build
+      - run: pnpm --filter @mintelligence/eve-pdpa-mcp... build
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: '${{ matrix.node }}' }
       - run: node packages/mcp/smoke/run.mjs
@@ -227,8 +227,8 @@ jobs:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with: { name: middleware-dist, path: packages/middleware }
       - run: |
-          mkdir -p packages/middleware/node_modules/@eve-pdpa-extension
-          ln -s ../../../core packages/middleware/node_modules/@eve-pdpa-extension/core
+          mkdir -p packages/middleware/node_modules/@mintelligence
+          ln -s ../../../core packages/middleware/node_modules/@mintelligence/eve-pdpa-core
       - run: deno run packages/middleware/smoke/run.mjs
 
   smoke-bun:
@@ -242,8 +242,8 @@ jobs:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with: { name: middleware-dist, path: packages/middleware }
       - run: |
-          mkdir -p packages/middleware/node_modules/@eve-pdpa-extension
-          ln -s ../../../core packages/middleware/node_modules/@eve-pdpa-extension/core
+          mkdir -p packages/middleware/node_modules/@mintelligence
+          ln -s ../../../core packages/middleware/node_modules/@mintelligence/eve-pdpa-core
       - run: bun packages/middleware/smoke/run.mjs
 
   smoke-workerd:
@@ -291,10 +291,10 @@ jobs:
         with: { node-version: '24', cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
-      - run: pnpm --filter @eve-pdpa-extension/eve test
+      - run: pnpm --filter @mintelligence/eve-pdpa test
       # What npm would get: publint --strict on the packed tarball, and attw
       # on its types. ESM only, as eve is — CJS and node10 are not checked.
-      - run: pnpm --filter @eve-pdpa-extension/eve check:pack
+      - run: pnpm --filter @mintelligence/eve-pdpa check:pack
 
   # The one check branch protection requires. It passes only when every job
   # it needs passed, every matrix entry included, so a new Node version in a

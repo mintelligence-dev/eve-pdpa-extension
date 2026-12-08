@@ -1,8 +1,8 @@
-# @eve-pdpa-extension/core
+# @mintelligence/eve-pdpa-core
 
 > Detect and protect Thai personal data in text before it reaches an AI model, a tool, a log or a human reviewer.
 
-[![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/core)](https://www.npmjs.com/package/@eve-pdpa-extension/core)
+[![npm](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-core)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-18.18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#what-it-does)
@@ -43,7 +43,7 @@
 ## Install
 
 ```bash
-npm install @eve-pdpa-extension/core
+npm install @mintelligence/eve-pdpa-core
 ```
 
 ## Quick start
@@ -54,7 +54,7 @@ You need two things first:
 
 ```ts
 import { readFileSync } from 'node:fs'
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 // Create once at server start · run on the server only
 const guard = createGuard({
@@ -122,7 +122,7 @@ A JSON file that says what to do with each type of data:
 
 ```json
 {
-  "$schema": "./node_modules/@eve-pdpa-extension/core/schema/policy.schema.json",
+  "$schema": "./node_modules/@mintelligence/eve-pdpa-core/schema/policy.schema.json",
   "entitySet": "0.1",
   "onUnmapped": "redact",
   "placeholderLanguage": "th",
@@ -143,7 +143,7 @@ A JSON file that says what to do with each type of data:
 
 - `$schema` gives you completion and warnings in VS Code and other editors
 - `parsePolicy` checks every field on load · **a misspelled field is an error**, never silently skipped
-- Check a file before using it with `npx @eve-pdpa-extension/cli policy validate pdpa-policy.json`
+- Check a file before using it with `npx @mintelligence/eve-pdpa-cli policy validate pdpa-policy.json`
 - Or write the policy in code with `definePolicy({ ... })`
 
 | Field | Meaning |
@@ -174,10 +174,10 @@ A blocked message always returns `text: ''`, so forgetting to check `outcome` do
 
 ## Health data (PDPA section 26)
 
-On by default: the guard reads it with its word list (~30 KB of core). Pass `dictionaries: []` to turn it off, or your own list to replace it (`HEALTH_LEXICON` is exported from `@eve-pdpa-extension/core/data` to build on). A guard given its own `detectors` reads no word list unless `dictionaries` is passed too:
+On by default: the guard reads it with its word list (~30 KB of core). Pass `dictionaries: []` to turn it off, or your own list to replace it (`HEALTH_LEXICON` is exported from `@mintelligence/eve-pdpa-core/data` to build on). A guard given its own `detectors` reads no word list unless `dictionaries` is passed too:
 
 ```ts
-import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 const guard = createGuard({
   policy: definePolicy({ entitySet: '0.1', entities: { HEALTH: { action: 'redact' } } }),
@@ -242,7 +242,7 @@ Every time the guard runs, it calls `onAudit` with one event:
   "outcome": "processed"
 }
 ```
-(Some fields left out for brevity · the full shape is in `@eve-pdpa-extension/core/schema/audit-event.schema.json`, which you can use to validate events in your log pipeline)
+(Some fields left out for brevity · the full shape is in `@mintelligence/eve-pdpa-core/schema/audit-event.schema.json`, which you can use to validate events in your log pipeline)
 
 - `action` is what the policy asked for · `result` is what happened: `applied` · `allowlisted` (let through, text as typed) · `failed` (could not be carried out, so the message was blocked) · `widened` (hidden together with an overlapping value; `tokenise` became `redact`)
 - `belowThreshold` (scan, when there were some): how many readings of each type were too weak to act on, e.g. `{ "PASSPORT": 2 }` — counts only, for deciding whether to lower `minConfidence`
@@ -264,7 +264,7 @@ Every time the guard runs, it calls `onAudit` with one event:
 By default, tokens live in the memory of a single process. If you run several processes or pods, they need a shared store. Example with Redis ([node-redis](https://github.com/redis/node-redis) v6):
 
 ```ts
-import { createGuard, type TokenStore } from '@eve-pdpa-extension/core'
+import { createGuard, type TokenStore } from '@mintelligence/eve-pdpa-core'
 import { createClient } from 'redis'
 
 const redis = await createClient({ url: process.env.REDIS_URL }).connect()
@@ -308,7 +308,7 @@ await guard.process(text, { sessionId })   // an async store needs process, not 
 ## In the browser
 
 ```ts
-import { createBrowserGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createBrowserGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 const guard = createBrowserGuard({ policy: parsePolicy(policyJson), onAudit: () => {} })
 const { text } = await guard.process(input.value)   // hide it before it leaves the device
@@ -321,7 +321,7 @@ It is a courtesy to the user and a first line before a message leaves their devi
 ## Streaming
 
 ```ts
-import { createGuard, protectStream } from '@eve-pdpa-extension/core'
+import { createGuard, protectStream } from '@mintelligence/eve-pdpa-core'
 
 for await (const text of protectStream(modelStream, guard, { sessionId, boundary: 'outbound' })) {
   res.write(text)
@@ -433,10 +433,10 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 Scan old chat exports without writing code (JSONL · CSV · LINE OA exports):
 
 ```bash
-npx @eve-pdpa-extension/cli scan chats.csv --policy pdpa-policy.json
+npx @mintelligence/eve-pdpa-cli scan chats.csv --policy pdpa-policy.json
 ```
 
-See [`@eve-pdpa-extension/cli`](https://www.npmjs.com/package/@eve-pdpa-extension/cli)
+See [`@mintelligence/eve-pdpa-cli`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-cli)
 
 ## Reporting a vulnerability
 

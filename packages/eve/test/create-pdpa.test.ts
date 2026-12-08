@@ -12,15 +12,15 @@ vi.mock('eve/context', () => ({
   }),
 }))
 
-const { createMemoryTokenStore } = await import('@eve-pdpa-extension/core')
+const { createMemoryTokenStore } = await import('@mintelligence/eve-pdpa-core')
 const { createPdpa, PdpaConfigError, withPdpaGuard } = await import('../extension/lib/guard.js')
 const { fakeUpstash } = await import('../../http/test/helpers.js')
 const { expectNoLeak, HMAC_KEY, MASK, PHONE, SESSION_KEY, TOKEN, TOKENISE } = await import(
   './helpers.js'
 )
 
-const MEMORY_STORE = Symbol.for('@eve-pdpa-extension/eve.memory-token-store')
-const WARNED = Symbol.for('@eve-pdpa-extension/eve.dev-warning')
+const MEMORY_STORE = Symbol.for('@mintelligence/eve-pdpa.memory-token-store')
+const WARNED = Symbol.for('@mintelligence/eve-pdpa.dev-warning')
 const UPSTASH_TOKEN = 'e2e-upstash-rest-token'
 const PROD = { VERCEL_ENV: 'production' }
 const KEYS = { PDPA_HMAC_KEY: HMAC_KEY, PDPA_SESSION_KEY: SESSION_KEY }

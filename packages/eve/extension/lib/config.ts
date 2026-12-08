@@ -1,4 +1,4 @@
-import type { Guard } from '@eve-pdpa-extension/core'
+import type { Guard } from '@mintelligence/eve-pdpa-core'
 import type { PdpaHookOptions } from './hook.js'
 import { checkSessionKey } from './session.js'
 import type { StandardSchemaV1 } from './standard-schema.js'
@@ -49,7 +49,7 @@ function validate(value: unknown): StandardSchemaV1.Result<PdpaHookOptions> {
   ) {
     issues.push({
       path: ['guard'],
-      message: "expected a guard from @eve-pdpa-extension/core's createGuard()",
+      message: "expected a guard from @mintelligence/eve-pdpa-core's createGuard()",
     })
   }
   try {

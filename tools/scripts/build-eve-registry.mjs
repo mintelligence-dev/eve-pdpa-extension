@@ -2,7 +2,7 @@
 // way `shadcn build` would: r/registry.json, the catalog, and one r/<item>.json
 // per item with each file's content inlined. Run by the eve package's build,
 // so the tarball always carries a registry for its own version: jsDelivr then
-// serves it at https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@<version>/r/pdpa.json.
+// serves it at https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@<version>/r/pdpa.json.
 //
 // The source is packages/eve/registry/. `{{version}}` in a dependency becomes
 // the package's version, exactly: an item installs the code it was built with.

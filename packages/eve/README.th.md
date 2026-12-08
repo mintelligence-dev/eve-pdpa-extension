@@ -1,8 +1,8 @@
-# @eve-pdpa-extension/eve
+# @mintelligence/eve-pdpa
 
 > ปิดข้อมูลส่วนบุคคลไทยใน agent ที่สร้างด้วย [eve](https://eve.dev) ก่อนที่ข้อมูลจะไปถึงโมเดล ถูกบันทึก หรือถูกส่งกลับไปให้ลูกค้า
 
-[![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/eve)](https://www.npmjs.com/package/@eve-pdpa-extension/eve)
+[![npm](https://img.shields.io/npm/v/@mintelligence/eve-pdpa)](https://www.npmjs.com/package/@mintelligence/eve-pdpa)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![eve](https://img.shields.io/badge/eve-1.5-black)](https://eve.dev)
@@ -28,7 +28,7 @@ tool otp_send ได้     0918887777                     ← ค่าจร�
 2. **ให้ค่าจริงเฉพาะ tool ที่อนุญาต** tool ส่ง OTP ส่งไปเบอร์จริงได้ ส่วนโมเดลเห็นแค่ `[tok:…]`
 3. **ติดตั้ง 3 ขั้น** ด้วย `eve add` ดู [ติดตั้งใน 3 ขั้น](#ติดตั้งใน-3-ขั้น)
 4. **ตรวจโปรเจกต์ให้** `eve-pdpa-check` บอกชื่อ channel, model หรือ hook ที่ลืมห่อ
-5. **audit ไม่มีค่าจริง** ใช้ตัวตรวจจากแพ็กเกจ [`@eve-pdpa-extension/core`](../core) ได้แก่ เลขบัตรประชาชน, เบอร์โทร, อีเมล, เลขบัญชี, บัตรเครดิต, LINE user ID, ทะเบียนรถ, วันเกิด และเลขพาสปอร์ต และ audit event **ไม่มีค่าจริงอยู่ข้างใน**
+5. **audit ไม่มีค่าจริง** ใช้ตัวตรวจจากแพ็กเกจ [`@mintelligence/eve-pdpa-core`](../core) ได้แก่ เลขบัตรประชาชน, เบอร์โทร, อีเมล, เลขบัญชี, บัตรเครดิต, LINE user ID, ทะเบียนรถ, วันเกิด และเลขพาสปอร์ต และ audit event **ไม่มีค่าจริงอยู่ข้างใน**
 
 ใช้กับ Node 24 ขึ้นไป ทดสอบกับ eve **1.5.0** ตั้งแต่ 0.3.0 รองรับ eve 1.5 และรุ่น 1.x ที่ใหม่กว่า (peer dependency `>=1.5.0 <2.0.0`) ถ้ายังใช้ eve 0.80.x ให้ใช้ 0.2.0
 
@@ -78,7 +78,7 @@ tool otp_send ได้     0918887777                     ← ค่าจร�
 
 <!-- pdpa-install -->
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json --overwrite
 # แล้วใส่ค่า key 2 ตัวที่ eve add เขียนชื่อไว้ใน .env.local ตัวละ `openssl rand -hex 32`:
 # PDPA_HMAC_KEY=...
 # PDPA_SESSION_KEY=...
@@ -97,7 +97,7 @@ export default defineAgent({
 ```
 <!-- /pdpa-install -->
 
-**1. `eve add` เขียนไฟล์ 4 ไฟล์** และเพิ่ม `@eve-pdpa-extension/eve` ลงใน `package.json`
+**1. `eve add` เขียนไฟล์ 4 ไฟล์** และเพิ่ม `@mintelligence/eve-pdpa` ลงใน `package.json`
 
 | ไฟล์ | คืออะไร |
 |---|---|
@@ -117,7 +117,7 @@ npx eve-pdpa-check                # channel, model, hook, รุ่นของ 
 npx eve-pdpa-check --production   # ตรวจ key ทั้งสองตัว และ token store ที่ใช้ร่วมกันด้วย
 ```
 
-ถ้า jsDelivr ล่ม ไฟล์เดียวกันอยู่ที่ `https://unpkg.com/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json`
+ถ้า jsDelivr ล่ม ไฟล์เดียวกันอยู่ที่ `https://unpkg.com/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json`
 
 ### ขึ้น Vercel
 
@@ -172,7 +172,7 @@ export default pdpa.channel(telegramChannel(), "telegram");
 
 ```ts
 // agent/lib/guard.ts
-import { createGuard, createMemoryTokenStore, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, createMemoryTokenStore, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 export const policy = definePolicy({
   entitySet: '0.1',
@@ -210,7 +210,7 @@ export const pdpa = { guard, sessionKey: process.env.PDPA_SESSION_KEY ?? '' }
 
 ```ts
 // agent/channels/slack.ts
-import { withPdpaGuard } from '@eve-pdpa-extension/eve/guard'
+import { withPdpaGuard } from '@mintelligence/eve-pdpa/guard'
 import { slackChannel } from 'eve/channels/slack'
 import { pdpa } from '../lib/guard.js'
 
@@ -226,7 +226,7 @@ export default withPdpaGuard(slackChannel(), {
 
 ```ts
 // agent/hooks/pdpa.ts
-import { pdpaHook } from '@eve-pdpa-extension/eve/guard'
+import { pdpaHook } from '@mintelligence/eve-pdpa/guard'
 import { pdpa } from '../lib/guard.js'
 
 export default pdpaHook(pdpa)
@@ -240,7 +240,7 @@ tool ที่ต้องใช้ค่าจริงจากแชต ใ�
 
 ```ts
 // agent/tools/otp_send.ts
-import { withTokenResolution } from '@eve-pdpa-extension/eve/guard'
+import { withTokenResolution } from '@mintelligence/eve-pdpa/guard'
 import { defineTool } from 'eve/tools'
 import { pdpa } from '../lib/guard.js'
 
@@ -261,7 +261,7 @@ tool ที่ดึงข้อมูลส่วนบุคคลมาจา
 
 ```ts
 // agent/tools/crm_lookup.ts
-import { withOutputGuard } from '@eve-pdpa-extension/eve/guard'
+import { withOutputGuard } from '@mintelligence/eve-pdpa/guard'
 import { defineTool } from 'eve/tools'
 import { pdpa } from '../lib/guard.js'
 
@@ -284,7 +284,7 @@ export default withOutputGuard(
 
 ```ts
 // agent/agent.ts
-import { guardModel } from '@eve-pdpa-extension/eve/guard'
+import { guardModel } from '@mintelligence/eve-pdpa/guard'
 import { defineAgent } from 'eve'
 import { pdpa } from './lib/guard.js'
 
@@ -304,7 +304,7 @@ export default defineAgent({
 ### `createPdpa(options)`
 
 ```ts
-import { createPdpa } from '@eve-pdpa-extension/eve/guard'
+import { createPdpa } from '@mintelligence/eve-pdpa/guard'
 ```
 
 | Option | ค่าตั้งต้น |

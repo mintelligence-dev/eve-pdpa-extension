@@ -1,4 +1,4 @@
-import type { EntityType, ProcessResult } from '@eve-pdpa-extension/core'
+import type { EntityType, ProcessResult } from '@mintelligence/eve-pdpa-core'
 
 /**
  * The longest text either tool takes, in characters. Kept well below what core

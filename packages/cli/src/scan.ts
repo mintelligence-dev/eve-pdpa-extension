@@ -12,8 +12,8 @@ import {
   type EntityType,
   normalise,
   type TokenStore,
-} from '@eve-pdpa-extension/core'
-import { HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
+} from '@mintelligence/eve-pdpa-core'
+import { HEALTH_LEXICON, RELIGION_LEXICON } from '@mintelligence/eve-pdpa-core/data'
 
 /** What a reader hands the scanner: a message, or a line it could not read. */
 export type ReadItem =

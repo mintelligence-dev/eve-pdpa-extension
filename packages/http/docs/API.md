@@ -111,7 +111,7 @@ await fetch('https://<deployment>/api/inbound', {
 })
 ```
 
-ใน repo นี้ใช้ `signRequest(secret, 'inbound', body)` จาก `@eve-pdpa-extension/http` แทนได้
+ใน repo นี้ใช้ `signRequest(secret, 'inbound', body)` จาก `@mintelligence/eve-pdpa-http` แทนได้
 
 ### Postman
 

@@ -1,4 +1,4 @@
-import type { Boundary, EntityType, Guard } from '@eve-pdpa-extension/core'
+import type { Boundary, EntityType, Guard } from '@mintelligence/eve-pdpa-core'
 import type { FieldPath, Preset } from './fields.js'
 
 /** What every adapter takes. `In` is what the framework hands a handler. */

@@ -1,4 +1,4 @@
-// @eve-pdpa-extension/eve/guard — the helpers. The extension mount factory is
+// @mintelligence/eve-pdpa/guard — the helpers. The extension mount factory is
 // the package's default export; both are built from this one directory.
 
 export type {
@@ -7,7 +7,7 @@ export type {
   Guard,
   PolicyInput,
   TokenStore,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 export type { GuardableChannel, WithPdpaGuardOptions } from './channel.js'
 export { withPdpaGuard } from './channel.js'
 export type { PdpaExtensionConfig } from './config.js'

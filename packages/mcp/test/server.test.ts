@@ -1,4 +1,4 @@
-import type { Guard } from '@eve-pdpa-extension/core'
+import type { Guard } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import { MAX_TEXT } from '../src/tools.js'
 import { build, CARD, connect, EMAIL, PHONE, textOf } from './helpers.js'
