@@ -225,10 +225,10 @@ importers:
 
   examples/demo:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@eve-pdpa-extension/eve':
+      '@mintelligence/eve-pdpa':
         specifier: workspace:*
         version: link:../../packages/eve
       '@radix-ui/react-accordion':
@@ -298,7 +298,7 @@ importers:
 
   packages/cli:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:^
         version: link:../core
     devDependencies:
@@ -323,7 +323,7 @@ importers:
 
   packages/eve:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:^
         version: link:../core
     devDependencies:
@@ -342,7 +342,7 @@ importers:
 
   packages/http:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:^
         version: link:../core
     devDependencies:
@@ -355,7 +355,7 @@ importers:
 
   packages/mcp:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:^
         version: link:../core
       '@modelcontextprotocol/server':
@@ -380,7 +380,7 @@ importers:
 
   packages/middleware:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:^
         version: link:../core
     devDependencies:
@@ -402,7 +402,7 @@ importers:
 
   tools/consumers/consumer-bundler:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:*
         version: link:../../../packages/core
     devDependencies:
@@ -412,7 +412,7 @@ importers:
 
   tools/consumers/consumer-cjs:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:*
         version: link:../../../packages/core
     devDependencies:
@@ -422,10 +422,10 @@ importers:
 
   tools/consumers/consumer-eve:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:*
         version: link:../../../packages/core
-      '@eve-pdpa-extension/eve':
+      '@mintelligence/eve-pdpa':
         specifier: workspace:*
         version: link:../../../packages/eve
     devDependencies:
@@ -444,7 +444,7 @@ importers:
 
   tools/consumers/consumer-node16:
     dependencies:
-      '@eve-pdpa-extension/core':
+      '@mintelligence/eve-pdpa-core':
         specifier: workspace:*
         version: link:../../../packages/core
     devDependencies:

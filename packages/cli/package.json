@@ -1,5 +1,5 @@
 {
-  "name": "@eve-pdpa-extension/cli",
+  "name": "@mintelligence/eve-pdpa-cli",
   "version": "0.3.0",
   "description": "Scan JSONL, CSV and LINE Official Account exports for Thai personal data.",
   "keywords": [
@@ -43,7 +43,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:^"
+    "@mintelligence/eve-pdpa-core": "workspace:^"
   },
   "scripts": {
     "prepack": "node ../../tools/scripts/copy-legal.mjs",

@@ -4,7 +4,7 @@
 // the recipe in API.md — with node:crypto, not signRequest — gets through.
 import { createHmac } from 'node:crypto'
 import { readFileSync } from 'node:fs'
-import { createMemoryTokenStore, definePolicy } from '@eve-pdpa-extension/core'
+import { createMemoryTokenStore, definePolicy } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import { createGateway, type Gateway } from '../src/gateway.js'
 import { FORWARD_TO, REPLY_TO, RESOLVE_SECRET, recorder, SECRET, type Sent } from './helpers.js'

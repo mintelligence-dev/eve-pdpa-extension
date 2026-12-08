@@ -1,6 +1,6 @@
 // Common ways Thai shops and customers write phone numbers that are not in the benchmark data yet.
 //   tools/bench/user/run examples/probe-phone-formats.mjs
-import { createGuard, definePolicy, ENTITY_TYPES } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy, ENTITY_TYPES } from '@mintelligence/eve-pdpa-core'
 
 const guard = createGuard({
   policy: definePolicy({

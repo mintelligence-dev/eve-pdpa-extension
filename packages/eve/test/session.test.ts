@@ -1,4 +1,4 @@
-import type { AuditEvent } from '@eve-pdpa-extension/core'
+import type { AuditEvent } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import { derivePdpaSessionId, guardContent } from '../extension/lib/guard.js'
 import { expectNoLeak, makeGuard, PHONE, SESSION_KEY } from './helpers.js'

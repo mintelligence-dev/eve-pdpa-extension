@@ -1,12 +1,14 @@
 // EX — exports and packaging, as the type declarations describe them.
 //   tools/bench/user/run features/exports.check.mjs
 import assert from 'node:assert/strict'
-import * as core from '@eve-pdpa-extension/core'
-import * as data from '@eve-pdpa-extension/core/data'
-import auditSchema from '@eve-pdpa-extension/core/schema/audit-event.schema.json' with {
+import * as core from '@mintelligence/eve-pdpa-core'
+import * as data from '@mintelligence/eve-pdpa-core/data'
+import auditSchema from '@mintelligence/eve-pdpa-core/schema/audit-event.schema.json' with {
   type: 'json',
 }
-import policySchema from '@eve-pdpa-extension/core/schema/policy.schema.json' with { type: 'json' }
+import policySchema from '@mintelligence/eve-pdpa-core/schema/policy.schema.json' with {
+  type: 'json',
+}
 import { check, makeGuard } from '../lib/kit.mjs'
 
 // Every runtime export the type declarations list (types-only exports are not runtime values).

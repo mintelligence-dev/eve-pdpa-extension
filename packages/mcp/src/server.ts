@@ -1,4 +1,4 @@
-import type { Guard, ProcessResult } from '@eve-pdpa-extension/core'
+import type { Guard, ProcessResult } from '@mintelligence/eve-pdpa-core'
 import { McpServer } from '@modelcontextprotocol/server'
 import { z } from 'zod'
 import { blockedMessage, MAX_TEXT, redactOutput, scanOutput } from './tools.js'

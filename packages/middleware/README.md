@@ -1,6 +1,6 @@
-# @eve-pdpa-extension/middleware
+# @mintelligence/eve-pdpa-middleware
 
-Express, Hono and Next.js middleware that hides Thai personal data in a chat request body before your handler sees it, and checks a JSON reply on the way out. Built on [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core): your guard and its policy decide what is hidden and how.
+Express, Hono and Next.js middleware that hides Thai personal data in a chat request body before your handler sees it, and checks a JSON reply on the way out. Built on [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core): your guard and its policy decide what is hidden and how.
 
 [ภาษาไทย](./README.th.md)
 
@@ -18,7 +18,7 @@ Express, Hono and Next.js middleware that hides Thai personal data in a chat req
 ## Use
 
 ```bash
-npm install @eve-pdpa-extension/middleware
+npm install @mintelligence/eve-pdpa-middleware
 ```
 
 One package is enough: `createGuard`, `definePolicy`, `parsePolicy` and `PdpaError` come with it, from the core it installs. Import them from here rather than from core, so your app and the middleware share one copy.
@@ -26,18 +26,18 @@ One package is enough: `createGuard`, `definePolicy`, `parsePolicy` and `PdpaErr
 You still create the guard yourself — the policy is yours to decide. The middleware connects it to your server.
 
 ```ts
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/middleware'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-middleware'
 const guard = createGuard({ policy: parsePolicy(policyJson), onAudit: (e) => log(e) })
 ```
 
-For anything else core offers — a token store, `guard.resolve` — install `@eve-pdpa-extension/core` too, at the version this package depends on. Core's types come with this package as well: `Guard`, `GuardOptions`, `PolicyInput`, `EntityType`, `AuditRecord`.
+For anything else core offers — a token store, `guard.resolve` — install `@mintelligence/eve-pdpa-core` too, at the version this package depends on. Core's types come with this package as well: `Guard`, `GuardOptions`, `PolicyInput`, `EntityType`, `AuditRecord`.
 
 Needs Node 18.18 or later. Works with `import` and with `require()`. The built package is tested on Node 18.18 to 26, Deno, Bun and Cloudflare Workers (workerd); the adapters with Express 5, Hono 4 and Next.js 16. Express 4 has not been tested.
 
 ### Express
 
 ```ts
-import { pdpaExpress } from '@eve-pdpa-extension/middleware'
+import { pdpaExpress } from '@mintelligence/eve-pdpa-middleware'
 
 app.post(
   '/chat',
@@ -50,7 +50,7 @@ app.post(
 ### Hono
 
 ```ts
-import { pdpaHono } from '@eve-pdpa-extension/middleware'
+import { pdpaHono } from '@mintelligence/eve-pdpa-middleware'
 
 app.post('/chat', pdpaHono({ guard, sessionId: (r, body) => body.chatId }), async (c) => {
   const body = await c.req.json() // already protected
@@ -66,7 +66,7 @@ Put it before anything else that reads the body. A body read earlier is an error
 The handler gets the same kind of request it was written for: a `NextRequest` stays a `NextRequest`. Anything after the request, such as Next's `{ params }`, is passed to your handler as it came.
 
 ```ts
-import { withPdpa } from '@eve-pdpa-extension/middleware'
+import { withPdpa } from '@mintelligence/eve-pdpa-middleware'
 
 export const POST = withPdpa(handler, { guard, responseFields: ['reply'] })
 ```
@@ -76,7 +76,7 @@ export const POST = withPdpa(handler, { guard, responseFields: ['reply'] })
 Deno, Bun, Cloudflare Workers, Remix, SvelteKit, Astro — anything that hands you a `Request`:
 
 ```ts
-import { protectRequest, protectResponse } from '@eve-pdpa-extension/middleware'
+import { protectRequest, protectResponse } from '@mintelligence/eve-pdpa-middleware'
 
 const r = await protectRequest(request, { guard })
 if (!r.ok) return r.response
@@ -89,7 +89,7 @@ return protectResponse(response, r.request, { guard, responseFields: ['reply'] }
 `protectBody` takes parsed JSON and returns it protected. Fastify, Koa, NestJS, a queue worker:
 
 ```ts
-import { protectBody } from '@eve-pdpa-extension/middleware'
+import { protectBody } from '@mintelligence/eve-pdpa-middleware'
 
 const r = await protectBody(req.body, { guard, sessionId: 'conv_8f2a' })
 if (!r.ok) return reply.code(422).send({ blockedBy: r.blockedBy })
@@ -139,7 +139,7 @@ const r = await protectBody(req.body, { guard, sessionId: 'conv_8f2a', context: 
 To add your own paths to a preset, start from `PRESETS`:
 
 ```ts
-import { PRESETS, pdpaExpress } from '@eve-pdpa-extension/middleware'
+import { PRESETS, pdpaExpress } from '@mintelligence/eve-pdpa-middleware'
 app.use(pdpaExpress({ guard, sessionId, fields: [...PRESETS.chat, 'metadata.note'] }))
 ```
 

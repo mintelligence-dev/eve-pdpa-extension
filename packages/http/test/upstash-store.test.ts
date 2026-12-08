@@ -1,4 +1,4 @@
-import { createGuard, definePolicy, type TokenRecord } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy, type TokenRecord } from '@mintelligence/eve-pdpa-core'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { PdpaHttpError } from '../src/errors.js'
 import { createUpstashTokenStore } from '../src/upstash-store.js'

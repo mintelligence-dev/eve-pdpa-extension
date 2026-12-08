@@ -1,7 +1,7 @@
 // BD — boundaries: inbound by default, all five recorded, detection the same everywhere.
 //   tools/bench/user/run features/boundaries.check.mjs
 import assert from 'node:assert/strict'
-import { BOUNDARIES } from '@eve-pdpa-extension/core'
+import { BOUNDARIES } from '@mintelligence/eve-pdpa-core'
 import { allRules, check, makeGuard, schemaErrors } from '../lib/kit.mjs'
 
 check('BD1 the default boundary is inbound', () => {

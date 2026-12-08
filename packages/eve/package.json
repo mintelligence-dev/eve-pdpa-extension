@@ -1,5 +1,5 @@
 {
-  "name": "@eve-pdpa-extension/eve",
+  "name": "@mintelligence/eve-pdpa",
   "version": "0.4.0",
   "description": "Mask Thai personal data in eve agent channels before eve records a message or a model reads it.",
   "keywords": [
@@ -65,7 +65,7 @@
     "check:pack": "publint --strict && attw --pack --profile esm-only"
   },
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:^"
+    "@mintelligence/eve-pdpa-core": "workspace:^"
   },
   "devDependencies": {
     "@types/node": "24.10.1",
@@ -76,5 +76,8 @@
   "peerDependencies": {
     "ai": "^7.0.172",
     "eve": ">=1.5.0 <2.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

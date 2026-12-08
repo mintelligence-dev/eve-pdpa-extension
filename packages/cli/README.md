@@ -1,8 +1,8 @@
-# @eve-pdpa-extension/cli
+# @mintelligence/eve-pdpa-cli
 
 > Find out what Thai personal data is sitting in old chat exports — **without writing any code**. Run it before letting an AI read your chats, or before handing a file to someone else.
 
-[![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/cli)](https://www.npmjs.com/package/@eve-pdpa-extension/cli)
+[![npm](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-cli)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-18.18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 
@@ -19,7 +19,7 @@
 2. **Says what it found**, how many, and on which line.
 3. **Given a policy, says what that policy would mask or block**, and checks policy files with `policy validate`.
 4. **Fits scripts and CI:** the exit code says whether anything was found. See [In scripts and CI](#in-scripts-and-ci).
-5. **Uses the same detectors** as [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core).
+5. **Uses the same detectors** as [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core).
 
 ## Safeguards
 
@@ -35,13 +35,13 @@
 No install needed (Node.js 18.18 or later):
 
 ```bash
-npx @eve-pdpa-extension/cli scan chats.csv
+npx @mintelligence/eve-pdpa-cli scan chats.csv
 ```
 
 Or install it for regular use:
 
 ```bash
-npm install -g @eve-pdpa-extension/cli
+npm install -g @mintelligence/eve-pdpa-cli
 eve-pdpa scan chats.csv
 ```
 
@@ -114,7 +114,7 @@ the policy would
   2 messages would be blocked whole
 ```
 
-The shop's own number `02-123-4567` is on the allowlist, so it is not counted · this policy sets `minConfidence: 0.6` for credit cards, so the reference number in m5 is counted and would be blocked too · see how to write a policy in the [core README](https://www.npmjs.com/package/@eve-pdpa-extension/core#policy)
+The shop's own number `02-123-4567` is on the allowlist, so it is not counted · this policy sets `minConfidence: 0.6` for credit cards, so the reference number in m5 is counted and would be blocked too · see how to write a policy in the [core README](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core#policy)
 
 ### A report for machines
 
@@ -242,7 +242,7 @@ esac
 ## Limitations
 
 - Names and addresses are found only when something points to them: a name needs a title (นาย, นางสาว, a rank, Mr, Dr …), an introduction ("ผมชื่อ", "my name is"), a form label ("ชื่อ-นามสกุล"), or to be the answer to a question that asked for one · an address, in Thai or in English (Soi, Road, Moo, Subdistrict, District, Bangkok …), must hold three kinds of part (house number, soi, tambon, amphoe, province, postcode), or two with a word such as "ที่อยู่" or "address" · a bare name in the middle of a sentence, a nickname, and a place named with no labels are not found (that needs NER)
-- Every detector limitation of core applies here, such as bank accounts needing a cue word · see [Known limitations](https://www.npmjs.com/package/@eve-pdpa-extension/core#known-limitations)
+- Every detector limitation of core applies here, such as bank accounts needing a cue word · see [Known limitations](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core#known-limitations)
 - One file at a time · does not read .zip
 - The LINE OA format comes from a Thai-language export seen in 2025 · if LINE changes it, the CLI stops and says it cannot find the column, rather than scanning the wrong one in silence
 - **Reports only, never rewrites the file** · there is no command yet that writes a protected copy

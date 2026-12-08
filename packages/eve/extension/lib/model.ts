@@ -4,7 +4,7 @@
  * instructions — at core's `prompt` boundary. The last line before data
  * leaves for the provider, for everything the other layers did not see.
  */
-import type { Guard } from '@eve-pdpa-extension/core'
+import type { Guard } from '@mintelligence/eve-pdpa-core'
 import { gateway, type LanguageModel, type LanguageModelMiddleware, wrapLanguageModel } from 'ai'
 import { checkGuard } from './content.js'
 import { checkSessionKey } from './session.js'

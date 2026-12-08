@@ -8,7 +8,7 @@ export default defineConfig({
     // code as it is now, not whatever was built last.
     alias: [
       {
-        find: /^@eve-pdpa-extension\/core$/,
+        find: /^@mintelligence\/eve-pdpa-core$/,
         replacement: fileURLToPath(new URL('packages/core/src/index.ts', import.meta.url)),
       },
     ],

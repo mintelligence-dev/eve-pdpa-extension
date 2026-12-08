@@ -1,8 +1,8 @@
 # pdpa-agent · ตัวอย่าง eve agent ที่ปิดข้อมูลส่วนบุคคล
 
-An [eve](https://eve.dev) agent for a Thai online shop, protected by [`@eve-pdpa-extension/eve`](../../packages/eve). Made with `eve init` and the `eve add` line from the eve package's README, plus the four small edits listed below.
+An [eve](https://eve.dev) agent for a Thai online shop, protected by [`@mintelligence/eve-pdpa`](../../packages/eve). Made with `eve init` and the `eve add` line from the eve package's README, plus the four small edits listed below.
 
-ตัวอย่าง agent ร้านค้าออนไลน์ที่สร้างด้วย `eve init` แล้วติดตั้ง `@eve-pdpa-extension/eve` ด้วย `eve add` ตาม README ของแพ็กเกจ
+ตัวอย่าง agent ร้านค้าออนไลน์ที่สร้างด้วย `eve init` แล้วติดตั้ง `@mintelligence/eve-pdpa` ด้วย `eve add` ตาม README ของแพ็กเกจ
 
 ## What happens to a message
 
@@ -51,7 +51,7 @@ Type something with a phone number or an ID card number and ask for an OTP. The 
 ```bash
 npx eve@1.5.0 init pdpa-agent --non-interactive --model anthropic/claude-haiku-5.5
 cd pdpa-agent
-npx eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
+npx eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json --overwrite
 ```
 
 Then four edits:
@@ -61,7 +61,7 @@ Then four edits:
 - `agent/instructions.md`: tells the model how to treat tokens and labels;
 - the policy: rules for the 0.2 types and the 0.2.0 schema.
 
-Needs eve 1.5 or a later 1.x, which `@eve-pdpa-extension/eve` 0.3.0 and later support.
+Needs eve 1.5 or a later 1.x, which `@mintelligence/eve-pdpa` 0.3.0 and later support.
 
 ## Deploy to Vercel
 

@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
-  "buildCommand": "cd ../.. && pnpm --filter @eve-pdpa-extension/core build && pnpm --filter @eve-pdpa-extension/eve build && pnpm --filter @eve-pdpa-extension/demo build",
+  "buildCommand": "cd ../.. && pnpm --filter @mintelligence/eve-pdpa-core build && pnpm --filter @mintelligence/eve-pdpa build && pnpm --filter @mintelligence/eve-pdpa-demo build",
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ../pdpa-policy.json ../../packages/core ../../packages/eve ../../package.json ../../pnpm-lock.yaml",
   "headers": [
     {

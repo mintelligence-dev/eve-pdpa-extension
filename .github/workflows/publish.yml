@@ -6,7 +6,7 @@
 #
 # Authentication: npm lets a trusted publisher be set only on a package that
 # already exists, so the first release signs in with NPM_TOKEN — a granular
-# token for @eve-pdpa-extension without 2FA bypass. Once both packages exist,
+# token for the @mintelligence/eve-pdpa* packages without 2FA bypass. Once both packages exist,
 # add this workflow as their trusted publisher and delete the secret: npm then
 # signs in with this job's OIDC token and nothing else here changes.
 #

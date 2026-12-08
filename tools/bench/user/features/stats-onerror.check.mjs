@@ -1,7 +1,7 @@
 // ST — guard.stats and onError when the audit sink fails, and the missing-onAudit warning.
 //   tools/bench/user/run features/stats-onerror.check.mjs
 import assert from 'node:assert/strict'
-import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy } from '@mintelligence/eve-pdpa-core'
 import { allRules, check, sleep } from '../lib/kit.mjs'
 
 const policy = definePolicy({ entitySet: '0.1', entities: allRules({ action: 'redact' }) })

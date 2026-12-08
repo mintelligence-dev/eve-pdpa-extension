@@ -226,7 +226,7 @@ export function isCompiledPolicy(policy: unknown): policy is CompiledPolicy {
   return typeof policy === 'object' && policy !== null && COMPILED.has(policy)
 }
 
-/** core does no file or YAML handling — that lives in @eve-pdpa-extension/policy. */
+/** core does no file or YAML handling — that lives in @mintelligence/eve-pdpa-policy. */
 export function parsePolicy(json: string): CompiledPolicy {
   let parsed: unknown
   try {

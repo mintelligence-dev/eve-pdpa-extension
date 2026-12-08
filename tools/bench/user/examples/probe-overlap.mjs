@@ -7,7 +7,7 @@ import {
   createGuard,
   definePolicy,
   normalise,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 
 const engine = createEngine(BUILTIN_DETECTORS)
 const texts = [

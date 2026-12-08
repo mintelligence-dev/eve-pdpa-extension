@@ -22,7 +22,7 @@ export default defineAgent({
   defaultTools: false,
 });
 `,
-  'agent/lib/pdpa.ts': `import { createPdpa } from '@eve-pdpa-extension/eve/guard'
+  'agent/lib/pdpa.ts': `import { createPdpa } from '@mintelligence/eve-pdpa/guard'
 import policy from '../../policies/pdpa-policy.json' with { type: 'json' }
 
 export const pdpa = createPdpa({ policy })
@@ -37,7 +37,7 @@ import { pdpa } from '../lib/pdpa.js'
 export default pdpa.channel(eveChannel({ auth: [] }), { allowRawTokensInOutput: true })
 `,
   'agent/channels/telegram.ts': `import { telegramChannel } from 'eve/channels/telegram'
-import { withPdpaGuard } from '@eve-pdpa-extension/eve/guard'
+import { withPdpaGuard } from '@mintelligence/eve-pdpa/guard'
 import { pdpa } from '../lib/pdpa.js'
 
 export default withPdpaGuard(telegramChannel({}), { ...pdpa, channelName: 'telegram' })

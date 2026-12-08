@@ -109,7 +109,7 @@ beforeAll(() => {
   link(project, 'eve', join(PKG, 'node_modules', 'eve'))
   link(project, 'ai', join(PKG, 'node_modules', 'ai'))
   link(project, '@types/node', join(PKG, 'node_modules', '@types', 'node'))
-  link(project, '@eve-pdpa-extension/eve', PKG)
+  link(project, '@mintelligence/eve-pdpa', PKG)
 
   server = createServer((req, res) => {
     const file = join(R, new URL(req.url ?? '/', 'http://x').pathname.replace(/^\/r\//, ''))
@@ -160,18 +160,18 @@ describe('the registry item (U-REG-1)', () => {
     expect(list.out).toContain(`${base}/r/pdpa.json`)
   }, 60_000)
 
-  it('imports from @eve-pdpa-extension/eve and eve only — pnpm does not hoist core', () => {
+  it('imports from @mintelligence/eve-pdpa and eve only — pnpm does not hoist core', () => {
     for (const file of read<Item>('pdpa.json').files) {
       const specifiers = [...(file.content ?? '').matchAll(/from\s+["']([^"'.][^"']*)["']/g)].map(
         (m) => m[1],
       )
       for (const s of specifiers)
-        expect(s, file.target).toMatch(/^(@eve-pdpa-extension\/eve\/|eve\/)/)
+        expect(s, file.target).toMatch(/^(@mintelligence\/eve-pdpa\/|eve\/)/)
     }
   })
 
   it('carries a policy core accepts', async () => {
-    const { definePolicy } = await import('@eve-pdpa-extension/core')
+    const { definePolicy } = await import('@mintelligence/eve-pdpa-core')
     const policy = read<Item>('pdpa.json').files.find(
       (f) => f.target === 'policies/pdpa-policy.json',
     )
@@ -197,9 +197,9 @@ describe('the files type-check in an eve init project (U-REG-2)', () => {
 describe('the version (U-REG-3)', () => {
   it('pins the package it was built from, exactly', () => {
     const { version } = JSON.parse(readFileSync(join(PKG, 'package.json'), 'utf8'))
-    expect(read<Item>('pdpa.json').dependencies).toEqual([`@eve-pdpa-extension/eve@${version}`])
+    expect(read<Item>('pdpa.json').dependencies).toEqual([`@mintelligence/eve-pdpa@${version}`])
     expect(read<{ items: Item[] }>('registry.json').items[0]?.dependencies).toEqual([
-      `@eve-pdpa-extension/eve@${version}`,
+      `@mintelligence/eve-pdpa@${version}`,
     ])
   })
 })

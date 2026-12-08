@@ -23,8 +23,8 @@ import {
   type Guard,
   type PolicyInput,
   type TokenStore,
-} from '@eve-pdpa-extension/core'
-import { HEALTH_LEXICON, RELIGION_LEXICON } from '@eve-pdpa-extension/core/data'
+} from '@mintelligence/eve-pdpa-core'
+import { HEALTH_LEXICON, RELIGION_LEXICON } from '@mintelligence/eve-pdpa-core/data'
 import type { LanguageModel } from 'ai'
 import type { ToolDefinition } from 'eve/tools'
 import { type GuardableChannel, withPdpaGuard } from './channel.js'
@@ -85,8 +85,8 @@ const DEV_HMAC_KEY = 'eve-pdpa-extension-dev-hmac-key-not-for-production'
 const DEV_SESSION_KEY = 'eve-pdpa-extension-dev-session-key-not-for-production'
 const MIN_KEY_BYTES = 32
 const DEFAULT_PREFIX = 'pdpa-eve:'
-const MEMORY_STORE = Symbol.for('@eve-pdpa-extension/eve.memory-token-store')
-const WARNED = Symbol.for('@eve-pdpa-extension/eve.dev-warning')
+const MEMORY_STORE = Symbol.for('@mintelligence/eve-pdpa.memory-token-store')
+const WARNED = Symbol.for('@mintelligence/eve-pdpa.dev-warning')
 
 const STORE_VARS =
   'UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN (or KV_REST_API_URL and KV_REST_API_TOKEN)'

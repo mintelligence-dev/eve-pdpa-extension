@@ -1,8 +1,8 @@
-# @eve-pdpa-extension/cli
+# @mintelligence/eve-pdpa-cli
 
 > ตรวจไฟล์แชทเก่าว่ามีข้อมูลส่วนบุคคลไทยอะไรอยู่บ้าง **โดยไม่ต้องเขียนโค้ด** · ใช้ก่อนเปิดให้ AI อ่านแชท หรือก่อนส่งไฟล์ให้คนอื่น
 
-[![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/cli)](https://www.npmjs.com/package/@eve-pdpa-extension/cli)
+[![npm](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-cli)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-18.18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 
@@ -19,7 +19,7 @@
 2. **บอกว่าเจออะไร** กี่ค่า อยู่บรรทัดไหน
 3. **ใส่ policy แล้วบอกได้ว่า policy จะปิดหรือ block อะไรบ้าง** และเช็คไฟล์ policy ได้ด้วย `policy validate`
 4. **ใช้ใน script หรือ CI ได้** exit code บอกว่าเจอหรือไม่เจอ ดู [ใช้ใน script หรือ CI](#ใช้ใน-script-หรือ-ci)
-5. **ใช้ตัวตรวจชุดเดียวกับ** [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core)
+5. **ใช้ตัวตรวจชุดเดียวกับ** [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
 
 ## หลักความปลอดภัย
 
@@ -35,13 +35,13 @@
 ไม่ต้องติดตั้ง (ต้องมี Node.js 18.18 ขึ้นไป):
 
 ```bash
-npx @eve-pdpa-extension/cli scan chats.csv
+npx @mintelligence/eve-pdpa-cli scan chats.csv
 ```
 
 หรือติดตั้งไว้ใช้บ่อย ๆ:
 
 ```bash
-npm install -g @eve-pdpa-extension/cli
+npm install -g @mintelligence/eve-pdpa-cli
 eve-pdpa scan chats.csv
 ```
 
@@ -114,7 +114,7 @@ the policy would
   2 messages would be blocked whole
 ```
 
-เบอร์ร้าน `02-123-4567` อยู่ใน allowlist จึงไม่นับ · policy ตัวนี้ตั้ง `minConfidence: 0.6` ให้บัตรเครดิต เลขอ้างอิงใน m5 จึงถูกนับและจะถูก block ด้วย · ดูวิธีเขียน policy ใน [README ของ core](https://www.npmjs.com/package/@eve-pdpa-extension/core#policy)
+เบอร์ร้าน `02-123-4567` อยู่ใน allowlist จึงไม่นับ · policy ตัวนี้ตั้ง `minConfidence: 0.6` ให้บัตรเครดิต เลขอ้างอิงใน m5 จึงถูกนับและจะถูก block ด้วย · ดูวิธีเขียน policy ใน [README ของ core](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core#policy)
 
 ### รายงานให้เครื่องอ่าน
 
@@ -242,7 +242,7 @@ esac
 ## ข้อจำกัด
 
 - ชื่อคนและที่อยู่จับได้เฉพาะที่มีตัวบอก: ชื่อต้องมีคำนำหน้า (นาย นางสาว ดร. ยศ …) คำแนะนำตัว ("ผมชื่อ") ป้ายในฟอร์ม ("ชื่อ-นามสกุล") หรือเป็นคำตอบของคำถามที่ขอชื่อ · ที่อยู่ภาษาไทยหรือภาษาอังกฤษ (Soi, Road, Moo, Subdistrict, District, Bangkok …) ต้องมีส่วนประกอบอย่างน้อยสามชนิด (บ้านเลขที่ ซอย ตำบล อำเภอ จังหวัด รหัสไปรษณีย์) หรือสองชนิดกับคำว่า "ที่อยู่" / address · ชื่อลอย ๆ กลางประโยค ชื่อเล่น และชื่อสถานที่ที่ไม่มีป้ายยังไม่จับ (ต้องใช้ NER)
-- ข้อจำกัดของตัวตรวจทั้งหมดเหมือน core เช่น เลขบัญชีต้องมีคำบอกใบ้ · ดู [ข้อจำกัดที่รู้อยู่](https://www.npmjs.com/package/@eve-pdpa-extension/core#known-limitations)
+- ข้อจำกัดของตัวตรวจทั้งหมดเหมือน core เช่น เลขบัญชีต้องมีคำบอกใบ้ · ดู [ข้อจำกัดที่รู้อยู่](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core#known-limitations)
 - สแกนทีละไฟล์ · ไม่อ่าน .zip
 - รูปแบบไฟล์ LINE OA ได้จาก export ภาษาไทยปี 2025 · ถ้า LINE เปลี่ยนรูปแบบ CLI จะหยุดพร้อมบอกว่าหาคอลัมน์ไม่เจอ ไม่สแกนผิดคอลัมน์เงียบ ๆ
 - **ตรวจอย่างเดียว ไม่แก้ไฟล์** · ยังไม่มีคำสั่งสร้างไฟล์ที่ปิดข้อมูลแล้ว

@@ -1,5 +1,5 @@
 {
-  "name": "@eve-pdpa-extension/core",
+  "name": "@mintelligence/eve-pdpa-core",
   "version": "0.3.0",
   "description": "Detect and protect Thai personal data before it reaches an AI model, tool, log or human reviewer.",
   "keywords": [

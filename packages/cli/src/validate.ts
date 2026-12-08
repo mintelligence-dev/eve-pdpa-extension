@@ -4,7 +4,7 @@ import {
   type EntityRule,
   PdpaError,
   parsePolicy,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 
 export type Validation =
   | { readonly ok: true; readonly policy: CompiledPolicy }

@@ -6,7 +6,7 @@
  * live in core's `createGuard` — and this package only decides which strings
  * to hand it, under which session id and boundary.
  */
-import type { AuditFinding, Boundary, EntityType, Guard } from '@eve-pdpa-extension/core'
+import type { AuditFinding, Boundary, EntityType, Guard } from '@mintelligence/eve-pdpa-core'
 import type { UserContent } from 'ai'
 import { blockedReason, filesReason, type Language, storeReason } from './reason.js'
 
@@ -184,7 +184,7 @@ export function checkGuard(guard: unknown): asserts guard is Guard {
     typeof g.resolve !== 'function' ||
     typeof g.endSession !== 'function'
   ) {
-    throw new TypeError("guard: expected a guard from @eve-pdpa-extension/core's createGuard()")
+    throw new TypeError("guard: expected a guard from @mintelligence/eve-pdpa-core's createGuard()")
   }
 }
 

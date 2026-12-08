@@ -1,10 +1,10 @@
 {
-  "name": "@eve-pdpa-extension/consumer-cjs",
+  "name": "@mintelligence/eve-pdpa-consumer-cjs",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:*"
+    "@mintelligence/eve-pdpa-core": "workspace:*"
   },
   "devDependencies": {
     "typescript": "7.0.2"

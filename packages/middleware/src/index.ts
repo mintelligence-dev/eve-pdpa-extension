@@ -6,8 +6,8 @@ export type {
   Guard,
   GuardOptions,
   PolicyInput,
-} from '@eve-pdpa-extension/core'
-export { createGuard, definePolicy, PdpaError, parsePolicy } from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
+export { createGuard, definePolicy, PdpaError, parsePolicy } from '@mintelligence/eve-pdpa-core'
 export type {
   ExpressNext,
   ExpressOptions,

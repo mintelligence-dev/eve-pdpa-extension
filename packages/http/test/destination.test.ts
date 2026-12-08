@@ -1,4 +1,4 @@
-import { definePolicy } from '@eve-pdpa-extension/core'
+import { definePolicy } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import { PdpaHttpError } from '../src/errors.js'
 import { createGateway, type ForwardRecord, type GatewayOptions } from '../src/gateway.js'

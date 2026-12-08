@@ -8,7 +8,7 @@
  * client, kept in history, read by hooks — as well as giving it to the model.
  * So the result is masked before `execute` returns, not in `toModelOutput`.
  */
-import type { Guard } from '@eve-pdpa-extension/core'
+import type { Guard } from '@mintelligence/eve-pdpa-core'
 import { defineTool, type ToolDefinition } from 'eve/tools'
 import { checkGuard } from './content.js'
 import { checkSessionKey } from './session.js'

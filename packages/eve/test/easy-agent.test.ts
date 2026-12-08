@@ -45,8 +45,8 @@ beforeAll(async () => {
     mkdirSync(dirname(join(agent, file.target)), { recursive: true })
     writeFileSync(join(agent, file.target), file.content)
   }
-  mkdirSync(join(agent, 'node_modules', '@eve-pdpa-extension'), { recursive: true })
-  symlinkSync(PKG, join(agent, 'node_modules', '@eve-pdpa-extension', 'eve'))
+  mkdirSync(join(agent, 'node_modules', '@mintelligence'), { recursive: true })
+  symlinkSync(PKG, join(agent, 'node_modules', '@mintelligence', 'eve-pdpa'))
   for (const name of Object.keys(files) as (keyof typeof files)[]) {
     files[name] = join(agent, `${name}.jsonl`)
   }
