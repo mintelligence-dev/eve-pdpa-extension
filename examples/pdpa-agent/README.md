@@ -65,15 +65,15 @@ Needs eve 1.5 or a later 1.x, which `@mintelligence/eve-pdpa` 0.3.0 and later su
 
 ## Deploy to Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent&project-name=pdpa-agent&repository-name=pdpa-agent&env=PDPA_HMAC_KEY%2CPDPA_SESSION_KEY&envDescription=Two%20different%20random%20secrets%20of%2032%20bytes%20or%20more%2C%20one%20for%20each%20key.%20Make%20each%20with%3A%20openssl%20rand%20-hex%2032&envLink=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent%23environment-variables&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22upstash%22%2C%22productSlug%22%3A%22upstash-kv%22%2C%22protocol%22%3A%22storage%22%7D%5D)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent&project-name=pdpa-agent&repository-name=pdpa-agent&env=PDPA_HMAC_KEY%2CPDPA_SESSION_KEY%2CAI_GATEWAY_API_KEY&envDescription=Two%20different%20random%20secrets%20of%2032%20bytes%20or%20more%2C%20one%20for%20each%20PDPA%20key.%20Make%20each%20with%3A%20openssl%20rand%20-hex%2032.%20AI_GATEWAY_API_KEY%3A%20Vercel%20%3E%20AI%20Gateway%20%3E%20API%20Keys%2C%20with%20a%20budget.&envLink=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent%23environment-variables&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22upstash%22%2C%22productSlug%22%3A%22upstash-kv%22%2C%22protocol%22%3A%22storage%22%7D%5D)
 
 The button copies this folder into a new repository in your GitHub account and creates a Vercel project from it. On the way it:
 
-1. **asks for two keys**, `PDPA_HMAC_KEY` and `PDPA_SESSION_KEY` (see [Environment variables](#environment-variables));
+1. **asks for three values**: the two keys `PDPA_HMAC_KEY` and `PDPA_SESSION_KEY`, and `AI_GATEWAY_API_KEY`, an AI Gateway key you give a budget (see [Environment variables](#environment-variables));
 2. **creates an Upstash for Redis database** and connects it, which sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`. The free plan is enough to try it;
-3. **builds and deploys** the agent (`eve build`). The model is called through the project's own AI Gateway, so no AI key is needed to start.
+3. **builds and deploys** the agent (`eve build`). The model is called through AI Gateway with that key, the same way as the other eve extension examples.
 
-ปุ่มนี้คัดลอกโฟลเดอร์นี้ไปเป็น repo ใหม่ใน GitHub ของคุณ สร้างโปรเจกต์บน Vercel ให้กรอก key 2 ตัว สร้าง Redis (Upstash) ให้อัตโนมัติ แล้ว deploy โดยใช้ AI Gateway ของโปรเจกต์ ไม่ต้องใส่ key ของ AI
+ปุ่มนี้คัดลอกโฟลเดอร์นี้ไปเป็น repo ใหม่ใน GitHub ของคุณ สร้างโปรเจกต์บน Vercel ให้กรอก key 2 ตัวและ `AI_GATEWAY_API_KEY` (key ของ AI Gateway ที่ตั้งงบไว้) สร้าง Redis (Upstash) ให้อัตโนมัติ แล้ว deploy โดยเรียกโมเดลผ่าน AI Gateway เหมือน example ของ eve extension ตัวอื่น
 
 ### Environment variables
 
@@ -82,7 +82,7 @@ The button copies this folder into a new repository in your GitHub account and c
 | `PDPA_HMAC_KEY` | yes | The key for `hash` (emails in this policy): the same value always gives the same fingerprint, so you can count and match without seeing it. Anyone with this key can test guesses against a fingerprint, so keep it secret. | Any random secret of 32 bytes or more: `openssl rand -hex 32`. You type it into the button's form. |
 | `PDPA_SESSION_KEY` | yes | The key the chat id is derived from. Tokens belong to one chat, so a token from one conversation can never be resolved in another. | Another random secret, different from the first: `openssl rand -hex 32`. |
 | `KV_REST_API_URL`, `KV_REST_API_TOKEN` | yes | The shared token store. On Vercel each request may run on a different machine, so a token issued on one has to be found by the tool running on another. **It holds the real values (for example, phone numbers) until their tokens expire**: 5 minutes in this policy, an hour at most, or when the chat ends. Guard the token like any other secret. | Set by the Upstash for Redis database the button creates. `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` work too. |
-| `AI_GATEWAY_API_KEY` | recommended | An AI Gateway key with a spending limit. Without it the agent uses the project's AI Gateway access, which has no limit of its own. | [vercel.com/ai-gateway](https://vercel.com/ai-gateway): create a key, set a budget, then `vercel env add AI_GATEWAY_API_KEY production` and redeploy. |
+| `AI_GATEWAY_API_KEY` | yes, with the button | An AI Gateway key with a spending limit. Without it the agent uses the project's AI Gateway access (OIDC), which has no limit of its own. | [vercel.com/ai-gateway](https://vercel.com/ai-gateway): create a key and set a budget. You type it into the button's form; for an existing project, `vercel env add AI_GATEWAY_API_KEY production` and redeploy. |
 
 In production (`VERCEL_ENV=production`), a missing key or token store **stops the agent from starting** and names the variable. That is on purpose: it is better than a deployment that loses tokens or uses development keys.
 
@@ -91,7 +91,7 @@ In production (`VERCEL_ENV=production`), a missing key or token store **stops th
 | `PDPA_HMAC_KEY` | key สำหรับทำ hash (อีเมลในกติกานี้) ค่าเดิมได้ผลเดิมเสมอ จึงนับหรือจับคู่ได้โดยไม่เห็นค่าจริง ต้องเก็บเป็นความลับ |
 | `PDPA_SESSION_KEY` | key สำหรับสร้างรหัสห้องแชท token ของห้องหนึ่งจึงแลกในห้องอื่นไม่ได้ |
 | `KV_REST_API_URL` / `KV_REST_API_TOKEN` | ที่เก็บ token ที่ทุกเครื่องเห็นร่วมกัน **เก็บค่าจริงไว้ชั่วคราวจน token หมดอายุ** (5 นาทีในกติกานี้) ปุ่มสร้างให้ |
-| `AI_GATEWAY_API_KEY` | ไม่บังคับ แต่แนะนำ: key ของ AI Gateway ที่ตั้งงบไว้ เพื่อคุมค่าใช้จ่าย |
+| `AI_GATEWAY_API_KEY` | ปุ่มถามให้กรอก: key ของ AI Gateway ที่ตั้งงบไว้ เพื่อคุมค่าใช้จ่าย ถ้าไม่มีจะใช้สิทธิ์ AI Gateway ของโปรเจกต์ (OIDC) ซึ่งไม่มีงบจำกัดของตัวเอง |
 
 ### Talk to the deployed agent
 
