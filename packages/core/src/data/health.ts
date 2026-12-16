@@ -25,13 +25,13 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'ความดันสูง|ความดัน|ความดันโลหิตสูง|ความดันต่ำ|hypertension|high blood pressure',
     'ไขมันสูง|ไขมันในเลือดสูง|ไขมันในเลือด|คอเลสเตอรอลสูง|high cholesterol',
     'โรคหัวใจ|หัวใจวาย|หัวใจล้มเหลว|หัวใจโต|หัวใจเต้นผิดจังหวะ|เส้นเลือดหัวใจตีบ|หลอดเลือดหัวใจตีบ|ใส่ขดลวด|บายพาสหัวใจ|heart disease',
-    'หลอดเลือดสมอง|เส้นเลือดในสมองแตก|เส้นเลือดในสมองตีบ|เส้นเลือดสมองแตก|เส้นเลือดสมองตีบ|อัมพฤกษ์|อัมพาต|stroke',
+    'หลอดเลือดสมอง|เส้นเลือดในสมองแตก|เส้นเลือดในสมองตีบ|เส้นเลือดสมองแตก|เส้นเลือดสมองตีบ|stroke',
     'โรคไต|ไตวาย|ไตเสื่อม|kidney disease',
     'โรคตับ|ตับแข็ง|ตับอักเสบ|ตับอักเสบเอ|ตับอักเสบบี|ตับอักเสบซี|ไวรัสตับอักเสบ|ไวรัสตับอักเสบบี|ไวรัสตับอักเสบซี|ไขมันพอกตับ|hepatitis|hepatitis b|hepatitis c',
     'มะเร็ง|เนื้อร้าย|เนื้องอก|cancer|tumour|tumor|leukemia|lymphoma|ca breast|ca lung|ca colon|ca liver|ca cervix|ca prostate|ca stomach',
     'เอชไอวี|hiv|hiv-positive|hiv positive|เอดส์|aids|เพร็พ|prep',
     'ซึมเศร้า|โรคซึมเศร้า|ยาต้านเศร้า|ยาต้านซึมเศร้า|depression|anxiety|โรควิตกกังวล',
-    'ไบโพลาร์|bipolar|จิตเภท|schizophrenia|แพนิค|แพนิก|โรคแพนิค|ย้ำคิดย้ำทำ|สมาธิสั้น|ออทิสติก|ออทิสซึม|autism|โรคจิตเวช|ยาจิตเวช|จิตแพทย์',
+    'ไบโพลาร์|bipolar|จิตเภท|schizophrenia|แพนิค|แพนิก|โรคแพนิค|ย้ำคิดย้ำทำ|สมาธิสั้น|โรคจิตเวช|ยาจิตเวช|จิตแพทย์',
     'วัณโรค|tuberculosis',
     'ซิฟิลิส|syphilis|หนองใน|gonorrhea|เริม|herpes|กามโรค|โรคติดต่อทางเพศสัมพันธ์|hpv',
     'ลมชัก|ลมบ้าหมู|epilepsy|พาร์กินสัน|parkinson|อัลไซเมอร์|alzheimer|สมองเสื่อม|dementia',
@@ -40,7 +40,6 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'แท้ง|แท้งลูก|ทำแท้ง|มีบุตรยาก|ivf|แท้งบุตร',
     'ปลอกประสาทอักเสบ|ปลอกประสาทเสื่อมแข็ง|multiple sclerosis',
     'หมอนรองกระดูกทับเส้น|หมอนรองกระดูกทับเส้นประสาท|หมอนรองกระดูกเคลื่อน|herniated disc',
-    'ดาวน์ซินโดรม|ดาวน์ซินโดรมส์|down syndrome|ออทิสติก|ออทิซึม|autism|autistic',
     'ลิ้นหัวใจรั่ว|ลิ้นหัวใจตีบ|หลอดเลือดหัวใจตีบ|หลอดเลือดหัวใจ|atrial fibrillation|heart failure|congestive heart failure',
     'ลำไส้อักเสบเรื้อรัง|crohn|crohn’s disease|ulcerative colitis',
     'ไส้เลื่อน|hernia',
@@ -49,16 +48,13 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'ข้อเข่าเสื่อม|ข้อเสื่อม|osteoarthritis',
     'โรคเรื้อน|leprosy',
     'ลูคีเมีย|มะเร็งเม็ดเลือดขาว|ลิมโฟมา',
-    // Disability: section 26 names it beside health.
-    'พิการ|ความพิการ|ตาบอด|ตาบอดสนิท|หูหนวก|หูตึง|ขาพิการ|blind|deaf|wheelchair user',
     // A lay rise: "has it" only with someone named: "แม่น้ำตาลขึ้น", not "ฟังแล้วความดันขึ้น".
     'น้ำตาลขึ้น|ความดันขึ้น',
-    'ซีลีแอค|ซีลิแอค|ดิสเล็กเซีย|dyslexia|บกพร่องทางการเรียนรู้',
+    'ซีลีแอค|ซีลิแอค',
     'ด่างขาว|vitiligo|โครห์น|pcos|ถุงน้ำรังไข่หลายใบ',
     'ฮีโมฟีเลีย|hemophilia|haemophilia',
     'ภาวะหยุดหายใจขณะหลับ|หยุดหายใจขณะหลับ|sleep apnea|sleep apnoea',
-    'บกพร่องทางการได้ยิน|บกพร่องทางการมองเห็น|บกพร่องทางสติปัญญา|hearing impaired|visually impaired',
-    'ไขสันหลังแยก|spina bifida|สมองพิการ|cerebral palsy',
+    'ไขสันหลังแยก|spina bifida',
     // Eyes, skin, nerves, mind.
     'จอประสาทตาเสื่อม|จอตาเสื่อม|จอตาลอก|จอประสาทตาลอก|ความดันในตาสูง|macular degeneration|glaucoma',
     'เรื้อนกวาง|ผื่นภูมิแพ้ผิวหนัง|ลมพิษเรื้อรัง|eczema|atopic dermatitis',
@@ -207,7 +203,7 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'โรคประจำตัว|แพ้ยา|แพ้อาหาร|แพ้อะไร|ประวัติการรักษา|ประวัติการแพ้|อาการ|ป่วย|โรค|กรุ๊ปเลือด|หมู่เลือด|ยาประจำ|ตั้งครรภ์|สุขภาพ|health|medical|allerg|condition|diagnos|blood type|pregnan',
 
   // A field whose value is health data, in JSON or a form.
-  keys: '=problem|complaint|meds|อาการสำคัญ|health|medical|สุขภาพ|symptom|อาการ|treatment|การรักษา|medicine|medication|=condition|=conditions|comorbid|disabilit|ความพิการ|=problemlist|=problems|healthnote|medicalnote|pregnan|ตั้งครรภ์|=health|=healthstatus|=medical|=medicalnote|=สุขภาพ|=ภาวะสุขภาพ|=ข้อมูลสุขภาพ|diagnos|disease|illness|allerg|medicalhistory|medicalcondition|healthcondition|bloodtype|bloodgroup|underlying|chronic|medication|dx|hx|ประวัติการรักษา|ประวัติการเจ็บป่วย|ประวัติสุขภาพ|โรค|แพ้|วินิจฉัย|กรุ๊ปเลือด|หมู่เลือด|ยาที่ใช้',
+  keys: '=problem|complaint|meds|อาการสำคัญ|health|medical|สุขภาพ|symptom|อาการ|treatment|การรักษา|medicine|medication|=condition|=conditions|comorbid|=problemlist|=problems|healthnote|medicalnote|pregnan|ตั้งครรภ์|=health|=healthstatus|=medical|=medicalnote|=สุขภาพ|=ภาวะสุขภาพ|=ข้อมูลสุขภาพ|diagnos|disease|illness|allerg|medicalhistory|medicalcondition|healthcondition|bloodtype|bloodgroup|underlying|chronic|medication|dx|hx|ประวัติการรักษา|ประวัติการเจ็บป่วย|ประวัติสุขภาพ|โรค|แพ้|วินิจฉัย|กรุ๊ปเลือด|หมู่เลือด|ยาที่ใช้',
   // Of those, a field whose value is everyday (an allergy), read as minor.
   // A drug allergy on a form is a medical record, hidden like the rest; a food
   // allergy says less.

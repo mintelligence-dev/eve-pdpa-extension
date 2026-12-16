@@ -1,0 +1,217 @@
+{
+  "cases": [
+    {
+      "id": "dis-direct-see-daughter-blind",
+      "text": "ลูกสาว[[DISABILITY:ตาบอด]]ค่ะ ขอที่นั่งใกล้ทางเดินนะคะ",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-see-father-en",
+      "text": "my dad is [[DISABILITY:blind]] so please send the booking by voice call",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-see-self-low-vision",
+      "text": "ผม[[DISABILITY:สายตาเลือนราง]] อ่านตัวเล็กไม่ได้ครับ"
+    },
+    {
+      "id": "dis-direct-see-mother-blind-no-pronoun",
+      "text": "คุณแม่[[DISABILITY:ตาบอด]]สองข้างมาตั้งแต่เด็กค่ะ"
+    },
+    {
+      "id": "dis-direct-see-self-blind-formal",
+      "text": "ดิฉันเป็นผู้[[DISABILITY:พิการทางการเห็น]] ต้องการข้อความแบบอ่านออกเสียงค่ะ"
+    },
+    {
+      "id": "dis-direct-see-son-eye-lost",
+      "text": "ลูกชายผมตาข้างขวา[[DISABILITY:บอด]]ครับ ใช้เลนส์ปกติได้ไหม"
+    },
+    {
+      "id": "dis-direct-see-cousin-en",
+      "text": "my cousin is [[DISABILITY:visually impaired]] and uses a screen reader"
+    },
+    {
+      "id": "dis-direct-see-wife-blind-en",
+      "text": "My wife is [[DISABILITY:legally blind]], can she board first?"
+    },
+    {
+      "id": "dis-direct-hear-sister-deaf",
+      "text": "พี่สาว[[DISABILITY:หูหนวก]]ค่ะ โทรหาไม่ได้ ทักไลน์เท่านั้นนะคะ",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-hear-mother-hard",
+      "text": "แม่[[DISABILITY:หูตึง]]ค่ะ พูดช้า ๆ ให้ท่านด้วยนะคะ",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-hear-grandpa-hard-of-hearing",
+      "text": "คุณตา[[DISABILITY:หูไม่ได้ยิน]]มาสิบปีแล้วครับ"
+    },
+    {
+      "id": "dis-direct-hear-me-deaf-en",
+      "text": "I am [[DISABILITY:deaf]], please reply by chat only"
+    },
+    {
+      "id": "dis-direct-hear-brother-deaf-en",
+      "text": "my brother is [[DISABILITY:deaf]] and he needs an interpreter at the counter"
+    },
+    {
+      "id": "dis-direct-hear-son-mute",
+      "text": "ลูกชายผม[[DISABILITY:เป็นใบ้]]ครับ สื่อสารด้วยท่าทางกับเขียนข้อความ"
+    },
+    {
+      "id": "dis-direct-hear-daughter-speech",
+      "text": "ลูกสาว[[DISABILITY:พูดไม่ได้]]ตั้งแต่เกิดค่ะ ใช้บัตรภาพสื่อสาร"
+    },
+    {
+      "id": "dis-direct-hear-colleague-deaf",
+      "text": "พนักงานใหม่คนนี้[[DISABILITY:หูหนวก]]ค่ะ ขอห้องประชุมที่มีล่ามนะคะ"
+    },
+    {
+      "id": "dis-direct-hear-teacher-deafmute",
+      "text": "คุณครูประจำชั้นลูกเป็นคน[[DISABILITY:หูหนวกเป็นใบ้]]ค่ะ"
+    },
+    {
+      "id": "dis-direct-move-father-paraplegia",
+      "text": "พ่อเป็น[[DISABILITY:อัมพาตครึ่งล่าง]]ค่ะ ขอห้องพักชั้นล่าง",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-move-self-lost-leg",
+      "text": "ผมขา[[DISABILITY:ขาด]]ข้างซ้ายครับ ขอทางเข้าที่ไม่มีบันได"
+    },
+    {
+      "id": "dis-direct-move-mother-generic",
+      "text": "คุณแม่[[DISABILITY:พิการ]]ค่ะ เดินเองไม่ได้",
+      "note": "README example: พิการ"
+    },
+    {
+      "id": "dis-direct-move-son-cerebral-palsy",
+      "text": "ลูกชายเป็น[[DISABILITY:สมองพิการ]]ค่ะ ต้องการเก้าอี้พิเศษ"
+    },
+    {
+      "id": "dis-direct-move-son-cp-en",
+      "text": "my son has [[DISABILITY:cerebral palsy]] and needs a quiet seat"
+    },
+    {
+      "id": "dis-direct-move-husband-quadriplegic",
+      "text": "สามีเป็น[[DISABILITY:อัมพาตทั้งตัว]]ค่ะ ต้องมีคนช่วยยก"
+    },
+    {
+      "id": "dis-direct-move-self-amputee-en",
+      "text": "I'm a [[DISABILITY:double amputee]], is the venue accessible?"
+    },
+    {
+      "id": "dis-direct-move-niece-hand-missing",
+      "text": "หลานสาวมือซ้าย[[DISABILITY:พิการ]]ตั้งแต่เกิดค่ะ"
+    },
+    { "id": "dis-direct-move-neighbour-polio", "text": "น้องชายขา[[DISABILITY:พิการ]]จากโปลิโอครับ" },
+    {
+      "id": "dis-direct-move-self-disabled-en",
+      "text": "I am [[DISABILITY:physically disabled]], please arrange a ground floor room"
+    },
+    { "id": "dis-direct-move-uncle-lame", "text": "ลุงผม[[DISABILITY:ขาพิการ]]ครับ เดินขึ้นบันไดไม่ได้" },
+    {
+      "id": "dis-direct-mind-brother-psychosocial",
+      "text": "น้องชายเป็น[[DISABILITY:ผู้พิการทางจิต]]ค่ะ รับยาจากโรงพยาบาลประจำ"
+    },
+    {
+      "id": "dis-direct-mind-mother-psychiatric",
+      "text": "แม่เป็น[[DISABILITY:พิการทางจิตใจ]]ค่ะ ต้องมีผู้ดูแลตลอด"
+    },
+    {
+      "id": "dis-direct-mind-self-psychosocial-en",
+      "text": "I have a [[DISABILITY:psychosocial disability]] and need extra time to decide"
+    },
+    {
+      "id": "dis-direct-mind-son-card-mental",
+      "text": "ลูกชายมีบัตรประจำตัวคนพิการ[[DISABILITY:ทางจิตใจหรือพฤติกรรม]]ค่ะ"
+    },
+    {
+      "id": "dis-direct-intel-son-downs",
+      "text": "ลูกชายเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ ขอห้องที่ใกล้ลิฟต์",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-intel-daughter-downs-en",
+      "text": "my daughter has [[DISABILITY:Down syndrome]]"
+    },
+    {
+      "id": "dis-direct-intel-brother-intellectual",
+      "text": "น้องชาย[[DISABILITY:พิการทางสติปัญญา]]ค่ะ อ่านเขียนได้นิดหน่อย"
+    },
+    {
+      "id": "dis-direct-intel-nephew-intellectual-en",
+      "text": "my nephew has an [[DISABILITY:intellectual disability]]"
+    },
+    {
+      "id": "dis-direct-intel-son-slow-development",
+      "text": "ลูกชายเป็นเด็ก[[DISABILITY:ปัญญาอ่อน]]ค่ะ",
+      "note": "dated term but used in Thai forms"
+    },
+    {
+      "id": "dis-direct-intel-student-id",
+      "text": "นักเรียนคนนี้มี[[DISABILITY:ความบกพร่องทางสติปัญญา]]ค่ะ ขอแผน IEP"
+    },
+    {
+      "id": "dis-direct-learn-son-dyslexia",
+      "text": "ลูกเป็น[[DISABILITY:ดิสเล็กเซีย]]ค่ะ ขอข้อสอบแบบขยายตัวอักษร",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-learn-daughter-dyslexia-en",
+      "text": "my daughter is [[DISABILITY:dyslexic]]"
+    },
+    {
+      "id": "dis-direct-learn-son-ld-th",
+      "text": "ลูกชาย[[DISABILITY:บกพร่องทางการเรียนรู้]]ค่ะ ครูให้ทำข้อสอบแยกห้อง"
+    },
+    {
+      "id": "dis-direct-learn-me-dyscalculia",
+      "text": "ผมเป็น[[DISABILITY:dyscalculia]] คิดเลขไม่ได้เลยครับ"
+    },
+    {
+      "id": "dis-direct-learn-student-ld-en",
+      "text": "the student has a [[DISABILITY:learning disability]] and needs extra time"
+    },
+    {
+      "id": "dis-direct-autism-son",
+      "text": "ลูกเป็น[[DISABILITY:ออทิสติก]]ค่ะ ขอห้องที่เงียบ ๆ",
+      "note": "README example"
+    },
+    {
+      "id": "dis-direct-autism-son-en",
+      "text": "my son is [[DISABILITY:autistic]], please keep the lights low",
+      "note": "README example"
+    },
+    { "id": "dis-direct-autism-self", "text": "ผมเป็น[[DISABILITY:ออทิสติก]]ครับ ไม่ชอบเสียงดัง" },
+    {
+      "id": "dis-direct-autism-daughter-spectrum",
+      "text": "ลูกสาวอยู่ใน[[DISABILITY:กลุ่มอาการออทิสติก]]ค่ะ"
+    },
+    {
+      "id": "dis-direct-autism-nephew-asd-en",
+      "text": "my nephew has [[DISABILITY:autism spectrum disorder]]"
+    },
+    {
+      "id": "dis-direct-autism-pupil-short",
+      "text": "น้องเป็น[[DISABILITY:ออติสติก]]นะคะ ช่วยบอกครูด้วย",
+      "note": "common misspelling of ออทิสติก"
+    },
+    {
+      "id": "dis-direct-two-people",
+      "text": "ลูกสาว[[DISABILITY:ตาบอด]] ส่วนลูกชาย[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    { "id": "dis-direct-self-and-health", "text": "ผม[[DISABILITY:ตาบอด]]จาก[[HEALTH:ต้อหิน]]ครับ" },
+    {
+      "id": "dis-direct-newline-two-lines",
+      "text": "ข้อมูลผู้เข้าพักเพิ่มเติม\nลูกสาว[[DISABILITY:ออทิสติก]]ค่ะ\nขอห้องเงียบ"
+    },
+    { "id": "dis-direct-emoji", "text": "คุณแม่[[DISABILITY:หูตึง]]นะคะ 🙏 รบกวนพูดดัง ๆ หน่อยค่ะ" },
+    {
+      "id": "dis-direct-far-from-subject",
+      "text": "เรามากันสามคนค่ะ พ่อ แม่ แล้วก็ผม ส่วนแม่นี่ท่าน[[DISABILITY:หูหนวก]]ด้วยนะคะ"
+    }
+  ]
+}

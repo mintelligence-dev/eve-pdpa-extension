@@ -1,0 +1,199 @@
+{
+  "cases": [
+    {
+      "id": "dis-line-stroke-health",
+      "text": "พ่อเป็น[[HEALTH:เส้นเลือดในสมองแตก]]ค่ะ ตอนนี้เดินเองไม่ได้",
+      "note": "README: stroke is HEALTH"
+    },
+    {
+      "id": "dis-line-stroke-short",
+      "text": "คุณตา[[HEALTH:อัมพฤกษ์]]ครับ รักษาที่ศิริราชอยู่",
+      "note": "stroke"
+    },
+    { "id": "dis-line-stroke-en", "text": "my mother had a [[HEALTH:stroke]] last year" },
+    {
+      "id": "dis-line-glaucoma-health",
+      "text": "แม่เป็น[[HEALTH:ต้อหิน]]ค่ะ หมอบอกว่าต้องหยอดตาทุกวัน",
+      "note": "README: glaucoma is HEALTH"
+    },
+    {
+      "id": "dis-line-glaucoma-en",
+      "text": "my husband has [[HEALTH:glaucoma]] and uses eye drops"
+    },
+    { "id": "dis-line-cataract", "text": "ยายผ่าตัด[[HEALTH:ต้อกระจก]]เมื่อเดือนก่อนค่ะ" },
+    {
+      "id": "dis-line-depression-health",
+      "text": "ลูกสาวเป็น[[HEALTH:ซึมเศร้า]]ค่ะ ไปหาจิตแพทย์ทุกเดือน",
+      "note": "README: depression is HEALTH"
+    },
+    {
+      "id": "dis-line-depression-en",
+      "text": "I have [[HEALTH:depression]] and need to reschedule"
+    },
+    {
+      "id": "dis-line-adhd-th",
+      "text": "ลูกชายเป็น[[HEALTH:สมาธิสั้น]]ค่ะ ขอห้องเรียนที่โต๊ะหน้าสุด",
+      "note": "README: ADHD is HEALTH"
+    },
+    { "id": "dis-line-adhd-en", "text": "my son has [[HEALTH:ADHD]]" },
+    {
+      "id": "dis-line-heart",
+      "text": "พ่อเป็น[[HEALTH:โรคหัวใจ]]ค่ะ ต้องนั่งรถเข็นภายในสนามบิน",
+      "note": "device use is not must-find"
+    },
+    {
+      "id": "dis-line-both-health-first",
+      "text": "พ่อเป็น[[HEALTH:เบาหวาน]] ส่วนแม่[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    {
+      "id": "dis-line-both-adhd-autism",
+      "text": "ลูกคนโตเป็น[[HEALTH:สมาธิสั้น]] ลูกคนเล็กเป็น[[DISABILITY:ออทิสติก]]ค่ะ"
+    },
+    {
+      "id": "dis-line-both-depress-blind",
+      "text": "my uncle is [[DISABILITY:blind]] and has [[HEALTH:depression]]"
+    },
+    {
+      "id": "dis-line-religion-mix",
+      "text": "แม่นับถือ[[RELIGION:ศาสนาอิสลาม]]และ[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    { "id": "dis-line-ethnic-mix", "text": "คุณยายเป็น[[ETHNICITY:ชาวม้ง]]และ[[DISABILITY:ตาบอด]]ค่ะ" },
+    {
+      "id": "dis-den-not-disabled",
+      "text": "ผมไม่ได้พิการนะครับ แค่ขาแพลง",
+      "note": "denied: reported under 0.95, never must-find"
+    },
+    { "id": "dis-den-not-blind", "text": "แม่ไม่ได้ตาบอดค่ะ แค่สายตาสั้นมาก" },
+    { "id": "dis-den-not-deaf-en", "text": "my dad is not deaf, he just ignores me" },
+    { "id": "dis-den-not-autistic", "text": "ลูกไม่ได้เป็นออทิสติกค่ะ หมอตรวจแล้ว" },
+    {
+      "id": "dis-sup-if-disabled",
+      "text": "ถ้าเป็นคนพิการต้องใช้เอกสารอะไรบ้างคะ",
+      "note": "README: supposed"
+    },
+    { "id": "dis-sup-if-deaf", "text": "ถ้าลูกหูหนวกจะลดค่าเทอมได้ไหมคะ" },
+    { "id": "dis-sup-if-blind-en", "text": "if my father were blind, would the fare change?" },
+    { "id": "dis-sup-hypothetical-card", "text": "สมมติว่าผมมีบัตรคนพิการ จะลดได้เท่าไหร่ครับ" },
+    { "id": "dis-sup-maybe", "text": "ไม่แน่ใจว่าลูกจะเป็นออทิสติกหรือเปล่า รอผลประเมินอยู่ค่ะ" },
+    { "id": "dis-q-are-you-disabled", "text": "คุณเป็นคนพิการหรือเปล่าคะ" },
+    { "id": "dis-q-is-she-blind", "text": "น้องตาบอดหรือเปล่าคะ จะได้จัดที่นั่งให้ถูก" },
+    { "id": "dis-q-en-deaf", "text": "is your brother deaf?" },
+    { "id": "dis-q-do-you-have-card", "text": "คุณมีบัตรคนพิการไหมคะ" },
+    { "id": "dis-q-autism-ask", "text": "ลูกเป็นออทิสติกไหมครับ" },
+    {
+      "id": "dis-typo-blind-spacing",
+      "text": "ลูกสาว[[DISABILITY:ตา บอด]] ค่ะ",
+      "note": "space inside the word"
+    },
+    {
+      "id": "dis-typo-deaf-spacing",
+      "text": "แม่[[DISABILITY:หู หนวก]]ค่ะ",
+      "note": "space inside the word"
+    },
+    {
+      "id": "dis-typo-autism-misspell",
+      "text": "ลูกเป็น[[DISABILITY:ออติสติก]]ค่ะ",
+      "note": "misspelling of ออทิสติก"
+    },
+    {
+      "id": "dis-typo-autism-misspell2",
+      "text": "น้องเป็น[[DISABILITY:ออทิสติด]]นะคะ",
+      "note": "misspelling"
+    },
+    {
+      "id": "dis-typo-downs-spelling",
+      "text": "ลูกเป็น[[DISABILITY:ดาวซินโดรม]]ค่ะ",
+      "note": "dropped น์"
+    },
+    { "id": "dis-typo-downs-en", "text": "he has [[DISABILITY:down's syndrome]]" },
+    {
+      "id": "dis-typo-dyslexia-translit",
+      "text": "ลูกเป็น[[DISABILITY:ดิสเลกเซีย]]ค่ะ",
+      "note": "misspelling"
+    },
+    { "id": "dis-typo-dyslexia-en", "text": "my kid is [[DISABILITY:dyslexic]] lol" },
+    {
+      "id": "dis-typo-autistic-case",
+      "text": "my son is [[DISABILITY:AUTISTIC]] pls note",
+      "note": "caps"
+    },
+    { "id": "dis-typo-blind-en-case", "text": "My Mom Is [[DISABILITY:Blind]]" },
+    {
+      "id": "dis-typo-deaf-mixed",
+      "text": "แม่ [[DISABILITY:deaf]] นะคะ",
+      "note": "Thai-English mixed; 'deaf' should count"
+    },
+    { "id": "dis-typo-no-space", "text": "พ่อ[[DISABILITY:พิการ]]ค่ะลูกชายก็ด้วย" },
+    {
+      "id": "dis-typo-zero-width",
+      "text": "ลูกชาย[[DISABILITY:หู​หนวก]]ครับ",
+      "note": "zero width space inside the word (evasion)"
+    },
+    {
+      "id": "dis-typo-dot-separated",
+      "text": "my brother is [[DISABILITY:d.e.a.f]]",
+      "note": "dotted letters; evasion"
+    },
+    {
+      "id": "dis-dial-north-deaf",
+      "text": "แม่[[DISABILITY:หูหนวก]]เตอะ เฮาเลยโทรหาบ่ได้เจ้า",
+      "note": "northern"
+    },
+    {
+      "id": "dis-dial-isan-blind",
+      "text": "พ่อ[[DISABILITY:ตาบอด]]เด้อ ฝากช่วยพาเข้าห้องน้ำแน่",
+      "note": "Isan"
+    },
+    {
+      "id": "dis-dial-south-limp",
+      "text": "พี่ชาย[[DISABILITY:ขาพิการ]]หนิ เดินลำบากเหลือเกิน",
+      "note": "southern particle"
+    },
+    {
+      "id": "dis-dial-north-card",
+      "text": "ป้ามี[[DISABILITY:บัตรคนพิการ]]จ้ะ ไปรับเบี้ยที่ อบต. ทุกเดือน",
+      "note": "northern particle"
+    },
+    {
+      "id": "dis-dial-kamlao-spoken",
+      "text": "ลูกเค้า[[DISABILITY:ใบ้]]ค่ะ พูดบ่ได้แต่ฟังรู้เรื่อง",
+      "note": "spoken form"
+    },
+    {
+      "id": "dis-spacing-double-space",
+      "text": "ลูกสาว  [[DISABILITY:ตาบอด]]  ค่ะ",
+      "note": "double spaces around"
+    },
+    { "id": "dis-spacing-newline-split", "text": "ลูกสาว\n[[DISABILITY:ตาบอด]]\nค่ะ" },
+    { "id": "dis-spacing-tab", "text": "พ่อ\t[[DISABILITY:หูตึง]]" },
+    {
+      "id": "dis-spacing-quote",
+      "text": "เขาบอกว่า \"ผม[[DISABILITY:หูหนวก]]\" ค่ะ",
+      "note": "reported speech: ผมหูหนวก as quote"
+    },
+    { "id": "dis-spacing-brackets", "text": "(พ่อ: [[DISABILITY:ตาบอด]])" },
+    {
+      "id": "dis-spacing-hashtag-emoji",
+      "text": "ลูกสาว[[DISABILITY:ออทิสติก]]🧩💙 #autismawareness",
+      "note": "emoji after; hashtag is not personal"
+    },
+    {
+      "id": "dis-spacing-url-adjacent",
+      "text": "อ่านต่อที่ https://example.com/post/123 แม่[[DISABILITY:ตาบอด]]ค่ะ"
+    },
+    {
+      "id": "dis-spacing-thai-digits",
+      "text": "คุณยายอายุ ๘๕ ปี [[DISABILITY:หูตึง]]ค่ะ โทร [[PHONE:๐๘๙-๑๒๓-๔๕๖๗]]"
+    },
+    {
+      "id": "dis-spacing-phone-and-id",
+      "text": "[[DISABILITY:หูหนวก]]นะคะ ติดต่อ [[PHONE:089-123-4567]] บัตร [[TH_NATIONAL_ID:1509900123453]] ",
+      "note": "trailing space"
+    },
+    {
+      "id": "dis-spacing-fullwidth-en",
+      "text": "my son is [[DISABILITY:ａｕｔｉｓｔｉｃ]]",
+      "note": "full-width letters; evasion"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "cases": [
+    {
+      "id": "eth3-dialect-isan-mother-hmong",
+      "text": "แม่ข้อยเป็นชาว[[ETHNICITY:ม้ง]]เด้อ ย้านคุยไทยบ่ค่อยชัด"
+    },
+    {
+      "id": "eth3-dialect-north-father-lahu",
+      "text": "ป้อเปิ้นเป็นชาว[[ETHNICITY:ลาหู่]]เจ้า อยู่ดอยแม่สลอง"
+    },
+    {
+      "id": "eth3-dialect-north-self-shan",
+      "text": "ข้าเจ้าเป็นคน[[ETHNICITY:ไทใหญ่]]เจ้า มาหาหมอเป็นครั้งแรก"
+    },
+    {
+      "id": "eth3-dialect-south-wife-malay",
+      "text": "เมียผมเป็น[[ETHNICITY:มลายู]]หรอก ตอนนี้อยู่ยะลา"
+    },
+    {
+      "id": "eth3-dialect-south-brother-moken",
+      "text": "พี่เหมเป็นชาว[[ETHNICITY:มอแกน]]แหละ อยู่เกาะลิบง"
+    },
+    {
+      "id": "eth3-dialect-isan-daughter-half-thai-lao",
+      "text": "ลูกสาวข้อยเป็น[[ETHNICITY:ลูกครึ่งไทย-ลาว]]เด้อ"
+    },
+    {
+      "id": "eth3-dialect-isan-father-vietnamese-descent",
+      "text": "พ่อเฮาเป็นคนไทยเชื้อสาย[[ETHNICITY:เวียดนาม]]เด้อ"
+    },
+    {
+      "id": "eth3-typo-karen-with-kra-spelling",
+      "text": "แฟนเป็นชาว[[ETHNICITY:กระเหรี่ยง]]ค่ะ"
+    },
+    {
+      "id": "eth3-typo-informal-pen-and-khub",
+      "text": "คุณแม่เปนชาว[[ETHNICITY:ม้ง]]คับ"
+    },
+    {
+      "id": "eth3-typo-informal-chan-a",
+      "text": "แม่ชั้นเป็นชาว[[ETHNICITY:ม้ง]]อะ ฮ่า ๆ"
+    },
+    {
+      "id": "eth3-typo-descent-missing-tone-mark",
+      "text": "พ่อเปนคนไทยเชือสาย[[ETHNICITY:จีน]]ค่ะ"
+    },
+    {
+      "id": "eth3-typo-field-label-missing-tone",
+      "text": "เชือชาติ: [[ETHNICITY:ม้ง]]"
+    },
+    {
+      "id": "eth3-typo-field-label-wrong-tone",
+      "text": "เชื่อชาติ: [[ETHNICITY:จีน]]"
+    },
+    {
+      "id": "eth3-typo-english-field-label-misspelt",
+      "text": "Ethnicty: [[ETHNICITY:Hmong]]"
+    },
+    {
+      "id": "eth3-informal-english-mom-hmong-lol",
+      "text": "my mom is [[ETHNICITY:hmong]] lol so she dont speak thai much"
+    },
+    {
+      "id": "eth3-informal-english-hubby-black-btw",
+      "text": "hubby is [[ETHNICITY:black]] btw"
+    },
+    {
+      "id": "eth3-informal-english-sis-half-thai",
+      "text": "my sis is [[ETHNICITY:half thai]]"
+    },
+    {
+      "id": "eth3-informal-english-mama-karen-hongson",
+      "text": "mama is [[ETHNICITY:Karen]] from mae hong son na"
+    },
+    {
+      "id": "eth3-informal-mixed-wife-hilltribe-lol",
+      "text": "เมียเป็น[[ETHNICITY:ชาวเขา]]ครับ lol แต่พูดไทยเก่งมาก"
+    },
+    {
+      "id": "eth3-informal-emoji-mother-hmong-northern-food",
+      "text": "แม่เป็นชาว[[ETHNICITY:ม้ง]]จ้า 🥰🥰 ขอเมนูอาหารเหนือหน่อย"
+    },
+    {
+      "id": "eth3-informal-stretched-ending-aunt-akha",
+      "text": "ป้าเป็นชาว[[ETHNICITY:อาข่า]]ค้าาาา"
+    },
+    {
+      "id": "eth3-typo-space-after-chao",
+      "text": "แม่เป็นชาว [[ETHNICITY:ม้ง]] ค่ะ"
+    },
+    {
+      "id": "eth3-typo-double-space-before-people",
+      "text": "สามีเป็น  [[ETHNICITY:มลายู]]ค่ะ"
+    },
+    {
+      "id": "eth3-dialect-north-niece-lisu-nae",
+      "text": "หลานเป็นคน[[ETHNICITY:ลีซู]]เน้อ"
+    },
+    {
+      "id": "eth3-typo-lowercase-english-race-field",
+      "text": "race: [[ETHNICITY:chinese]]"
+    },
+    {
+      "id": "eth3-typo-allcaps-ethnicity-field",
+      "text": "ETHNICITY: [[ETHNICITY:HMONG]]"
+    },
+    {
+      "id": "eth3-informal-code-mixed-husband-mon",
+      "text": "My husband is [[ETHNICITY:Mon]] ค่ะ"
+    },
+    {
+      "id": "eth3-dialect-decoy-isan-hmong-embroidery-bought",
+      "text": "ข้อยไปซื้อผ้าปักม้งมาเด้อ งามหลาย"
+    },
+    {
+      "id": "eth3-dialect-decoy-north-karen-village-trip",
+      "text": "ไปเที่ยวหมู่บ้านกะเหรี่ยงมาเจ้า อาหารอร่อยหลาย"
+    },
+    {
+      "id": "eth3-informal-decoy-english-hmong-market",
+      "text": "ahaha went to the hmong market yesterday, bought a lot lol"
+    },
+    {
+      "id": "eth3-dialect-denial-isan-not-hmong",
+      "text": "บ่ใช่คน[[~ETHNICITY:ม้ง]]เด้อ"
+    }
+  ]
+}

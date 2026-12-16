@@ -27,7 +27,12 @@
 //
 // Scoring follows D5: a value found only in part is a miss.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { HEALTH_LEXICON, RELIGION_LEXICON } from '../../packages/core/dist/data/index.js'
+import {
+  DISABILITY_LEXICON,
+  ETHNICITY_LEXICON,
+  HEALTH_LEXICON,
+  RELIGION_LEXICON,
+} from '../../packages/core/dist/data/index.js'
 import * as core from '../../packages/core/dist/index.js'
 
 const here = (p) => new URL(p, import.meta.url)
@@ -53,8 +58,10 @@ const MEASURED = [
   // a different span is listed, not failed.
   'HEALTH',
   'RELIGION',
+  'ETHNICITY',
+  'DISABILITY',
 ]
-const SECTION_26 = new Set(['HEALTH', 'RELIGION'])
+const SECTION_26 = new Set(['HEALTH', 'RELIGION', 'ETHNICITY', 'DISABILITY'])
 const THRESHOLD = 0.95
 
 const policy = core.definePolicy({
@@ -70,6 +77,8 @@ const guard = core.createGuard({
     ...core.BUILTIN_DETECTORS,
     core.createSensitiveDetector(HEALTH_LEXICON),
     core.createSensitiveDetector(RELIGION_LEXICON),
+    core.createSensitiveDetector(ETHNICITY_LEXICON),
+    core.createSensitiveDetector(DISABILITY_LEXICON),
   ],
   onAudit: () => {},
 })
@@ -99,6 +108,13 @@ const tallies = {}
 const tally = (e) => (tallies[e] ??= { gold: 0, found: 0, wrong: 0 })
 
 const covers = (p, g) => p.start <= g.start && p.end >= g.end
+
+// Disability was read as HEALTH until 4 December 2026, and the sets written
+// before then mark it so. A DISABILITY finding over a HEALTH mark is the same
+// characters hidden under the new label: it counts as found, and is counted
+// apart so the report shows how many.
+let movedToDisability = 0
+const sameKind = (g, p) => p.entity === g.kind || (g.kind === 'HEALTH' && p.entity === 'DISABILITY')
 const overlaps = (p, g) => p.start < g.end && g.start < p.end
 
 function judge(c) {
@@ -115,8 +131,9 @@ function judge(c) {
   const spans = []
   for (const g of gold) {
     const value = text.slice(g.start, g.end)
-    const same = found.filter((p) => p.entity === g.kind && overlaps(p, g))
+    const same = found.filter((p) => sameKind(g, p) && overlaps(p, g))
     tally(g.kind).gold++
+    if (same.length > 0 && same.every((p) => p.entity !== g.kind)) movedToDisability++
     if (same.some((p) => covers(p, g))) {
       tally(g.kind).found++
       continue
@@ -147,7 +164,7 @@ function judge(c) {
     }
   }
   for (const p of found) {
-    if (gold.some((g) => g.kind === p.entity && overlaps(p, g))) continue
+    if (gold.some((g) => sameKind(g, p) && overlaps(p, g))) continue
     tally(p.entity).wrong++
     if (gold.some((g) => overlaps(p, g)) || decoys.some((d) => overlaps(p, d))) continue
     problems.push({ type: 'false-positive', entity: p.entity, value: text.slice(p.start, p.end) })
@@ -204,6 +221,7 @@ const lines = [
 const spanNotes = results.flatMap((r) => (r.spans ?? []).map((s) => ({ id: r.id, ...s })))
 if (spanNotes.length > 0) {
   lines.push(`Section 26 found with a different span: ${spanNotes.length}`, '')
+  lines.push(`HEALTH marks found as DISABILITY: ${movedToDisability}`, '')
   if (DETAIL)
     for (const s of spanNotes)
       lines.push(`- ${s.id}: marked ${JSON.stringify(s.value)} → found ${JSON.stringify(s.got)}`)

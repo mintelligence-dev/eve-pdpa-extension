@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "id": "eth3-self-hmong-member-signup",
+      "text": "สวัสดีค่ะ ดิฉันเป็นชาว[[ETHNICITY:ม้ง]]ค่ะ ขอสมัครสมาชิกร้านหน่อยค่ะ"
+    },
+    {
+      "id": "eth3-self-mother-hmong-slow-explain",
+      "text": "แม่ผมเป็นชาว[[ETHNICITY:ม้ง]]ครับ ท่านพูดไทยไม่คล่อง รบกวนพนักงานช่วยอธิบายช้า ๆ หน่อย"
+    },
+    {
+      "id": "eth3-self-father-akha-first-visit",
+      "text": "พ่อเป็นชาว[[ETHNICITY:อาข่า]]จากเชียงรายค่ะ มาโรงพยาบาลนี้ครั้งแรก ต้องทำบัตรใหม่ไหมคะ"
+    },
+    {
+      "id": "eth3-self-husband-malay-room-request",
+      "text": "สามีหนูเป็น[[ETHNICITY:มลายู]]ค่ะ ขอห้องพักที่อยู่ชั้นล่างได้ไหมคะ"
+    },
+    {
+      "id": "eth3-self-karen-no-pronoun-delivery",
+      "text": "เป็น[[ETHNICITY:กะเหรี่ยง]]ค่ะ บ้านอยู่แม่ฮ่องสอน ขอสั่งของส่งขึ้นดอยนะคะ"
+    },
+    {
+      "id": "eth3-self-grandma-lahu-id-card",
+      "text": "คุณยายเป็นชาว[[ETHNICITY:ลาหู่]]ค่ะ ท่านยังไม่เคยทำบัตรประชาชน ขอถามขั้นตอนหน่อยค่ะ"
+    },
+    {
+      "id": "eth3-self-son-lisu-school-move",
+      "text": "ลูกชายผมเป็นชาว[[ETHNICITY:ลีซู]]ครับ เพิ่งย้ายมาเรียนที่เชียงใหม่"
+    },
+    {
+      "id": "eth3-self-wife-moken-dive-tour",
+      "text": "ภรรยาเป็นชาว[[ETHNICITY:มอแกน]]ครับ เกิดที่เกาะสุรินทร์ ขอจองทัวร์ดำน้ำให้ครอบครัวห้าคน"
+    },
+    {
+      "id": "eth3-self-i-am-mon",
+      "text": "ผมเป็นคน[[ETHNICITY:มอญ]]ครับ ปู่ย่าอยู่ที่ปากเกร็ด ขอสั่งขนมไปไหว้บรรพบุรุษ"
+    },
+    {
+      "id": "eth3-self-shan-hotel-worker",
+      "text": "หนูเป็นคน[[ETHNICITY:ไทใหญ่]]ค่ะ ทำงานโรงแรมแถวปาย ขอสลิปเงินเดือนย้อนหลัง 3 เดือนค่ะ"
+    },
+    {
+      "id": "eth3-self-nephew-half-thai-american",
+      "text": "หลานชายเป็น[[ETHNICITY:ลูกครึ่งไทย-อเมริกัน]]ค่ะ ขอทำวีซ่าให้เด็กต้องใช้เอกสารอะไรบ้าง"
+    },
+    {
+      "id": "eth3-self-husband-black-hair-salon",
+      "text": "สามีดิฉันเป็นคน[[ETHNICITY:ผิวดำ]]ค่ะ ขอสอบถามร้านตัดผมที่ชำนาญหน่อยค่ะ"
+    },
+    {
+      "id": "eth3-self-father-hilltribe-doitung",
+      "text": "พ่อเป็น[[ETHNICITY:ชาวเขา]]ค่ะ เดินทางมาจากดอยตุง ไม่ค่อยมีสัญญาณโทรศัพท์"
+    },
+    {
+      "id": "eth3-self-two-grandparents-two-peoples",
+      "text": "ปู่เป็นชาว[[ETHNICITY:ม้ง]] ส่วนย่าเป็นชาว[[ETHNICITY:กะเหรี่ยง]]ครับ"
+    },
+    {
+      "id": "eth3-self-daughter-hmong-interpreter",
+      "text": "ลูกสาวผมเป็นเด็ก[[ETHNICITY:ม้ง]]ครับ ครูประจำชั้นถามว่าต้องมีล่ามช่วยไหม"
+    },
+    {
+      "id": "eth3-self-wife-akha-husband-malay",
+      "text": "เมียผมเป็นคน[[ETHNICITY:อาข่า]] ส่วนผมเป็น[[ETHNICITY:มลายู]]ครับ"
+    },
+    {
+      "id": "eth3-self-family-origin-moken",
+      "text": "ผมมาจากครอบครัวชาว[[ETHNICITY:มอแกน]]ครับ พ่อแม่ยังอยู่เกาะพยาม"
+    },
+    {
+      "id": "eth3-self-brother-shan-construction",
+      "text": "พี่ชายเป็นชาว[[ETHNICITY:ไทใหญ่]]ค่ะ ทำงานก่อสร้างที่ระยอง ขอใบรับรองเงินเดือนให้หน่อยค่ะ"
+    },
+    {
+      "id": "eth3-self-landlord-malay-rent",
+      "text": "เจ้าของบ้านเช่าเป็นชาว[[ETHNICITY:มลายู]]ค่ะ เขาขอให้โอนค่าเช่าก่อนวันที่ 5"
+    },
+    {
+      "id": "eth3-self-hmong-mother-banker-father",
+      "text": "แม่เป็นชาว[[ETHNICITY:ม้ง]] ส่วนพ่อทำงานธนาคารค่ะ"
+    },
+    {
+      "id": "eth3-self-grandma-karen-emoji",
+      "text": "ย่าเป็นชาว[[ETHNICITY:กะเหรี่ยง]] 🙏 ฝากดูแลท่านด้วยนะคะ"
+    },
+    {
+      "id": "eth3-self-uncle-lisu-polite",
+      "text": "คุณลุงเป็นชาว[[ETHNICITY:ลีซู]]ครับ"
+    },
+    {
+      "id": "eth3-self-thai-digits-grandchild-akha",
+      "text": "หลานอายุ ๑๒ ปี เป็นชาว[[ETHNICITY:อาข่า]]ครับ"
+    },
+    {
+      "id": "eth3-self-long-household-hmong-both",
+      "text": "ที่บ้านมีสามคน ผมเอง ภรรยา และแม่ยาย ซึ่งภรรยากับแม่ยายเป็นชาว[[ETHNICITY:ม้ง]]ทั้งคู่ครับ"
+    },
+    {
+      "id": "eth3-self-named-karen-with-subgroup",
+      "text": "ดิฉัน สมศรี ใจดี เป็นชาว[[ETHNICITY:กะเหรี่ยง]]โพล่วค่ะ"
+    },
+    {
+      "id": "eth3-self-son-in-law-mon-wedding",
+      "text": "ลูกเขยเป็นคน[[ETHNICITY:มอญ]]ครับ งานแต่งเดือนหน้าที่สมุทรสาคร"
+    },
+    {
+      "id": "eth3-self-hmong-guide-chiangdao",
+      "text": "ผมเป็นคน[[ETHNICITY:ม้ง]]ครับ ตอนนี้ทำงานเป็นไกด์ที่เชียงดาว"
+    },
+    {
+      "id": "eth3-self-niece-shan-maesai",
+      "text": "หลานสาวเป็นชาว[[ETHNICITY:ไทใหญ่]]จากแม่สายค่ะ"
+    },
+    {
+      "id": "eth3-self-partner-lahu",
+      "text": "แฟนผมเป็นชาว[[ETHNICITY:ลาหู่]]ครับ คบกันมาสามปีแล้ว"
+    },
+    {
+      "id": "eth3-self-father-in-law-mon",
+      "text": "พ่อตาเป็นชาว[[ETHNICITY:มอญ]]ที่สมุทรสาครค่ะ"
+    },
+    {
+      "id": "eth3-self-wife-black-salon-foreign",
+      "text": "ภรรยาผมเป็นคน[[ETHNICITY:ผิวดำ]]ครับ ขอร้านทำผมที่รับลูกค้าต่างชาติ"
+    },
+    {
+      "id": "eth3-self-siblings-akha-maesalong",
+      "text": "ผมกับน้องชายเป็นชาว[[ETHNICITY:อาข่า]]ทั้งคู่ครับ เกิดบนดอยแม่สลอง"
+    }
+  ]
+}

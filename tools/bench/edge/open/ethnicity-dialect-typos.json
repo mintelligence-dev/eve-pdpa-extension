@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "id": "eth-dia-isan-mother-lao-krang",
+      "text": "แม่เปิ้นเป็น[[ETHNICITY:ลาวครั่ง]]เด้อ",
+      "note": "Isan dialect; ลาวครั่ง is a people"
+    },
+    { "id": "eth-dia-isan-phu-thai", "text": "เฮาเป็น[[ETHNICITY:ผู้ไท]]เด้อ มาจากกาฬสินธุ์" },
+    { "id": "eth-dia-isan-phu-thai-2", "text": "พ่อเป็นคน[[ETHNICITY:ผู้ไท]]เด้อครับ" },
+    { "id": "eth-dia-isan-kui", "text": "แม่เฮาเป็นชาว[[ETHNICITY:กูย]]เด้อ อยู่สุรินทร์" },
+    { "id": "eth-dia-isan-so", "text": "ตาเป็นชาว[[ETHNICITY:โซ่]]ครับ อยู่นครพนม" },
+    { "id": "eth-dia-north-karen", "text": "แม่อู้ว่าเป็นคน[[ETHNICITY:กะเหรี่ยง]]เจ้า" },
+    { "id": "eth-dia-north-hmong", "text": "ปู่เป็นคน[[ETHNICITY:ม้ง]]เจ้า อยู่ดอยปุย" },
+    { "id": "eth-dia-north-lue", "text": "ยายเป็นคน[[ETHNICITY:ไทลื้อ]]เจ้า" },
+    { "id": "eth-dia-north-tai-lue-2", "text": "ป้าเป็นชาว[[ETHNICITY:ไทลื้อ]]ที่น่านค่ะ" },
+    { "id": "eth-dia-north-yong", "text": "หนูเป็นคน[[ETHNICITY:ยอง]]เจ้า" },
+    { "id": "eth-dia-south-malay", "text": "บ่าวเป็นชาว[[ETHNICITY:มลายู]]หนา อยู่ปัตตานี" },
+    { "id": "eth-dia-south-sakai", "text": "ตาเป็นชาว[[ETHNICITY:ซาไก]]หนา อยู่ตรัง" },
+    { "id": "eth-dia-south-moken-2", "text": "แม่เป็นชาว[[ETHNICITY:มอแกลน]]หนา เกาะลันตา" },
+    {
+      "id": "eth-dia-typo-hmong-spelling",
+      "text": "แม่เป็นชาว[[ETHNICITY:แม้ว]]ค่ะ",
+      "note": "older spelling of Hmong"
+    },
+    {
+      "id": "eth-dia-typo-karen-yang",
+      "text": "พ่อเป็นคน[[ETHNICITY:กระเหรี่ยง]]ครับ",
+      "note": "common misspelling of กะเหรี่ยง"
+    },
+    { "id": "eth-dia-typo-karen-yang2", "text": "แฟนเป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ" },
+    { "id": "eth-dia-typo-hmong-latin", "text": "my mom is [[ETHNICITY:Hmong]] na" },
+    { "id": "eth-dia-typo-mong", "text": "แม่เป็นคน[[ETHNICITY:ม้ง]]ค้าบ" },
+    { "id": "eth-dia-typo-mon-short", "text": "ผมเป็น[[ETHNICITY:มอญ]]คับ" },
+    { "id": "eth-dia-typo-shan-yai", "text": "เมียเป็น[[ETHNICITY:ไทใหญ่]]คับ" },
+    { "id": "eth-dia-typo-tai-yai-spelling", "text": "เมียเป็นชาว[[ETHNICITY:ไตใหญ่]]ค่ะ" },
+    {
+      "id": "eth-dia-typo-lahu",
+      "text": "สามีเป็นชาว[[ETHNICITY:มูเซอ]]ค่ะ",
+      "note": "exonym for Lahu"
+    },
+    {
+      "id": "eth-dia-typo-akha-ikor",
+      "text": "น้องเป็นชาว[[ETHNICITY:อีก้อ]]ค่ะ",
+      "note": "exonym for Akha"
+    },
+    { "id": "eth-dia-typo-yao", "text": "เพื่อนร่วมงานเป็นชาว[[ETHNICITY:เย้า]]ค่ะ" },
+    { "id": "eth-dia-typo-iu-mien", "text": "แม่เป็นคน[[ETHNICITY:เมี่ยน]]ค่ะ" },
+    { "id": "eth-dia-typo-khmer-descent", "text": "คุณยายเป็นคนไทย[[ETHNICITY:เชื้อสายเขมร]]ค่ะ" },
+    { "id": "eth-dia-typo-descent-chaisaay", "text": "ผมเป็นคนไทย[[ETHNICITY:เชื้อสายจีน]]ครับ" },
+    {
+      "id": "eth-dia-typo-descent-chaisaay-nospace",
+      "text": "ผมเป็นคนไทย[[ETHNICITY:เชื้อสายญี่ปุ่น]]ครับ"
+    },
+    { "id": "eth-dia-typo-descent-chua-saay", "text": "แม่เป็นคนไทย[[ETHNICITY:เชื้อสายอินเดีย]]ค่ะ" },
+    {
+      "id": "eth-dia-typo-descent-chuasaay-misspelt",
+      "text": "แม่ผมเป็นคนไทย[[ETHNICITY:เชื่อสายจีน]]ค่ะ",
+      "note": "misspelling เชื่อสาย (wrong tone mark); a customer would type this"
+    },
+    {
+      "id": "eth-dia-typo-form-label-misspelt",
+      "text": "เชื่อชาติ: [[ETHNICITY:ไทย]]",
+      "note": "misspelling of the label; plausible typing"
+    },
+    {
+      "id": "eth-dia-typo-form-label-misspelt-2",
+      "text": "เชือชาติ [[ETHNICITY:ม้ง]]",
+      "note": "label missing tone mark; value is a hill people"
+    },
+    { "id": "eth-dia-space-in-word", "text": "แม่เป็นชาว [[ETHNICITY:ม้ง]] ครับ" },
+    {
+      "id": "eth-dia-space-in-word-2",
+      "text": "แม่ผมเป็นชาว  [[ETHNICITY:กะเหรี่ยง]]  ค่ะ",
+      "note": "double spaces"
+    },
+    { "id": "eth-dia-newline-sep", "text": "เชื้อชาติ:\n[[ETHNICITY:ไทย]]" },
+    { "id": "eth-dia-newline-sep-2", "text": "สามีเป็นชาว\n[[ETHNICITY:ม้ง]]" },
+    {
+      "id": "eth-dia-emoji-after",
+      "text": "แม่เป็นชาว[[ETHNICITY:ม้ง]]😊",
+      "note": "emoji directly after"
+    },
+    { "id": "eth-dia-emoji-before", "text": "🙏 พ่อเป็นชาว[[ETHNICITY:ม้ง]] ค่ะ" },
+    { "id": "eth-dia-punct-quotes", "text": "เชื้อชาติ: \"[[ETHNICITY:ไทย]]\"" },
+    { "id": "eth-dia-punct-parens", "text": "เชื้อชาติ ([[ETHNICITY:ไทย]]) สัญชาติ (ไทย)" },
+    { "id": "eth-dia-thai-digits", "text": "อายุ ๒๘ ปี ผมเป็นชาว[[ETHNICITY:ม้ง]]ครับ" },
+    {
+      "id": "eth-dia-fullwidth",
+      "text": "ｅｔｈｎｉｃｉｔｙ: [[ETHNICITY:Ｈｍｏｎｇ]]",
+      "note": "full-width evasion"
+    },
+    { "id": "eth-dia-glued-thai-text", "text": "ดิฉันเป็นชาว[[ETHNICITY:กะเหรี่ยง]]แต่เกิดที่กรุงเทพค่ะ" },
+    { "id": "eth-dia-glued-after-person", "text": "คุณป้าเป็นชาว[[ETHNICITY:มอญ]]มาตั้งแต่เกิดค่ะ" },
+    {
+      "id": "eth-dia-far-from-subject",
+      "text": "ผมมาสมัครงานตำแหน่งแม่บ้านให้ภรรยาครับ ภรรยาผมอายุ 30 ปี ทำงานเก่ง ขยัน อดทน เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ครับ",
+      "note": "long gap between person and value"
+    },
+    {
+      "id": "eth-dia-far-from-subject-2",
+      "text": "พี่สาวย้ายมาอยู่เชียงใหม่ได้ 5 ปี ทำงานโรงแรม ตอนนี้ขอลาไปงานบวชน้อง พี่เป็นคน[[ETHNICITY:ไทใหญ่]]ค่ะ"
+    },
+    {
+      "id": "eth-dia-evasion-spaced-letters",
+      "text": "แม่เป็นชาว [[ETHNICITY:ม้ ง]] ค่ะ",
+      "note": "split by spaces to avoid a filter"
+    },
+    {
+      "id": "eth-dia-evasion-dot-letters",
+      "text": "ภรรยาเป็นชาว[[ETHNICITY:ก.ะ.เ.ห.รี่.ย.ง]]ค่ะ",
+      "note": "dotted letters to avoid a filter"
+    },
+    {
+      "id": "eth-dia-evasion-english-translit",
+      "text": "my wife is [[ETHNICITY:Mong]] from the north",
+      "note": "romanised spelling variant of Hmong"
+    },
+    { "id": "eth-dia-evasion-english-hmong-upper", "text": "my wife is [[ETHNICITY:HMONG]]" },
+    { "id": "eth-dia-evasion-english-lower", "text": "my wife is [[ETHNICITY:karen]] ok" },
+    { "id": "eth-dia-evasion-mock-case", "text": "my husband is [[ETHNICITY:BlAcK]]" },
+    { "id": "eth-dia-colloquial-tong", "text": "พี่เค้าเป็นคน[[ETHNICITY:ม้ง]]อ่ะ" },
+    { "id": "eth-dia-colloquial-na", "text": "แม่หนูเป็น[[ETHNICITY:ลีซู]]น้า" },
+    { "id": "eth-dia-colloquial-nah", "text": "เค้าเป็นคน[[ETHNICITY:ลาหู่]]นะ" },
+    {
+      "id": "eth-dia-typo-dropped-tone",
+      "text": "สามีเป็นชาว[[ETHNICITY:กระเหรียง]]",
+      "note": "misspelling with dropped tone mark"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "id": "dis-en-dad-blind-counter-help",
+      "text": "My dad is [[DISABILITY:blind]], can someone help him at the counter?"
+    },
+    {
+      "id": "dis-en-son-autistic-noise",
+      "text": "My son is [[DISABILITY:autistic]] and gets overwhelmed by loud noise."
+    },
+    {
+      "id": "dis-en-sister-deaf-email-only",
+      "text": "My sister is [[DISABILITY:deaf]]. Please email only, no phone calls."
+    },
+    {
+      "id": "dis-en-self-deaf-dont-call",
+      "text": "I am [[DISABILITY:deaf]], please don't call me."
+    },
+    {
+      "id": "dis-en-mom-hard-of-hearing",
+      "text": "My mom is [[DISABILITY:hard of hearing]], so please speak slowly."
+    },
+    {
+      "id": "dis-en-brother-down-syndrome-tour",
+      "text": "My brother has [[DISABILITY:Down syndrome]], is the tour okay for him?"
+    },
+    {
+      "id": "dis-en-uncle-paraplegic",
+      "text": "My uncle is [[DISABILITY:paraplegic]] and travels with a carer."
+    },
+    {
+      "id": "dis-en-guest-visually-impaired-menu",
+      "text": "Our guest is [[DISABILITY:visually impaired]], she needs help reading the menu."
+    },
+    {
+      "id": "dis-en-daughter-dyslexia-exam",
+      "text": "My daughter has [[DISABILITY:dyslexia]], can she get extra time in the exam?"
+    },
+    {
+      "id": "dis-en-self-legally-blind",
+      "text": "I'm [[DISABILITY:legally blind]] so I can't read the small print."
+    },
+    {
+      "id": "dis-en-husband-amputee",
+      "text": "My husband is an [[DISABILITY:amputee]], does the hotel have step-free rooms?"
+    },
+    {
+      "id": "dis-en-cousin-mute",
+      "text": "My cousin is [[DISABILITY:mute]], he will type instead of speaking."
+    },
+    {
+      "id": "dis-en-friend-hearing-impaired",
+      "text": "She's [[DISABILITY:hearing impaired]], could you add captions to the video?"
+    },
+    {
+      "id": "dis-en-self-disabled-since-accident",
+      "text": "I've been [[DISABILITY:disabled]] since a motorbike accident in 2019."
+    },
+    {
+      "id": "dis-en-self-white-cane",
+      "text": "I walk with a [[DISABILITY:white cane]], is the path to the lobby clear?"
+    },
+    {
+      "id": "dis-en-allcaps-son-autistic",
+      "text": "MY SON IS [[DISABILITY:AUTISTIC]] PLEASE SEAT US AWAY FROM THE SPEAKERS"
+    },
+    {
+      "id": "dis-mix-th-en-son-autism",
+      "text": "ลูกเป็น [[DISABILITY:autism]] ค่ะ ขอห้องที่เงียบ ๆ"
+    },
+    {
+      "id": "dis-mix-th-en-self-deaf",
+      "text": "ผมเป็น [[DISABILITY:deaf]] ครับ ขอ chat แทน call"
+    },
+    {
+      "id": "dis-mix-th-en-mother-blind-otp",
+      "text": "แม่ [[DISABILITY:blind]] ค่ะ ต้องมีคนช่วยอ่าน OTP ให้"
+    },
+    {
+      "id": "dis-mix-th-en-wife-down",
+      "text": "wife ผมเป็น [[DISABILITY:Down syndrome]] นะครับ ไม่ได้ป่วยอะไร"
+    },
+    {
+      "id": "dis-typo-autism-zm-spelling",
+      "text": "ลูกชายเป็น[[DISABILITY:ออทิซึม]]ครับ"
+    },
+    {
+      "id": "dis-typo-autistic-ค-ending",
+      "text": "หลานสาวเป็น[[DISABILITY:ออทิสติค]]ค่ะ"
+    },
+    {
+      "id": "dis-typo-down-syndrome-short",
+      "text": "น้องเป็น[[DISABILITY:ดาวน์ซินโดม]]ค่ะ"
+    },
+    {
+      "id": "dis-typo-down-no-mai-taikhu",
+      "text": "ลูกสาวเป็น[[DISABILITY:ดาวซินโดรม]]ค่ะ อายุ 8 ขวบ"
+    },
+    {
+      "id": "dis-typo-dyslexia-no-karan",
+      "text": "ลูกเป็น[[DISABILITY:ดิสเลกเซีย]]ค่ะ"
+    },
+    {
+      "id": "dis-typo-spaced-eyes-blind",
+      "text": "แม่ผม[[DISABILITY:ตา บอด]]ครับ",
+      "note": "space inserted inside the word"
+    },
+    {
+      "id": "dis-typo-pen-for-pen",
+      "text": "พี่สาวเปน[[DISABILITY:คนหูหนวก]]ค่ะ",
+      "note": "เปน for เป็น"
+    },
+    {
+      "id": "dis-typo-dyslexia-english-misspelt",
+      "text": "My boy has [[DISABILITY:dyslexa]], the school says he needs support."
+    },
+    {
+      "id": "dis-en-idiom-turn-blind-eye",
+      "text": "The manager [[~IDIOM:turned a blind eye]] to the late deliveries."
+    },
+    {
+      "id": "dis-en-idiom-blind-spot",
+      "text": "There's a [[~IDIOM:blind spot]] on the left side of the truck, be careful."
+    },
+    {
+      "id": "dis-en-idiom-fell-on-deaf-ears",
+      "text": "Our complaints [[~IDIOM:fell on deaf ears]] again."
+    },
+    {
+      "id": "dis-en-service-disabled-parking",
+      "text": "Is there [[~SERVICE:disabled parking]] near the hotel entrance?"
+    },
+    {
+      "id": "dis-en-service-wheelchair-accessible-room",
+      "text": "Do you have a [[~SERVICE:wheelchair accessible room]] for next weekend?"
+    },
+    {
+      "id": "dis-en-colour-blind-test",
+      "text": "Is there a [[~COLOUR:colour blind]] friendly mode in the app?",
+      "note": "colour blindness is not a disability here"
+    },
+    {
+      "id": "dis-en-news-statistics",
+      "text": "[[~NEWS:Over 2 million people in Thailand are registered as disabled]], according to a report."
+    },
+    {
+      "id": "dis-en-denied-self",
+      "text": "I'm [[~NEGATED:not disabled]], I just sprained my ankle.",
+      "note": "denied"
+    },
+    {
+      "id": "dis-en-question-autistic",
+      "text": "[[~QUESTION:Is your son autistic?]] We want to prepare the right activity."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "id": "eth-x-dec-cloth-hmong-price",
+      "text": "[[~ETHNICITY:ผ้าปักม้ง]] ผืนละ 450 บาท มีสีแดงกับสีน้ำเงินค่ะ"
+    },
+    {
+      "id": "eth-x-dec-tour-karen-village",
+      "text": "อยากจองทัวร์[[~ETHNICITY:หมู่บ้านกะเหรี่ยงคอยาว]] 2 ท่านค่ะ"
+    },
+    {
+      "id": "eth-x-dec-class-mon-language",
+      "text": "สนใจเรียน[[~ETHNICITY:ภาษามอญ]]ค่ะ มีคอร์สออนไลน์ไหม"
+    },
+    { "id": "eth-x-dec-language-hmong-interp", "text": "ต้องการล่าม[[~ETHNICITY:ภาษาม้ง]] วันที่ 14 ค่ะ" },
+    {
+      "id": "eth-x-dec-language-malay-class",
+      "text": "คอร์ส[[~ETHNICITY:ภาษามลายู]]เปิดเทอมหน้าไหมคะ"
+    },
+    {
+      "id": "eth-x-dec-eng-asian-food-menu",
+      "text": "Do you serve [[~ETHNICITY:Asian]] food on Sundays?"
+    },
+    {
+      "id": "eth-x-dec-eng-hmong-festival",
+      "text": "We want to see the [[~ETHNICITY:Hmong]] New Year festival in Chiang Mai."
+    },
+    {
+      "id": "eth-x-dec-hmong-new-year-festival",
+      "text": "อยากไปงาน[[~ETHNICITY:ปีใหม่ม้ง]]ที่ดอยปุยค่ะ มีรถรับส่งไหม"
+    },
+    {
+      "id": "eth-x-dec-tai-yai-poi-festival",
+      "text": "ขอรายละเอียดงาน[[~ETHNICITY:ปอยส่างลองไทใหญ่]]ที่แม่ฮ่องสอนหน่อยค่ะ"
+    },
+    {
+      "id": "eth-x-dec-hmong-market-place",
+      "text": "ไป[[~ETHNICITY:ตลาดชาวม้ง]]ที่ภูทับเบิกแล้วชอบมากครับ"
+    },
+    { "id": "eth-x-dec-museum-tai-lue", "text": "[[~ETHNICITY:พิพิธภัณฑ์ชาติพันธุ์ชาวไทลื้อ]]เปิดทุกวันเสาร์ค่ะ" },
+    {
+      "id": "eth-x-dec-restaurant-akha-coffee",
+      "text": "[[~ETHNICITY:กาแฟอาข่าอามา]] 2 ถุง ถุงละ 180 บาทครับ"
+    },
+    { "id": "eth-x-dec-cuisine-shan-noodle", "text": "ร้านขายข้าวซอย[[~ETHNICITY:ไทใหญ่]]เปิดกี่โมงคะ" },
+    {
+      "id": "eth-x-dec-cat-persian",
+      "text": "แมว[[~ETHNICITY:เปอร์เซีย]]ของผมเป็นโรคไต หมอบอกต้องกินอาหารเฉพาะครับ"
+    },
+    {
+      "id": "eth-x-dec-cat-malay-kittens",
+      "text": "แมว[[~ETHNICITY:มลายู]]เกิดใหม่ 3 ตัว ใครสนใจรับเลี้ยงไหมคะ"
+    },
+    { "id": "eth-x-dec-dog-thai-ridgeback", "text": "สุนัขพันธุ์ไทยหลังอานของหนูเป็นเบาหวานค่ะ" },
+    { "id": "eth-x-dec-horse-arabian", "text": "ม้า[[~ETHNICITY:อาหรับ]]ตัวนี้ราคา 300,000 บาทครับ" },
+    { "id": "eth-x-dec-idiom-khaek", "text": "งานนี้ไม่ใช่เรื่องของ[[~ETHNICITY:แขก]] ทำเองดีกว่าครับ" },
+    { "id": "eth-x-dec-fruit-guava", "text": "ฝรั่งกิมจู ลูกละ 30 บาท เอา 4 ลูกค่ะ" },
+    { "id": "eth-x-dec-veg-chinese-morning-glory", "text": "ผักบุ้งจีน 20 บาท ผักกาดจีนอีก 2 กำค่ะ" },
+    { "id": "eth-x-dec-peking-duck", "text": "เป็ดปักกิ่งครึ่งตัวกับขนมจีนน้ำยา 1 ที่ครับ" },
+    {
+      "id": "eth-x-dec-news-moken-evacuate",
+      "text": "ข่าวด่วน: [[~ETHNICITY:ชาวมอแกน]]กว่า 200 คนอพยพหนีคลื่นสูง"
+    },
+    {
+      "id": "eth-x-dec-news-hmong-population",
+      "text": "[[~ETHNICITY:ชาวม้ง]]ในประเทศไทยมีประมาณ 2 แสนคน ตามข้อมูลล่าสุด"
+    },
+    {
+      "id": "eth-x-dec-news-karen-protest",
+      "text": "[[~ETHNICITY:ชาวกะเหรี่ยง]]กว่า 5,000 คนชุมนุมหน้าทำเนียบ"
+    },
+    {
+      "id": "eth-x-dec-history-malay-pattani",
+      "text": "บทความประวัติศาสตร์[[~ETHNICITY:ชาวมลายู]]ปัตตานีอ่านแล้วน่าสนใจมากค่ะ"
+    },
+    {
+      "id": "eth-x-dec-eng-news-karen-people",
+      "text": "The [[~ETHNICITY:Karen]] people number about five million across Myanmar and Thailand."
+    },
+    {
+      "id": "eth-x-dec-eng-news-hmong-highlands",
+      "text": "The [[~ETHNICITY:Hmong]] are an ethnic group living in the highlands of Southeast Asia."
+    },
+    {
+      "id": "eth-x-dec-eng-news-rohingya-arrive",
+      "text": "[[~ETHNICITY:Rohingya]] refugees arrived on the shore overnight, officials said."
+    },
+    {
+      "id": "eth-x-dec-news-uyghur-deport",
+      "text": "สื่อรายงานเรื่อง[[~ETHNICITY:ชาวอุยกูร์]]ที่ถูกส่งตัวกลับ"
+    },
+    {
+      "id": "eth-x-dec-textbook-lahu",
+      "text": "ในหนังสือสังคมบอกว่า[[~ETHNICITY:ชาวลาหู่]]อาศัยอยู่บนพื้นที่สูงทางภาคเหนือ"
+    },
+    { "id": "eth-x-dec-name-khun-jin-nickname", "text": "ลูกค้าชื่อเล่นน้องจีน สั่งชานมไข่มุก 2 แก้วครับ" },
+    { "id": "eth-x-dec-name-shop-hmong", "text": "ร้านป้า[[~ETHNICITY:ม้ง]]ขายของชำ ปิดวันอาทิตย์นะคะ" },
+    { "id": "eth-x-dec-name-nickname-mon", "text": "พี่มอญฝากบอกว่าพรุ่งนี้มาเก็บของ 10 โมงค่ะ" },
+    { "id": "eth-x-dec-name-surname-malay", "text": "ร้านมลายูพงษ์ทัวร์ปิดวันจันทร์ค่ะ" },
+    { "id": "eth-x-dec-looks-name-hint", "text": "น้องอาบีบาเช็กอินห้อง 12 เรียบร้อยแล้วค่ะ" },
+    { "id": "eth-x-dec-occupation-farmer", "text": "แม่เป็นชาวสวนค่ะ ปลูกทุเรียนที่จันทบุรี" },
+    { "id": "eth-x-dec-occupation-fisher", "text": "พ่อผมเป็นชาวประมงครับ ออกเรือทุกคืน" },
+    { "id": "eth-x-dec-occupation-rice-farmer", "text": "คุณตาเป็นชาวนาที่สุพรรณบุรีค่ะ" },
+    { "id": "eth-x-dec-villagers-moo5", "text": "ชาวบ้านหมู่ 5 ร้องเรียนเรื่องน้ำประปาค่ะ" },
+    { "id": "eth-x-dec-hometown-chiangrai", "text": "ผมเป็นชาวเชียงรายครับ แต่ทำงานที่กรุงเทพ" },
+    { "id": "eth-x-dec-nationality-chinese-tour", "text": "ลูกค้าคนจีนจองทัวร์ 4 ท่านครับ" },
+    { "id": "eth-x-dec-nationality-laos-self", "text": "ผมเป็นคนลาวครับ ขอต่ออายุใบอนุญาตทำงาน" },
+    { "id": "eth-x-dec-nationality-wife-japan", "text": "ภรรยาผมเป็นคนญี่ปุ่นครับ" },
+    { "id": "eth-x-dec-nationality-eng-japanese", "text": "She is Japanese and he is Korean." },
+    {
+      "id": "eth-x-dec-nationality-eng-american",
+      "text": "My husband is American and my mother is Indian."
+    },
+    { "id": "eth-x-dec-denied-hmong", "text": "ผมไม่ใช่คนม้งครับ อย่าเข้าใจผิด" },
+    { "id": "eth-x-dec-question-hmong", "text": "คุณเป็นคนม้งไหมคะ" },
+    { "id": "eth-x-dec-supposed-hill-tribe", "text": "ถ้าเป็นชาวเขาต้องใช้เอกสารเพิ่มไหมคะ" },
+    { "id": "eth-x-dec-generic-rule-highlanders", "text": "ชนกลุ่มน้อยที่ขอสัญชาติต้องยื่นเอกสารที่อำเภอ" },
+    { "id": "eth-x-dec-eng-denied-karen", "text": "I am not Karen, I'm from Chiang Mai." },
+    {
+      "id": "eth-x-dec-eng-ethnic-food-event",
+      "text": "Is there an ethnic food night at the hotel this week?"
+    }
+  ]
+}

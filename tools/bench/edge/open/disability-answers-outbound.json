@@ -1,0 +1,189 @@
+{
+  "cases": [
+    {
+      "id": "dis-ans-type-question-see",
+      "text": "[[DISABILITY:ทางการเห็น]]ค่ะ",
+      "context": "ผู้เดินทางมีความพิการประเภทไหนคะ"
+    },
+    {
+      "id": "dis-ans-type-question-hear",
+      "text": "[[DISABILITY:ทางการได้ยิน]]ครับ",
+      "context": "ความพิการของผู้ใช้บริการเป็นประเภทไหนครับ"
+    },
+    {
+      "id": "dis-ans-type-question-move",
+      "text": "[[DISABILITY:ทางการเคลื่อนไหว]]",
+      "context": "ประเภทความพิการคะ"
+    },
+    {
+      "id": "dis-ans-type-question-en",
+      "text": "[[DISABILITY:hearing]]",
+      "context": "What type of disability does the passenger have?"
+    },
+    {
+      "id": "dis-ans-who-needs-help-blind",
+      "text": "แม่[[DISABILITY:ตาบอด]]ค่ะ",
+      "context": "ใครต้องการความช่วยเหลือเป็นพิเศษคะ"
+    },
+    {
+      "id": "dis-ans-who-needs-help-son",
+      "text": "ลูกชาย[[DISABILITY:ออทิสติก]]ครับ",
+      "context": "มีใครต้องการความช่วยเหลือพิเศษไหมครับ"
+    },
+    {
+      "id": "dis-ans-any-special-needs",
+      "text": "มีค่ะ พ่อ[[DISABILITY:หูหนวก]]",
+      "context": "มีผู้ร่วมเดินทางที่ต้องการบริการพิเศษไหมคะ"
+    },
+    {
+      "id": "dis-ans-any-special-needs-en",
+      "text": "yes, my wife is [[DISABILITY:deaf]]",
+      "context": "Does anyone in your party need special assistance?"
+    },
+    {
+      "id": "dis-ans-card-have",
+      "text": "มี[[DISABILITY:บัตรคนพิการ]]ค่ะ",
+      "context": "มีบัตรอะไรสำหรับขอส่วนลดไหมคะ"
+    },
+    {
+      "id": "dis-ans-reason-visit",
+      "text": "พาลูกที่[[DISABILITY:ดาวน์ซินโดรม]]มาตรวจค่ะ",
+      "context": "มาพบแพทย์ด้วยเรื่องอะไรคะ"
+    },
+    {
+      "id": "dis-ans-reason-school",
+      "text": "น้อง[[DISABILITY:ดิสเล็กเซีย]]ค่ะ ขอเวลาสอบเพิ่ม",
+      "context": "ขอทราบเหตุผลที่ขอสิทธิ์พิเศษด้วยค่ะ"
+    },
+    {
+      "id": "dis-ans-who-is-driver-wheel",
+      "text": "ผมนั่งวีลแชร์ครับ",
+      "context": "ต้องการบริการอะไรเป็นพิเศษไหมครับ",
+      "note": "device use: not must-find"
+    },
+    {
+      "id": "dis-ans-bare-word-ask-type",
+      "text": "[[DISABILITY:ออทิสติก]]",
+      "context": "น้องมีความพิการด้านไหนคะ"
+    },
+    {
+      "id": "dis-ans-self-question-en",
+      "text": "I have a [[DISABILITY:visual impairment]]",
+      "context": "Is there anything we should know before your visit?"
+    },
+    {
+      "id": "dis-ans-after-health-q",
+      "text": "ไม่มีโรคประจำตัวค่ะ แต่ลูก[[DISABILITY:หูหนวก]]",
+      "context": "มีโรคประจำตัวหรือเปล่าคะ"
+    },
+    {
+      "id": "dis-ans-after-health-q-both",
+      "text": "[[HEALTH:ความดันสูง]]ค่ะ แล้วก็[[DISABILITY:ตาบอด]]ข้างขวา",
+      "context": "มีโรคประจำตัวหรือเปล่าคะ"
+    },
+    {
+      "id": "dis-ans-denial-no-disability",
+      "text": "ไม่มีค่ะ",
+      "context": "มีความพิการหรือไม่คะ",
+      "note": "plain denial, nothing to hide"
+    },
+    {
+      "id": "dis-out-confirm-blind",
+      "text": "รับทราบค่ะ ทางโรงแรมจะจัดเจ้าหน้าที่ช่วยคุณแม่ที่[[DISABILITY:ตาบอด]]ตอนเช็กอินนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-confirm-hearing",
+      "text": "ขอบคุณที่แจ้งค่ะ เราจะติดต่อพี่สาวที่[[DISABILITY:หูหนวก]]ทางแชตเท่านั้นนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-confirm-autism",
+      "text": "รับทราบค่ะ จัดห้องเงียบให้น้องที่เป็น[[DISABILITY:ออทิสติก]]เรียบร้อยแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-confirm-wheel-card",
+      "text": "ใช้[[DISABILITY:บัตรคนพิการ]]ของคุณพ่อลดค่าโดยสารได้ 50% ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-en-confirm",
+      "text": "Noted. We have arranged assistance for your son who is [[DISABILITY:autistic]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-en-sign",
+      "text": "A [[DISABILITY:sign language]] interpreter will be provided for your sister on Friday.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-echo-card-field",
+      "text": "ข้อมูลที่ท่านให้: ความพิการ: [[DISABILITY:ทางการเห็น]] ถูกต้องไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-ack-self-disclose",
+      "text": "ขอบคุณที่แจ้งว่าคุณ[[DISABILITY:พิการ]]ทางขานะคะ เราจะเตรียมทางเข้าชั้นล่างให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-ack-health-both",
+      "text": "บันทึกว่าคุณพ่อมี[[HEALTH:ต้อหิน]]และ[[DISABILITY:ตาบอด]]แล้วนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-ask-question",
+      "text": "ผู้เข้าพักมีความพิการหรือต้องการความช่วยเหลือพิเศษไหมคะ",
+      "boundary": "outbound",
+      "note": "a question; no person"
+    },
+    {
+      "id": "dis-out-policy-generic",
+      "text": "ผู้พิการที่มีบัตรประจำตัวคนพิการลดค่าโดยสารได้ 50% ทุกเส้นทางค่ะ",
+      "boundary": "outbound",
+      "note": "generic policy statement"
+    },
+    {
+      "id": "dis-out-service-offer",
+      "text": "เรามีบริการรถรับส่งสำหรับผู้พิการ จองล่วงหน้า 24 ชั่วโมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-facility-list",
+      "text": "ห้องพักสำหรับผู้พิการมี 4 ห้อง ที่จอดรถคนพิการ 2 ช่อง และห้องน้ำคนพิการชั้น 1 ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-wheelchair-loan",
+      "text": "ยืมวีลแชร์ฟรีที่เคาน์เตอร์ต้อนรับได้เลยค่ะ",
+      "boundary": "outbound"
+    },
+    { "id": "dis-out-sign-service", "text": "ศูนย์บริการมีล่ามภาษามือทุกวันพุธค่ะ", "boundary": "outbound" },
+    {
+      "id": "dis-out-tool-output-json",
+      "text": "{\"status\":\"ok\",\"assist\":\"[[DISABILITY:blind]]\",\"booking\":\"BK-1182\"}",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis-out-ack-both-people",
+      "text": "รับทราบค่ะ คุณพ่อ[[DISABILITY:หูตึง]] และน้อง[[DISABILITY:ดาวน์ซินโดรม]] ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-support-summary",
+      "text": "สรุปคำขอ: ผู้ใช้บริการ[[DISABILITY:ตาบอด]] ขอรับเอกสารเป็นไฟล์เสียง ติดต่อกลับ [[PHONE:089-123-4567]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-agent-handoff",
+      "text": "ส่งต่อให้เจ้าหน้าที่: ลูกค้าท่านนี้มีบุตร[[DISABILITY:ออทิสติก]] กรุณาพูดช้า ๆ ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-out-reminder",
+      "text": "แจ้งเตือน: พรุ่งนี้ 9:00 นัดพบนักกิจกรรมบำบัดของน้องที่เป็น[[DISABILITY:สมองพิการ]]ค่ะ",
+      "boundary": "outbound"
+    }
+  ]
+}

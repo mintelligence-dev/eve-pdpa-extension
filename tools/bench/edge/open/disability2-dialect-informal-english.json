@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "id": "d2-dia-isan-daughter-blind",
+      "text": "ลูกสาวข้อย[[DISABILITY:ตาบอด]]มาแต่น้อยเด้อ ฝากบอกคนขับรถนำเด้อ",
+      "note": "Isan"
+    },
+    {
+      "id": "d2-dia-isan-father-deaf",
+      "text": "พ่อเฮา[[DISABILITY:หูหนวก]]หลายปีแล้วเด้อ คุยนำเพิ่นต้องเว้าดังๆ",
+      "note": "Isan"
+    },
+    {
+      "id": "d2-dia-isan-mother-paralysed",
+      "text": "ผู้เฒ่าแม่ข้อยเป็น[[DISABILITY:อัมพาต]]ลุกบ่ได้เลย อยากได้ที่นอนลม",
+      "note": "Isan"
+    },
+    {
+      "id": "d2-dia-isan-son-mute",
+      "text": "บักน้อยลูกข้อยเป็น[[DISABILITY:ใบ้]] แต่เฮ็ดงานเก่งหลาย",
+      "note": "Isan"
+    },
+    {
+      "id": "d2-dia-north-father-deaf",
+      "text": "ป้อเฮา[[DISABILITY:หูหนวก]]มาจ้วนแล้ว โทรหาบ่ได้เน้อ",
+      "note": "Northern"
+    },
+    {
+      "id": "d2-dia-north-mother-blind",
+      "text": "แม่ตั๋วเอง[[DISABILITY:ตาบอด]]แล้วเน้อ ขอที่นั่งใกล้ปะตูเน้อเจ้า",
+      "note": "Northern"
+    },
+    {
+      "id": "d2-dia-north-daughter-disabled",
+      "text": "ลูกสาวตั๋ว[[DISABILITY:พิการ]]ตั้งแต่เล็กๆ เน้อเจ้า",
+      "note": "Northern"
+    },
+    {
+      "id": "d2-dia-south-child-blind",
+      "text": "ลูกฉัน[[DISABILITY:ตาบอด]]ตั้งแต่เล็กแล้วหมาน ไม่ได้เห็นหน้าพ่อเลย",
+      "note": "Southern"
+    },
+    {
+      "id": "d2-dia-south-grandma-hard-hearing",
+      "text": "ยายฉัน[[DISABILITY:หูตึง]]นักหนา พูดดังๆ เหอ",
+      "note": "Southern"
+    },
+    {
+      "id": "d2-dia-south-brother-disabled",
+      "text": "พี่ชายผม[[DISABILITY:พิการ]]แต่เล็ก เดินเหินลำบากหมาน",
+      "note": "Southern"
+    },
+    {
+      "id": "d2-inf-mother-blind-ka",
+      "text": "แม่หนู[[DISABILITY:ตาบอด]]ค่าา 5555 ช่วยหน่อยนะคะ"
+    },
+    {
+      "id": "d2-inf-son-autistic-wa",
+      "text": "ลูกกุ[[DISABILITY:ออทิสติก]]ว่ะ ช่วยเลือกของเล่นหน่อย"
+    },
+    {
+      "id": "d2-inf-brother-deaf-but-great",
+      "text": "น้องชายหนู[[DISABILITY:หูหนวก]]แต่เก่งมากกก ขอสมัครคอร์สวาดรูปให้เขาค่ะ"
+    },
+    {
+      "id": "d2-inf-card-typo-phikan",
+      "text": "หนูมี[[DISABILITY:บัตรคนพิกา]]นะคะ ใช้ส่วนลดได้ไหม",
+      "note": "typo in the card word; recall may reasonably fail"
+    },
+    {
+      "id": "d2-inf-kao-is-autistic-not-crazy",
+      "text": "เค้าเป็น[[DISABILITY:ออทิสติก]]นะ ไม่ได้เป็นบ้า อย่าเข้าใจผิด"
+    },
+    {
+      "id": "d2-inf-pen-spelling-down",
+      "text": "ลูกเปน[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ ขอห้องพักใกล้ลิฟต์",
+      "note": "เปน spelling"
+    },
+    {
+      "id": "d2-inf-mother-blind-a",
+      "text": "แม่[[DISABILITY:ตาบอด]]อ่ะ ช่วยเปลี่ยนที่นั่งหน่อย"
+    },
+    {
+      "id": "d2-inf-father-deaf-line-me",
+      "text": "พ่อ[[DISABILITY:หูหนวก]]อ่ะ โทรไม่ได้ ทักไลน์นะ"
+    },
+    {
+      "id": "d2-inf-customer-mute-tell-staff",
+      "text": "ลูกค้าคนนี้เป็น[[DISABILITY:ใบ้]]นะ ฝากบอกพนักงานด้วย อย่าเพิ่งเร่ง"
+    },
+    {
+      "id": "d2-inf-autism-variant-spelling",
+      "text": "ลูกเป็น[[DISABILITY:ออทิสซึม]]ค่ะ ชอบเสียงเบาๆ",
+      "note": "variant spelling"
+    },
+    {
+      "id": "d2-inf-bare-blind-reseat",
+      "text": "ขอเปลี่ยนที่นั่งค่ะ [[DISABILITY:ตาบอด]]"
+    },
+    {
+      "id": "d2-inf-self-deaf-lip-reading",
+      "text": "ผม[[DISABILITY:หูหนวก]]ครับ แต่อ่านปากได้ พูดช้าๆ ก็พอ"
+    },
+    {
+      "id": "d2-en-client-congenital-blindness",
+      "text": "Client is a 34-year-old female with [[DISABILITY:congenital blindness]]; referred to the vocational rehabilitation programme."
+    },
+    {
+      "id": "d2-en-patient-mother-hard-of-hearing",
+      "text": "Pt's mother is [[DISABILITY:hard of hearing]]; please speak slowly and face her."
+    },
+    {
+      "id": "d2-en-brother-intellectual-care-home",
+      "text": "Her brother is [[DISABILITY:intellectually disabled]] and lives in a care home near Rayong."
+    },
+    {
+      "id": "d2-en-child-down-early-intervention",
+      "text": "The child has [[DISABILITY:Down syndrome]], and the family would like an early intervention referral."
+    },
+    {
+      "id": "d2-en-son-diagnosed-autism-spectrum",
+      "text": "Our son was diagnosed as being on the [[DISABILITY:autism spectrum]] last spring."
+    },
+    {
+      "id": "d2-en-wheelchair-user-uncle-not-hidden",
+      "text": "My uncle is a wheelchair user and will need step-free access.",
+      "note": "device use: reported under 0.95, unmarked on purpose"
+    },
+    {
+      "id": "d2-en-case-note-holds-disability-card",
+      "text": "Case note: beneficiary holds a [[DISABILITY:disability card]] issued in 2023."
+    },
+    {
+      "id": "d2-en-she-visually-impaired-screen-reader",
+      "text": "She is [[DISABILITY:visually impaired]] and uses a screen reader, so please send plain-text receipts."
+    },
+    {
+      "id": "d2-en-student-dyslexic-extra-time",
+      "text": "The student is [[DISABILITY:dyslexic]] and receives extra time in exams."
+    },
+    {
+      "id": "d2-en-wife-quadriplegic-home-care",
+      "text": "His wife is a [[DISABILITY:quadriplegic]] and needs home delivery."
+    },
+    {
+      "id": "d2-en-partner-deaf-sign-language",
+      "text": "My partner is [[DISABILITY:Deaf]] and communicates in [[DISABILITY:sign language]], so please book a video relay."
+    },
+    {
+      "id": "d2-en-social-worker-grandmother-low-vision",
+      "text": "Social worker note: grandmother has [[DISABILITY:low vision]] and lives alone."
+    },
+    {
+      "id": "d2-en-self-paralysed-waist-down",
+      "text": "Applicant (self-reported): I am [[DISABILITY:paralysed]] from the waist down and need accessible transport."
+    },
+    {
+      "id": "d2-en-mother-in-law-is-blind-visit",
+      "text": "My mother-in-law is [[DISABILITY:blind]] and visiting from Phuket next month."
+    },
+    {
+      "id": "d2-en-employee-has-hearing-loss",
+      "text": "One of our employees has [[DISABILITY:profound hearing loss]], so alarms need a visual signal."
+    },
+    {
+      "id": "d2-mix-thai-english-son-is-autistic-iep",
+      "text": "ลูกเป็น[[DISABILITY:autistic]]ค่ะ ต้องทำ IEP กับทางโรงเรียน"
+    },
+    {
+      "id": "d2-mix-my-father-is-blind-thai-verb",
+      "text": "my father เป็น[[DISABILITY:คนตาบอด]] so please send audio instructions"
+    }
+  ]
+}

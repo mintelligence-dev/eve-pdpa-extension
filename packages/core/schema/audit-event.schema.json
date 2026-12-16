@@ -49,7 +49,9 @@
         "ADDRESS",
         "PERSON_NAME",
         "HEALTH",
-        "RELIGION"
+        "RELIGION",
+        "ETHNICITY",
+        "DISABILITY"
       ]
     },
     "action": {

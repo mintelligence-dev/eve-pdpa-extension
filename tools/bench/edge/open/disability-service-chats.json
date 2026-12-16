@@ -1,0 +1,188 @@
+{
+  "cases": [
+    {
+      "id": "dis-svc-hotel-ground-floor",
+      "text": "จองห้องพัก 2 คืนค่ะ คุณแม่[[DISABILITY:พิการ]]เดินไม่ได้ ขอห้องชั้นล่างที่ใกล้ลิฟต์"
+    },
+    {
+      "id": "dis-svc-hotel-visual-alarm",
+      "text": "สามีผม[[DISABILITY:หูหนวก]]ครับ ห้องมีสัญญาณเตือนไฟไหม้แบบไฟกะพริบไหม"
+    },
+    {
+      "id": "dis-svc-hotel-guest-en",
+      "text": "Booking for 3 nights. My husband is [[DISABILITY:blind]], please tell the bellboy. Contact [[PHONE:089-123-4567]]"
+    },
+    {
+      "id": "dis-svc-hotel-phone-after",
+      "text": "ลูกสาว[[DISABILITY:ออทิสติก]]ค่ะ ถ้าห้องพร้อมโทรมาที่ [[PHONE:081-765-4321]] ได้เลย"
+    },
+    {
+      "id": "dis-svc-airline-wheelchair-ssr",
+      "text": "ขอบริการ wheelchair ที่สนามบินด้วยค่ะ คุณพ่อ[[DISABILITY:อัมพาตครึ่งล่าง]] ไปกับสายการบินนี้บ่อย"
+    },
+    {
+      "id": "dis-svc-airline-blind-assist",
+      "text": "ผู้โดยสารท่านนี้[[DISABILITY:ตาบอด]]ค่ะ ขอเจ้าหน้าที่พาขึ้นเครื่อง"
+    },
+    {
+      "id": "dis-svc-airline-deaf-en",
+      "text": "Passenger is [[DISABILITY:deaf]]. Please do not rely on gate announcements."
+    },
+    {
+      "id": "dis-svc-airline-sign",
+      "text": "น้องสาวใช้[[DISABILITY:ภาษามือ]]ค่ะ ที่เคาน์เตอร์เช็กอินมีล่ามไหมคะ"
+    },
+    {
+      "id": "dis-svc-hospital-appointment",
+      "text": "นัดหมอตาวันพุธค่ะ คุณพ่อ[[DISABILITY:ตาบอด]]ขอคนพาเดินด้วยนะคะ"
+    },
+    {
+      "id": "dis-svc-hospital-interpreter",
+      "text": "ผู้ป่วย[[DISABILITY:หูหนวก]]ค่ะ ขอล่ามภาษามือตอนพบแพทย์"
+    },
+    {
+      "id": "dis-svc-hospital-health-and-dis",
+      "text": "แม่เป็น[[HEALTH:เบาหวาน]]และ[[DISABILITY:ขาเทียม]]ข้างซ้ายค่ะ ต้องการตรวจแผลที่เท้า"
+    },
+    {
+      "id": "dis-svc-hospital-stroke-then-paralysis",
+      "text": "พ่อเป็น[[HEALTH:อัมพฤกษ์]]มาสองปี ตอนนี้[[DISABILITY:พิการ]]แขนซ้ายค่ะ",
+      "note": "HEALTH: อัมพฤกษ์ (stroke) is the cause"
+    },
+    {
+      "id": "dis-svc-insurance-claim-card",
+      "text": "เคลมประกันอุบัติเหตุค่ะ ผู้เอาประกันขา[[DISABILITY:ขาด]]ทั้งสองข้าง มี[[DISABILITY:บัตรคนพิการ]]แล้ว"
+    },
+    {
+      "id": "dis-svc-insurance-apply-self",
+      "text": "อยากสมัครประกันชีวิตค่ะ ผมเป็น[[DISABILITY:ผู้พิการทางการเคลื่อนไหว]] ใช้ไม้ค้ำ"
+    },
+    {
+      "id": "dis-svc-insurance-child-downs",
+      "text": "ทำประกันให้ลูกได้ไหมคะ ลูกเป็น[[DISABILITY:ดาวน์ซินโดรม]] อายุ 6 ขวบ"
+    },
+    {
+      "id": "dis-svc-insurance-id",
+      "text": "ผู้เอาประกันเลขบัตร [[TH_NATIONAL_ID:1101700203450]] เป็น[[DISABILITY:คนตาบอด]]ค่ะ"
+    },
+    {
+      "id": "dis-svc-bank-statement-braille",
+      "text": "ขอสเตทเมนต์แบบอักษรเบรลล์ค่ะ คุณแม่[[DISABILITY:ตาบอด]]อ่านหนังสือธรรมดาไม่ได้"
+    },
+    {
+      "id": "dis-svc-bank-no-call",
+      "text": "ผม[[DISABILITY:หูหนวก]]ครับ รบกวนยืนยันตัวตนทางแชทแทนโทรศัพท์ อีเมล [[EMAIL:somsak.t@example.com]]"
+    },
+    {
+      "id": "dis-svc-bank-atm-voice",
+      "text": "ตู้ ATM มีเสียงพูดไหมคะ แม่[[DISABILITY:สายตาเลือนราง]]ค่ะ"
+    },
+    {
+      "id": "dis-svc-gov-allowance",
+      "text": "ไปยื่นขอเบี้ยยังชีพให้ลูกชายที่[[DISABILITY:พิการทางสติปัญญา]]ที่เทศบาลต้องใช้เอกสารอะไรบ้างคะ"
+    },
+    {
+      "id": "dis-svc-gov-id-card-renew",
+      "text": "ต่อบัตรประชาชนให้พ่อที่[[DISABILITY:เดินไม่ได้]] มีบริการนอกสถานที่ไหมคะ",
+      "note": "cannot walk"
+    },
+    {
+      "id": "dis-svc-gov-national-id-with-disab",
+      "text": "เลขบัตร [[TH_NATIONAL_ID:3100600123450]] ผู้พิการ[[DISABILITY:ทางการได้ยิน]]ค่ะ ขอคิวออนไลน์"
+    },
+    {
+      "id": "dis-svc-school-enrol",
+      "text": "สมัครเข้า ป.1 ค่ะ ลูกชาย[[DISABILITY:ออทิสติก]] โรงเรียนมีห้องเรียนคู่ขนานไหมคะ"
+    },
+    {
+      "id": "dis-svc-school-exam-time",
+      "text": "ลูกเป็น[[DISABILITY:ดิสเล็กเซีย]]ค่ะ ขอเวลาสอบเพิ่ม 25% ได้ไหมคะ"
+    },
+    {
+      "id": "dis-svc-school-teacher-note",
+      "text": "ครูแจ้งว่านักเรียนเลขที่ 14 [[DISABILITY:บกพร่องทางการเรียนรู้]] ต้องการสื่อเสริมค่ะ"
+    },
+    {
+      "id": "dis-svc-uni-accessibility",
+      "text": "I'm a first-year student and I'm [[DISABILITY:hearing impaired]]. Do the lectures have captions?"
+    },
+    {
+      "id": "dis-svc-hr-job-apply",
+      "text": "สมัครงานตำแหน่งแอดมินค่ะ ดิฉันเป็น[[DISABILITY:คนพิการ]]ทางการเคลื่อนไหว ใช้วีลแชร์ในที่ทำงานได้",
+      "note": "คนพิการ; second part is device use"
+    },
+    {
+      "id": "dis-svc-hr-leave",
+      "text": "พนักงานคนนี้[[DISABILITY:หูหนวก]] ขอให้หัวหน้าส่งงานทางอีเมลแทนการโทร"
+    },
+    {
+      "id": "dis-svc-hr-quota",
+      "text": "บริษัทรับคนพิการตามมาตรา 33 ค่ะ ดิฉัน[[DISABILITY:ตาบอด]] ใช้โปรแกรมอ่านหน้าจอได้ [[EMAIL:napa.k@example.org]]"
+    },
+    {
+      "id": "dis-svc-delivery-doorbell",
+      "text": "ส่งพัสดุแล้วโทรหน้าบ้านนะคะ คนในบ้าน[[DISABILITY:หูหนวก]] ไม่ได้ยินเสียงกริ่ง"
+    },
+    {
+      "id": "dis-svc-delivery-voice",
+      "text": "ไรเดอร์คะ ส่งอาหารมาแล้วเคาะประตูแรง ๆ นะคะ แม่[[DISABILITY:หูตึง]]"
+    },
+    {
+      "id": "dis-svc-delivery-contact",
+      "text": "ผู้รับ[[DISABILITY:ตาบอด]] ให้โทรบอกก่อนถึงที่ [[PHONE:092-345-6718]] ขอบคุณค่ะ"
+    },
+    {
+      "id": "dis-svc-ride-pickup",
+      "text": "เรียกรถให้แม่ค่ะ แม่[[DISABILITY:พิการ]]ขาข้างหนึ่ง ต้องใช้รถที่เปิดประตูกว้าง"
+    },
+    {
+      "id": "dis-svc-ride-driver-deaf-en",
+      "text": "Hi driver, I am [[DISABILITY:deaf]], I will text you instead of calling"
+    },
+    {
+      "id": "dis-svc-ride-accessible-asking",
+      "text": "รถรุ่นนี้พับเก็บวีลแชร์ท้ายรถได้ไหมคะ ผมนั่งวีลแชร์เอง",
+      "note": "device use only"
+    },
+    {
+      "id": "dis-svc-event-ticket",
+      "text": "ซื้อบัตรคอนเสิร์ต 2 ที่นั่งค่ะ น้องชาย[[DISABILITY:ออทิสติก]] ขอโซนที่ไม่มีไฟแฟลช"
+    },
+    {
+      "id": "dis-svc-event-wheelchair-zone",
+      "text": "จองโซนรถเข็นค่ะ คุณพ่อ[[DISABILITY:ขาพิการ]]ไปด้วย"
+    },
+    {
+      "id": "dis-svc-event-captions",
+      "text": "งานสัมมนามีคำบรรยายสดไหมคะ ผม[[DISABILITY:หูตึง]]ฟังเสียงไม่ชัด"
+    },
+    {
+      "id": "dis-svc-restaurant-menu",
+      "text": "ขอเมนูแบบตัวใหญ่ ๆ ค่ะ คุณยาย[[DISABILITY:สายตาเลือนราง]]"
+    },
+    {
+      "id": "dis-svc-gym-trial",
+      "text": "สมัครฟิตเนสให้ลูกที่เป็น[[DISABILITY:ออทิสติก]]ได้ไหมคะ มีเทรนเนอร์ดูแลเป็นพิเศษไหม"
+    },
+    {
+      "id": "dis-svc-telecom-textonly",
+      "text": "ผม[[DISABILITY:พูดไม่ได้]]ครับ ขอแพ็กเกจที่มี SMS เยอะ ๆ"
+    },
+    {
+      "id": "dis-svc-clinic-dentist",
+      "text": "พาลูกมาขูดหินปูนค่ะ ลูก[[DISABILITY:ดาวน์ซินโดรม]] อาจต้องใช้เวลานานกว่าปกติ"
+    },
+    {
+      "id": "dis-svc-pharmacy-label",
+      "text": "ขอฉลากยาแบบตัวพิมพ์ใหญ่ค่ะ พ่อ[[DISABILITY:ตาบอดสนิท]]ต้องให้ลูกอ่านให้"
+    },
+    {
+      "id": "dis-svc-line-oa-register",
+      "text": "ลงทะเบียนสมาชิกใหม่ค่ะ คนในครอบครัวเป็น[[DISABILITY:ผู้พิการ]]ขอสิทธิ์พิเศษค่ะ"
+    },
+    {
+      "id": "dis-svc-queue-priority",
+      "text": "ขอคิวพิเศษค่ะ แม่[[DISABILITY:พิการ]]และอายุ 82 ยืนนานไม่ได้"
+    }
+  ]
+}

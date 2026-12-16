@@ -18,6 +18,8 @@ const NAMES_TH: Readonly<Record<EntityType, string>> = {
   PERSON_NAME: 'ชื่อ-นามสกุล',
   HEALTH: 'ข้อมูลสุขภาพ',
   RELIGION: 'ข้อมูลศาสนา',
+  ETHNICITY: 'ข้อมูลเชื้อชาติ',
+  DISABILITY: 'ข้อมูลความพิการ',
 }
 
 const NAMES_EN: Readonly<Record<EntityType, string>> = {
@@ -35,6 +37,8 @@ const NAMES_EN: Readonly<Record<EntityType, string>> = {
   PERSON_NAME: "a person's name",
   HEALTH: 'health information',
   RELIGION: 'religious belief',
+  ETHNICITY: 'race or ethnic origin',
+  DISABILITY: 'a disability',
 }
 
 export type Language = 'th' | 'en'

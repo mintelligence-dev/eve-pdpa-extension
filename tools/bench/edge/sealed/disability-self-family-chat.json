@@ -1,0 +1,162 @@
+{
+  "cases": [
+    {
+      "id": "dis-chat-daughter-blind-from-birth",
+      "text": "ลูกสาวหนู[[DISABILITY:ตาบอด]]ตั้งแต่กำเนิดค่ะ จะสมัครเรียนที่นี่ได้ไหมคะ"
+    },
+    {
+      "id": "dis-chat-brother-deaf-chat-only",
+      "text": "พี่ชายผม[[DISABILITY:หูหนวก]]ครับ ติดต่อทางแชทเท่านั้นนะครับ"
+    },
+    {
+      "id": "dis-chat-grandma-hard-hearing",
+      "text": "คุณยาย[[DISABILITY:หูตึง]]ค่ะ โทรไปจะไม่ได้ยิน ขอทักแชทแทนนะคะ"
+    },
+    {
+      "id": "dis-chat-mother-paraplegia",
+      "text": "แม่เป็น[[DISABILITY:อัมพาตครึ่งล่าง]]มาห้าปีแล้วค่ะ"
+    },
+    {
+      "id": "dis-chat-brother-down-syndrome",
+      "text": "น้องชายเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ อายุ 12 ขวบ"
+    },
+    {
+      "id": "dis-chat-nephew-autism-noise",
+      "text": "หลานเป็น[[DISABILITY:ออทิสติก]]ครับ ไม่ชอบเสียงดัง"
+    },
+    {
+      "id": "dis-chat-son-dyslexia-reading",
+      "text": "ลูกชายเป็น[[DISABILITY:ดิสเล็กเซีย]]ค่ะ อ่านหนังสือช้ากว่าเพื่อน"
+    },
+    {
+      "id": "dis-chat-self-blind-screen-reader",
+      "text": "ผม[[DISABILITY:ตาบอด]]ครับ ใช้มือถือผ่านโปรแกรมอ่านหน้าจอ"
+    },
+    {
+      "id": "dis-chat-self-deaf-text-only",
+      "text": "ดิฉัน[[DISABILITY:หูหนวก]]ค่ะ ขอสื่อสารทางข้อความอย่างเดียว"
+    },
+    {
+      "id": "dis-chat-self-disabled-left-leg",
+      "text": "ผม[[DISABILITY:พิการ]]ขาข้างซ้ายครับ"
+    },
+    {
+      "id": "dis-chat-husband-mute-writes",
+      "text": "สามีเป็น[[DISABILITY:ใบ้]]ค่ะ เขาสื่อสารด้วยการเขียน"
+    },
+    {
+      "id": "dis-chat-mother-cannot-see-lay",
+      "text": "แม่[[DISABILITY:ตามองไม่เห็น]]แล้วค่ะ ต้องมีคนพาไปธนาคาร"
+    },
+    {
+      "id": "dis-chat-father-lost-arm-factory",
+      "text": "พ่อ[[DISABILITY:แขนขาด]]ตั้งแต่ทำงานโรงงานค่ะ"
+    },
+    {
+      "id": "dis-chat-child-special-needs",
+      "text": "ลูกเป็น[[DISABILITY:เด็กพิเศษ]]ค่ะ ขอคุยกับครูประจำชั้น"
+    },
+    {
+      "id": "dis-chat-sister-intellectual-care",
+      "text": "น้องสาว[[DISABILITY:สติปัญญาบกพร่อง]]ค่ะ ต้องมีคนดูแลตลอด"
+    },
+    {
+      "id": "dis-chat-bare-self-deaf",
+      "text": "[[DISABILITY:หูหนวก]]ค่ะ ฟังไม่ได้เลย พิมพ์คุยได้อย่างเดียว"
+    },
+    {
+      "id": "dis-chat-friend-blind-restaurant",
+      "text": "เพื่อนผมเป็น[[DISABILITY:คนตาบอด]]ครับ อยากพามากินข้าวที่ร้าน"
+    },
+    {
+      "id": "dis-chat-khun-name-deaf",
+      "text": "คุณสมศรีเป็น[[DISABILITY:คนหูหนวก]]นะคะ โทรหาไม่ได้"
+    },
+    {
+      "id": "dis-chat-teacher-movement-disability",
+      "text": "ครูวิชัยเป็น[[DISABILITY:คนพิการทางการเคลื่อนไหว]]ค่ะ ใช้ชั้นล่างได้อย่างเดียว"
+    },
+    {
+      "id": "dis-chat-sibling-autism-emoji",
+      "text": "น้องเป็น[[DISABILITY:ออทิสติก]] 🥺 เลยกังวลเรื่องห้องพักค่ะ"
+    },
+    {
+      "id": "dis-chat-child-cerebral-palsy-th",
+      "text": "ลูกเป็น[[DISABILITY:สมองพิการ]]ค่ะ ต้องมีคนอุ้มขึ้นรถทุกครั้ง"
+    },
+    {
+      "id": "dis-chat-dad-lost-right-leg",
+      "text": "คุณพ่อ[[DISABILITY:ขาขาด]]ข้างขวาค่ะ"
+    },
+    {
+      "id": "dis-chat-friend-intellectual-formal",
+      "text": "เพื่อนรักเป็น[[DISABILITY:คนที่มีความบกพร่องทางสติปัญญา]]ค่ะ"
+    },
+    {
+      "id": "dis-chat-grandpa-deaf-since-child",
+      "text": "ตาผม[[DISABILITY:หูหนวก]]มาตั้งแต่เด็กครับ ต้องเขียนใส่กระดาษคุยกัน"
+    },
+    {
+      "id": "dis-chat-aunt-blind-both-eyes",
+      "text": "ป้า[[DISABILITY:ตาบอด]]ทั้งสองข้างค่ะ"
+    },
+    {
+      "id": "dis-chat-noun-dropped-autistic",
+      "text": "เป็น[[DISABILITY:ออทิสติก]]ค่ะ เลยพิมพ์ช้านิดนึง ขอโทษนะคะ"
+    },
+    {
+      "id": "dis-chat-bare-self-blind-typos",
+      "text": "[[DISABILITY:ตาบอด]]ค่ะ พิมพ์ผิดขออภัยนะคะ"
+    },
+    {
+      "id": "dis-chat-parents-blind-and-deaf",
+      "text": "พ่อ[[DISABILITY:ตาบอด]] แม่[[DISABILITY:หูหนวก]] ลูกเลยต้องช่วยทุกอย่างค่ะ"
+    },
+    {
+      "id": "dis-chat-linebreak-sister-down",
+      "text": "ขอสอบถามค่ะ\nน้องสาวเป็น[[DISABILITY:ดาวน์ซินโดรม]]\nอยากให้ไปเข้าค่ายได้ไหมคะ"
+    },
+    {
+      "id": "dis-chat-teammate-deaf-meeting",
+      "text": "น้องในทีมเป็น[[DISABILITY:คนหูหนวก]]ครับ ประชุมวันจันทร์ต้องเตรียมอะไรไหม"
+    },
+    {
+      "id": "dis-chat-gossip-disabled-from-birth",
+      "text": "อย่าบอกใครนะ ... คุณสมชายเขา[[DISABILITY:พิการ]]มาตั้งแต่เกิด"
+    },
+    {
+      "id": "dis-chat-son-adhd-health-plus-autism",
+      "text": "ลูกเป็น[[HEALTH:สมาธิสั้น]]ด้วย แล้วก็เป็น[[DISABILITY:ออทิสติก]]ค่ะ"
+    },
+    {
+      "id": "dis-chat-mother-wheelchair-device",
+      "text": "แม่[[~DEVICE:นั่งวีลแชร์]]ค่ะ",
+      "note": "wheelchair use alone is reported under 0.95"
+    },
+    {
+      "id": "dis-chat-self-denied-disabled",
+      "text": "ผม[[~NEGATED:ไม่ได้พิการ]]นะครับ แค่ขาเจ็บชั่วคราว",
+      "note": "denied"
+    },
+    {
+      "id": "dis-chat-supposed-disabled",
+      "text": "ถ้า[[~HYPOTHETICAL:เป็นคนพิการ]]ต้องทำยังไงคะ",
+      "note": "supposed, no person"
+    },
+    {
+      "id": "dis-chat-question-blind",
+      "text": "คุณ[[~QUESTION:เป็นคนตาบอดไหม]]คะ",
+      "note": "question"
+    },
+    {
+      "id": "dis-chat-father-crutches-device",
+      "text": "พ่อใช้[[~DEVICE:ไม้ค้ำ]]เดินชั่วคราวค่ะ ขาหัก",
+      "note": "crutches, temporary"
+    },
+    {
+      "id": "dis-chat-grandma-hearing-aid-device",
+      "text": "ยายใส่[[~DEVICE:เครื่องช่วยฟัง]]ค่ะ",
+      "note": "hearing aid alone is reported under 0.95"
+    }
+  ]
+}

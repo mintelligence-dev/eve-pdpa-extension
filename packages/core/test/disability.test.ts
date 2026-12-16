@@ -1,0 +1,149 @@
+import { describe, expect, it } from 'vitest'
+import { DISABILITY_LEXICON } from '../src/data/disability.js'
+import { createSensitiveDetector } from '../src/detectors/sensitive.js'
+import { createGuard } from '../src/guard.js'
+import { normalise } from '../src/normalise.js'
+import { definePolicy } from '../src/policy.js'
+import type { AuditRecord, Candidate } from '../src/types.js'
+
+const detector = createSensitiveDetector(DISABILITY_LEXICON)
+
+/** Every candidate as `span:confidence`, with `/n` negated or `/h` hypothetical. */
+function read(text: string, previous?: string): string[] {
+  const n = normalise(text)
+  const found = detector.detect(n, {
+    sessionId: 'test',
+    boundary: 'inbound',
+    previous: previous?.toLowerCase(),
+  }) as Candidate[]
+  return found.map(
+    (c) =>
+      `${n.text.slice(c.start, c.end)}:${c.confidence}${c.qualifier === undefined ? '' : `/${c.qualifier[0]}`}`,
+  )
+}
+
+type Case = readonly [text: string, expected: readonly string[], previous?: string]
+
+function table(cases: readonly Case[]): void {
+  for (const [text, expected, previous] of cases) {
+    it(previous === undefined ? text : `${text} (after: ${previous})`, () => {
+      expect(read(text, previous)).toEqual(expected)
+    })
+  }
+}
+
+describe('someone has a disability: hidden at the default 0.95', () => {
+  table([
+    ['ลูกสาวตาบอดค่ะ', ['ตาบอด:1']],
+    ['พี่สาวหูหนวกค่ะ', ['หูหนวก:1']],
+    ['แม่หูตึงตามวัยค่ะ', ['หูตึง:1']],
+    ['พ่อเป็นอัมพาตครึ่งล่าง', ['อัมพาตครึ่งล่าง:1']],
+    ['ลูกเป็นออทิสติกค่ะ', ['ออทิสติก:1']],
+    ['ลูกสาวเป็นดาวน์ซินโดรม', ['ดาวน์ซินโดรม:1']],
+    ['ลูกเป็นดิสเล็กเซีย', ['ดิสเล็กเซีย:1']],
+    ['my son is autistic', ['autistic:1']],
+    ['my dad is blind', ['blind:1']],
+  ])
+})
+
+describe('said outright: a card, a prosthesis, sign language', () => {
+  table([
+    ['ผมมีบัตรคนพิการครับ', ['บัตรคนพิการ:1']],
+    ['พ่อใส่ขาเทียมครับ', ['ใส่ขาเทียม:1']],
+    ['พี่สาวหูหนวกเป็นใบ้ ใช้ภาษามือ', ['หูหนวกเป็นใบ้:1', 'ใช้ภาษามือ:1']],
+  ])
+})
+
+describe('reported, never hidden at 0.95', () => {
+  table([
+    // A wheelchair may be for a week.
+    ['แม่นั่งวีลแชร์ค่ะ', ['นั่งวีลแชร์:0.85']],
+    ['ผมไม่ได้พิการนะ', ['พิการ:0.6/n']],
+    ['ถ้าเป็นคนพิการลดราคาไหม', ['คนพิการ:0.6/h']],
+  ])
+})
+
+describe('fields and forms', () => {
+  it('a disability field is read whole', () => {
+    expect(read('ความพิการ: ทางการเคลื่อนไหว')).toContain('ทางการเคลื่อนไหว:1')
+    expect(read('{"disability":"hearing"}')).toEqual(['hearing:1'])
+  })
+})
+
+describe('not about someone, or not a disability: not hidden', () => {
+  table([
+    ['ทางลาดสำหรับคนพิการอยู่ไหน', []],
+    ['ใบ้หวยงวดนี้หน่อย', []],
+    ['หมาตาบอดข้างเดียว', []],
+    ['คนพิการในไทยกว่า 2 ล้านคน', []],
+    ['your account is disabled', []],
+    ['blind spot on the left mirror', []],
+    // Conditions that are health data, not a disability.
+    ['พ่อเป็นอัมพาตใบหน้า', []],
+    ['ลูกเป็นโรคหัวใจพิการแต่กำเนิด', []],
+    ['ผมตาบอดสีครับ', []],
+  ])
+})
+
+describe('rounds 1 and 2: forms, answers, lists, replies', () => {
+  table([
+    // A label in a log line, a card field, an answer to "what kind?".
+    ['ความพิการ=ทางการเห็น', ['ทางการเห็น:1']],
+    ['บัตรคนพิการ: มี', ['มี:1']],
+    ['ทางการเห็นค่ะ', ['ทางการเห็น:1'], 'ผู้เดินทางมีความพิการประเภทไหนคะ'],
+    // After another list's term: "และ", or a space between traits.
+    ['คุณยายเป็นชาวม้งและตาบอดค่ะ', ['ตาบอด:1']],
+    ['ยายเป็นชาวมอญ หูตึง ไม่ค่อยเข้าใจภาษาไทยด้วยค่ะ', ['หูตึง:1']],
+    // A reply: "ของคุณ" is "your", not a title before a name.
+    ['รับทราบค่ะ ขอบคุณที่แจ้งว่าลูกสาวของคุณตาบอด', ['ตาบอด:1']],
+    ['ใช้บัตรคนพิการของคุณพ่อลดค่าโดยสารได้ค่ะ', ['บัตรคนพิการ:1']],
+    // A bot checking what it heard asks.
+    ['รบกวนยืนยันอีกครั้งนะคะ ว่าน้องชายของคุณเป็นดาวน์ซินโดรมใช่ไหมคะ', ['ดาวน์ซินโดรม:0.5']],
+    ['Her brother is intellectually disabled', ['intellectually disabled:1']],
+    ['My uncle is a wheelchair user', ['wheelchair user:0.85']],
+    ['หอผู้ป่วยอัมพาตและฟื้นฟู อยู่ชั้น 5', []],
+  ])
+})
+
+describe('in a guard', () => {
+  const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
+
+  it('is read by default, with its own label', () => {
+    const guard = createGuard({ policy, onAudit: () => {} })
+    expect(guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inbound' }).text).toBe(
+      'ลูกสาว[ความพิการ]ค่ะ',
+    )
+  })
+
+  it('dictionaries: [] turns it off, and the audit says so', () => {
+    const events: AuditRecord[] = []
+    const guard = createGuard({ policy, dictionaries: [], onAudit: (e) => events.push(e) })
+    expect(guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inbound' }).text).toBe('ลูกสาวตาบอดค่ะ')
+    const loaded = events.find((e) => e.type === 'policy.loaded')
+    expect(loaded?.type === 'policy.loaded' && loaded.engine.entitiesSupported).not.toContain(
+      'DISABILITY',
+    )
+  })
+
+  it('a HEALTH rule no longer covers it', () => {
+    const guard = createGuard({
+      policy: definePolicy({
+        entitySet: '0.1',
+        entities: { HEALTH: { action: 'flag' }, DISABILITY: { action: 'redact' } },
+      }),
+      onAudit: () => {},
+    })
+    const r = guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inbound' })
+    expect(r.text).toBe('ลูกสาว[ความพิการ]ค่ะ')
+    expect(r.findings.map((f) => f.entity)).toEqual(['DISABILITY'])
+  })
+})
+
+describe('linear time', () => {
+  it('one disability repeated with no space', () => {
+    const t = performance.now()
+    detector.detect(normalise('ตาบอด'.repeat(15_000)), { sessionId: 's', boundary: 'inbound' })
+    detector.detect(normalise('คนพิการ'.repeat(12_000)), { sessionId: 's', boundary: 'inbound' })
+    expect(performance.now() - t).toBeLessThan(4_000)
+  })
+})

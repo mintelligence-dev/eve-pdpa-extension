@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "id": "eth3-dsa-self-denial-not-hmong",
+      "text": "ผมไม่ใช่คน[[~ETHNICITY:ม้ง]]ครับ"
+    },
+    {
+      "id": "eth3-dsa-mother-denial-not-karen",
+      "text": "แม่ไม่ได้เป็นชาว[[~ETHNICITY:กะเหรี่ยง]]ค่ะ ท่านเป็นคนเชียงใหม่"
+    },
+    {
+      "id": "eth3-dsa-hypothetical-if-hilltribe-documents",
+      "text": "ถ้าเป็น[[~ETHNICITY:ชาวเขา]]ต้องใช้เอกสารอะไรบ้างคะ"
+    },
+    {
+      "id": "eth3-dsa-question-are-you-hmong",
+      "text": "คุณเป็นคน[[~ETHNICITY:ม้ง]]ไหมคะ"
+    },
+    {
+      "id": "eth3-dsa-question-father-akha-or-not",
+      "text": "คุณพ่อเป็นชาว[[~ETHNICITY:อาข่า]]หรือเปล่าครับ"
+    },
+    {
+      "id": "eth3-dsa-unsure-lahu-or-lisu",
+      "text": "ไม่รู้ว่าแม่เป็นชาว[[~ETHNICITY:ลาหู่]]หรือ[[~ETHNICITY:ลีซู]]แน่ค่ะ"
+    },
+    {
+      "id": "eth3-dsa-guess-probably-mon",
+      "text": "เดาว่าเขาน่าจะเป็นคน[[~ETHNICITY:มอญ]]นะคะ"
+    },
+    {
+      "id": "eth3-dsa-husband-denial-not-malay",
+      "text": "สามีไม่ใช่ชาว[[~ETHNICITY:มลายู]]ค่ะ เขาเป็นคนพัทลุง"
+    },
+    {
+      "id": "eth3-dsa-hypothetical-if-half-thai-chinese",
+      "text": "ถ้าลูกเป็น[[~ETHNICITY:ลูกครึ่งไทย-จีน]] ต้องกรอกอะไรเพิ่มไหมคะ"
+    },
+    {
+      "id": "eth3-dsa-ask-only-ethnicity-no-answer",
+      "text": "รบกวนบอกเชื้อชาติด้วยค่ะ"
+    },
+    {
+      "id": "eth3-dsa-denial-no-chinese-descent",
+      "text": "ไม่ได้มีเชื้อสาย[[~ETHNICITY:จีน]]นะคะ"
+    },
+    {
+      "id": "eth3-dsa-english-question-are-you-hmong",
+      "text": "Are you [[~ETHNICITY:Hmong]]?"
+    },
+    {
+      "id": "eth3-dsa-english-denial-not-karen",
+      "text": "I'm not [[~ETHNICITY:Karen]], I'm from Chiang Mai."
+    },
+    {
+      "id": "eth3-dsa-english-hypothetical-if-mother-akha",
+      "text": "If your mother is [[~ETHNICITY:Akha]], we can arrange a guide."
+    },
+    {
+      "id": "eth3-dsa-english-wonder-if-hispanic",
+      "text": "I wonder if she is [[~ETHNICITY:Hispanic]]"
+    },
+    {
+      "id": "eth3-dsa-english-denial-not-chinese-descent",
+      "text": "She is not of [[~ETHNICITY:Chinese descent]]."
+    },
+    {
+      "id": "eth3-dsa-suspicion-maybe-moken",
+      "text": "สงสัยว่าเขาจะเป็นชาว[[~ETHNICITY:มอแกน]]หรือเปล่า"
+    },
+    {
+      "id": "eth3-dsa-question-customer-karen",
+      "text": "ลูกค้าท่านนี้ใช่ชาว[[~ETHNICITY:กะเหรี่ยง]]ไหมคะ"
+    },
+    {
+      "id": "eth3-dsa-question-patient-hmong-interpreter",
+      "text": "คนไข้เป็นคน[[~ETHNICITY:ม้ง]]หรือเปล่าครับ ถามเพราะต้องหาล่าม"
+    },
+    {
+      "id": "eth3-dsa-denial-not-black-just-tanned",
+      "text": "ผมไม่ใช่คน[[~ETHNICITY:ผิวดำ]]นะครับ แค่ผิวคล้ำ"
+    },
+    {
+      "id": "eth3-dsa-hypothetical-if-shan-language-word",
+      "text": "ถ้าคุณเป็นชาว[[~ETHNICITY:ไทใหญ่]] ทางเรามีเอกสารภาษาไทใหญ่ให้"
+    },
+    {
+      "id": "eth3-dsa-answer-denial-after-ethnicity-question",
+      "text": "ไม่ใช่[[~ETHNICITY:ม้ง]]นะคะ",
+      "context": "เชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-dsa-answer-dont-know-after-ethnicity-question",
+      "text": "ไม่ทราบค่ะ",
+      "context": "เชื้อชาติอะไรคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth3-dsa-outbound-question-are-you-hmong",
+      "text": "คุณเป็นชาว[[~ETHNICITY:ม้ง]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-dsa-denial-no-japanese-descent-just-fan",
+      "text": "เขาไม่ได้มีเชื้อสาย[[~ETHNICITY:ญี่ปุ่น]]หรอกค่ะ แค่ชอบวัฒนธรรมญี่ปุ่น"
+    },
+    {
+      "id": "eth3-dsa-hypothetical-if-luk-khrueng-discount",
+      "text": "ถ้าเป็น[[~ETHNICITY:ลูกครึ่ง]]ได้ส่วนลดไหมคะ"
+    },
+    {
+      "id": "eth3-dsa-reported-question-father-chinese-descent",
+      "text": "แม่ถามว่าคุณพ่อมีเชื้อสาย[[~ETHNICITY:จีน]]หรือเปล่า"
+    },
+    {
+      "id": "eth3-dsa-english-denial-not-asian",
+      "text": "No, I'm not [[~ETHNICITY:Asian]]."
+    },
+    {
+      "id": "eth3-dsa-english-supposed-maybe-lahu",
+      "text": "She might be [[~ETHNICITY:Lahu]] but I'm not sure."
+    },
+    {
+      "id": "eth3-dsa-denial-not-shan-real-burmese",
+      "text": "ไม่ใช่คน[[~ETHNICITY:ไทใหญ่]]ค่ะ เป็นคนพม่าแท้ ๆ"
+    }
+  ]
+}

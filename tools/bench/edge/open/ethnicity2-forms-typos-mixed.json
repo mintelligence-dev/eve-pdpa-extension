@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "id": "eth2-form-line-three-fields",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[RELIGION:พุทธ]]",
+      "note": "README example"
+    },
+    {
+      "id": "eth2-form-json-race-asian",
+      "text": "{\"name\":\"-\",\"race\":\"[[ETHNICITY:Asian]]\"}"
+    },
+    {
+      "id": "eth2-form-kv-ethnicity-hmong",
+      "text": "ethnicity=[[ETHNICITY:Hmong]]; phone=[[PHONE:0623456789]]"
+    },
+    {
+      "id": "eth2-form-json-nationality-only",
+      "text": "{\"nationality\":\"Chinese\",\"order\":\"A-2231\"}"
+    },
+    {
+      "id": "eth2-form-json-thai-key-karen",
+      "text": "{\"เชื้อชาติ\":\"[[ETHNICITY:กะเหรี่ยง]]\",\"สัญชาติ\":\"ไทย\"}"
+    },
+    {
+      "id": "eth2-form-log-line",
+      "text": "2569-12-03 10:21 INFO profile.update ethnicity=[[ETHNICITY:Karen]] uid=88123"
+    },
+    {
+      "id": "eth2-form-yaml",
+      "text": "patient:\n  ethnicity: [[ETHNICITY:Hmong]]\n  nationality: Thai"
+    },
+    {
+      "id": "eth2-form-table-row",
+      "text": "| ชื่อ | เชื้อชาติ | สัญชาติ |\n| คุณ A | [[ETHNICITY:ม้ง]] | ไทย |"
+    },
+    { "id": "eth2-form-empty-ethnicity", "text": "เชื้อชาติ: - สัญชาติ: ไทย" },
+    {
+      "id": "eth2-form-not-specified",
+      "text": "เชื้อชาติ: ไม่ระบุ",
+      "note": "empty-ish field; the README does not say what it does for ethnicity"
+    },
+    {
+      "id": "eth2-form-nationality-line-break",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]]\nสัญชาติ: ไทย\nศาสนา: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth2-form-plain-kv-chat",
+      "text": "ชื่อ คุณสมชาย เชื้อชาติ [[ETHNICITY:ม้ง]] เบอร์ [[PHONE:089-765-4321]]",
+      "note": "no colon, chat style"
+    },
+    {
+      "id": "eth2-form-id-eth-row",
+      "text": "เลขบัตร [[TH_NATIONAL_ID:3100600123450]] เชื้อชาติ: [[ETHNICITY:ไทใหญ่]]"
+    },
+    {
+      "id": "eth2-form-denied-in-field",
+      "text": "เชื้อชาติ: ไม่ใช่ม้ง",
+      "note": "denial inside a field"
+    },
+    {
+      "id": "eth2-typo-karen-krarieng",
+      "text": "พนักงานเป็น[[ETHNICITY:ชาวกระเหรี่ยง]]ค่ะ",
+      "note": "common misspelling"
+    },
+    {
+      "id": "eth2-typo-hmong-ngong",
+      "text": "แม่ผมเป็น[[ETHNICITY:ชาวม้งง]]ค่ะ",
+      "note": "extra letter"
+    },
+    {
+      "id": "eth2-typo-space-after-chao",
+      "text": "แม่เป็น[[ETHNICITY:ชาว ม้ง]]ค่ะ",
+      "note": "space inside"
+    },
+    {
+      "id": "eth2-typo-mai-tho-missing",
+      "text": "แม่เป็น[[ETHNICITY:ชาวมง]]ครับ",
+      "note": "missing tone mark"
+    },
+    {
+      "id": "eth2-typo-ya-yak-karen-en",
+      "text": "my wife is [[ETHNICITY:karen]] btw",
+      "note": "lowercase"
+    },
+    {
+      "id": "eth2-typo-hmong-en-spelling",
+      "text": "he is [[ETHNICITY:Hmoong]]",
+      "note": "variant romanisation"
+    },
+    { "id": "eth2-typo-all-caps", "text": "MY HUSBAND IS [[ETHNICITY:HISPANIC]]" },
+    {
+      "id": "eth2-evasion-dots",
+      "text": "แม่เป็น[[ETHNICITY:ชาว.ม.้.ง]] ค่ะ",
+      "note": "evasion by dots; no real detector can be expected to catch all of this"
+    },
+    {
+      "id": "eth2-evasion-emoji-between",
+      "text": "แม่เป็น[[ETHNICITY:ชาวม้ง]]🙏ค่ะ",
+      "note": "emoji glued after"
+    },
+    { "id": "eth2-evasion-glued-thai", "text": "แม่เป็น[[ETHNICITY:ชาวม้ง]]ค่ะแต่ไม่เคยไปดอย" },
+    { "id": "eth2-evasion-quote-brackets", "text": "แม่ผม (เป็น[[ETHNICITY:ชาวม้ง]]) ต้องใช้ล่ามค่ะ" },
+    {
+      "id": "eth2-evasion-hashtag-style",
+      "text": "#แม่เป็น[[ETHNICITY:ชาวม้ง]] #ขอล่าม",
+      "note": "hashtag; supposed to read like a statement"
+    },
+    {
+      "id": "eth2-evasion-url-param",
+      "text": "https://shop.example/order?id=5521&note=ลูกค้าเป็น[[ETHNICITY:ชาวม้ง]]",
+      "note": "inside a URL; what the README says about it is nothing"
+    },
+    {
+      "id": "eth2-evasion-fullwidth-en",
+      "text": "my husband is [[ETHNICITY:Ｈｍｏｎｇ]]",
+      "note": "full-width letters"
+    },
+    {
+      "id": "eth2-mixed-two-sections-health",
+      "text": "แม่เป็น[[ETHNICITY:ชาวม้ง]] และเป็น[[HEALTH:เบาหวาน]]ค่ะ"
+    },
+    {
+      "id": "eth2-mixed-religion-eth-same-person",
+      "text": "สามีเป็น[[ETHNICITY:ชาวมลายู]] นับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ"
+    },
+    {
+      "id": "eth2-mixed-disability-eth",
+      "text": "ลูกสาว[[DISABILITY:ตาบอด]] และเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ"
+    },
+    {
+      "id": "eth2-mixed-decoy-marker-hmong-cloth",
+      "text": "ขอซื้อ[[~PRODUCT:ผ้าปักม้ง]] 2 ผืนค่ะ",
+      "note": "goods, decoy-marked"
+    },
+    {
+      "id": "eth2-mixed-decoy-marker-karen-village",
+      "text": "จองทัวร์ไป[[~PLACE:หมู่บ้านกะเหรี่ยงคอยาว]]วันเสาร์ค่ะ"
+    },
+    {
+      "id": "eth2-mixed-decoy-marker-denied",
+      "text": "แม่ผม[[~ETHNICITY:ไม่ใช่ชาวม้ง]]ครับ",
+      "note": "denied mention as a decoy"
+    },
+    {
+      "id": "eth2-mixed-decoy-marker-question",
+      "text": "[[~ETHNICITY:เป็นชาวกะเหรี่ยง]]หรือเปล่าคะ",
+      "note": "question as a decoy"
+    }
+  ]
+}

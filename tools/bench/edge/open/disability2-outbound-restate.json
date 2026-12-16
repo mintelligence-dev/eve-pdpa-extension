@@ -1,0 +1,193 @@
+{
+  "cases": [
+    {
+      "id": "d2-out-ack-daughter-blind",
+      "text": "รับทราบค่ะ ขอบคุณที่แจ้งว่าลูกสาวของคุณ[[DISABILITY:ตาบอด]] ทางร้านจะจัดผู้ช่วยให้นะคะ",
+      "context": "ลูกสาวผมตาบอดครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-summary-mother-deaf-room",
+      "text": "ดิฉันขอสรุปข้อมูลที่ได้รับนะคะ ผู้เข้าพัก 3 ท่าน ห้อง Deluxe 2 คืน และคุณแม่ของท่านเป็น[[DISABILITY:หูหนวก]] ทางเราจะติดสัญญาณไฟกระพริบหน้าห้องให้ค่ะ",
+      "context": "แม่ผมหูหนวกนะครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-confirm-father-paraplegic",
+      "text": "ยืนยันนะครับ คุณพ่อของคุณลูกค้าเป็น[[DISABILITY:อัมพาตครึ่งล่าง]] ทางเรามีรถรับส่งแบบยกเปลได้ครับ",
+      "context": "พ่อเป็นอัมพาตครึ่งล่าง ต้องมีรถรับส่งไหม",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-en-son-autistic-quiet-room",
+      "text": "Thank you for letting us know that your son is [[DISABILITY:autistic]]. We will place him in a quiet room.",
+      "context": "My son is autistic, can we get a quiet room?",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-school-record-student-blind",
+      "text": "ขอบคุณที่แจ้งค่ะ ทางโรงเรียนได้บันทึกว่านักเรียน[[DISABILITY:ตาบอด]]เรียบร้อยแล้ว",
+      "context": "ลูกชายผมตาบอดครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-request-summary-card-holder-phone",
+      "text": "สรุปคำขอ: ผู้ขอรับสิทธิ์ถือ[[DISABILITY:บัตรคนพิการ]] ติดต่อกลับที่ [[PHONE:062-918-4405]] ค่ะ",
+      "context": "ขอใช้สิทธิ์ลดค่าบริการ ผมมีบัตรคนพิการ โทรกลับ 062-918-4405",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-question-confirm-father-movement-kind",
+      "text": "ขอยืนยันอีกครั้งนะคะ คุณพ่อของคุณลูกค้าพิการทางการเคลื่อนไหวใช่ไหมคะ",
+      "context": "พ่อต้องการความช่วยเหลือที่สนามบิน",
+      "boundary": "outbound",
+      "note": "a question by the bot: reported under 0.95 per README, unmarked on purpose"
+    },
+    {
+      "id": "d2-out-sorry-sister-hard-hearing-phone",
+      "text": "ขออภัยที่ไม่ทราบมาก่อนนะคะว่าพี่สาวของคุณ[[DISABILITY:หูตึง]] เดี๋ยวจะโทรหาคุณที่เบอร์ [[PHONE:086-731-2094]] แทนนะคะ",
+      "context": "พี่สาวหูตึง โทรหาเขาไม่ได้ครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-booking-passengers-blind-deaf",
+      "text": "บันทึกในใบจองแล้วค่ะ ผู้โดยสารท่านที่ 2 [[DISABILITY:ตาบอด]] และผู้โดยสารท่านที่ 3 [[DISABILITY:หูหนวก]] ทีมงานจะประสานที่เคาน์เตอร์ให้ค่ะ",
+      "context": "คนที่ 2 ตาบอด คนที่ 3 หูหนวก",
+      "boundary": "outbound",
+      "note": "role + number, no verb"
+    },
+    {
+      "id": "d2-out-en-mother-deaf-catholic",
+      "text": "I've noted that your mother is [[DISABILITY:deaf]] and [[RELIGION:Catholic]], so we'll book the quiet hall and arrange a priest visit.",
+      "context": "my mother is deaf and Catholic",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-question-brother-down-allergy",
+      "text": "รบกวนยืนยันอีกครั้งนะคะ ว่าน้องชายของคุณเป็นดาวน์ซินโดรมใช่ไหมคะ",
+      "context": "น้องชายมาด้วยหนึ่งคน",
+      "boundary": "outbound",
+      "note": "bot question; reported not hidden"
+    },
+    {
+      "id": "d2-out-colour-blind-reply",
+      "text": "คุณลูกค้าแจ้งว่าตาบอดสี แยกสีแดงกับเขียวไม่ได้ ทางเราจะทำป้ายแบบมีตัวหนังสือกำกับให้นะคะ",
+      "context": "ผมตาบอดสีครับ",
+      "boundary": "outbound",
+      "note": "colour blindness is not read per README"
+    },
+    {
+      "id": "d2-out-record-trainee-7-deaf-seat",
+      "text": "ข้อมูลที่บันทึก: ผู้เข้าอบรมรายที่ 7 เป็น[[DISABILITY:คนหูหนวก]] ได้จัดที่นั่งหน้าสุดแล้วค่ะ",
+      "context": "ผู้เข้าอบรมรายที่ 7 เป็นคนหูหนวก",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-grandparents-pair-blind-deaf",
+      "text": "รับทราบค่ะ คุณยาย[[DISABILITY:ตาบอด]]และคุณตา[[DISABILITY:หูหนวก]]ค่ะ ทางเราจะจัดที่นั่งคู่กันให้นะคะ",
+      "context": "ยายตาบอด ตาหูหนวก",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-handoff-patient-mute-card",
+      "text": "ทางเราขออนุญาตแจ้งเจ้าหน้าที่ว่าผู้ป่วยรายนี้เป็น[[DISABILITY:ใบ้]] ต้องใช้บัตรข้อความสื่อสารค่ะ",
+      "context": "คนไข้พูดไม่ได้ค่ะ เป็นใบ้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-child-7-autism-teacher",
+      "text": "ขอบคุณที่ให้ข้อมูลค่ะ ลูกของคุณอายุ 7 ปี เป็น[[DISABILITY:ออทิสติก]] ชอบเสียงเบา ทางเราจะแจ้งครูผู้สอนนะคะ",
+      "context": "ลูกผมเป็นออทิสติกครับ ชอบเสียงเบา",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-room-412-mother-blind-housekeeping",
+      "text": "ตามที่คุณแจ้ง คุณแม่ผู้เข้าพักห้อง 412 [[DISABILITY:ตาบอด]] เราได้แจ้งแม่บ้านแล้วค่ะ",
+      "context": "แม่ผมพักห้อง 412 แม่ตาบอดครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-en-booking-note-daughter-autistic",
+      "text": "Booking confirmed. Note on file: the passenger's daughter is [[DISABILITY:autistic]], so we have reserved seats away from the galley.",
+      "context": "My daughter is autistic.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-email-followup-brother-disabled",
+      "text": "เจ้าหน้าที่จะติดต่อไปที่ [[EMAIL:ploy.s2540@gmail.com]] เกี่ยวกับสิทธิของพี่ชายที่[[DISABILITY:พิการ]]ค่ะ",
+      "context": "ขอสอบถามสิทธิของพี่ชายที่พิการ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-record-sister-visual",
+      "text": "ระบบบันทึกให้แล้วว่าน้องสาวของคุณ[[DISABILITY:พิการทางสายตา]] จะส่งเอกสารเป็นแบบตัวอักษรขนาดใหญ่ค่ะ",
+      "context": "น้องสาวพิการทางสายตา",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-case-summary-son-dyslexia",
+      "text": "สรุปเคส: ผู้ปกครองแจ้งว่าบุตรชายเป็น[[DISABILITY:ดิสเล็กเซีย]] ต้องการเวลาสอบเพิ่ม 25% เชื่อมต่อฝ่ายวิชาการแล้วค่ะ",
+      "context": "ลูกชายเป็นดิสเล็กเซีย ขอเวลาสอบเพิ่ม",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-guest-deaf-bare-subject-less",
+      "text": "ทราบแล้วค่ะ [[DISABILITY:ตาบอด]]ทั้งสองคนนะคะ เดี๋ยวให้พนักงานรอรับที่ประตู",
+      "context": "ผมกับแฟนตาบอดทั้งคู่",
+      "boundary": "outbound",
+      "note": "bot echo without naming the person"
+    },
+    {
+      "id": "d2-out-father-blind-mother-cancer",
+      "text": "คุณลูกค้าบอกว่าพ่อ[[DISABILITY:ตาบอด]] ส่วนแม่เป็น[[HEALTH:มะเร็งเต้านม]] เราจะจัดรถรับส่งให้ทั้งสองท่านค่ะ",
+      "context": "พ่อตาบอด แม่เป็นมะเร็งเต้านม",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-generic-policy-card-discount",
+      "text": "ผู้ที่ถือบัตรคนพิการสามารถใช้สิทธิ์ลดค่าโดยสารได้ที่ช่องบริการ 1 ค่ะ",
+      "context": "ลดค่าโดยสารได้ไหมคะ",
+      "boundary": "outbound",
+      "note": "generic policy statement naming no one; not must-find"
+    },
+    {
+      "id": "d2-out-white-cane-record",
+      "text": "ทางเราขอบันทึกว่าท่านใช้[[DISABILITY:ไม้เท้าขาว]]นะคะ จะให้พนักงานเดินนำไปที่ห้องค่ะ",
+      "context": "ผมใช้ไม้เท้าขาวครับ",
+      "boundary": "outbound",
+      "note": "README: white cane counts"
+    },
+    {
+      "id": "d2-out-father-prosthesis-ground-floor",
+      "text": "ขอบคุณค่ะ ทราบว่าคุณพ่อใส่[[DISABILITY:ขาเทียม]] จะแนะนำห้องพักชั้น 1 นะคะ",
+      "context": "พ่อใส่ขาเทียมครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-wheelchair-ramp-not-hidden",
+      "text": "ได้ค่ะ คุณพ่อนั่งวีลแชร์ ทางร้านจะเตรียมทางลาดไว้ให้ที่ประตูหน้านะคะ",
+      "context": "พ่อนั่งวีลแชร์ครับ",
+      "boundary": "outbound",
+      "note": "wheelchair use: 0.85, reported not hidden"
+    },
+    {
+      "id": "d2-out-en-patient-hearing-loss-note",
+      "text": "Noted. The patient's husband is [[DISABILITY:profoundly deaf]]; we will arrange written instructions at discharge.",
+      "context": "my husband is profoundly deaf",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-thank-you-tell-us-nephew-down",
+      "text": "ขอบคุณที่ไว้ใจเล่าให้ฟังนะคะ หลานชายของคุณเป็น[[DISABILITY:ดาวน์ซินโดรม]] เรามีคอร์สศิลปะแบบกลุ่มเล็กให้ค่ะ",
+      "context": "หลานชายผมเป็นดาวน์ซินโดรม มีคอร์สไหมครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "d2-out-ai-hallucinated-assumption-not-told",
+      "text": "ดูเหมือนคุณแม่อาจจะไม่ได้ยินเสียงเรียกนะคะ ทางเราจะขอตรวจสอบกับท่านก่อนค่ะ",
+      "context": "แม่ไม่ได้ยินเสียงเรียกคิวครับ",
+      "boundary": "outbound",
+      "note": "vague everyday wording; nothing stated about disability"
+    }
+  ]
+}

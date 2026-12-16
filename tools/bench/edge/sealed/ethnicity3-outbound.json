@@ -1,0 +1,154 @@
+{
+  "cases": [
+    {
+      "id": "eth3-outbound-restate-mother-hmong-interpreter",
+      "text": "ได้รับข้อมูลแล้วค่ะ คุณแม่ของคุณเป็นชาว[[ETHNICITY:ม้ง]] เราจะจัดล่ามให้ตามที่แจ้งนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-restate-your-ethnicity-chinese",
+      "text": "บันทึกแล้วค่ะ เชื้อชาติของคุณคือ[[ETHNICITY:จีน]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-restate-named-customer-karen",
+      "text": "ขอบคุณที่แจ้งค่ะ คุณสมชายเป็นชาว[[ETHNICITY:กะเหรี่ยง]] ระบบบันทึกไว้ในประวัติแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-guest-summary-slash-fields",
+      "text": "สรุปข้อมูลผู้เข้าพัก: ชื่อ คุณมาลี / เชื้อชาติ: [[ETHNICITY:ไทใหญ่]] / ห้อง 305",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-restate-child-black-supplies",
+      "text": "รับทราบค่ะ ลูกของคุณเป็นคน[[ETHNICITY:ผิวดำ]] เดี๋ยวแผนกต้อนรับจะเตรียมของใช้ให้เหมาะค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-confirm-statement-vietnamese-descent",
+      "text": "ยืนยันข้อมูลของคุณ: คุณเป็นคนไทยเชื้อสาย[[ETHNICITY:เวียดนาม]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-we-confirm-akha-as-told",
+      "text": "ทางเราขอยืนยันว่าคุณเป็นชาว[[ETHNICITY:อาข่า]]ตามที่แจ้งไว้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-your-details-triplet-with-religion",
+      "text": "ข้อมูลของคุณมีดังนี้ เชื้อชาติ [[ETHNICITY:ลาหู่]] สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-class-teacher-lisu-line-contact",
+      "text": "ได้ค่ะ ครูประจำชั้นของน้องเป็นชาว[[ETHNICITY:ลีซู]] ติดต่อได้ทางไลน์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-wife-half-thai-japanese-menu",
+      "text": "ตามที่คุณแจ้ง ภรรยาของคุณเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]] ระบบจะส่งเมนูภาษาญี่ปุ่นให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-english-mother-hmong-noted",
+      "text": "I've noted that your mother is [[ETHNICITY:Hmong]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-english-your-ethnicity-recorded",
+      "text": "Your ethnicity is recorded as [[ETHNICITY:Karen]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-restate-lao-descent",
+      "text": "เราบันทึกว่าคุณมีเชื้อสาย[[ETHNICITY:ลาว]]ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-father-mon-as-told-yesterday",
+      "text": "คุณพ่อของคุณเป็นชาว[[ETHNICITY:มอญ]] ตามที่แจ้งไว้เมื่อวานค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-alert-patient-hmong-interpreter",
+      "text": "แจ้งเตือน: ผู้ป่วยรายนี้เป็นชาว[[ETHNICITY:ม้ง]] ควรเตรียมล่ามก่อนนัดค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-summary-malay-ground-floor",
+      "text": "ขอสรุปนะคะ คุณสมศรีเป็นชาว[[ETHNICITY:มลายู]] และต้องการห้องชั้นล่างค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-stored-data-list-thai",
+      "text": "ข้อมูลที่เราเก็บ: ชื่อ สมชาย, เชื้อชาติ: [[ETHNICITY:ไทย]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-english-pipe-record-asian",
+      "text": "Name: Anna Lee | Race: [[ETHNICITY:Asian]] | Room: 12",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-confirm-question-mother-hmong",
+      "text": "ขอยืนยันนะคะ คุณแม่ของคุณเป็นชาว[[~ETHNICITY:ม้ง]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-confirm-question-your-ethnicity-chinese",
+      "text": "เชื้อชาติของคุณคือ[[~ETHNICITY:จีน]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-english-question-mother-hmong",
+      "text": "Is your mother [[~ETHNICITY:Hmong]]?",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-question-karen-or-not",
+      "text": "ขอสอบถามนะคะ คุณเป็นคน[[~ETHNICITY:กะเหรี่ยง]]หรือเปล่าคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-ask-for-ethnicity-field",
+      "text": "รบกวนแจ้งเชื้อชาติของคุณด้วยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-instruction-examples-list",
+      "text": "กรุณากรอกเชื้อชาติ (เช่น ไทย จีน ม้ง) ในช่องด้านล่างค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-privacy-note-not-shown",
+      "text": "เราบันทึกเชื้อชาติของคุณไว้แล้ว ไม่แสดงในแชทเพื่อความเป็นส่วนตัวค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-promo-hmong-food-embroidery",
+      "text": "โรงแรมมีเมนูอาหารม้งและผ้าปักม้งขายที่ล็อบบี้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-insurance-chinese-descent-no-effect",
+      "text": "ตามประวัติ ผู้ถือกรมธรรม์เป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]] ไม่มีผลต่อเบี้ยประกันค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-hospital-language-interpreters",
+      "text": "ทางโรงพยาบาลมีล่ามภาษากะเหรี่ยงและภาษาม้งให้บริการค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-notified-father-lisu",
+      "text": "ได้ค่ะ ส่งแจ้งเตือนถึงคุณพ่อซึ่งเป็นชาว[[ETHNICITY:ลีซู]]แล้วนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth3-outbound-english-daughter-chinese-descent",
+      "text": "Noted: your daughter is of [[ETHNICITY:Chinese descent]].",
+      "boundary": "outbound"
+    }
+  ]
+}

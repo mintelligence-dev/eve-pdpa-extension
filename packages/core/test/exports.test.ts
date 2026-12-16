@@ -49,6 +49,8 @@ describe('public surface', () => {
       'PERSON_NAME',
       'HEALTH',
       'RELIGION',
+      'ETHNICITY',
+      'DISABILITY',
     ])
   })
 })

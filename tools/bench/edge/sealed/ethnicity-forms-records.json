@@ -1,0 +1,159 @@
+{
+  "cases": [
+    { "id": "eth-x-form-th-colon", "text": "เชื้อชาติ: [[ETHNICITY:ไทย]]" },
+    { "id": "eth-x-form-th-space-colon", "text": "เชื้อชาติ : [[ETHNICITY:จีน]]" },
+    {
+      "id": "eth-x-form-gov-triplet",
+      "text": "เชื้อชาติ [[ETHNICITY:ไทย]] สัญชาติ ไทย ศาสนา [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth-x-form-gov-triplet-colons",
+      "text": "เชื้อชาติ: [[ETHNICITY:ม้ง]] สัญชาติ: ไทย ศาสนา: [[RELIGION:คริสต์]]"
+    },
+    {
+      "id": "eth-x-form-json-race-asian",
+      "text": "{\"race\":\"[[ETHNICITY:Asian]]\",\"age\":34}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-json-ethnicity-hmong",
+      "text": "{\"patient\":{\"ethnicity\":\"[[ETHNICITY:Hmong]]\",\"sex\":\"F\"}}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-json-thai-key",
+      "text": "{\"เชื้อชาติ\": \"[[ETHNICITY:กะเหรี่ยง]]\", \"อาชีพ\": \"เกษตรกร\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-json-ethnic-group",
+      "text": "{\"ethnic_group\":\"[[ETHNICITY:Karen]]\",\"province\":\"Tak\"}",
+      "boundary": "tool_input"
+    },
+    { "id": "eth-x-form-slash-label", "text": "Race/Ethnicity: [[ETHNICITY:White]]" },
+    { "id": "eth-x-form-race-caucasian", "text": "race: [[ETHNICITY:Caucasian]]" },
+    {
+      "id": "eth-x-form-csv-row",
+      "text": "name,age,ethnicity\nสมชาย,32,[[ETHNICITY:ม้ง]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-csv-thai-header",
+      "text": "ชื่อ,อายุ,เชื้อชาติ\nวิไล,41,[[ETHNICITY:มอญ]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-kv-ampersand",
+      "text": "ethnicity=[[ETHNICITY:Karen]]&age=40&city=Chiang+Rai",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-yaml-race-black",
+      "text": "applicant:\n  age: 29\n  race: [[ETHNICITY:Black]]\n  city: Phuket",
+      "boundary": "tool_input"
+    },
+    { "id": "eth-x-form-en-label-thai", "text": "Ethnicity: [[ETHNICITY:Thai]]" },
+    { "id": "eth-x-form-ethnic-origin-malay", "text": "Ethnic origin: [[ETHNICITY:Malay]]" },
+    {
+      "id": "eth-x-form-hospital-line",
+      "text": "Race: [[ETHNICITY:Asian]] | Religion: [[RELIGION:Buddhist]] | Marital: Single"
+    },
+    {
+      "id": "eth-x-form-hr-sheet",
+      "text": "ชื่อ: นายประเสริฐ ใจดี\nเชื้อชาติ: [[ETHNICITY:ไทใหญ่]]\nสัญชาติ: ไทย\nตำแหน่ง: พนักงานขับรถ"
+    },
+    {
+      "id": "eth-x-form-school-enrol",
+      "text": "ชื่อนักเรียน: เด็กหญิงดาว\nเชื้อชาติ: [[ETHNICITY:อาข่า]]\nสัญชาติ: ไทย\nศาสนา: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth-x-form-ocr-card-back",
+      "text": "NAME Mr. Somchai JAIDEE\nเชื้อชาติ [[ETHNICITY:ไทย]]  สัญชาติ ไทย  ศาสนา [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "eth-x-form-ocr-no-space-gluey",
+      "text": "เชื้อชาติ[[ETHNICITY:ไทย]]สัญชาติไทยศาสนา[[RELIGION:อิสลาม]]"
+    },
+    {
+      "id": "eth-x-form-hotel-guest-card",
+      "text": "Guest: Ms. Lee\nNationality: Thai\nEthnicity: [[ETHNICITY:Hmong]]\nRoom: 204"
+    },
+    {
+      "id": "eth-x-form-insurance-app",
+      "text": "แบบฟอร์มขอเอาประกัน\nเชื้อชาติ: [[ETHNICITY:ลีซู]]\nโรคประจำตัว: [[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "eth-x-form-clinic-triage",
+      "text": "Pt: F 52y | race=[[ETHNICITY:Hispanic]] | dx=[[HEALTH:hypertension]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-json-race-array",
+      "text": "{\"people\":[{\"id\":1,\"race\":\"[[ETHNICITY:Asian]]\"},{\"id\":2,\"race\":\"[[ETHNICITY:Black]]\"}]}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-tool-output-record",
+      "text": "{\"customer\":\"C-0042\",\"ethnicity\":\"[[ETHNICITY:Malay]]\",\"tier\":\"gold\"}",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "eth-x-form-prompt-system-profile",
+      "text": "Customer profile -- ethnicity: [[ETHNICITY:Karen]]; language: Thai; tier: silver",
+      "boundary": "prompt"
+    },
+    {
+      "id": "eth-x-form-pipe-table",
+      "text": "| ชื่อ | เชื้อชาติ | จังหวัด |\n| สุดา | [[ETHNICITY:ม้ง]] | เชียงใหม่ |",
+      "boundary": "tool_output"
+    },
+    { "id": "eth-x-form-tribe-field", "text": "ชนเผ่า: [[ETHNICITY:ลาหู่]]" },
+    { "id": "eth-x-form-phetphan-field", "text": "เผ่าพันธุ์: [[ETHNICITY:มลายู]]" },
+    {
+      "id": "eth-x-form-lower-key-en",
+      "text": "{\"Ethnicity\":\"[[ETHNICITY:Hmong]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-upper-key-race",
+      "text": "RACE=[[ETHNICITY:ASIAN]]",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-multiline-thai-profile",
+      "text": "ชื่อ: สมหญิง\nอายุ: 27\nเชื้อชาติ: [[ETHNICITY:ปกาเกอะญอ]]\nที่อยู่: เชียงใหม่",
+      "boundary": "inbound"
+    },
+    { "id": "eth-x-form-thai-digits-age-row", "text": "อายุ ๓๕ ปี เชื้อชาติ [[ETHNICITY:เมี่ยน]]" },
+    {
+      "id": "eth-x-form-nationality-only-json",
+      "text": "{\"nationality\":\"Thai\",\"country\":\"TH\"}",
+      "boundary": "tool_input"
+    },
+    { "id": "eth-x-form-nationality-th-label", "text": "สัญชาติ: ไทย" },
+    { "id": "eth-x-form-nationality-chinese", "text": "Nationality: Chinese" },
+    { "id": "eth-x-form-nationality-pair-th", "text": "สัญชาติ: จีน ประเทศ: ไทย" },
+    { "id": "eth-x-form-language-field-hmong", "text": "ภาษา: [[~ETHNICITY:ม้ง]]" },
+    { "id": "eth-x-form-mother-tongue-karen", "text": "ภาษาแม่: [[~ETHNICITY:กะเหรี่ยง]]" },
+    {
+      "id": "eth-x-form-language-json-hmong",
+      "text": "{\"language\":\"[[~ETHNICITY:Hmong]]\",\"interpreter\":true}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-product-name-field",
+      "text": "ชื่อสินค้า: [[~ETHNICITY:ผ้าปักม้ง]] ขนาด 40x60 ซม."
+    },
+    {
+      "id": "eth-x-form-sku-json",
+      "text": "{\"sku\":\"HM-0412\",\"name\":\"[[~ETHNICITY:ผ้าปักม้ง]]\",\"price\":450}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-form-city-field-race-word",
+      "text": "{\"place\":\"[[~ETHNICITY:หมู่บ้านม้ง]]ดอยปุย\",\"people\":2}",
+      "boundary": "tool_input"
+    },
+    { "id": "eth-x-form-meal-field", "text": "อาหารที่ต้องการ: [[~ETHNICITY:อาหารจีน]] 2 ที่" }
+  ]
+}

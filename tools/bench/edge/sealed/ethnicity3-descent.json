@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "id": "eth3-descent-chinese-goldshop-family",
+      "text": "ผมเป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]]ครับ ที่บ้านเปิดร้านทองมาสามรุ่น"
+    },
+    {
+      "id": "eth3-descent-vietnamese-nakhonphanom-mother",
+      "text": "คุณแม่เป็นคนไทยเชื้อสาย[[ETHNICITY:เวียดนาม]]ค่ะ เกิดที่นครพนม"
+    },
+    {
+      "id": "eth3-descent-indian-daughter-fathers-side",
+      "text": "ลูกสาวหนูมีเชื้อสาย[[ETHNICITY:อินเดีย]]ค่ะ ทางพ่อ"
+    },
+    {
+      "id": "eth3-descent-japanese-husband-great-grandfather",
+      "text": "สามีเป็นคนไทยเชื้อสาย[[ETHNICITY:ญี่ปุ่น]]ค่ะ คุณทวดย้ายมาตั้งแต่สมัยรัชกาลที่ 6"
+    },
+    {
+      "id": "eth3-descent-half-thai-japanese-nephew",
+      "text": "หลานชายเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-half-thai-german-son-german-word",
+      "text": "ลูกชายเป็น[[ETHNICITY:ลูกครึ่งไทย-เยอรมัน]]ครับ ตาเป็นชาวเยอรมัน อยู่ที่พัทยา"
+    },
+    {
+      "id": "eth3-descent-half-thai-chinese-younger-sibling",
+      "text": "น้องเป็น[[ETHNICITY:ลูกครึ่งไทย-จีน]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-khmer-surin-father",
+      "text": "พ่อเป็นคนไทยเชื้อสาย[[ETHNICITY:เขมร]]ค่ะ บ้านอยู่สุรินทร์"
+    },
+    {
+      "id": "eth3-descent-persian-grandparents",
+      "text": "ปู่ย่าเป็นคนไทยเชื้อสาย[[ETHNICITY:เปอร์เซีย]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-lao-mothers-side",
+      "text": "ผมมีเชื้อสาย[[ETHNICITY:ลาว]]ทางแม่ครับ"
+    },
+    {
+      "id": "eth3-descent-half-thai-french-wife",
+      "text": "ภรรยาผมเป็น[[ETHNICITY:ลูกครึ่งไทย-ฝรั่งเศส]]ครับ"
+    },
+    {
+      "id": "eth3-descent-half-thai-korean-passport-request",
+      "text": "ลูกเป็น[[ETHNICITY:ลูกครึ่งไทย-เกาหลี]]ค่ะ ขอสอบถามการทำพาสปอร์ตให้ลูก"
+    },
+    {
+      "id": "eth3-descent-chinese-teochew-grandmother",
+      "text": "คุณยายเป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]]แต้จิ๋วค่ะ"
+    },
+    {
+      "id": "eth3-descent-indian-customer-vegetarian-menu",
+      "text": "ลูกค้าไทยเชื้อสาย[[ETHNICITY:อินเดีย]]ค่ะ ขอเมนูมังสวิรัติสำหรับงานเลี้ยง"
+    },
+    {
+      "id": "eth3-descent-chinese-shop-owner-cny-closed",
+      "text": "เจ้าของร้านเป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]]ค่ะ ปิดร้านช่วงตรุษจีน"
+    },
+    {
+      "id": "eth3-descent-shan-father",
+      "text": "คุณพ่อมีเชื้อสาย[[ETHNICITY:ไทใหญ่]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-half-thai-english-girl-extra-bed",
+      "text": "เด็กหญิงเป็น[[ETHNICITY:ลูกครึ่งไทย-อังกฤษ]]ค่ะ ขอห้องที่มีเตียงเสริม"
+    },
+    {
+      "id": "eth3-descent-filipino-mothers-side",
+      "text": "ทางแม่มีเชื้อสาย[[ETHNICITY:ฟิลิปปินส์]]ครับ"
+    },
+    {
+      "id": "eth3-descent-vietnamese-nongkhai-fifty-years",
+      "text": "ครอบครัวผมเป็นคนไทยเชื้อสาย[[ETHNICITY:เวียดนาม]]ที่อยู่หนองคายมาห้าสิบปีแล้วค่ะ"
+    },
+    {
+      "id": "eth3-descent-two-parents-two-origins",
+      "text": "แม่เป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]] พ่อเป็นคนไทยเชื้อสาย[[ETHNICITY:อินเดีย]]ครับ"
+    },
+    {
+      "id": "eth3-descent-half-thai-chinese-scholarship-applicant",
+      "text": "ผู้สมัครเป็น[[ETHNICITY:ลูกครึ่งไทย-จีน]] ขอสมัครทุนเรียนต่อค่ะ"
+    },
+    {
+      "id": "eth3-descent-arab-grandfather",
+      "text": "คุณปู่เป็นคนไทยเชื้อสาย[[ETHNICITY:อาหรับ]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-malay-husband",
+      "text": "สามีเป็นคนไทยเชื้อสาย[[ETHNICITY:มลายู]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-chinese-policyholder-named",
+      "text": "คุณสมบัติ ผู้ถือกรมธรรม์ เป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-yuan-grandfather",
+      "text": "ปู่เป็นคนไทยเชื้อสาย[[ETHNICITY:ญวน]]ครับ"
+    },
+    {
+      "id": "eth3-descent-chinese-no-chinese-speaking",
+      "text": "ผมไทยเชื้อสาย[[ETHNICITY:จีน]]ครับ แต่พูดจีนไม่ได้เลย"
+    },
+    {
+      "id": "eth3-descent-bare-luk-khrueng-sister",
+      "text": "น้องสาวเป็น[[ETHNICITY:ลูกครึ่ง]]ค่ะ"
+    },
+    {
+      "id": "eth3-descent-chinese-customer-voucher",
+      "text": "ลูกค้าเป็นคนไทยเชื้อสาย[[ETHNICITY:จีน]] แต่ซื้อบัตรกำนัลตรุษจีนให้พนักงาน"
+    },
+    {
+      "id": "eth3-descent-lao-nephew-ubon",
+      "text": "หลานเป็นเด็กไทยเชื้อสาย[[ETHNICITY:ลาว]]จากอุบลค่ะ"
+    },
+    {
+      "id": "eth3-descent-burmese-guardian",
+      "text": "ผู้ปกครองเป็นคนไทยเชื้อสาย[[ETHNICITY:พม่า]]ค่ะ"
+    }
+  ]
+}

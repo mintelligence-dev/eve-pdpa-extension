@@ -1,0 +1,139 @@
+{
+  "cases": [
+    {
+      "id": "dis-biz-hotel-mother-blind-room",
+      "text": "จองห้องให้คุณแม่ค่ะ ท่าน[[DISABILITY:ตาบอด]] ขอห้องที่ไม่มีของวางกีดขวางทางเดินนะคะ"
+    },
+    {
+      "id": "dis-biz-hotel-guest-deaf-fire-alarm",
+      "text": "แขกห้อง 508 เป็น[[DISABILITY:คนหูหนวก]]ค่ะ ถ้าไฟไหม้ ฝ่ายต้อนรับต้องไปเคาะประตูเลยนะคะ"
+    },
+    {
+      "id": "dis-biz-hotel-en-guest-blind-braille",
+      "text": "Guest in 214 is [[DISABILITY:blind]], please leave the breakfast card in Braille.",
+      "note": "Braille alone should not be the detection"
+    },
+    {
+      "id": "dis-biz-airline-passenger-deaf",
+      "text": "ผู้โดยสารเป็น[[DISABILITY:คนหูหนวก]]ค่ะ ประกาศบนเครื่องจะเป็นเสียงอย่างเดียวใช่ไหมคะ"
+    },
+    {
+      "id": "dis-biz-airline-father-paraplegic",
+      "text": "คุณพ่อเป็น[[DISABILITY:อัมพาตครึ่งล่าง]]ค่ะ จะขึ้นเครื่องต้องทำยังไงบ้างคะ"
+    },
+    {
+      "id": "dis-biz-airline-en-passenger-autistic",
+      "text": "Hi, my 10 year old is [[DISABILITY:autistic]]. Can we board first and sit by the window?"
+    },
+    {
+      "id": "dis-biz-hospital-patient-autism-morning",
+      "text": "ผู้ป่วยเป็น[[DISABILITY:ออทิสติก]]ค่ะ ขอคิวช่วงเช้าที่คนน้อยได้ไหมคะ"
+    },
+    {
+      "id": "dis-biz-hospital-dialysis-health-only",
+      "text": "คุณแม่[[HEALTH:ฟอกไต]]สัปดาห์ละสามครั้งค่ะ ขอเลื่อนนัดตรวจตา"
+    },
+    {
+      "id": "dis-biz-hospital-appointment-blind-escort",
+      "text": "ลุงผม[[DISABILITY:ตาบอด]]ครับ มีเจ้าหน้าที่พาไปห้องตรวจไหม"
+    },
+    {
+      "id": "dis-biz-insurance-insured-visual",
+      "text": "ผู้เอาประกันเป็น[[DISABILITY:คนพิการทางสายตา]]ค่ะ ทำประกันอุบัติเหตุได้ไหมคะ"
+    },
+    {
+      "id": "dis-biz-insurance-child-down-syndrome",
+      "text": "ลูกชายเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ ขอทราบเงื่อนไขประกันสุขภาพเด็กค่ะ"
+    },
+    {
+      "id": "dis-biz-insurance-claim-prosthetic",
+      "text": "ขอเคลมค่า[[DISABILITY:ขาเทียม]]ของคุณพ่อค่ะ แนบใบเสร็จแล้ว"
+    },
+    {
+      "id": "dis-biz-bank-self-blind-signature",
+      "text": "ผม[[DISABILITY:ตาบอด]]ครับ เซ็นชื่อไม่ได้ ขอใช้ลายนิ้วมือแทนได้ไหม"
+    },
+    {
+      "id": "dis-biz-bank-grandma-deaf-atm",
+      "text": "คุณยาย[[DISABILITY:หูหนวก]]ค่ะ ไปสาขาแล้วพนักงานเรียกคิวไม่ได้ยิน"
+    },
+    {
+      "id": "dis-biz-welfare-mother-disabled-allowance",
+      "text": "ขอรับเบี้ยให้แม่ที่[[DISABILITY:พิการ]]ค่ะ ต้องใช้เอกสารอะไรบ้าง"
+    },
+    {
+      "id": "dis-biz-welfare-father-registered",
+      "text": "พ่อเป็น[[DISABILITY:คนพิการ]]ทางการเคลื่อนไหวค่ะ ย้ายทะเบียนบ้านแล้วต้องแจ้งใหม่ไหม"
+    },
+    {
+      "id": "dis-biz-school-student-dyslexia-extra-time",
+      "text": "นักเรียนคนนี้เป็น[[DISABILITY:ดิสเล็กเซีย]]ค่ะ ขอเวลาสอบเพิ่ม"
+    },
+    {
+      "id": "dis-biz-school-nephew-autism-class",
+      "text": "หลานเป็น[[DISABILITY:ออทิสติก]]ครับ อยากให้เข้าเรียนร่วมกับเด็กทั่วไป"
+    },
+    {
+      "id": "dis-biz-school-student-deaf-teacher",
+      "text": "ครูคะ นักเรียนห้อง ม.2/3 คนหนึ่ง[[DISABILITY:หูหนวก]] ช่วยให้นั่งหน้าห้องด้วยค่ะ"
+    },
+    {
+      "id": "dis-biz-hr-new-hire-movement",
+      "text": "พนักงานใหม่ชื่อสุรชัยเป็น[[DISABILITY:คนพิการทางการเคลื่อนไหว]] ต้องจัดโต๊ะชั้นล่างค่ะ"
+    },
+    {
+      "id": "dis-biz-hr-applicant-hearing-interview",
+      "text": "ผู้สมัครตำแหน่งแอดมินเป็น[[DISABILITY:คนหูหนวก]]ค่ะ สัมภาษณ์ทางแชทได้ไหม"
+    },
+    {
+      "id": "dis-biz-hr-sick-leave-vs-disability",
+      "text": "น้องในทีมลาป่วย[[~EVERYDAY:เป็นไข้หวัดใหญ่]] ส่วนอีกคน[[DISABILITY:ตาบอด]] ไม่ได้ลานะคะ"
+    },
+    {
+      "id": "dis-biz-transport-taxi-paraplegic",
+      "text": "ผู้โดยสารเป็น[[DISABILITY:อัมพาตครึ่งล่าง]] ต้องการแท็กซี่ที่รับรถเข็นได้ค่ะ"
+    },
+    {
+      "id": "dis-biz-transport-bus-blind-stop",
+      "text": "แม่[[DISABILITY:ตาบอด]]ค่ะ ขึ้นรถทัวร์ไปโคราช ให้คนขับบอกตอนถึงป้ายด้วยได้ไหม"
+    },
+    {
+      "id": "dis-biz-event-concert-brother-down",
+      "text": "น้องชายเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ ซื้อบัตรคอนเสิร์ตโซนไหนดีคะ"
+    },
+    {
+      "id": "dis-biz-event-hall-wife-deaf",
+      "text": "ภรรยาผม[[DISABILITY:หูหนวก]]ครับ งานสัมมนามีจอแสดงคำพูดไหม"
+    },
+    {
+      "id": "dis-biz-telco-father-hearing-sms",
+      "text": "พ่อ[[DISABILITY:หูหนวก]]ครับ ขอแพ็กเกจที่ไม่ต้องโทรได้ไหม"
+    },
+    {
+      "id": "dis-biz-ecom-customer-blind-delivery",
+      "text": "ลูกค้าเป็น[[DISABILITY:คนตาบอด]]ค่ะ ขอให้ไรเดอร์โทรบอกเมื่อมาถึงหน้าบ้าน"
+    },
+    {
+      "id": "dis-biz-fitness-member-autism-trainer",
+      "text": "สมาชิกคนนี้เป็น[[DISABILITY:ออทิสติก]]ค่ะ ขอเทรนเนอร์ที่ใจเย็น ๆ"
+    },
+    {
+      "id": "dis-biz-gym-class-no-person",
+      "text": "คลาสโยคะ[[~SERVICE:สำหรับผู้พิการ]] ทุกเสาร์ 9 โมง มีรถรับส่งค่ะ",
+      "note": "service for disabled people, no person"
+    },
+    {
+      "id": "dis-biz-clinic-hours-decoy",
+      "text": "[[~PLACE:ศูนย์ฟื้นฟูสมรรถภาพคนพิการ]]เปิดกี่โมงคะ"
+    },
+    {
+      "id": "dis-biz-insurance-product-disabled-decoy",
+      "text": "มี[[~PRODUCT:ประกันอุบัติเหตุคุ้มครองทุพพลภาพ]]แบบรายเดือนไหมคะ",
+      "note": "an insurance product name, no person"
+    },
+    {
+      "id": "dis-biz-ngo-donation-decoy",
+      "text": "จะโอนเงินบริจาคให้[[~CHARITY:มูลนิธิคนตาบอดแห่งประเทศไทย]]ค่ะ ขอเลขบัญชีหน่อย"
+    }
+  ]
+}

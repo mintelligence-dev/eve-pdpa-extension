@@ -6,7 +6,7 @@
 // would silently measure the same thing.
 //
 // Every dataset added here must have its source and licence recorded in
-// docs/data-licences.md. The dictionary ships inside core, so unlike the optional
+// data/LICENCES.md. The dictionary ships inside core, so unlike the optional
 // NER model it is something every single user installs.
 
 export interface DictionaryEntry {
@@ -21,6 +21,8 @@ export function hasDictionary(id: string): boolean {
   return DICTIONARIES.some((d) => d.id === id)
 }
 
+export { DISABILITY_LEXICON } from './disability.js'
+export { ETHNICITY_LEXICON } from './ethnicity.js'
 export { HEALTH_LEXICON } from './health.js'
 export { PERSON_CUES, type PersonCues } from './person-cues.js'
 export { RELIGION_LEXICON } from './religion.js'

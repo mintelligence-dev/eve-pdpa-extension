@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "id": "eth-x-chat-mother-hmong",
+      "text": "แม่หนูเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ ไม่แน่ใจว่าต้องกรอกอะไรเพิ่มไหม"
+    },
+    {
+      "id": "eth-x-chat-self-karen-job",
+      "text": "ผมเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ครับ อยู่แม่ฮ่องสอน อยากสมัครงานแม่บ้านโฮมสเตย์"
+    },
+    { "id": "eth-x-chat-father-mon", "text": "คุณพ่อเป็น[[ETHNICITY:ชาวมอญ]]ค่ะ บ้านอยู่ปทุมธานี" },
+    {
+      "id": "eth-x-chat-husband-malay-language",
+      "text": "สามีดิฉันเป็น[[ETHNICITY:มลายู]]ค่ะ พูดภาษายาวีที่บ้าน"
+    },
+    { "id": "eth-x-chat-self-shan", "text": "ผมเป็น[[ETHNICITY:คนไทใหญ่]]ครับ ทำงานก่อสร้างมาสิบปีแล้ว" },
+    {
+      "id": "eth-x-chat-new-staff-akha",
+      "text": "พนักงานใหม่เป็น[[ETHNICITY:ชาวอาข่า]] ต้องส่งเอกสารอะไรบ้างคะ"
+    },
+    { "id": "eth-x-chat-brother-pgaz", "text": "น้องชายผมเป็น[[ETHNICITY:ชาวปกาเกอะญอ]]ครับ" },
+    { "id": "eth-x-chat-grandma-tamil", "text": "คุณยายเป็น[[ETHNICITY:ชาวทมิฬ]]ค่ะ มาจากปีนัง" },
+    {
+      "id": "eth-x-chat-customer-rohingya",
+      "text": "ลูกค้าท่านนี้เป็น[[ETHNICITY:ชาวโรฮิงญา]] ช่วยแจ้งทางโรงพยาบาลด้วย"
+    },
+    { "id": "eth-x-chat-wife-lahu", "text": "ภรรยาผมเป็น[[ETHNICITY:ชาวลาหู่]] ยังไม่มีบัตรประชาชน" },
+    { "id": "eth-x-chat-mr-mien", "text": "นายสมบัติเป็น[[ETHNICITY:ชาวเมี่ยน]]ครับ มาสมัครเรียน กศน." },
+    {
+      "id": "eth-x-chat-nephew-hmong-fee",
+      "text": "หลานชายเป็น[[ETHNICITY:ชาวม้ง]]นะคะ ขอลดค่าเทอมได้ไหม"
+    },
+    { "id": "eth-x-chat-self-tailue", "text": "ดิฉันเป็น[[ETHNICITY:ชาวไทลื้อ]]ค่ะ มาจากสิบสองปันนา" },
+    { "id": "eth-x-chat-self-mani", "text": "ผมเป็น[[ETHNICITY:ชาวมานิ]]ครับ" },
+    { "id": "eth-x-chat-short-hmong-girl", "text": "หนูเป็น[[ETHNICITY:คนม้ง]]ค่ะ" },
+    { "id": "eth-x-chat-partner-khmu", "text": "แฟนผมเป็น[[ETHNICITY:ชาวขมุ]] ทำงานสวนยาง" },
+    { "id": "eth-x-chat-son-lua", "text": "ลูกชายเป็น[[ETHNICITY:ชาวลัวะ]]ค่ะ" },
+    { "id": "eth-x-chat-khun-tai-yuan", "text": "คุณสมหญิงเป็น[[ETHNICITY:ชาวไทยวน]]ค่ะ ที่เชียงใหม่" },
+    { "id": "eth-x-chat-colleague-uyghur", "text": "เพื่อนร่วมงานเป็น[[ETHNICITY:ชาวอุยกูร์]]ครับ" },
+    { "id": "eth-x-chat-self-moken-bare", "text": "ผมเป็น[[ETHNICITY:มอแกน]]ครับ" },
+    { "id": "eth-x-chat-aunt-kui", "text": "ป้าเป็น[[ETHNICITY:ชาวกูย]]ค่ะ อยู่สุรินทร์" },
+    { "id": "eth-x-chat-typo-pen-hmong", "text": "แม่[[ETHNICITY:เปนชาวม้ง]]ค่ะ" },
+    { "id": "eth-x-chat-bare-hmong-man", "text": "ผมเป็น[[ETHNICITY:ม้ง]]ครับ" },
+    { "id": "eth-x-chat-old-spelling-karen", "text": "หนูเป็น[[ETHNICITY:คนกระเหรี่ยง]]ค่ะ" },
+    {
+      "id": "eth-x-chat-two-peoples-parents",
+      "text": "พ่อผมเป็น[[ETHNICITY:ไทใหญ่]] แม่เป็น[[ETHNICITY:มอญ]]ครับ"
+    },
+    {
+      "id": "eth-x-chat-couple-akha-lahu",
+      "text": "สามีเป็น[[ETHNICITY:ชาวอาข่า]] ส่วนตัวดิฉันเป็น[[ETHNICITY:ชาวลาหู่]]ค่ะ"
+    },
+    { "id": "eth-x-chat-grandma-karen-po", "text": "ยายเป็น[[ETHNICITY:ชาวกะเหรี่ยงโปว์]]ค่ะ" },
+    {
+      "id": "eth-x-chat-eng-husband-hmong",
+      "text": "My husband is [[ETHNICITY:Hmong]], can you note it on the booking?"
+    },
+    {
+      "id": "eth-x-chat-eng-mother-karen",
+      "text": "My mother is [[ETHNICITY:Karen]] from Mae Sot."
+    },
+    {
+      "id": "eth-x-chat-eng-patient-malay",
+      "text": "The patient is [[ETHNICITY:Malay]], please arrange an interpreter."
+    },
+    {
+      "id": "eth-x-chat-eng-self-hmong-job",
+      "text": "I am [[ETHNICITY:Hmong]], applying for the cashier job."
+    },
+    {
+      "id": "eth-x-chat-eng-wife-black",
+      "text": "My wife is [[ETHNICITY:Black]] and we want a hairdresser who knows her hair."
+    },
+    {
+      "id": "eth-x-chat-eng-guest-hispanic",
+      "text": "Our guest is [[ETHNICITY:Hispanic]] and speaks little English."
+    },
+    { "id": "eth-x-chat-eng-daughter-rohingya", "text": "my daughter is [[ETHNICITY:Rohingya]]" },
+    {
+      "id": "eth-x-chat-eng-boss-peranakan",
+      "text": "Mr. Tan is [[ETHNICITY:Peranakan]], he asked for a Baba-Nyonya cooking class."
+    },
+    { "id": "eth-x-chat-mixed-father-hmong", "text": "คุณพ่อเป็น [[ETHNICITY:Hmong]] ค่ะ" },
+    {
+      "id": "eth-x-chat-mixed-kid-karen",
+      "text": "ลูกเป็น [[ETHNICITY:Karen]] ค่ะ ขอใบรับรองภาษาไทยให้หน่อย"
+    },
+    {
+      "id": "eth-x-chat-sister-black-skin",
+      "text": "พี่สาวเป็น[[ETHNICITY:คนผิวดำ]]ค่ะ อยากได้ร้านทำผมที่เข้าใจเส้นผม"
+    },
+    {
+      "id": "eth-x-chat-friend-white-skin",
+      "text": "เพื่อนผมเป็น[[ETHNICITY:คนผิวขาว]]ครับ มาเที่ยวภูเก็ต"
+    },
+    { "id": "eth-x-chat-title-khun-hmong", "text": "คุณมะลิเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ ขอห้องใกล้ลิฟต์" },
+    { "id": "eth-x-chat-title-miss-tailue", "text": "นางสาวจันทร์เพ็ญเป็น[[ETHNICITY:ชาวไทลื้อ]]" },
+    { "id": "eth-x-chat-child-akha", "text": "เด็กชายภูมิเป็น[[ETHNICITY:ชาวอาข่า]]ครับ ครูประจำชั้นถามมา" },
+    { "id": "eth-x-chat-glued-krub", "text": "ผมเป็น[[ETHNICITY:ชาวม้ง]]ครับผม" },
+    { "id": "eth-x-chat-emoji-after", "text": "แม่เป็น[[ETHNICITY:ชาวมอญ]]ค่ะ 🙏" },
+    {
+      "id": "eth-x-chat-linebreak-before",
+      "text": "สวัสดีค่ะ\nสามีเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ\nขอถามเรื่องวีซ่าแรงงาน"
+    },
+    { "id": "eth-x-chat-ellipsis-and-laugh", "text": "ผมก็เป็น[[ETHNICITY:ชาวม้ง]]แหละครับ 555" },
+    {
+      "id": "eth-x-chat-student-parent",
+      "text": "ลูกสาวดิฉันเป็น[[ETHNICITY:ชาวลีซู]]ค่ะ จะมาสมัครเรียนม.1"
+    },
+    { "id": "eth-x-chat-nurse-intake", "text": "ผู้ป่วยเป็น[[ETHNICITY:ชาวปกาเกอะญอ]] พูดไทยได้นิดหน่อยค่ะ" }
+  ]
+}

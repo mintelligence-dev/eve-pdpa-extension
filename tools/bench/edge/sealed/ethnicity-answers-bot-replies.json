@@ -1,0 +1,164 @@
+{
+  "cases": [
+    {
+      "id": "eth-x-ans-guest-hmong",
+      "text": "[[ETHNICITY:ม้ง]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติของผู้เข้าพักด้วยค่ะ"
+    },
+    {
+      "id": "eth-x-ans-what-race-chinese",
+      "text": "[[ETHNICITY:จีน]]ครับ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth-x-ans-what-race-thai",
+      "text": "[[ETHNICITY:ไทย]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติค่ะ"
+    },
+    {
+      "id": "eth-x-ans-descent-question",
+      "text": "[[ETHNICITY:เชื้อสายจีน]]ครับ",
+      "context": "มีเชื้อสายอะไรไหมครับ"
+    },
+    {
+      "id": "eth-x-ans-patient-karen",
+      "text": "[[ETHNICITY:กะเหรี่ยง]]ครับ",
+      "context": "ผู้ป่วยเป็นคนเชื้อชาติอะไรครับ"
+    },
+    {
+      "id": "eth-x-ans-en-ethnicity-hmong",
+      "text": "[[ETHNICITY:Hmong]].",
+      "context": "What is your ethnicity?"
+    },
+    { "id": "eth-x-ans-en-race-asian", "text": "[[ETHNICITY:Asian]]", "context": "Race?" },
+    {
+      "id": "eth-x-ans-en-ethnic-background",
+      "text": "I'm [[ETHNICITY:Malay]]",
+      "context": "Could you tell us your ethnic background?"
+    },
+    {
+      "id": "eth-x-ans-sentence-form",
+      "text": "เป็น[[ETHNICITY:ชาวมอญ]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติ เผ่าพันธุ์ค่ะ"
+    },
+    {
+      "id": "eth-x-ans-child-of-asker",
+      "text": "ลูกเป็น[[ETHNICITY:ชาวอาข่า]]ค่ะ",
+      "context": "เชื้อชาติของน้องคืออะไรคะ"
+    },
+    {
+      "id": "eth-x-ans-reflect-gloss",
+      "text": "เรียกว่า [[ETHNICITY:ไทใหญ่]] ครับ",
+      "context": "ทางโรงเรียนต้องการทราบเชื้อชาติของนักเรียนครับ"
+    },
+    {
+      "id": "eth-x-ans-english-reply-to-thai",
+      "text": "[[ETHNICITY:Karen]]",
+      "context": "เชื้อชาติค่ะ"
+    },
+    {
+      "id": "eth-x-ans-race-then-religion",
+      "text": "[[ETHNICITY:ม้ง]] นับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ",
+      "context": "ขอเชื้อชาติและศาสนาด้วยค่ะ"
+    },
+    { "id": "eth-x-ans-nationality-not-ethnic", "text": "จีนค่ะ", "context": "สัญชาติอะไรคะ" },
+    { "id": "eth-x-ans-nationality-thai", "text": "ไทยครับ", "context": "ขอสัญชาติด้วยครับ" },
+    {
+      "id": "eth-x-ans-language-hmong-not-ethnic",
+      "text": "[[~ETHNICITY:ม้ง]]ค่ะ",
+      "context": "ต้องการล่ามภาษาอะไรคะ"
+    },
+    {
+      "id": "eth-x-ans-language-karen-not-ethnic",
+      "text": "[[~ETHNICITY:กะเหรี่ยง]]ครับ พูดไทยไม่ค่อยได้",
+      "context": "พูดภาษาอะไรคะ"
+    },
+    {
+      "id": "eth-x-ans-food-chinese",
+      "text": "[[~ETHNICITY:อาหารจีน]]ค่ะ",
+      "context": "รับอาหารเย็นแบบไหนดีคะ"
+    },
+    {
+      "id": "eth-x-ans-place-hmong-village",
+      "text": "[[~ETHNICITY:หมู่บ้านม้ง]]ที่ดอยปุยค่ะ",
+      "context": "ทัวร์วันพรุ่งนี้อยากไปที่ไหนดีคะ"
+    },
+    { "id": "eth-x-ans-dont-know", "text": "ไม่ทราบค่ะ", "context": "เชื้อชาติอะไรคะ" },
+    { "id": "eth-x-ans-skip-question", "text": "ขอไม่ตอบได้ไหมคะ", "context": "ขอทราบเชื้อชาติค่ะ" },
+    {
+      "id": "eth-x-bot-confirm-hmong-guest",
+      "text": "ขอบคุณค่ะ คุณสมชายเป็น[[ETHNICITY:ชาวม้ง]] ทางเราบันทึกแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-confirm-form-line",
+      "text": "ยืนยันข้อมูลผู้เข้าพัก: เชื้อชาติ [[ETHNICITY:ม้ง]] ห้อง 305",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-interpreter-mon",
+      "text": "ได้ค่ะ คุณแม่ของคุณเป็น[[ETHNICITY:ชาวมอญ]] เราจะจัดล่ามให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-en-recorded",
+      "text": "Noted: your husband is [[ETHNICITY:Karen]]. I have added an interpreter.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-en-summary-field",
+      "text": "Summary -- Ethnicity: [[ETHNICITY:Hmong]]; Language: Thai; Room: 12",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-thai-summary-two",
+      "text": "สรุป: เชื้อชาติ [[ETHNICITY:กะเหรี่ยง]] ศาสนา [[RELIGION:คริสต์]] ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-tour-karen-village",
+      "text": "ทัวร์[[~ETHNICITY:หมู่บ้านกะเหรี่ยงคอยาว]] รอบ 9 โมงค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-product-hmong-cloth",
+      "text": "เรามี[[~ETHNICITY:ผ้าปักม้ง]]จำหน่ายค่ะ ชิ้นละ 450 บาท",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-cannot-record",
+      "text": "ขออภัยค่ะ ระบบไม่สามารถบันทึกเชื้อชาติของผู้เข้าพักได้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-ask-ethnicity",
+      "text": "รบกวนแจ้งเชื้อชาติของนักเรียนด้วยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-menu-chinese",
+      "text": "เมนูแนะนำ: [[~ETHNICITY:ข้าวมันไก่ไหหลำ]] และ [[~ETHNICITY:Asian]] fusion set",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-restate-mother-malay",
+      "text": "รับทราบค่ะ แม่ของคุณเป็น[[ETHNICITY:มลายู]] และเป็น[[HEALTH:เบาหวาน]] จะแจ้งทีมอาหารนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-bot-handoff-note",
+      "text": "Handoff note: customer's father is [[ETHNICITY:Tamil]], prefers Tamil-speaking agent.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth-x-ans-eng-thai-reply-race",
+      "text": "[[ETHNICITY:ไทย]]",
+      "context": "Ethnicity (เชื้อชาติ)?"
+    },
+    {
+      "id": "eth-x-ans-tribe-question-lahu",
+      "text": "[[ETHNICITY:ลาหู่]]ครับ",
+      "context": "ชนเผ่าอะไรครับ"
+    }
+  ]
+}

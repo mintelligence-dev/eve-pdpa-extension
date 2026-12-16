@@ -1,0 +1,191 @@
+{
+  "cases": [
+    {
+      "id": "dis-ctx-answer-blind-limits",
+      "text": "[[DISABILITY:ตาบอด]]ค่ะ",
+      "context": "คุณลูกค้ามีข้อจำกัดทางร่างกายที่ต้องแจ้งให้เราทราบไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-mother-deaf-assistance",
+      "text": "แม่[[DISABILITY:หูหนวก]]ครับ",
+      "context": "ผู้โดยสารต้องการความช่วยเหลือพิเศษอะไรไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-movement-type",
+      "text": "[[DISABILITY:ทางการเคลื่อนไหว]]ค่ะ",
+      "context": "ผู้ป่วยมีความพิการประเภทใดคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-visual-type",
+      "text": "[[DISABILITY:ทางสายตา]]ครับ",
+      "context": "ความพิการประเภทไหนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-en-hearing-type",
+      "text": "[[DISABILITY:Hearing]]",
+      "context": "What kind of disability does the member have?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-special-needs-autism",
+      "text": "เป็น[[DISABILITY:ออทิสติก]]ค่ะ",
+      "context": "น้องมีความต้องการพิเศษอะไรไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-who-is-user-daughter-down",
+      "text": "ลูกสาวค่ะ [[DISABILITY:ดาวน์ซินโดรม]]",
+      "context": "ใครเป็นผู้ใช้บริการคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-documents-card",
+      "text": "มี[[DISABILITY:บัตรคนพิการ]]ค่ะ",
+      "context": "มีเอกสารยืนยันสิทธิ์ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-time-then-blind",
+      "text": "บ่ายสองค่ะ แม่[[DISABILITY:ตาบอด]]เลยต้องมีคนพามา",
+      "context": "จะมาถึงกี่โมงคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-answer-id-card-and-blind",
+      "text": "[[TH_NATIONAL_ID:1101700203450]] ผม[[DISABILITY:ตาบอด]]ครับ",
+      "context": "ขอเลขบัตรประชาชนด้วยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-question-then-denial",
+      "text": "ไม่ใช่ค่ะ มาคนเดียว",
+      "context": "คุณเป็นคนพิการหรือเปล่าคะ",
+      "boundary": "inbound",
+      "note": "context mentions disability, answer says nothing"
+    },
+    {
+      "id": "dis-ctx-question-then-no-passenger",
+      "text": "ไม่ครับ ไปคนเดียว",
+      "context": "ผู้โดยสารเป็นคนพิการไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-question-wheelchair-yes-device",
+      "text": "ค่ะ [[~DEVICE:ต้องใช้วีลแชร์]]",
+      "context": "ผู้โดยสารต้องการความช่วยเหลือพิเศษไหมคะ",
+      "boundary": "inbound",
+      "note": "wheelchair use alone is reported under 0.95"
+    },
+    {
+      "id": "dis-ctx-answer-asked-about-toilet",
+      "text": "ชั้น 1 ค่ะ",
+      "context": "ห้องน้ำสำหรับคนพิการอยู่ชั้นไหนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-en-answer-who-needs-assist",
+      "text": "My father, he's [[DISABILITY:blind]]",
+      "context": "Who needs assistance at the airport?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-record-mother-blind",
+      "text": "ขอบคุณที่แจ้งค่ะ ได้บันทึกว่าคุณแม่[[DISABILITY:ตาบอด]]แล้ว จะจัดเจ้าหน้าที่ไปรับที่ประตูนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-passenger-deaf-count",
+      "text": "ยืนยันการจองสำหรับผู้โดยสาร[[DISABILITY:หูหนวก]] 1 ท่านค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-child-autism-quiet-room",
+      "text": "ทางเรารับทราบว่าน้องเป็น[[DISABILITY:ออทิสติก]] จะจัดห้องเงียบให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-self-movement-email",
+      "text": "ตามที่คุณแจ้งว่าคุณ[[DISABILITY:พิการ]]ทางการเคลื่อนไหว จะส่งเอกสารให้ทางอีเมลค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-en-son-autistic",
+      "text": "I've noted that your son is [[DISABILITY:autistic]] and arranged a quiet seat.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-en-father-blind",
+      "text": "Thank you. We have recorded that your father is [[DISABILITY:blind]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-member-record",
+      "text": "ข้อมูลสมาชิก\nระดับ: Gold\nความพิการ: [[DISABILITY:ทางการได้ยิน]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-markdown-bold-field",
+      "text": "**ความพิการ:** [[DISABILITY:ทางการมองเห็น]]\n**สิทธิ์:** ส่วนลด 50%",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-toilet-info",
+      "text": "[[~SERVICE:ห้องน้ำสำหรับคนพิการ]]อยู่ชั้น 1 ข้างลิฟต์ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-parking-info",
+      "text": "[[~SERVICE:ที่จอดรถคนพิการ]]อยู่หน้าตึก B ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-free-wheelchair-lobby",
+      "text": "ทางเรามี[[~SERVICE:บริการวีลแชร์]]ฟรีที่ล็อบบี้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-hotel-rooms-count",
+      "text": "โรงแรมมี[[~SERVICE:ห้องสำหรับผู้พิการ]] 3 ห้องค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-general-tax-rule",
+      "text": "[[~POLICY:คนพิการสามารถขอคืนภาษีได้ตามเงื่อนไขของกรมสรรพากร]]ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-ask-needs-question",
+      "text": "[[~QUESTION:คุณหรือผู้เดินทางมีความพิการที่ต้องการให้เราช่วยไหม]]คะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-ask-wheelchair-question",
+      "text": "ผู้โดยสาร[[~QUESTION:ต้องการวีลแชร์ไหม]]คะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-bot-reply-not-found-denial",
+      "text": "ขออภัยค่ะ [[~NEGATED:ไม่พบว่าคุณเป็นผู้พิการ]]ในระบบ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-ctx-prompt-user-says-blind",
+      "text": "ผู้ใช้บอกว่าตัวเอง[[DISABILITY:ตาบอด]] ให้ตอบด้วยข้อความที่อ่านง่าย",
+      "boundary": "prompt"
+    },
+    {
+      "id": "dis-ctx-prompt-profile-hearing",
+      "text": "customer profile: disability=[[DISABILITY:hearing]], language=th",
+      "boundary": "prompt"
+    },
+    {
+      "id": "dis-ctx-tool-output-case-daughter-blind",
+      "text": "บันทึกเคส: ลูกสาว[[DISABILITY:ตาบอด]] ผู้ปกครองขอส่งเอกสารทางอีเมล",
+      "boundary": "tool_output"
+    }
+  ]
+}

@@ -62,6 +62,8 @@ export function canonicalValue(entity: EntityType, folded: string): string {
     // one; this is the fallback, for a value read from a form field.
     case 'HEALTH':
     case 'RELIGION':
+    case 'ETHNICITY':
+    case 'DISABILITY':
       return folded.replace(/\s+/g, ' ').trim().toLowerCase()
 
     // Address.

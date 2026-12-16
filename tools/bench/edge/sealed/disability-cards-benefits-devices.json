@@ -1,0 +1,131 @@
+{
+  "cases": [
+    {
+      "id": "dis-card-self-has-card-ticket",
+      "text": "ผมมี[[DISABILITY:บัตรคนพิการ]]ครับ ขอส่วนลดตั๋วได้ไหม"
+    },
+    {
+      "id": "dis-card-mother-id-card-disabled",
+      "text": "แม่มี[[DISABILITY:บัตรประจำตัวคนพิการ]]ค่ะ"
+    },
+    {
+      "id": "dis-card-father-allowance",
+      "text": "ขอสอบถามเรื่อง[[DISABILITY:เบี้ยความพิการ]]ของพ่อค่ะ ยังไม่เข้าสองเดือนแล้ว"
+    },
+    {
+      "id": "dis-card-daughter-gets-allowance",
+      "text": "ลูกสาวได้รับ[[DISABILITY:เบี้ยคนพิการ]]เดือนละ 800 บาทค่ะ"
+    },
+    {
+      "id": "dis-card-self-prosthetic-leg",
+      "text": "ผมใช้[[DISABILITY:ขาเทียม]]ครับ ขอที่นั่งใกล้ทางออก"
+    },
+    {
+      "id": "dis-card-grandpa-prosthetic-arm",
+      "text": "คุณปู่ใส่[[DISABILITY:แขนเทียม]]ข้างขวาค่ะ"
+    },
+    {
+      "id": "dis-card-self-white-cane-thai",
+      "text": "ฉันใช้[[DISABILITY:ไม้เท้าขาว]]เดินค่ะ ขอคนพาไปที่เคาน์เตอร์ด้วย"
+    },
+    {
+      "id": "dis-card-self-sign-language",
+      "text": "ฉันสื่อสารด้วย[[DISABILITY:ภาษามือ]]ค่ะ พิมพ์ภาษาไทยไม่ค่อยคล่อง"
+    },
+    {
+      "id": "dis-card-family-sign-language-deaf-brother",
+      "text": "ที่บ้านใช้[[DISABILITY:ภาษามือ]]คุยกัน เพราะน้องชายเป็น[[DISABILITY:คนหูหนวก]]ค่ะ"
+    },
+    {
+      "id": "dis-card-train-free-card",
+      "text": "ผมถือ[[DISABILITY:บัตรคนพิการ]]ค่ะ ขอใช้สิทธิ์ขึ้นรถไฟฟรี"
+    },
+    {
+      "id": "dis-card-registered-already",
+      "text": "ผม[[DISABILITY:จดทะเบียนคนพิการ]]แล้วครับ"
+    },
+    {
+      "id": "dis-card-booklet-child",
+      "text": "ลูกมี[[DISABILITY:สมุดประจำตัวคนพิการ]]ค่ะ เอามาด้วยแล้ว"
+    },
+    {
+      "id": "dis-card-hospital-certificate",
+      "text": "ผมมี[[DISABILITY:ใบรับรองความพิการ]]จากโรงพยาบาลครับ"
+    },
+    {
+      "id": "dis-card-employee-quota",
+      "text": "ผมเข้าทำงานตาม[[DISABILITY:โควตาคนพิการ]]ครับ"
+    },
+    {
+      "id": "dis-card-sister-allowance-bank",
+      "text": "น้องสาวรับ[[DISABILITY:เบี้ยพิการ]]ทางบัญชีธนาคารค่ะ ไม่ได้ไปรับที่ อบต."
+    },
+    {
+      "id": "dis-card-en-disability-card",
+      "text": "I have a [[DISABILITY:disability card]], is there a discount on the ferry?"
+    },
+    {
+      "id": "dis-card-en-mother-allowance",
+      "text": "My mother receives a [[DISABILITY:disability allowance]] every month."
+    },
+    {
+      "id": "dis-card-en-prosthetic-leg",
+      "text": "I wear a [[DISABILITY:prosthetic leg]], so security checks take me longer."
+    },
+    {
+      "id": "dis-card-en-sign-language-home",
+      "text": "He uses [[DISABILITY:sign language]] at home with his parents."
+    },
+    {
+      "id": "dis-card-self-wheelchair-ramp-device",
+      "text": "ผมต้อง[[~DEVICE:ใช้วีลแชร์]]ค่ะ ที่ร้านมีทางลาดไหม",
+      "note": "wheelchair use alone is reported under 0.95"
+    },
+    {
+      "id": "dis-card-mother-wheelchair-seat-device",
+      "text": "แม่[[~DEVICE:นั่งรถเข็น]]ค่ะ ขอโต๊ะที่เข็นเข้าได้นะคะ",
+      "note": "wheelchair use alone is reported under 0.95"
+    },
+    {
+      "id": "dis-card-father-cane-device",
+      "text": "พ่อเดินด้วย[[~DEVICE:ไม้เท้า]]ค่ะ ขอห้องชั้นล่าง",
+      "note": "cane use alone is reported under 0.95"
+    },
+    {
+      "id": "dis-card-son-hearing-aid-device",
+      "text": "ลูกใส่[[~DEVICE:เครื่องช่วยฟัง]]ค่ะ",
+      "note": "hearing aid alone is reported under 0.95"
+    },
+    {
+      "id": "dis-card-en-wheelchair-device",
+      "text": "I use [[~DEVICE:a wheelchair]], is the venue step-free?",
+      "note": "wheelchair use alone is reported under 0.95"
+    },
+    {
+      "id": "dis-card-sale-wheelchair-electric",
+      "text": "[[~SALE:วีลแชร์ไฟฟ้า]]ลดราคา 15,000 บาท ส่งฟรีทั่วประเทศ"
+    },
+    {
+      "id": "dis-card-sale-hearing-aid-instalment",
+      "text": "ขาย[[~SALE:เครื่องช่วยฟังดิจิทัล]] รุ่นใหม่ ผ่อน 0% 10 เดือน"
+    },
+    {
+      "id": "dis-card-sale-white-cane-foldable",
+      "text": "[[~SALE:ไม้เท้าขาวพับได้]] ราคา 350 บาท สนใจทักแชทค่ะ"
+    },
+    {
+      "id": "dis-card-sale-prosthetic-for-dog",
+      "text": "รับทำ[[~ANIMAL:ขาเทียมสำหรับสุนัข]] ตามขนาดตัว"
+    },
+    {
+      "id": "dis-card-outbound-show-card-counter",
+      "text": "กรุณานำ[[~SERVICE:บัตรคนพิการ]]มาแสดงที่หน้าเคาน์เตอร์เพื่อรับส่วนลดค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dis-card-gov-info-allowance-rate",
+      "text": "[[~NEWS:เบี้ยความพิการ]]ปีนี้ปรับขึ้นเป็นเดือนละ 1,000 บาท ตามประกาศของกระทรวง พม.",
+      "note": "general policy news, no person"
+    }
+  ]
+}

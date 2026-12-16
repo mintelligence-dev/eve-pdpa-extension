@@ -83,7 +83,10 @@
       "id": "r7-form-csv-members",
       "text": "เลขสมาชิก,ชื่อ,ศาสนา\n8,สมชาย,[[RELIGION:พุทธ]]\n9,อัยลา,[[RELIGION:อิสลาม]]"
     },
-    { "id": "r7-form-th-card-field", "text": "เชื้อชาติ: ไทย\nศาสนา: [[RELIGION:คริสต์]]\nสถานะ: สมรส" },
+    {
+      "id": "r7-form-th-card-field",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]]\nศาสนา: [[RELIGION:คริสต์]]\nสถานะ: สมรส"
+    },
     {
       "id": "r7-form-en-registration",
       "text": "Name: R. Das\nReligion: [[RELIGION:Hinduism]]\nOccupation: engineer"

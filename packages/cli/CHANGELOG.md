@@ -4,7 +4,7 @@ Renamed from `@eve-pdpa-extension/cli`: M Intelligence publishes its open-source
 
 ## Unreleased
 
-- `scan` reports health data and religion (`HEALTH`, `RELIGION`, PDPA section 26) too: the CLI passes core's word lists for both. The default policy's hash changes with it, and `policy validate` lists `HEALTH` and `RELIGION`.
+- `scan` reports health data, religion, ethnicity and disability (`HEALTH`, `RELIGION`, `ETHNICITY`, `DISABILITY`, PDPA section 26) too: the CLI passes core's word lists for all four. The default policy's hash changes with it, and `policy validate` lists all four.
 
 ## 0.3.0
 

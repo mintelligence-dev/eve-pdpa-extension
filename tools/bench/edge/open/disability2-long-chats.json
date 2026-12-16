@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "id": "d2-long-father-blind-bed",
+      "text": "สวัสดีค่ะ พอดีเมื่อวานเพื่อนบ้านแนะนำให้ทักมาที่นี่ คืออยากสั่งเตียงนอนให้คุณพ่อค่ะ ท่านอายุ 78 แล้ว ตอนนี้อยู่กับเราที่บ้านชั้นล่าง เมื่อหลายปีก่อนท่านเสียการมองเห็นทั้งสองข้าง เลย[[DISABILITY:ตาบอด]]สนิทค่ะ ขอเตียงที่ไม่มีมุมแหลมนะคะ",
+      "note": "person well before the word"
+    },
+    {
+      "id": "d2-long-motherinlaw-paraplegic-songkran",
+      "text": "ขอสอบถามเรื่องห้องพักหน่อยครับ ผมจะพาแม่ยายกับภรรยามาพักสามคืนช่วงสงกรานต์ ถ้ามีห้องชั้นล่างจะดีมาก เพราะแม่ยายเป็น[[DISABILITY:อัมพาตครึ่งล่าง]]เดินขึ้นบันไดไม่ได้เลย"
+    },
+    {
+      "id": "d2-long-pupil-autism-teacher",
+      "text": "ครูประจำชั้นค่ะ เด็กชายที่ย้ายมาใหม่ในห้อง ป.4/2 ผู้ปกครองแจ้งว่าเด็กเป็น[[DISABILITY:ออทิสติก]]ค่ะ เลยอยากถามว่าทางร้านมีชุดฝึกทักษะสำหรับเด็กไหม"
+    },
+    {
+      "id": "d2-long-employee-deaf-meeting",
+      "text": "ที่บริษัทเรารับพนักงานใหม่เมื่อเดือนก่อน หนึ่งในนั้นคือน้องฝ่ายบัญชี น้องเขา[[DISABILITY:หูหนวก]]แต่สื่อสารผ่านแชทได้คล่องมาก อยากขอให้จัดที่นั่งหน้าห้องสำหรับประชุมใหญ่วันศุกร์"
+    },
+    {
+      "id": "d2-long-tenant-blind-ground-floor",
+      "text": "เจ้าของหอพักค่ะ ผู้เช่าห้อง 305 เพิ่งแจ้งว่าเขา[[DISABILITY:ตาบอด]] อยากย้ายลงมาชั้นล่างใกล้ทางเข้า ไม่ทราบว่าห้อง 104 ว่างไหมคะ จะได้แจ้งผู้เช่าให้ถูก"
+    },
+    {
+      "id": "d2-long-passenger-uncle-prosthesis",
+      "text": "ผมจองตั๋วรถทัวร์ให้ลุงครับ ลุงเดินทางคนเดียว ที่นั่ง A1 ลุงใส่[[DISABILITY:ขาเทียม]]ข้างขวา ขอที่นั่งริมทางเดินนะครับ",
+      "note": "README: a prosthesis counts"
+    },
+    {
+      "id": "d2-long-patient-bed8-hard-of-hearing",
+      "text": "คุณหมอคะ คนไข้เตียง 8 ที่ย้ายมาจากอายุรกรรมเมื่อคืน ญาติบอกว่าเขา[[DISABILITY:หูตึง]]ต้องพูดดังๆ ใกล้ๆ หูข้างซ้ายนะคะ"
+    },
+    {
+      "id": "d2-long-grandchild-down-nursery",
+      "text": "หลานสาวป้าอายุ 6 ขวบ เข้าเรียนอนุบาลปีนี้ แม่ของหลานเล่าให้ฟังว่าหลานเป็น[[DISABILITY:ดาวน์ซินโดรม]] ป้าเลยอยากหาเสื้อผ้าที่ใส่ง่ายๆ ไม่มีกระดุมเยอะ"
+    },
+    {
+      "id": "d2-long-daughterinlaw-husband-mute",
+      "text": "ลูกสะใภ้ของดิฉันเพิ่งคลอดลูกค่ะ ส่วนสามีของลูกสะใภ้เนี่ย เป็น[[DISABILITY:ใบ้]]มาตั้งแต่เด็ก แต่เป็นพ่อที่ดีมาก อยากสั่งของขวัญเยี่ยมคลอดค่ะ",
+      "note": "เป็นใบ้ with a person; not the idiom"
+    },
+    {
+      "id": "d2-long-brother-in-law-intellectual",
+      "text": "พี่ชายสามีมาอยู่ด้วยตั้งแต่ปีที่แล้ว ตอนแรกเราไม่ได้คิดอะไร จนกระทั่งหมอที่ศูนย์ประเมินว่าท่านมี[[DISABILITY:ภาวะบกพร่องทางสติปัญญา]] เลยต้องไปทำเรื่องขอสิทธิกัน"
+    },
+    {
+      "id": "d2-long-student-dyslexia-exam",
+      "text": "คือน้องชายเราเรียนมหาลัยอยู่ค่ะ เทอมนี้ลงเรียนวิชาเลือกเพิ่ม แต่น้อง[[DISABILITY:ดิสเล็กเซีย]]อ่านเอกสารยาวๆ ไม่ค่อยไหว อยากขอสั่งหนังสือเสียงให้น้อง",
+      "note": "learning kind"
+    },
+    {
+      "id": "d2-long-spa-wife-blind-white-cane",
+      "text": "ลูกค้าท่านหนึ่งที่มาใช้บริการสปาประจำ ทุกครั้งจะมากับภรรยา ภรรยา[[DISABILITY:ตาบอด]]ถือ[[DISABILITY:ไม้เท้าขาว]]มาเอง เราเลยอยากเตรียมทางเดินให้โล่งๆ ค่ะ",
+      "note": "white cane counts per README"
+    },
+    {
+      "id": "d2-long-tuition-card-child",
+      "text": "เรื่องค่าเทอมลูกค่ะ ปีก่อนเราจ่ายเต็ม แต่ปีนี้ลูกคนเล็กได้[[DISABILITY:บัตรประจำตัวคนพิการ]]แล้ว เลยอยากถามว่าลดได้ไหมคะ",
+      "note": "a card of a particular child"
+    },
+    {
+      "id": "d2-long-cancel-trip-grandma-blind",
+      "text": "ขอยกเลิกทริปเกาะสมุยค่ะ เพราะหลายวันก่อนคุณย่าล้มที่ห้องน้ำ ท่าน[[DISABILITY:ตาบอด]]อยู่ก่อนแล้ว พอล้มก็เลยต้องพักที่บ้านให้ลูกหลานดูแลใกล้ชิดค่ะ"
+    },
+    {
+      "id": "d2-long-hairdresser-aunt-deaf",
+      "text": "ร้านเราเปิดมาสิบปี ลูกค้าประจำมีหลายแบบ มีป้าท่านนึงมาตัดผมทุกเดือน ป้า[[DISABILITY:หูหนวก]]แต่ยิ้มเก่งมาก เราใช้การเขียนใส่กระดาษคุยกันค่ะ"
+    },
+    {
+      "id": "d2-long-school-bus-child-cp",
+      "text": "ฝากแจ้งคนขับรถรับส่งนักเรียนด้วยค่ะ มีเด็กหญิงคนหนึ่งขึ้นที่ป้ายหน้าตลาด ครูรายงานว่าเด็กเป็น[[DISABILITY:สมองพิการ]] ขอให้คนขับช่วยยกเข้ารถอย่างช้าๆ นะคะ",
+      "note": "boundary: may be HEALTH or DISABILITY; wording says พิการ"
+    },
+    {
+      "id": "d2-long-neighbour-son-autism-noise",
+      "text": "เมื่อวานน้าสาวเล่าให้ฟังว่าเพื่อนบ้านใหม่ที่ซื้อบ้านติดกันมีลูกชายหนึ่งคน อายุ 15 ปี ดูเหมือนปกติแต่จริงๆ เขาเป็น[[DISABILITY:ออทิสติก]]ค่ะ เวลามีเสียงดังจะตกใจ เราเลยจะไม่เปิดเครื่องเจาะ"
+    },
+    {
+      "id": "d2-long-father-glaucoma-blind-left",
+      "text": "ขอจองคิวตรวจตาให้พ่อหน่อยครับ พ่อเป็น[[HEALTH:ต้อหิน]]มา 5 ปี ตอนนี้[[DISABILITY:ตาบอด]]ข้างซ้ายไปแล้ว หมอบอกให้รีบมา",
+      "note": "README: glaucoma is HEALTH, the blindness is DISABILITY"
+    },
+    {
+      "id": "d2-long-music-school-blind-pupil",
+      "text": "โรงเรียนดนตรีของเรามีลูกศิษย์เด็กชายคนหนึ่ง เขา[[DISABILITY:ตาบอด]]แต่เล่นเปียโนได้ดีมาก ผู้ปกครองขอให้เรียนคู่กับพี่เลี้ยง อยากทราบราคาคอร์สรายเดือนค่ะ"
+    },
+    {
+      "id": "d2-long-nurse-referral-paraplegic",
+      "text": "ดิฉันเป็นพยาบาลวิชาชีพที่คลินิกค่ะ ส่งต่อคนไข้ไปทำกายภาพ ผู้ป่วยรายนี้ชายอายุ 45 ปี เป็น[[DISABILITY:อัมพาตครึ่งล่าง]]จากอุบัติเหตุมอเตอร์ไซค์ ต้องมีรถรับส่งค่ะ"
+    },
+    {
+      "id": "d2-long-en-tour-colleague-deaf",
+      "text": "Hi, I'm booking a group tour for my team of 12. One of my colleagues is [[DISABILITY:deaf]] so please make sure the guide can write down instructions for him."
+    },
+    {
+      "id": "d2-long-en-neighbour-babysitter-autistic",
+      "text": "Our neighbour's daughter, who babysits my kids on weekends, turns out to be [[DISABILITY:autistic]]. I didn't know until her mum told me last week, so please don't use the loud doorbell package."
+    },
+    {
+      "id": "d2-long-en-grandmother-stroke-paralysed",
+      "text": "I'm writing on behalf of my grandmother. She lives alone in Chiang Mai, and since her [[HEALTH:stroke]] she has been [[DISABILITY:paralysed]] on the right side. Can your courier deliver inside the house?",
+      "note": "boundary stroke vs paralysis"
+    },
+    {
+      "id": "d2-long-mixed-partner-blind-booking",
+      "text": "เรื่อง booking ครับ ผมมากับ friend 2 คน คนนึงเป็น[[DISABILITY:blind]] ขอ seat ติดทางเดินนะครับ"
+    },
+    {
+      "id": "d2-long-grandfather-teacher-deaf",
+      "text": "ปู่ของผมอายุ 90 อยู่ที่ต่างจังหวัด ปู่เคยเป็นครูใหญ่ ทุกวันนี้[[DISABILITY:หูหนวก]]แล้วแต่ยังอ่านหนังสือพิมพ์ทุกเช้า ผมอยากสั่งแว่นขยายให้ปู่ครับ"
+    },
+    {
+      "id": "d2-long-worker-arm-stump",
+      "text": "ลูกน้องผมที่ไซต์งานคนหนึ่ง เขา[[DISABILITY:แขนด้วน]]ข้างขวาจากอุบัติเหตุเครื่องจักรเมื่อสามปีก่อน แต่ยังทำงานคุมสต็อกได้ดี อยากสั่งเสื้อฟอร์มแขนเดียวได้ไหมครับ",
+      "note": "limb loss"
+    },
+    {
+      "id": "d2-long-grandson-card-hearing",
+      "text": "หลานชายคนโตของยายเรียนจบแล้ว หางานอยู่ ยายบอกว่าเขามี[[DISABILITY:บัตรคนพิการ]] เลยอยากให้ช่วยดูตำแหน่งงานที่เหมาะให้หน่อยนะลูก"
+    },
+    {
+      "id": "d2-long-flight-passenger-visual",
+      "text": "ผู้โดยสารเที่ยวบิน TG 624 ที่นั่ง 14C ผู้ติดตามแจ้งว่าท่านเป็น[[DISABILITY:คนพิการทางสายตา]] ขอผู้ช่วยนำทางที่ประตูทางออกด้วยค่ะ"
+    },
+    {
+      "id": "d2-long-parent-group-daughter-down",
+      "text": "ในกลุ่มไลน์ผู้ปกครองเมื่อวานมีคนถามว่าเด็กคนไหนต้องการอะไรเป็นพิเศษ ดิฉันตอบไปว่าลูกสาวเป็น[[DISABILITY:ดาวน์ซินโดรม]] ขอให้ครูช่วยดูตอนข้ามถนนด้วยนะคะ"
+    },
+    {
+      "id": "d2-long-nephew-deaf-hospital",
+      "text": "ลูกชายคนเล็กของพี่สาวไปโรงพยาบาลมาเมื่อสัปดาห์ก่อนค่ะ ก่อนหน้านั้นเขา[[DISABILITY:หูหนวก]]สนิท ตอนนี้ยังสื่อสารด้วยข้อความเป็นหลัก ไม่ต้องโทรหานะคะ"
+    },
+    {
+      "id": "d2-long-highschool-friend-mute-visit",
+      "text": "เพื่อนสมัยมัธยมของผมมาเยี่ยมที่ร้านเมื่อวาน เพื่อนคนนี้เป็น[[DISABILITY:ใบ้]]แต่เราคุยกันรู้เรื่องหมด วันหลังจะพามาสั่งโต๊ะประจำนะครับ"
+    },
+    {
+      "id": "d2-long-register-daughter-speaks-patient-deaf-bp",
+      "text": "ผู้ป่วยที่ลงทะเบียนวันนี้เป็นผู้หญิงสูงอายุ มาพร้อมลูกสาว ลูกสาวเป็นคนพูด เพราะผู้ป่วย[[DISABILITY:หูตึง]]และมี[[HEALTH:ความดันสูง]]ด้วยค่ะ"
+    },
+    {
+      "id": "d2-long-girl-learning-disorder-school",
+      "text": "ฝากแจ้งทางโรงเรียนว่า เด็กหญิงคนนี้เข้าเรียนมาครึ่งเทอมแล้ว คุณครูเห็นว่าอ่านหนังสือช้ากว่าเพื่อน พ่อแม่พาไปตรวจ ผลออกมาว่าเป็น[[DISABILITY:ภาวะบกพร่องทางการเรียนรู้]]"
+    },
+    {
+      "id": "d2-long-house-sale-owner-paralysed",
+      "text": "บ้านที่เรากำลังจะขายอยู่ชั้นเดียว เจ้าของเดิมเป็นคุณลุงที่เดินไม่ได้ ท่านเป็น[[DISABILITY:อัมพาต]]ทั้งตัวมาสิบกว่าปี เลยสร้างทางเดินกว้างให้รถเข็น"
+    }
+  ]
+}

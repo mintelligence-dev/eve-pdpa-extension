@@ -1,0 +1,128 @@
+{
+  "cases": [
+    {
+      "id": "eth3-roles-customer-named-hmong-interpreter",
+      "text": "ลูกค้า คุณสมชาย ใจดี เป็นชาว[[ETHNICITY:ม้ง]]ค่ะ ขอใช้ล่ามตอนติดต่อ"
+    },
+    {
+      "id": "eth3-roles-patient-karen-language-word",
+      "text": "คนไข้เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ ต้องมีล่ามภาษากะเหรี่ยงไหมคะ"
+    },
+    {
+      "id": "eth3-roles-miss-lisu-checkin",
+      "text": "นางสาวมณี แซ่ลี้ เป็นชาว[[ETHNICITY:ลีซู]] ลงทะเบียนเข้าพักแล้วค่ะ"
+    },
+    {
+      "id": "eth3-roles-mr-malay-patani-room",
+      "text": "นายอับดุลเลาะ เป็น[[ETHNICITY:มลายู]]จากปัตตานี ขอห้องพักที่ไม่ติดห้องจัดเลี้ยง"
+    },
+    {
+      "id": "eth3-roles-new-staff-shan-hr",
+      "text": "พนักงานใหม่ คุณวรรณา เป็นคน[[ETHNICITY:ไทใหญ่]] เริ่มงานวันจันทร์ ขอให้ HR เตรียมสัญญา"
+    },
+    {
+      "id": "eth3-roles-student-akha-scholarship",
+      "text": "นักเรียนชั้น ม.2 นายสมพงษ์ เป็นชาว[[ETHNICITY:อาข่า]] ขอทุนการศึกษาได้ไหมคะ"
+    },
+    {
+      "id": "eth3-roles-tenant-mon-renew",
+      "text": "ผู้เช่าห้อง 305 เป็นชาว[[ETHNICITY:มอญ]]ค่ะ เขาขอต่อสัญญาอีก 6 เดือน"
+    },
+    {
+      "id": "eth3-roles-our-guide-lahu-trek",
+      "text": "ไกด์ของเราเป็นชาว[[ETHNICITY:ลาหู่]]ค่ะ พาเดินป่าได้สบาย"
+    },
+    {
+      "id": "eth3-roles-doctor-malay-yawi-word",
+      "text": "คุณหมอวิชัยเป็นชาว[[ETHNICITY:มลายู]]ค่ะ คนไข้บางท่านขอหมอที่พูดยาวีได้"
+    },
+    {
+      "id": "eth3-roles-daily-worker-karen-late",
+      "text": "ลูกจ้างรายวันนายบุญมีเป็นชาว[[ETHNICITY:กะเหรี่ยง]] หัวหน้าไซต์แจ้งว่ามาสายเพราะรถเสีย"
+    },
+    {
+      "id": "eth3-roles-patient-number-hmong",
+      "text": "ผู้ป่วยหมายเลข 7 เป็นชาว[[ETHNICITY:ม้ง]]ค่ะ"
+    },
+    {
+      "id": "eth3-roles-class-teacher-lisu",
+      "text": "ครูประจำชั้นเป็นชาว[[ETHNICITY:ลีซู]]ค่ะ เด็ก ๆ รักมาก"
+    },
+    {
+      "id": "eth3-roles-hotel-guest-black-menu",
+      "text": "แขกห้อง 12 คุณจอห์นเป็นคน[[ETHNICITY:ผิวดำ]]ค่ะ ขอให้ห้องอาหารเตรียมเมนูพิเศษ"
+    },
+    {
+      "id": "eth3-roles-intern-shan-certificate",
+      "text": "นักศึกษาฝึกงานชื่อมะลิเป็นชาว[[ETHNICITY:ไทใหญ่]]ค่ะ ขอใบรับรองฝึกงาน"
+    },
+    {
+      "id": "eth3-roles-homestay-host-akha-welcome",
+      "text": "คุณป้าลำไย เจ้าของโฮมสเตย์ เป็นชาว[[ETHNICITY:อาข่า]]ค่ะ ยินดีต้อนรับแขกทุกท่าน"
+    },
+    {
+      "id": "eth3-roles-customer-hilltribe-lisaw-subgroup",
+      "text": "ลูกค้าท่านนี้เป็น[[ETHNICITY:ชาวเขา]]เผ่า[[ETHNICITY:ลีซอ]]ค่ะ"
+    },
+    {
+      "id": "eth3-roles-supervisor-mon-festival-leave",
+      "text": "หัวหน้างาน คุณประเสริฐ เป็นคน[[ETHNICITY:มอญ]] ขอลาไปงานสงกรานต์มอญที่พระประแดง"
+    },
+    {
+      "id": "eth3-roles-insured-karen-no-nationality-card",
+      "text": "ผู้ประกันตนรายนี้เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ ถือบัตรประจำตัวคนไม่มีสัญชาติไทย"
+    },
+    {
+      "id": "eth3-roles-new-member-hmong-sewing",
+      "text": "สมาชิกใหม่ นางสาวอารีย์ เป็นชาว[[ETHNICITY:ม้ง]] สนใจคอร์สตัดเย็บ"
+    },
+    {
+      "id": "eth3-roles-parcel-receiver-malay-guardhouse",
+      "text": "ผู้รับพัสดุ คุณมูซา เป็น[[ETHNICITY:มลายู]]ค่ะ ฝากไว้ที่ป้อมยามได้"
+    },
+    {
+      "id": "eth3-roles-tourist-black-guide-request",
+      "text": "นักท่องเที่ยวท่านนี้เป็นคน[[ETHNICITY:ผิวดำ]]ค่ะ ขอไกด์ที่พูดภาษาอังกฤษได้"
+    },
+    {
+      "id": "eth3-roles-receptionist-shan-khun",
+      "text": "คุณมาลี พนักงานต้อนรับ เป็นชาว[[ETHNICITY:ไทใหญ่]]ค่ะ"
+    },
+    {
+      "id": "eth3-roles-guardian-karen-simple-docs",
+      "text": "ผู้ปกครองของน้องบีม เป็นชาว[[ETHNICITY:กะเหรี่ยง]]ค่ะ ขอเอกสารเป็นภาษาง่าย ๆ"
+    },
+    {
+      "id": "eth3-roles-teacher-malay-friday-leave",
+      "text": "คุณครูสุภาพร เป็นคน[[ETHNICITY:มลายู]]ค่ะ ขอลาวันศุกร์ครึ่งวัน"
+    },
+    {
+      "id": "eth3-roles-job-applicant-tai-lue",
+      "text": "ผู้สมัครงานตำแหน่งแม่บ้าน นางบัวผัน เป็นชาว[[ETHNICITY:ไทลื้อ]]ค่ะ"
+    },
+    {
+      "id": "eth3-roles-tambon-officer-lahu-interpreter",
+      "text": "เจ้าหน้าที่ อบต. คุณสุรชัย เป็นชาว[[ETHNICITY:ลาหู่]]ค่ะ เขาจะเป็นล่ามให้ชาวบ้าน"
+    },
+    {
+      "id": "eth3-roles-dorm-room-hmong-holiday",
+      "text": "เด็กหอ ห้อง 214 เป็นชาว[[ETHNICITY:ม้ง]]ค่ะ ตอนนี้กลับบ้านช่วงปิดเทอม"
+    },
+    {
+      "id": "eth3-roles-pupil-akha-drawing-contest",
+      "text": "ลูกศิษย์ของครูเป็นชาว[[ETHNICITY:อาข่า]]ค่ะ ขอส่งรูปประกวดวาดภาพ"
+    },
+    {
+      "id": "eth3-roles-barber-shan-clear-thai",
+      "text": "ช่างตัดผมที่ร้านเป็นชาว[[ETHNICITY:ไทใหญ่]]ครับ พูดไทยชัดมาก"
+    },
+    {
+      "id": "eth3-roles-former-employer-malay-overtime",
+      "text": "นายจ้างคนเก่าเป็นชาว[[ETHNICITY:มลายู]]ครับ ไม่ได้จ่ายค่าล่วงเวลา"
+    },
+    {
+      "id": "eth3-roles-shop-manager-hmong-nickname",
+      "text": "คุณสมหญิง ผู้จัดการร้าน เป็นชาว[[ETHNICITY:ม้ง]] พนักงานทุกคนเรียกว่าพี่หญิง"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "cases": [
+    {
+      "id": "eth-en-husband-black",
+      "text": "my husband is [[ETHNICITY:Black]]",
+      "note": "README example"
+    },
+    {
+      "id": "eth-en-patient-hispanic",
+      "text": "the patient is [[ETHNICITY:Hispanic]]",
+      "note": "README example"
+    },
+    {
+      "id": "eth-en-wife-asian",
+      "text": "My wife is [[ETHNICITY:Asian]] and she prefers a female doctor"
+    },
+    {
+      "id": "eth-en-i-am-black",
+      "text": "I am [[ETHNICITY:Black]] and I need a hair product for my skin type"
+    },
+    {
+      "id": "eth-en-i-am-hispanic",
+      "text": "I'm [[ETHNICITY:Hispanic]], can you send the form in Spanish?"
+    },
+    { "id": "eth-en-i-am-asian", "text": "I'm [[ETHNICITY:Asian]] american and booking for two" },
+    {
+      "id": "eth-en-guest-hmong",
+      "text": "Our guest is [[ETHNICITY:Hmong]], please arrange an interpreter"
+    },
+    { "id": "eth-en-son-half", "text": "My son is [[ETHNICITY:half Thai]], half Swedish" },
+    { "id": "eth-en-daughter-mixed", "text": "My daughter is [[ETHNICITY:mixed race]]" },
+    {
+      "id": "eth-en-mixed-heritage",
+      "text": "She is of [[ETHNICITY:mixed heritage]], Thai and Indian"
+    },
+    {
+      "id": "eth-en-chinese-descent-father",
+      "text": "My father is of [[ETHNICITY:Chinese descent]] but born in Thailand"
+    },
+    { "id": "eth-en-african-american", "text": "The applicant is [[ETHNICITY:African American]]" },
+    {
+      "id": "eth-en-latino",
+      "text": "My neighbor is [[ETHNICITY:Latino]] and speaks Spanish at home"
+    },
+    { "id": "eth-en-caucasian", "text": "Applicant is [[ETHNICITY:Caucasian]], male, age 40" },
+    { "id": "eth-en-native-american", "text": "my grandmother was [[ETHNICITY:Native American]]" },
+    {
+      "id": "eth-en-indian-descent",
+      "text": "he is of [[ETHNICITY:Indian descent]] and born in Singapore"
+    },
+    {
+      "id": "eth-en-mon-karen",
+      "text": "My mother is [[ETHNICITY:Karen]] and my father is [[ETHNICITY:Mon]]"
+    },
+    { "id": "eth-en-shan", "text": "The new cook is [[ETHNICITY:Shan]], from Mae Hong Son" },
+    { "id": "eth-en-akha", "text": "Our driver is [[ETHNICITY:Akha]] and lives near Chiang Rai" },
+    { "id": "eth-en-malay", "text": "My wife is [[ETHNICITY:Malay]]" },
+    {
+      "id": "eth-en-ethnicity-field-inline",
+      "text": "Name withheld. ethnicity: [[ETHNICITY:Hmong]], religion: [[RELIGION:Christian]]"
+    },
+    { "id": "eth-en-race-field-inline", "text": "Race - [[ETHNICITY:Asian]], Nationality - Thai" },
+    {
+      "id": "eth-en-hr-note",
+      "text": "HR note: employee identifies as [[ETHNICITY:Black]] and requested a floating holiday"
+    },
+    {
+      "id": "eth-en-hr-note-descent",
+      "text": "HR note: employee is of [[ETHNICITY:Korean descent]]"
+    },
+    {
+      "id": "eth-en-clinic-note",
+      "text": "Clinic note: patient is [[ETHNICITY:Asian]], 52 y/o, [[HEALTH:type 2 diabetes]]"
+    },
+    {
+      "id": "eth-en-nationality-only-1",
+      "text": "The customer is Chinese and wants a tour in Mandarin"
+    },
+    {
+      "id": "eth-en-nationality-only-2",
+      "text": "My wife is Japanese and she wants a Japanese menu"
+    },
+    { "id": "eth-en-nationality-only-3", "text": "He is a Thai citizen working in Dubai" },
+    { "id": "eth-en-nationality-only-4", "text": "Passengers from India need a transit visa" },
+    { "id": "eth-en-product-1", "text": "Do you sell Hmong embroidery pillow cases?" },
+    { "id": "eth-en-product-2", "text": "The Karen weaving workshop is on Saturday at 10 am" },
+    { "id": "eth-en-place-1", "text": "How far is the Akha village from the hotel?" },
+    {
+      "id": "eth-en-news-1",
+      "text": "Thousands of Karen refugees remain in camps along the border"
+    },
+    { "id": "eth-en-name-1", "text": "Karen wants a refund for order 5521" },
+    { "id": "eth-en-name-2", "text": "Dear Karen, your booking is confirmed" },
+    { "id": "eth-en-denial-1", "text": "I'm not Asian, I'm mixed" },
+    { "id": "eth-en-question-1", "text": "Is she Asian?" },
+    { "id": "eth-mixed-th-en-1", "text": "สามีเป็น [[ETHNICITY:Black]] ค่ะ ขอห้อง twin bed" },
+    { "id": "eth-mixed-th-en-2", "text": "แฟนเป็น [[ETHNICITY:Asian]] american ค่ะ" },
+    { "id": "eth-mixed-th-en-3", "text": "my mom เป็นคน[[ETHNICITY:ม้ง]]ค่ะ" },
+    { "id": "eth-mixed-th-en-4", "text": "ลูกเป็น [[ETHNICITY:half Thai]] ค่ะ ขอเมนูเด็กด้วย" },
+    { "id": "eth-mixed-th-en-5", "text": "ผมเป็น [[ETHNICITY:Hmong]] ครับ มา Chiang Mai เมื่อวาน" },
+    { "id": "eth-mixed-th-en-6", "text": "คุณลูกค้าเป็น [[ETHNICITY:Hispanic]] ค่ะ ต้องการล่ามภาษาสเปน" },
+    {
+      "id": "eth-mixed-th-en-7",
+      "text": "my husband คนจีนค่ะ ขอ tour ภาษาจีนนะคะ",
+      "note": "nationality-looking, not read"
+    },
+    { "id": "eth-mixed-th-en-8", "text": "ethnicity: [[ETHNICITY:ไทย]] / nationality: Thai" },
+    { "id": "eth-mixed-th-en-9", "text": "Race: [[ETHNICITY:ม้ง]]" },
+    { "id": "eth-mixed-th-en-10", "text": "เชื้อชาติ (race): [[ETHNICITY:ไทย]]" },
+    {
+      "id": "eth-mixed-th-en-11",
+      "text": "ศาสนา/religion: [[RELIGION:พุทธ]] เชื้อชาติ/ethnicity: [[ETHNICITY:ไทย]]"
+    },
+    {
+      "id": "eth-mixed-th-en-12",
+      "text": "{\"เชื้อชาติ\":\"[[ETHNICITY:ไทย]]\",\"religion\":\"[[RELIGION:Buddhist]]\",\"nationality\":\"Thai\"}"
+    },
+    { "id": "eth-mixed-th-en-13", "text": "emp_id=221 race=[[ETHNICITY:Karen]] shift=night" },
+    { "id": "eth-mixed-th-en-14", "text": "log: ผู้ใช้ระบุ race=[[ETHNICITY:Asian]] ผ่านแบบฟอร์มออนไลน์" },
+    { "id": "eth-mixed-th-en-15", "text": "Checkout note: guest ชาว[[ETHNICITY:ม้ง]] ต้องการล่าม" }
+  ]
+}

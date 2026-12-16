@@ -181,7 +181,7 @@ describe('round 2: has, because, reports, forms', () => {
     ['name=Somchai&diagnosis=HIV&token=abc', ['HIV:1']],
     ['<patient><dx>Asthma</dx></patient>', ['Asthma:1']],
     ['idx=5', []],
-    ['แพ้อาหาร: ถั่วลิสง', ['ถั่วลิสง:0.85', 'แพ้อาหาร:0.85']],
+    ['แพ้อาหาร: ถั่วลิสง', ['ถั่วลิสง:0.85']],
   ])
 })
 

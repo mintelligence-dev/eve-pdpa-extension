@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "id": "eth-x-mix-hmong-diabetes",
+      "text": "แม่เป็น[[ETHNICITY:ชาวม้ง]]และเป็น[[HEALTH:เบาหวาน]]ค่ะ ต้องใช้ล่ามตอนพบหมอ"
+    },
+    {
+      "id": "eth-x-mix-malay-muslim",
+      "text": "สามีเป็น[[ETHNICITY:มลายู]] เป็น[[RELIGION:มุสลิม]]ค่ะ ขออาหารฮาลาลทุกมื้อ"
+    },
+    {
+      "id": "eth-x-mix-karen-christian",
+      "text": "ผมเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ครับ นับถือ[[RELIGION:ศาสนาคริสต์]]"
+    },
+    {
+      "id": "eth-x-mix-tamil-hindu",
+      "text": "คุณยายเป็น[[ETHNICITY:ชาวทมิฬ]] นับถือ[[RELIGION:ศาสนาฮินดู]]ค่ะ"
+    },
+    {
+      "id": "eth-x-mix-hmong-pregnant",
+      "text": "ภรรยาผมเป็น[[ETHNICITY:ชาวม้ง]] ตอนนี้[[HEALTH:ตั้งครรภ์]]ได้ 5 เดือนครับ"
+    },
+    {
+      "id": "eth-x-mix-phone-after",
+      "text": "ผมเป็น[[ETHNICITY:ชาวม้ง]]ครับ โทรกลับที่ [[PHONE:081-234-5678]] นะครับ"
+    },
+    {
+      "id": "eth-x-mix-phone-before",
+      "text": "เบอร์ [[PHONE:089-765-4321]] ลูกสาวเป็น[[ETHNICITY:ชาวอาข่า]]ค่ะ"
+    },
+    {
+      "id": "eth-x-mix-email-in-intro",
+      "text": "สวัสดีค่ะ ส่งเรซูเม่ไปที่ [[EMAIL:mali.jaidee@example.com]] แล้วนะคะ ดิฉันเป็น[[ETHNICITY:ชาวลีซู]]ค่ะ"
+    },
+    {
+      "id": "eth-x-mix-eng-karen-phone",
+      "text": "Hi, I'm [[ETHNICITY:Karen]] and my number is [[PHONE:0912345678]]."
+    },
+    {
+      "id": "eth-x-mix-hr-onboarding-chat",
+      "text": "สวัสดีค่ะ HR ค่ะ เอกสารครบแล้วนะคะ ขอแจ้งไว้ว่าน้องเป็น[[ETHNICITY:ชาวมอญ]] ไม่มีปัญหาเรื่องเอกสารค่ะ"
+    },
+    {
+      "id": "eth-x-mix-far-from-cue-line",
+      "text": "เรื่องที่พักเสร็จแล้วนะคะ ขอบคุณที่แจ้งไว้ล่วงหน้า เดี๋ยวให้ห้องวิวสวนค่ะ ส่วนเรื่องคุณพ่อเป็น[[ETHNICITY:ชาวไทใหญ่]] ก็จัดล่ามไว้ให้แล้วค่ะ"
+    },
+    {
+      "id": "eth-x-mix-two-lines-kids",
+      "text": "ลูกคนโตเป็น[[ETHNICITY:ชาวม้ง]]\nลูกคนเล็กเป็น[[ETHNICITY:ชาวม้ง]]เหมือนกันค่ะ"
+    },
+    {
+      "id": "eth-x-mix-numbered-list",
+      "text": "รายชื่อผู้เข้าพัก\n1. สมชาย เป็น[[ETHNICITY:ชาวม้ง]]\n2. มาลี เป็น[[ETHNICITY:ชาวมอญ]]\n3. ประยุทธ เป็นคนไทย"
+    },
+    {
+      "id": "eth-x-mix-quote-reply",
+      "text": "> ขอทราบข้อมูลผู้ป่วยด้วยค่ะ\nผู้ป่วยเป็น[[ETHNICITY:ชาวกะเหรี่ยง]] อายุ 60 ปี"
+    },
+    { "id": "eth-x-mix-fullwidth-spaced", "text": "แม่　เป็น[[ETHNICITY:ชาวม้ง]]　ค่ะ" },
+    { "id": "eth-x-mix-double-space", "text": "ผม  เป็น  [[ETHNICITY:ชาวอาข่า]]  ครับ" },
+    { "id": "eth-x-mix-kra-misspell-karen", "text": "พ่อผมเป็น[[ETHNICITY:ชาวกระเหรี่ยง]]ครับ ที่ตากครับ" },
+    { "id": "eth-x-mix-colloquial-nang", "text": "เค้าเป็น[[ETHNICITY:ชาวมลายู]]นะคะ" },
+    { "id": "eth-x-mix-dialect-khon-mueang", "text": "เจ้านายเป็น[[ETHNICITY:ชาวม้ง]]เน้อ" },
+    {
+      "id": "eth-x-mix-hashtag-style",
+      "text": "รับสมัครงาน ผมเป็น[[ETHNICITY:ชาวเมี่ยน]] ขยันมากครับ #หางาน"
+    },
+    {
+      "id": "eth-x-mix-url-nearby",
+      "text": "ดูใบสมัครที่ https://example.com/apply/1234 ผมเป็น[[ETHNICITY:ชาวลาหู่]]ครับ"
+    },
+    {
+      "id": "eth-x-mix-amount-nearby",
+      "text": "ยอดมัดจำ 1,500 บาท โอนแล้วค่ะ สามีเป็น[[ETHNICITY:ชาวอาข่า]]ค่ะ"
+    },
+    {
+      "id": "eth-x-mix-in-json-message-field",
+      "text": "{\"role\":\"user\",\"content\":\"หนูเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-mix-in-json-note-field",
+      "text": "{\"order\":\"A-3321\",\"note\":\"ลูกค้าเป็น[[ETHNICITY:ชาวกะเหรี่ยง]] ขอส่งช่วงบ่าย\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "eth-x-mix-eng-review-text",
+      "text": "Handled a call from a customer, she said her husband is [[ETHNICITY:Hmong]] and wants a refund.",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "eth-x-mix-prompt-summary",
+      "text": "Summarise this chat: the customer says his father is [[ETHNICITY:Karen]] and asks about a visa.",
+      "boundary": "prompt"
+    },
+    {
+      "id": "eth-x-mix-eng-code-switch",
+      "text": "ผมเป็น [[ETHNICITY:Hmong]] ครับ แต่ speak Thai fluently",
+      "boundary": "inbound"
+    },
+    {
+      "id": "eth-x-mix-bot-echo-summary",
+      "text": "สรุปที่น้องบอกมา: น้องเป็น[[ETHNICITY:ชาวม้ง]] ต้องการทุนการศึกษา ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    { "id": "eth-x-mix-decoy-zero-in-chat", "text": "ขอบคุณค่ะ ส่งของวันศุกร์นะคะ" },
+    { "id": "eth-x-mix-decoy-hmong-brand-shop", "text": "ร้าน[[~ETHNICITY:ผ้าปักม้ง]]ฟ้าใส ปิดวันนี้นะคะ" },
+    {
+      "id": "eth-x-mix-decoy-eng-hmong-embroidery",
+      "text": "We sell [[~ETHNICITY:Hmong]] embroidery bags, 350 baht each."
+    },
+    {
+      "id": "eth-x-mix-decoy-eng-karen-coffee",
+      "text": "Order two bags of [[~ETHNICITY:Karen]] hill coffee, please."
+    },
+    {
+      "id": "eth-x-mix-decoy-karen-name-person",
+      "text": "Karen from accounting will call you back tomorrow at 10."
+    },
+    {
+      "id": "eth-x-mix-decoy-race-cars",
+      "text": "I love race cars and the black Porsche at the showroom."
+    },
+    { "id": "eth-x-mix-decoy-ethnic-word-only", "text": "ฟอร์มนี้มีช่องเชื้อชาติ แต่ไม่บังคับกรอกค่ะ" },
+    { "id": "eth-x-mix-decoy-thai-people-thai", "text": "คนไทยส่วนใหญ่ชอบกินข้าวเหนียวกับส้มตำค่ะ" },
+    {
+      "id": "eth-x-mix-decoy-hill-tribe-trek",
+      "text": "ทริปเดินป่าแวะ[[~ETHNICITY:หมู่บ้านอาข่า]] พักค้าง 1 คืน คนละ 1,800 บาทค่ะ"
+    },
+    { "id": "eth-x-mix-decoy-fork-chinese-new-year", "text": "ตรุษจีนปีนี้ร้านปิด 3 วันนะคะ" }
+  ]
+}

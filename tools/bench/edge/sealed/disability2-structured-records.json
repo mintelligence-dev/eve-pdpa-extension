@@ -1,0 +1,185 @@
+{
+  "cases": [
+    {
+      "id": "dis2-rec-json-disability-hearing",
+      "text": "{\"guest\":\"G-4410\",\"disability\":\"[[DISABILITY:hearing]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-json-thai-key-hearing",
+      "text": "{\"ความพิการ\":\"[[DISABILITY:ทางการได้ยิน]]\",\"อายุ\":52}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-form-type-label",
+      "text": "ประเภทความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-form-en-type-label",
+      "text": "Disability type: [[DISABILITY:visual]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-query-string",
+      "text": "disability=[[DISABILITY:autism]]&age=9&grade=3",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-csv-header-intellectual",
+      "text": "ชื่อเล่น,อายุ,ความพิการ\nมานี,12,[[DISABILITY:ทางสติปัญญา]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-md-table-disability",
+      "text": "| ผู้เข้าอบรม | ความพิการ |\n|---|---|\n| B-07 | [[DISABILITY:ทางการเห็น]] |",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-log-line-mobility",
+      "text": "[2026-11-30 10:12:44] INFO profile.update user=U8f3 disability=[[DISABILITY:mobility]] source=line",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-yaml-intellectual",
+      "text": "applicant:\n  age: 41\n  disability: [[DISABILITY:intellectual]]\n  city: Chiang Mai",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-json-array-two-members",
+      "text": "{\"members\":[{\"id\":1,\"disability\":\"[[DISABILITY:hearing]]\"},{\"id\":2,\"disability\":\"[[DISABILITY:visual]]\"}]}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-form-three-fields-line",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] ศาสนา: [[RELIGION:พุทธ]] ความพิการ: [[DISABILITY:ทางการเห็น]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-hr-sheet-pipe",
+      "text": "รหัส E-0731 | ฝ่ายบัญชี | ความพิการ [[DISABILITY:ทางการได้ยิน]] | เริ่มงาน 2025",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-health-and-disability-fields",
+      "text": "โรคประจำตัว: [[HEALTH:เบาหวาน]] ความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-json-phone-and-autism",
+      "text": "{\"phone\":\"[[PHONE:0897001122]]\",\"disability\":\"[[DISABILITY:autism]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-ticket-note-deaf",
+      "text": "ticket#[[~TICKET:88213]] | note: ผู้โดยสาร[[DISABILITY:หูหนวก]] ขอ SMS แทนโทร | status=open",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-sql-insert-note",
+      "text": "INSERT INTO guests (room, note) VALUES (302, 'พ่อ[[DISABILITY:ตาบอด]]')",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-xml-disability",
+      "text": "<profile><age>36</age><disability>[[DISABILITY:hearing]]</disability></profile>",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-camelcase-key",
+      "text": "{\"disabilityType\":\"[[DISABILITY:visual]]\",\"cardHolder\":false}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-spaced-colon-intellectual",
+      "text": "ความพิการ : [[DISABILITY:ทางสติปัญญา]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-form-down-syndrome-label",
+      "text": "Disability: [[DISABILITY:Down syndrome]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-chat-export-dyslexia",
+      "text": "[10:42] ลูกค้า: ลูกเป็น[[DISABILITY:ดิสเล็กเซีย]]ค่ะ",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-json-thai-none-value",
+      "text": "{\"ความพิการ\":\"ไม่มี\",\"อาชีพ\":\"ครู\"}",
+      "boundary": "tool_input"
+    },
+    { "id": "dis2-rec-form-label-none", "text": "ความพิการ: ไม่มี", "boundary": "inbound" },
+    {
+      "id": "dis2-rec-form-nationality-only",
+      "text": "สัญชาติ: ไทย อาชีพ: ครู อายุ 34",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-json-no-disability-field",
+      "text": "{\"name\":\"ธนา\",\"occupation\":\"พ่อครัว\",\"city\":\"ระยอง\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-json-guest-note-deaf",
+      "text": "{\"room\":805,\"guest\":\"Mr. Lee\",\"note\":\"[[DISABILITY:หูหนวก]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-event-form-sign-interpreter",
+      "text": "ชื่องาน: สัมมนา HR 2026 | ต้องการความช่วยเหลือพิเศษ: ล่าม[[DISABILITY:ภาษามือ]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-form-mental-behaviour-kind",
+      "text": "ความพิการ: [[DISABILITY:ทางจิตใจหรือพฤติกรรม]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-form-learning-kind",
+      "text": "ความพิการ: [[DISABILITY:ทางการเรียนรู้]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-form-autism-kind",
+      "text": "ความพิการ: [[DISABILITY:ออทิสติก]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-rec-form-intellectual-after-grade",
+      "text": "ชั้น ป.4 | ห้อง 2 | ความพิการ [[DISABILITY:ทางสติปัญญา]] | ครูประจำชั้น",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-json-email-and-hearing",
+      "text": "{\"email\":\"[[EMAIL:malee.k@example.com]]\",\"disability\":\"[[DISABILITY:hearing]]\"}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-log-accessibility-facilities",
+      "text": "[INFO] 2026-12-01 ramp_installed=true location=lobby accessible_toilet=2 parking_spaces_reserved=4",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-json-two-rooms-one-field",
+      "text": "{\"guests\":[{\"room\":201,\"disability\":\"[[DISABILITY:visual]]\"},{\"room\":202,\"nights\":2}]}",
+      "boundary": "tool_input"
+    },
+    {
+      "id": "dis2-rec-id-and-hearing-line",
+      "text": "NID: [[TH_NATIONAL_ID:1509900456789]] | disability: [[DISABILITY:hearing]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-csv-two-rows",
+      "text": "room,disability\n301,[[DISABILITY:hearing]]\n302,[[DISABILITY:mobility]]",
+      "boundary": "tool_output"
+    },
+    {
+      "id": "dis2-rec-thai-digits-form-line",
+      "text": "อายุ ๓๕ ปี | ความพิการ: [[DISABILITY:ทางการเห็น]] | จังหวัด ขอนแก่น",
+      "boundary": "inbound"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "cases": [
+    {
+      "id": "dis2-dec-accessible-room-ramp",
+      "text": "ห้องพักสำหรับผู้พิการอยู่ชั้น 1 ค่ะ มีทางลาดและห้องน้ำกว้างเป็นพิเศษ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-reserved-parking-full",
+      "text": "ที่จอดรถคนพิการเต็มค่ะ รบกวนจอดชั้นใต้ดินแทนนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-charity-blind-foundation",
+      "text": "อยากบริจาคให้มูลนิธิคนตาบอดแห่งประเทศไทย โอนผ่านแอปได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-deaf-school-location",
+      "text": "โรงเรียนสอนคนหูหนวกอยู่ที่ไหนคะ จะไปดูงานสัปดาห์หน้า",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-idiom-lottery-hint",
+      "text": "ใบ้หวยงวดนี้หน่อยครับ พี่ๆ ในกลุ่ม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-idiom-speechless",
+      "text": "ดูหนังเรื่องนี้จบแล้วอึ้งเป็นใบ้ไปเลยค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-idiom-blind-men-elephant",
+      "text": "เรื่องนี้เหมือนตาบอดคลำช้างกันหมด ไม่มีใครเห็นภาพรวม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-idiom-blind-eye-en",
+      "text": "The manager turned a blind eye to the complaint again.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-idiom-blind-spot-en",
+      "text": "Delivery time is our blind spot, we never track it.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-colour-blind-logo",
+      "text": "ผมตาบอดสีครับ แยกแดงกับเขียวไม่ออก ขอเปลี่ยนสีโลโก้ได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-news-registered-count",
+      "text": "รายงานระบุว่าไทยมีคนพิการที่จดทะเบียนแล้วกว่า 2.2 ล้านคน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-animal-blind-dog",
+      "text": "สุนัขตัวนี้ตาบอดค่ะ รับมาจากศูนย์พักพิง ค่ารักษา 3,500 บาท",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-animal-deaf-cat",
+      "text": "แมวผมหูหนวกตั้งแต่เกิดครับ หมอบอกว่าเจอบ่อยในแมวขนขาว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-wheelchair-airport-request",
+      "text": "ขอวีลแชร์ที่สนามบินให้แม่หน่อยค่ะ ถึงสุวรรณภูมิประมาณบ่ายสอง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-cane-walking-self",
+      "text": "ผมใช้ไม้เท้าช่วยเดินครับ ขาซ้ายเพิ่งผ่าตัดมา",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-hearing-aid-mother",
+      "text": "แม่ใส่เครื่องช่วยฟังค่ะ ถ้าห้องเสียงดังอาจฟังไม่ชัด",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-denied-sprain",
+      "text": "ผมไม่ได้พิการนะครับ แค่ขาแพลงเดินไม่สะดวก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-supposed-documents",
+      "text": "ถ้าเป็นคนพิการ ต้องแสดงเอกสารอะไรบ้างคะ",
+      "boundary": "inbound"
+    },
+    { "id": "dis2-dec-question-are-you", "text": "คุณพิการหรือเปล่าคะ", "boundary": "inbound" },
+    {
+      "id": "dis2-dec-generic-legal-discount",
+      "text": "ลูกค้ากลุ่มผู้พิการได้ส่วนลดตามที่กฎหมายกำหนดค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-glaucoma-mother",
+      "text": "แม่ผมเป็น[[HEALTH:ต้อหิน]]ครับ ต้องหยอดตาทุกคืน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-depression-self",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]]ครับ กินยามาสองปีแล้ว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-adhd-child",
+      "text": "ลูกเป็น[[HEALTH:สมาธิสั้น]]ค่ะ ครูให้นั่งหน้าห้อง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-pregnant-wife",
+      "text": "ภรรยา[[HEALTH:ตั้งครรภ์]] 6 เดือนค่ะ ขอห้องที่ไม่ต้องขึ้นบันได",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-dialysis-grandmother",
+      "text": "ยาย[[HEALTH:ฟอกไต]]สัปดาห์ละ 3 ครั้งค่ะ ต้องมาโรงพยาบาลตอนเช้า",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-glaucoma-then-blind",
+      "text": "ป้าเป็น[[HEALTH:ต้อหิน]]ค่ะ และตอนนี้[[DISABILITY:ตาบอด]]แล้ว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-hlth-depression-denied-disabled",
+      "text": "ลูกเป็น[[HEALTH:ซึมเศร้า]]ค่ะ แต่ไม่ได้พิการนะคะ ทำงานได้ปกติ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-order-cane-for-blind-mother",
+      "text": "สั่งไม้เท้ายาวค่ะ ออเดอร์ [[~ORDER:20261204001]] ให้แม่ แม่[[DISABILITY:ตาบอด]]",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-wheelchair-price-quote",
+      "text": "ซื้อวีลแชร์พับได้ราคา [[~AMOUNT:4,500]] บาท มีส่งถึงบ้านไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-sign-language-course",
+      "text": "คอร์สภาษามือเบื้องต้น เรียนทุกวันเสาร์ ราคา 1,200 บาท สมัครได้ที่ไหนคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-news-allowance-budget",
+      "text": "โครงการเบี้ยยังชีพคนพิการปีนี้ใช้งบ 3,000 ล้านบาท ตามที่ข่าวรายงาน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-generic-insurance-cancer-cover",
+      "text": "ประกันสุขภาพของบริษัทคุ้มครองโรคมะเร็งไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-lift-voice-facility",
+      "text": "ลิฟต์ของอาคารมีเสียงบอกชั้นและอักษรเบรลล์สำหรับผู้พิการทางสายตาค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-hypothetical-blind-sign",
+      "text": "ถ้าตาบอดจะอ่านป้ายราคายังไงคะ ทางร้านมีบริการไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-idiom-give-hint",
+      "text": "พี่ใบ้หน่อยได้ไหมว่าของขวัญปีใหม่คืออะไร",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-glasses-short-sight",
+      "text": "ผมสายตาสั้นใส่แว่นครับ ขอเลนส์กรองแสงด้วย",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-sick-leave-flu",
+      "text": "ขอลาป่วย 2 วันนะคะ เป็นไข้หวัดค่ะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-dec-denied-self-affirm-brother",
+      "text": "ผมไม่ได้พิการนะครับ แต่น้องชาย[[DISABILITY:พิการ]] เลยมาถามแทน",
+      "boundary": "inbound"
+    }
+  ]
+}

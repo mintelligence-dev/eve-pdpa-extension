@@ -26,7 +26,7 @@ import { makeThaiId } from './helpers/make-thai-id.js'
 |---|---|
 | zero runtime dependencies | build config + `pnpm gate:deps` |
 | no `node:` builtins, no DOM, no network | `tsconfig` (`"types": []`, `"lib": ["ES2022"]`) + `pnpm gate:builtins` + `deno run` with no permissions |
-| under 184 KB minified including dictionaries | `pnpm size` |
+| under 230 KB minified including dictionaries | `pnpm size` |
 | runs on Node 18+, Deno, Bun, workerd, browsers | `pnpm smoke` |
 | no reference to sibling packages | `pnpm gate:ner` |
 
@@ -37,7 +37,7 @@ allowed to touch.
 ## Dataset licences
 
 Any dictionary added under `packages/core/src/data/` must have its source and licence recorded in
-`docs/data-licences.md` and must permit commercial use. Dictionaries ship inside
+`data/LICENCES.md` and must permit commercial use. Dictionaries ship inside
 `core`, so unlike the optional NER model, every single user installs them.
 
 ## Local loop

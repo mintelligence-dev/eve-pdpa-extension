@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "id": "dis2-svc-hotel-mother-blind-restaurant",
+      "text": "คุณแม่ผู้เข้าพัก[[DISABILITY:ตาบอด]]ค่ะ ขอพนักงานช่วยพาไปห้องอาหารตอนเช้าด้วยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-airline-deaf-boarding",
+      "text": "ผู้โดยสาร[[DISABILITY:หูหนวก]]ค่ะ ประกาศขึ้นเครื่องจะไม่ได้ยิน ขอแจ้งไว้ก่อนเลยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-airline-assist-father",
+      "text": "ขอบริการช่วยเหลือขึ้นเครื่องให้พ่อค่ะ พ่อ[[DISABILITY:ตาบอด]] เที่ยวบิน TG 105 วันที่ 12 ธ.ค.",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-hospital-interpreter",
+      "text": "นัดหมอพรุ่งนี้เช้านะครับ ผม[[DISABILITY:หูหนวก]] ต้องการล่าม[[DISABILITY:ภาษามือ]]ด้วยครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-insurance-child-downs",
+      "text": "ขอซื้อประกันอุบัติเหตุให้ลูก ลูกเป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ รับทำไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-insurance-claim-prosthesis",
+      "text": "เคลมค่า[[DISABILITY:ขาเทียม]]ของสามีค่ะ แนบใบเสร็จมาให้แล้ว",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-bank-blind-atm",
+      "text": "ผม[[DISABILITY:ตาบอด]]ครับ ใช้ ATM เองไม่ได้ ขอให้พนักงานช่วยทำรายการโอนเงินทีเดียวได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-bank-open-account-mother-card",
+      "text": "ขอเปิดบัญชีให้แม่ค่ะ แม่ถือ[[DISABILITY:บัตรคนพิการ]]อยู่ ใช้เอกสารอะไรเพิ่มไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-welfare-office-allowance-father",
+      "text": "พ่อไปยื่นขอ[[DISABILITY:เบี้ยคนพิการ]]ที่เทศบาลแล้วค่ะ ต้องรออีกกี่วันคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-camp-brother-autism",
+      "text": "น้องชายเป็น[[DISABILITY:ออทิสติก]]ค่ะ อยากสมัครค่ายเด็กช่วงปิดเทอม รับไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-school-dyslexia-extra-time",
+      "text": "ลูกเรียน ป.3 ค่ะ เป็น[[DISABILITY:ดิสเล็กเซีย]] ครูช่วยให้เวลาสอบเพิ่มได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-school-pupil-blind",
+      "text": "นักเรียนห้อง 5/2 [[DISABILITY:ตาบอด]]ค่ะ เลยขอเอกสารเป็นไฟล์เสียง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-hr-new-hire-deaf",
+      "text": "พนักงานใหม่[[DISABILITY:หูหนวก]]ครับ ต้องจัดล่าม[[DISABILITY:ภาษามือ]]วันปฐมนิเทศ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-taxi-mother-blind",
+      "text": "นั่งแท็กซี่กับแม่ค่ะ แม่[[DISABILITY:ตาบอด]] ขอรถที่คนขับช่วยเปิดประตูให้ด้วยนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-train-grandma-disabled",
+      "text": "ขอที่นั่งชั้นล่างค่ะ คุณยาย[[DISABILITY:พิการ]]เดินขึ้นบันไดไม่ได้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-rider-deaf-doorbell",
+      "text": "ไรเดอร์ครับ ผม[[DISABILITY:หูหนวก]] ไม่ต้องโทร กดกริ่งแล้วส่งข้อความมานะครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-parcel-neighbour-deaf-mother",
+      "text": "ฝากไว้กับเพื่อนบ้านได้ค่ะ เพราะแม่[[DISABILITY:หูหนวก]]ไม่ได้ยินเสียงกริ่ง",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-concert-blind-helper",
+      "text": "บัตรคอนเสิร์ต 2 ที่ค่ะ ผม[[DISABILITY:ตาบอด]] มีผู้ช่วยมาด้วยหนึ่งคน ขอที่นั่งติดกัน",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-seminar-sign-language-attendee",
+      "text": "งานสัมมนา ผู้เข้าร่วมคนหนึ่งใช้[[DISABILITY:ภาษามือ]]ค่ะ ต้องการล่าม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-gov-renew-card-child",
+      "text": "ขอเอกสารต่อ[[DISABILITY:บัตรคนพิการ]]ของลูกค่ะ ใช้อะไรบ้างคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-hospital-card-expiring",
+      "text": "[[DISABILITY:บัตรคนพิการ]]ของผมหมดอายุเดือนหน้าครับ ใช้สิทธิ์ที่โรงพยาบาลต่อได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-telecom-deaf-video",
+      "text": "ขอแพ็กเกจเน็ตเยอะๆ ครับ ผม[[DISABILITY:หูหนวก]] ใช้วิดีโอคอลคุย[[DISABILITY:ภาษามือ]]เป็นหลัก",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-gym-paraplegia-equipment",
+      "text": "สมัครฟิตเนสครับ ผมเป็น[[DISABILITY:อัมพาตครึ่งล่าง]] มีอุปกรณ์รองรับไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-cinema-autism-noise",
+      "text": "ขอที่นั่งหลังโรงค่ะ ลูกสาวเป็น[[DISABILITY:ออทิสติก]] ไม่ชอบเสียงดังมากๆ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-school-bus-son-blind",
+      "text": "ลูกชาย[[DISABILITY:ตาบอด]]ค่ะ รถรับส่งช่วยพาขึ้นรถให้ได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-pharmacy-father-label",
+      "text": "ซื้อยาให้พ่อค่ะ พ่อ[[DISABILITY:ตาบอด]] อ่านฉลากไม่ได้ ช่วยเขียนตัวใหญ่ๆ ได้ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-hotel-breakfast-partner-hard-hearing",
+      "text": "แฟน[[DISABILITY:หูตึง]]ค่ะ ถ้าเรียกชื่อรับอาหารเช้าอาจไม่ได้ยิน รบกวนเดินไปบอกที่โต๊ะนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-tour-japan-arm-prosthesis",
+      "text": "ทัวร์ญี่ปุ่น 5 วัน ผมใส่[[DISABILITY:แขนเทียม]]ครับ เดินเยอะได้ไหม",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-insurance-mother-diabetes-blind",
+      "text": "ทำประกันให้แม่ค่ะ แม่เป็น[[HEALTH:เบาหวาน]]และ[[DISABILITY:ตาบอด]] รับไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-visa-daughter-downs-letter",
+      "text": "ยื่นวีซ่าให้ลูกสาวค่ะ ลูกสาวเป็น[[DISABILITY:ดาวน์ซินโดรม]] ต้องใช้จดหมายแพทย์ไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-online-course-blind-reader",
+      "text": "คอร์สออนไลน์ครับ ผม[[DISABILITY:ตาบอด]] ใช้โปรแกรมอ่านหน้าจอ เรียนได้ไหมครับ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-citizen-id-mother-deaf",
+      "text": "ทำบัตรใหม่ให้แม่ค่ะ เลขบัตรประชาชน [[TH_NATIONAL_ID:3100500123458]] แม่[[DISABILITY:หูหนวก]] ไม่ต้องโทรนัดนะคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-car-rental-right-leg",
+      "text": "เช่ารถ 3 วันครับ ผม[[DISABILITY:พิการ]]ขาขวา ขอรถเกียร์ออโต้",
+      "boundary": "inbound"
+    },
+    {
+      "id": "dis2-svc-clinic-booking-phone-deaf",
+      "text": "จองคิวทำฟัน เบอร์ [[PHONE:0897001122]] ผม[[DISABILITY:หูหนวก]]ค่ะ ส่ง LINE มาเท่านั้นนะคะ",
+      "boundary": "inbound"
+    }
+  ]
+}
