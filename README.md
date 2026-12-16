@@ -179,7 +179,7 @@ tools/bench/              chat templates and the accuracy harness · generated d
 tools/consumers/          4 consumer fixtures proving the exports map works
 tools/fixtures/           register of synthetic test fixtures (ATTESTATION.md), checked by a gate
 tools/scripts/            gates enforcing core's constraints · smoke tests on 5 runtimes
-docs/                     data-licences.md: where each dictionary comes from and its licence
+data/                     LICENCES.md: where each dictionary comes from and its licence
 ```
 
 ## Development

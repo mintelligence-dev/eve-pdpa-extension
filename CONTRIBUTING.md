@@ -37,7 +37,7 @@ allowed to touch.
 ## Dataset licences
 
 Any dictionary added under `packages/core/src/data/` must have its source and licence recorded in
-`docs/data-licences.md` and must permit commercial use. Dictionaries ship inside
+`data/LICENCES.md` and must permit commercial use. Dictionaries ship inside
 `core`, so unlike the optional NER model, every single user installs them.
 
 ## Local loop

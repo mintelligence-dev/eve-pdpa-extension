@@ -179,7 +179,7 @@ tools/bench/              ข้อความตัวอย่างและ
 tools/consumers/          โปรเจกต์ทดสอบการ import 4 แบบ
 tools/fixtures/           ทะเบียนไฟล์ทดสอบที่เป็นข้อมูลสังเคราะห์ (ATTESTATION.md) มี gate ตรวจ
 tools/scripts/            ตัวตรวจข้อบังคับของ core · smoke test บน 5 runtime
-docs/                     data-licences.md: ที่มาและสัญญาอนุญาตของพจนานุกรมแต่ละชุด
+data/                     LICENCES.md: ที่มาและสัญญาอนุญาตของพจนานุกรมแต่ละชุด
 ```
 
 ## การพัฒนา
