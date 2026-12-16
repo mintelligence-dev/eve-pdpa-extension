@@ -155,6 +155,21 @@ describe('round 1: labels with no colon, answers, guesses, dialect', () => {
   ])
 })
 
+describe('round 2: guesses, checks, requests, roles', () => {
+  table([
+    // A bot checking what it heard asks; a guess is supposed.
+    ['สามีคุณเป็นคนมลายูใช่ไหมคะ', ['คนมลายู:0.5']],
+    ['I think the guide is Karen', ['Karen:0.6/h']],
+    ['สงสัยว่าสามีผมเป็นลูกครึ่งไทย-ญี่ปุ่นนะ', ['ลูกครึ่งไทย-ญี่ปุ่น:0.6/h']],
+    // A field that says "not" denies.
+    ['เชื้อชาติ: ไม่ใช่ม้ง', ['ไม่ใช่ม้ง:0.6/n']],
+    // A request asks as a question does.
+    ['081-234-5678 ม้งค่ะ', ['ม้ง:1'], 'ขอเบอร์โทรกับเชื้อชาติด้วยค่ะ'],
+    ['แม่ครัวเป็นชาวไทใหญ่ค่ะ', ['ชาวไทใหญ่:1']],
+    ['รับข้อมูลแล้วค่ะ เจ้าของบัตรเป็นชาวม้ง', ['ชาวม้ง:1']],
+  ])
+})
+
 describe('in a guard', () => {
   const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
 

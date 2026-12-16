@@ -849,7 +849,9 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         // "นับถือศาสนาอะไร", or "เป็นมุสลิมหรือเปล่า": a question naming one.
         (L.asked.some((w) => ctx.previous?.includes(w)) || names(L, ctx.previous)) &&
         // An article that names a condition did not ask about the reader's.
-        (L.asking.some((w) => ctx.previous?.includes(w)) || /คะ\s*$/.test(ctx.previous)) &&
+        (L.asking.some((w) => ctx.previous?.includes(w)) ||
+          /คะ\s*$/.test(ctx.previous) ||
+          /^\s*(?:ขอ|รบกวน|กรุณา|โปรด)/.test(ctx.previous)) &&
         isAnswer(text, ctx.previous)
       // Asked why, or for a history: "เหตุผลที่ขอที่นั่งคะ" — "ข้อสะโพกเสื่อมค่ะ".
       const answering =
@@ -945,7 +947,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         const minorKey = L.minorKeys.some((k) => key.includes(k))
         // A symptom field is reported; a condition named in it is read as usual.
         if (!minorKey) keyed.push([start, end])
-        const none = L.none.has(value.trim().toLowerCase())
+        const none = L.none.has(value.trim().toLowerCase()) || /^(?:ไม่ใช่|not\s)/i.test(value.trim())
         out.push(
           none
             ? {

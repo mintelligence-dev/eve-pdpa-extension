@@ -49,7 +49,7 @@ export const ETHNICITY_LEXICON: SensitiveLexicon = {
   // One people per entry, every way it is written; the first is its name.
   major: [
     'ชาวเขา|ชาวไทยภูเขา|hill tribe|hill-tribe',
-    'ม้ง|ชาวม้ง|ชาวแม้ว|เผ่าแม้ว|hmong|mong',
+    'ม้ง|ชาวม้ง|ชาวมง|ชาวแม้ว|เผ่าแม้ว|hmong|hmoong|mong',
     'กะเหรี่ยง|กระเหรี่ยง|กะเหรียง|กระเหรียง|ปกาเกอะญอ|ปกากะญอ|karen',
     'อาข่า|ชาวอีก้อ|เผ่าอีก้อ|akha',
     'ลีซู|ลีซอ|lisu',
@@ -126,7 +126,7 @@ export const ETHNICITY_LEXICON: SensitiveLexicon = {
     // nothing about health hangs on "ผู้ป่วย" in this list.
     who:
       PERSON_CUES.who +
-      "|you are|you're|you’re|เมีย|ผู้ป่วย|คนไข้|ไกด์|คนขับ|แม่บ้าน|เฮา|บ่าว|อากง|อาม่า|เตี่ย|อาแปะ|อาซิ้ม|อาโกว" +
+      "|you are|you're|you’re|เมีย|ผู้ป่วย|คนไข้|ไกด์|คนขับ|แม่บ้าน|แม่ครัว|พ่อครัว|พี่เลี้ยง|คนสวน|เจ้าของบัตร|ผู้ถือบัตร|เฮา|บ่าว|อากง|อาม่า|เตี่ย|อาแปะ|อาซิ้ม|อาโกว" +
       '|driver|cook|guide|nanny|maid|worker|housekeeper|our',
     titles: PERSON_CUES.titles,
     state: PERSON_CUES.state + '|เป็นชาว|เป็นคน|เป็นเผ่า|เป็นลูกครึ่ง|เกิดเป็น|มีเชื้อ|is|are|was|identifies as',
@@ -134,7 +134,7 @@ export const ETHNICITY_LEXICON: SensitiveLexicon = {
     report: 'บัตรระบุว่า|ทะเบียนระบุว่า|เชื้อชาติ|race|ethnicity|as a|as an',
     bridge:
       PERSON_CUES.bridge +
-      '|ชาว|คน|เผ่า|ชนเผ่า|กลุ่มชาติพันธุ์|ไทย|คนไทย|ชาวไทย|เชื้อสาย|ลูกหลาน|อู้ว่า|บอกว่า|ว่า|รุ่นที่|ที่บ้านเป็น|พื้นเพ|พื้นเพเป็น',
+      '|ชาว|คน|เผ่า|ชนเผ่า|กลุ่มชาติพันธุ์|ไทย|คนไทย|ชาวไทย|เชื้อสาย|ลูกหลาน|อู้ว่า|บอกว่า|ว่า|คนสุดท้าย|คนแรก|คนใหม่|คนเก่า|คนนี้|คนนั้น|ท่านนี้|ท่านนั้น|รุ่นที่|ที่บ้านเป็น|พื้นเพ|พื้นเพเป็น',
     connector: PERSON_CUES.connector,
     end: PERSON_CUES.end,
     terminator: PERSON_CUES.terminator,
@@ -142,9 +142,10 @@ export const ETHNICITY_LEXICON: SensitiveLexicon = {
     neg: PERSON_CUES.neg + '|ไม่ได้เป็นชาว|ไม่ใช่ชาว|ไม่ใช่คน|ไม่ได้มีเชื้อสาย',
     negAfter: PERSON_CUES.negAfter,
     hypo:
-      PERSON_CUES.hypo + '|อาจจะเป็น|อาจเป็น|อาจจะ|เดาว่า|คาดว่า|น่าจะเป็น|น่าจะ|maybe|might be|probably',
+      PERSON_CUES.hypo +
+      '|อาจจะเป็น|อาจเป็น|อาจจะ|เดาว่า|คาดว่า|น่าจะเป็น|น่าจะ|สงสัยว่า|คิดว่า|ไม่แน่ใจว่า|maybe|might be|probably|i think|i guess|not sure',
     // "ชาวม้งหรือชาวกะเหรี่ยงคะ": one or the other, asked.
-    question: PERSON_CUES.question + '|หรือชาว|หรือคน|หรือเผ่า',
+    question: PERSON_CUES.question + '|หรือชาว|หรือคน|หรือเผ่า|ใช่ไหม|ใช่มั้ย|ใช่หรือไม่|ใช่หรือเปล่า',
     // A product, place, language or event named right before the people.
     place:
       'ผ้า|ผ้าทอ|ผ้าปัก|ชุด|ลาย|เครื่องเงิน|ของฝาก|สินค้า|ร้าน|ร้านอาหาร|อาหาร|เมนู|กาแฟ|ข้าว|ตลาด|หมู่บ้าน|ชุมชน|ดอย|บ้าน|ศูนย์' +
