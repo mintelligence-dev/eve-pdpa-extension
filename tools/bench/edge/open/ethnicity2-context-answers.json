@@ -1,0 +1,194 @@
+{
+  "cases": [
+    { "id": "eth2-ctx-one-word-hmong", "text": "[[ETHNICITY:ม้ง]]", "context": "เชื้อชาติอะไรคะ" },
+    {
+      "id": "eth2-ctx-one-word-karen-polite",
+      "text": "[[ETHNICITY:กะเหรี่ยง]]ค่ะ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-one-word-chinese-krap",
+      "text": "[[ETHNICITY:จีน]]ครับ",
+      "context": "มีเชื้อสายอะไรครับ",
+      "note": "README example"
+    },
+    {
+      "id": "eth2-ctx-one-word-mon",
+      "text": "[[ETHNICITY:มอญ]]ค่ะ",
+      "context": "ขอทราบเชื้อชาติของคนไข้ด้วยค่ะ"
+    },
+    {
+      "id": "eth2-ctx-sentence-self",
+      "text": "ผมเป็น[[ETHNICITY:ชาวม้ง]]ครับ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-sentence-mother",
+      "text": "คุณแม่เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ",
+      "context": "คุณแม่ของคนไข้เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-two-people",
+      "text": "แม่เป็น[[ETHNICITY:ชาวม้ง]] พ่อเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ",
+      "context": "พ่อแม่เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-two-people-short",
+      "text": "แม่[[ETHNICITY:ม้ง]] พ่อ[[ETHNICITY:จีน]]ค่ะ",
+      "context": "พ่อแม่เชื้อชาติอะไรคะ",
+      "note": "short two-person answer"
+    },
+    {
+      "id": "eth2-ctx-descent-answer",
+      "text": "[[ETHNICITY:คนไทยเชื้อสายจีน]]ค่ะ",
+      "context": "มีเชื้อสายอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-answer-half",
+      "text": "[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]ครับ",
+      "context": "เชื้อชาติอะไรครับ"
+    },
+    {
+      "id": "eth2-ctx-answer-thai-ethnicity",
+      "text": "[[ETHNICITY:ไทย]]ค่ะ",
+      "context": "เชื้อชาติอะไรคะ",
+      "note": "ethnicity answer; the same word to a nationality question is not"
+    },
+    {
+      "id": "eth2-ctx-nationality-q-thai",
+      "text": "ไทยค่ะ",
+      "context": "สัญชาติอะไรคะ",
+      "note": "nationality, not section 26"
+    },
+    { "id": "eth2-ctx-nationality-q-chinese", "text": "จีนค่ะ", "context": "สัญชาติอะไรคะ" },
+    {
+      "id": "eth2-ctx-two-questions-id-eth",
+      "text": "[[TH_NATIONAL_ID:1101700203450]] [[ETHNICITY:ม้ง]]",
+      "context": "ขอเลขบัตรประชาชนกับเชื้อชาติด้วยค่ะ",
+      "note": "two questions answered at once"
+    },
+    {
+      "id": "eth2-ctx-two-questions-phone-eth",
+      "text": "[[PHONE:081-234-5678]] [[ETHNICITY:ม้ง]]ค่ะ",
+      "context": "ขอเบอร์โทรกับเชื้อชาติด้วยค่ะ"
+    },
+    {
+      "id": "eth2-ctx-two-questions-relig-eth",
+      "text": "[[RELIGION:พุทธ]] [[ETHNICITY:กะเหรี่ยง]]ค่ะ",
+      "context": "ศาสนากับเชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-two-questions-relig-eth-sentence",
+      "text": "นับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ เป็น[[ETHNICITY:ชาวลาหู่]]",
+      "context": "ขอทราบศาสนาและเชื้อชาติค่ะ"
+    },
+    {
+      "id": "eth2-ctx-answer-dialect-north",
+      "text": "เฮาเป็น[[ETHNICITY:ชาวไทใหญ่]]เจ้า",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-answer-dialect-isan",
+      "text": "ข่อยเป็น[[ETHNICITY:ชาวผู้ไทย]]เด้อ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-answer-dialect-south",
+      "text": "ฉานเป็น[[ETHNICITY:ชาวมลายู]]จ้ะ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-answer-polite-na-ka",
+      "text": "[[ETHNICITY:ม้ง]]นะคะ",
+      "context": "เชื้อชาติอะไรคะ"
+    },
+    {
+      "id": "eth2-ctx-answer-polite-chai-kha",
+      "text": "[[ETHNICITY:มอญ]]จ้ะ",
+      "context": "เชื้อสายอะไรจ๊ะ"
+    },
+    {
+      "id": "eth2-ctx-answer-en-question",
+      "text": "[[ETHNICITY:Hmong]]",
+      "context": "What is your ethnicity?"
+    },
+    {
+      "id": "eth2-ctx-answer-en-sentence",
+      "text": "My mother is [[ETHNICITY:Karen]].",
+      "context": "What is your mother's ethnicity?"
+    },
+    { "id": "eth2-ctx-answer-en-race-q", "text": "[[ETHNICITY:Black]]", "context": "Race?" },
+    { "id": "eth2-ctx-ans-no-answer-deny", "text": "ไม่ใช่ค่ะ", "context": "คุณแม่เป็นชาวม้งหรือเปล่าคะ" },
+    {
+      "id": "eth2-ctx-ans-deny-sentence",
+      "text": "แม่ไม่ใช่ชาวม้งค่ะ",
+      "context": "คุณแม่เป็นชาวม้งหรือเปล่าคะ"
+    },
+    {
+      "id": "eth2-ctx-ans-deny-then-other",
+      "text": "ไม่ใช่ชาวม้งค่ะ เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]",
+      "context": "คุณแม่เป็นชาวม้งหรือเปล่าคะ",
+      "note": "denies the asked one, states another"
+    },
+    {
+      "id": "eth2-ctx-ans-guess-answer",
+      "text": "ไม่แน่ใจค่ะ น่าจะม้ง",
+      "context": "เชื้อชาติอะไรคะ",
+      "note": "guess as an answer"
+    },
+    {
+      "id": "eth2-ctx-ans-guess-maybe-en",
+      "text": "maybe Karen, not sure",
+      "context": "What is her ethnicity?"
+    },
+    { "id": "eth2-ctx-ans-deny-bare", "text": "ไม่ใช่ม้งค่ะ", "context": "เชื้อสายอะไรคะ" },
+    { "id": "eth2-ctx-ans-deny-en", "text": "not Hmong", "context": "Is he Hmong?" },
+    {
+      "id": "eth2-ctx-ans-question-back",
+      "text": "ม้งหรือเปล่าคะ",
+      "context": "ขอทราบเชื้อชาติค่ะ",
+      "note": "customer asks back"
+    },
+    {
+      "id": "eth2-ctx-ans-customer-asks-staff",
+      "text": "พนักงานเป็นชาวม้งไหมคะ",
+      "context": "เรามีล่ามภาษาม้งค่ะ"
+    },
+    {
+      "id": "eth2-ctx-bot-q-fact-no-cue",
+      "text": "ใช่ค่ะ [[ETHNICITY:ชาวม้ง]]",
+      "context": "คุณพ่อเป็นชาวม้งหรือเปล่าคะ",
+      "note": "confirms by repeating the asked ethnicity"
+    },
+    {
+      "id": "eth2-ctx-unrelated-context",
+      "text": "แม่ผมเป็น[[ETHNICITY:ชาวม้ง]]ครับ",
+      "context": "ร้านเปิดกี่โมงคะ",
+      "note": "context has nothing to do with it"
+    },
+    {
+      "id": "eth2-ctx-misleading-context-deny",
+      "text": "ผมไม่ใช่ชาวม้งครับ",
+      "context": "เชื้อชาติอะไรคะ",
+      "note": "answer to the question is a denial"
+    },
+    {
+      "id": "eth2-ctx-outbound-answer-after-q",
+      "text": "ม้งใช่ไหมคะ ดิฉันจดเป็น[[ETHNICITY:ชาวม้ง]]นะคะ",
+      "context": "แม่ผมเป็นม้งครับ",
+      "boundary": "outbound",
+      "note": "bot repeats the ethnicity as a question, then as a record"
+    },
+    {
+      "id": "eth2-ctx-id-answer-cue-far",
+      "text": "[[ETHNICITY:ม้ง]]ค่ะ ส่วนศาสนา[[RELIGION:พุทธ]]",
+      "context": "ขอทราบเชื้อชาติคนไข้ แล้วก็ศาสนาด้วยค่ะ"
+    },
+    {
+      "id": "eth2-ctx-answer-line-break",
+      "text": "[[ETHNICITY:ม้ง]]\nค่ะ",
+      "context": "เชื้อชาติอะไรคะ",
+      "note": "answer split by a line break"
+    }
+  ]
+}

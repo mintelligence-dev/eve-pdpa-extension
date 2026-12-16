@@ -1,0 +1,121 @@
+{
+  "cases": [
+    {
+      "id": "eth2-role-customer-hmong-menu",
+      "text": "ลูกค้าโต๊ะ 7 เป็น[[ETHNICITY:ชาวม้ง]] ขอล่ามด้วยค่ะ"
+    },
+    {
+      "id": "eth2-role-patient-karen-interpreter",
+      "text": "คนไข้เตียง 12 เป็น[[ETHNICITY:ชาวกะเหรี่ยง]] ต้องมีล่ามค่ะ"
+    },
+    {
+      "id": "eth2-role-patient-mother-akha",
+      "text": "คุณแม่ของคนไข้เป็น[[ETHNICITY:ชาวอาข่า]]ค่ะ พูดไทยไม่คล่อง"
+    },
+    {
+      "id": "eth2-role-staff-new-karen",
+      "text": "พนักงานใหม่เป็น[[ETHNICITY:ชาวกะเหรี่ยง]] เริ่มงานวันจันทร์ค่ะ",
+      "note": "README: พนักงานเป็นชาวกะเหรี่ยง"
+    },
+    {
+      "id": "eth2-role-staff-cook-shan",
+      "text": "แม่ครัวเป็น[[ETHNICITY:ชาวไทใหญ่]]ค่ะ ขอวันหยุดตรุษไทใหญ่"
+    },
+    { "id": "eth2-role-student-lisu-parent", "text": "ผู้ปกครองแจ้งว่านักเรียนเป็น[[ETHNICITY:ชาวลีซู]]ค่ะ" },
+    {
+      "id": "eth2-role-student-scholarship",
+      "text": "นักเรียนทุนคนนี้เป็น[[ETHNICITY:ชาวลาหู่]] อยู่หอพักชาย"
+    },
+    {
+      "id": "eth2-role-tenant-malay-contract",
+      "text": "ผู้เช่าห้อง 204 เป็น[[ETHNICITY:ชาวมลายู]]ค่ะ ทำสัญญาปีหนึ่ง"
+    },
+    {
+      "id": "eth2-role-tenant-black-landlord",
+      "text": "ผู้เช่ารายใหม่เป็น[[ETHNICITY:คนผิวดำ]] เจ้าของบ้านไม่ให้เช่าค่ะ",
+      "note": "discrimination scenario"
+    },
+    { "id": "eth2-role-guide-mon", "text": "ไกด์ประจำทริปเป็น[[ETHNICITY:ชาวมอญ]]ค่ะ" },
+    { "id": "eth2-role-driver-taiyai", "text": "คนขับรถตู้เป็น[[ETHNICITY:ชาวไทใหญ่]] พูดไทยได้ค่ะ" },
+    { "id": "eth2-role-nanny-akha", "text": "พี่เลี้ยงน้องเป็น[[ETHNICITY:ชาวอาข่า]]ค่ะ" },
+    { "id": "eth2-role-in-law-mother-hmong", "text": "แม่สามีเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ ขอเมนูไม่เผ็ด" },
+    { "id": "eth2-role-in-law-father-karen", "text": "พ่อตาเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ครับ" },
+    { "id": "eth2-role-sister-in-law-malay", "text": "พี่สะใภ้เป็น[[ETHNICITY:คนมลายู]]ค่ะ" },
+    {
+      "id": "eth2-role-neighbour-hmong",
+      "text": "เพื่อนบ้านผมเป็น[[ETHNICITY:ชาวม้ง]] ปลูกกาแฟบนดอยครับ"
+    },
+    {
+      "id": "eth2-role-titled-khun-karen",
+      "text": "คุณสุดา ใจดี เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ",
+      "note": "titled named person; the name itself may be a PERSON finding"
+    },
+    { "id": "eth2-role-titled-nai-hmong", "text": "นายสมพร ทดสอบ เป็น[[ETHNICITY:ชาวม้ง]]ครับ" },
+    { "id": "eth2-role-titled-mr-hmong-en", "text": "Mr Somchai Demo is [[ETHNICITY:Hmong]]." },
+    {
+      "id": "eth2-role-titled-mrs-karen-en",
+      "text": "Mrs Malee Sample is [[ETHNICITY:Karen]], we need a Karen interpreter."
+    },
+    { "id": "eth2-role-titled-ms-black-en", "text": "Ms Anna Test is [[ETHNICITY:Black]]." },
+    { "id": "eth2-role-titled-deny-khun", "text": "คุณสุดา ใจดี ไม่ใช่ชาวกะเหรี่ยงค่ะ" },
+    { "id": "eth2-role-titled-ask-khun", "text": "คุณสมพร ทดสอบ เป็นชาวม้งหรือเปล่าคะ" },
+    { "id": "eth2-role-room-502-hmong", "text": "แขกห้อง 502 เป็น[[ETHNICITY:ชาวม้ง]] ขอห้องชั้นล่างค่ะ" },
+    {
+      "id": "eth2-role-seat-12a-karen",
+      "text": "ผู้โดยสารที่นั่ง 12A เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ ขอล่ามที่ประตู"
+    },
+    { "id": "eth2-role-ward-bed-mon", "text": "เตียง 8 เป็น[[ETHNICITY:ชาวมอญ]]ค่ะ ญาติรออยู่หน้าห้อง" },
+    { "id": "eth2-role-room-denied", "text": "แขกห้อง 502 ไม่ใช่ชาวม้งค่ะ ขออภัยที่แจ้งผิด" },
+    { "id": "eth2-role-room-question", "text": "แขกห้อง 502 เป็นชาวม้งใช่ไหมคะ" },
+    {
+      "id": "eth2-role-long-earlier-mention",
+      "text": "เมื่อวานที่แม่ผมเป็น[[ETHNICITY:ชาวม้ง]]เข้ามาซื้อของ แล้วก็มีคนอื่นๆ เข้ามาดูโซฟา ดูตู้เย็น ดูทีวี และถามเรื่องผ่อนอีกหลายอย่าง จนเย็นค่อยปิดร้านค่ะ",
+      "note": "ethnicity near the start of a long message"
+    },
+    {
+      "id": "eth2-role-long-late-mention",
+      "text": "วันนี้ที่ร้านยุ่งมากค่ะ มีคนมาซื้อของหลายคน ผ่อนเครื่องซักผ้า ถามเรื่องประกัน ขอใบเสร็จย้อนหลัง จนบ่ายสามถึงมีเวลากินข้าว ลูกค้าคนสุดท้ายเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ",
+      "note": "ethnicity at the end of a long message"
+    },
+    {
+      "id": "eth2-role-long-denial-between",
+      "text": "เรื่องลูกค้าเมื่อวาน คุณลุงไม่ใช่ชาวม้งนะคะ ส่วนคุณป้าที่มาด้วยกัน เป็น[[ETHNICITY:ชาวม้ง]]ค่ะ ทั้งสองท่านต้องการล่ามเหมือนกัน"
+    },
+    {
+      "id": "eth2-role-long-question-between",
+      "text": "ทีมงานทุกคนทำงานดีมาก ถามนิดนึงนะคะ ลูกน้องคนใหม่เป็นชาวมอญไหม ส่วนคนเก่าที่ลาออก เป็น[[ETHNICITY:ชาวมอญ]]ค่ะ"
+    },
+    {
+      "id": "eth2-role-hr-resume-hmong",
+      "text": "ผู้สมัครงานเป็น[[ETHNICITY:ชาวม้ง]] ขอไม่รับ เพราะกลัวสื่อสารไม่เข้าใจ",
+      "note": "discriminatory HR note"
+    },
+    {
+      "id": "eth2-role-landlord-no-black",
+      "text": "เจ้าของหอบอกว่าไม่รับผู้เช่าที่เป็น[[ETHNICITY:คนผิวดำ]]ค่ะ",
+      "note": "category rather than a particular person; README keeps a person tie"
+    },
+    { "id": "eth2-role-teacher-self-mon", "text": "ครูประจำชั้นเป็น[[ETHNICITY:ชาวมอญ]]ค่ะ" },
+    {
+      "id": "eth2-role-bride-groom-descent",
+      "text": "เจ้าบ่าวเป็น[[ETHNICITY:คนไทยเชื้อสายจีน]] เจ้าสาวเป็น[[ETHNICITY:ชาวไทใหญ่]]ค่ะ ขอจัดงานสองธรรมเนียม"
+    },
+    { "id": "eth2-role-kid-half-japanese", "text": "ลูกสาวผมเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]ครับ" },
+    {
+      "id": "eth2-role-en-coworker-karen",
+      "text": "my coworker is [[ETHNICITY:Karen]] and asked for Sunday off"
+    },
+    {
+      "id": "eth2-role-en-tenant-hispanic",
+      "text": "The tenant in unit 4B is [[ETHNICITY:Hispanic]]."
+    },
+    {
+      "id": "eth2-role-en-guide-hmong-not",
+      "text": "Our guide Pim is not Hmong, she just wears the costume."
+    },
+    {
+      "id": "eth2-role-en-friend-asian",
+      "text": "my friend is [[ETHNICITY:Asian]] and can't eat spicy"
+    }
+  ]
+}

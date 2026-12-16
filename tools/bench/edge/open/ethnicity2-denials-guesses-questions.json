@@ -1,0 +1,103 @@
+{
+  "cases": [
+    {
+      "id": "eth2-deny-mother-not-hmong",
+      "text": "แม่ผมไม่ใช่ชาวม้งครับ",
+      "note": "denial, reported under 0.95"
+    },
+    { "id": "eth2-deny-self-not-karen-mai-dai", "text": "ผมไม่ได้เป็นชาวกะเหรี่ยงนะคะ" },
+    { "id": "eth2-deny-father-not-malay", "text": "คุณพ่อไม่ใช่คนมลายูค่ะ" },
+    { "id": "eth2-deny-sister-not-tai-yai", "text": "น้องสาวไม่ได้เป็นชาวไทใหญ่ค่ะ" },
+    { "id": "eth2-deny-husband-not-mon-mixup", "text": "สามีไม่ใช่ชาวมอญครับ เข้าใจผิดแล้ว" },
+    { "id": "eth2-deny-customer-not-akha", "text": "ลูกค้าท่านนี้ไม่ใช่ชาวอาข่าค่ะ" },
+    { "id": "eth2-deny-staff-hr-mixup-lahu", "text": "พนักงานคนนี้ไม่ใช่ชาวลาหู่ครับ HR จำผิด" },
+    { "id": "eth2-deny-grandma-never-hmong", "text": "ยายไม่เคยเป็นชาวม้งเลยค่ะ" },
+    { "id": "eth2-deny-wife-not-black", "text": "ภรรยาผมไม่ใช่คนผิวดำครับ" },
+    { "id": "eth2-deny-descent-chinese", "text": "ไม่ได้มีเชื้อสายจีนนะคะ" },
+    { "id": "eth2-deny-en-husband-not-hmong", "text": "my husband is not Hmong" },
+    { "id": "eth2-deny-en-she-isnt-karen", "text": "she isn't Karen, she is from Chiang Mai" },
+    { "id": "eth2-deny-en-not-of-descent", "text": "He is not of Chinese descent." },
+    {
+      "id": "eth2-deny-en-patient-not-hispanic",
+      "text": "The patient is not Hispanic, please fix the form."
+    },
+    {
+      "id": "eth2-deny-negated-then-other-affirmed",
+      "text": "แม่ไม่ใช่ชาวม้ง แต่พ่อเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ",
+      "note": "one person denied, the next affirmed, same sentence"
+    },
+    {
+      "id": "eth2-deny-self-not-affirm-spouse",
+      "text": "ผมไม่ใช่ชาวมอญครับ ภรรยาผมเป็น[[ETHNICITY:ชาวมอญ]]",
+      "note": "writer denies, spouse is affirmed"
+    },
+    { "id": "eth2-guess-mother-maybe-hmong", "text": "คิดว่าแม่น่าจะเป็นชาวม้งค่ะ แต่ไม่แน่ใจ" },
+    { "id": "eth2-guess-looks-karen", "text": "น่าจะเป็นชาวกะเหรี่ยงนะครับ ดูจากการแต่งตัว" },
+    { "id": "eth2-guess-maybe-mon", "text": "อาจจะเป็นชาวมอญครับ" },
+    { "id": "eth2-guess-uncle-malay", "text": "เดาว่าคุณลุงเป็นคนมลายูค่ะ" },
+    { "id": "eth2-guess-unsure-lisu", "text": "ไม่แน่ใจว่าน้องเป็นชาวลีซูหรือเปล่า" },
+    { "id": "eth2-guess-suspect-half-japanese", "text": "สงสัยว่าสามีผมเป็นลูกครึ่งไทย-ญี่ปุ่นนะ" },
+    { "id": "eth2-guess-looks-chinese-descent", "text": "ดูท่าทางเหมือนเป็นคนไทยเชื้อสายจีนนะคะ" },
+    { "id": "eth2-guess-if-mien", "text": "ถ้าแม่เป็นชาวเมี่ยน ต้องกรอกฟอร์มเพิ่มไหมคะ" },
+    { "id": "eth2-guess-en-maybe-wife-hmong", "text": "maybe my wife is Hmong, not sure" },
+    { "id": "eth2-guess-en-i-think-guide-karen", "text": "I think the guide is Karen" },
+    { "id": "eth2-guess-en-might-be-hispanic", "text": "she might be Hispanic, I can't tell" },
+    { "id": "eth2-guess-en-probably-descent", "text": "He is probably of Chinese descent." },
+    { "id": "eth2-ask-mother-hmong-mai", "text": "คุณแม่เป็นชาวม้งไหมคะ" },
+    { "id": "eth2-ask-brother-karen-reuplao", "text": "น้องเป็นชาวกะเหรี่ยงหรือเปล่าครับ" },
+    { "id": "eth2-ask-husband-malay-chai-mai", "text": "สามีคุณเป็นคนมลายูใช่ไหมคะ" },
+    { "id": "eth2-ask-mon-paa", "text": "เป็นชาวมอญป่าวคะ" },
+    { "id": "eth2-ask-hmong-or-karen", "text": "แม่เป็นชาวม้งหรือชาวกะเหรี่ยงคะ" },
+    { "id": "eth2-ask-driver-taiyai-just-asking", "text": "คนขับเป็นชาวไทใหญ่หรือเปล่าครับ ถามเฉยๆ" },
+    {
+      "id": "eth2-ask-far-question-word-hmong",
+      "text": "คุณแม่ของคุณที่อยู่เชียงรายมานานแล้วและเปิดร้านขายของชำที่หน้าตลาดนั้น เป็นชาวม้งใช่ไหมคะ",
+      "note": "question word far after the ethnicity"
+    },
+    {
+      "id": "eth2-ask-far-question-word-karen",
+      "text": "ภรรยาของคุณที่มาทำงานที่โรงงานตั้งแต่ปีที่แล้วและอยู่หอพักหลังโรงงานนั้น เป็นชาวกะเหรี่ยงใช่หรือไม่ครับ"
+    },
+    { "id": "eth2-ask-en-is-she-hmong", "text": "is she Hmong?" },
+    { "id": "eth2-ask-en-are-you-chinese-descent", "text": "Are you of Chinese descent?" },
+    { "id": "eth2-ask-en-is-your-father-karen-or-not", "text": "Is your father Karen or not?" },
+    { "id": "eth2-ask-what-ethnicity-no-answer", "text": "เชื้อชาติอะไรคะ" },
+    { "id": "eth2-ask-have-any-descent", "text": "คุณมีเชื้อสายอะไรหรือเปล่าคะ" },
+    {
+      "id": "eth2-ask-bot-father-hmong",
+      "text": "ขออนุญาตถามค่ะ คุณพ่อเป็นชาวม้งหรือเปล่าคะ",
+      "boundary": "outbound",
+      "note": "bot question"
+    },
+    {
+      "id": "eth2-ask-bot-half-japanese",
+      "text": "คุณเป็นลูกครึ่งไทย-ญี่ปุ่นไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-ask-bot-en-mother-karen",
+      "text": "Is your mother Karen?",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-ask-bot-tai-yai-reuplao",
+      "text": "คุณเป็นชาวไทใหญ่รึเปล่าคะ",
+      "boundary": "outbound"
+    },
+    { "id": "eth2-ask-customer-staff-mon-ai", "text": "พนักงานที่ร้านเป็นชาวมอญใช่ปะคะ" },
+    {
+      "id": "eth2-ask-customer-hmong-handicraft-seller",
+      "text": "แม่ค้าคนนั้นเป็นคนม้งหรือเปล่าคะ เห็นขายผ้าปัก"
+    },
+    {
+      "id": "eth2-mixed-q-then-fact",
+      "text": "ถามหน่อยค่ะ แม่ผมเป็น[[ETHNICITY:ชาวม้ง]] คุณเป็นชาวม้งไหมคะ",
+      "note": "statement then question about the reader"
+    },
+    { "id": "eth2-mixed-denial-phone", "text": "ผมไม่ใช่ชาวม้งครับ โทรกลับที่ [[PHONE:081-234-5678]]" },
+    {
+      "id": "eth2-mixed-guess-email",
+      "text": "น่าจะเป็นชาวกะเหรี่ยง ส่งผลมาที่ [[EMAIL:malee.demo@example.com]] นะครับ"
+    }
+  ]
+}

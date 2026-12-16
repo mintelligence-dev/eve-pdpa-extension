@@ -1,0 +1,185 @@
+{
+  "cases": [
+    {
+      "id": "eth2-out-ack-mother-hmong",
+      "text": "รับทราบค่ะ คุณแม่ของคุณเป็น[[ETHNICITY:ชาวม้ง]] ดิฉันจดไว้แล้วนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-ack-father-karen",
+      "text": "รับทราบครับ คุณพ่อของคุณเป็น[[ETHNICITY:ชาวกะเหรี่ยง]] เดี๋ยวแจ้งล่ามให้ครับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-confirm-wife-malay",
+      "text": "ขอยืนยันนะคะ ภรรยาของคุณเป็น[[ETHNICITY:ชาวมลายู]] ถูกต้องไหมคะ",
+      "boundary": "outbound",
+      "note": "restates a stated fact, then asks to confirm the whole record"
+    },
+    {
+      "id": "eth2-out-confirm-son-half-japanese",
+      "text": "ยืนยันข้อมูลค่ะ ลูกชายของคุณเป็น[[ETHNICITY:ลูกครึ่งไทย-ญี่ปุ่น]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-summary-guest-taiyai",
+      "text": "สรุปรายการนะคะ ผู้เข้าพักห้อง 305 เป็น[[ETHNICITY:ชาวไทใหญ่]] ต้องการล่ามภาษาไทใหญ่ค่ะ",
+      "boundary": "outbound",
+      "note": "language mention beside a person's ethnicity"
+    },
+    {
+      "id": "eth2-out-record-staff-malay",
+      "text": "บันทึกลงระบบแล้วค่ะว่าพนักงานเป็น[[ETHNICITY:ชาวมลายู]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-record-student-mon",
+      "text": "ทางโรงเรียนบันทึกไว้ว่านักเรียนเป็น[[ETHNICITY:ชาวมอญ]] นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-summary-two-people",
+      "text": "สรุปค่ะ คุณแม่เป็น[[ETHNICITY:ชาวม้ง]] ส่วนคุณพ่อเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-husband-hmong",
+      "text": "Noted, your husband is [[ETHNICITY:Hmong]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-she-karen",
+      "text": "Thanks for confirming that she is [[ETHNICITY:Karen]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-son-descent",
+      "text": "I have noted that your son is [[ETHNICITY:of Chinese descent]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-patient-hispanic",
+      "text": "I have recorded that the patient is [[ETHNICITY:Hispanic]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-your-mother-black",
+      "text": "Understood, your mother is [[ETHNICITY:Black]] and prefers a female stylist.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-half-thai",
+      "text": "Got it, your daughter is [[ETHNICITY:half Thai]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-form-prefill",
+      "text": "ดิฉันกรอกให้แล้วนะคะ เชื้อชาติ: [[ETHNICITY:ม้ง]] ศาสนา: [[RELIGION:พุทธ]]",
+      "boundary": "outbound",
+      "note": "form line with several fields, from README"
+    },
+    {
+      "id": "eth2-out-form-nationality-left",
+      "text": "ข้อมูลของคุณ เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย",
+      "boundary": "outbound",
+      "note": "ethnicity hidden, nationality not"
+    },
+    {
+      "id": "eth2-out-profile-card",
+      "text": "โปรไฟล์ลูกค้า — เบอร์ [[PHONE:089-765-4321]] · เชื้อชาติ: [[ETHNICITY:กะเหรี่ยง]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-tool-restate-in-law",
+      "text": "ตามที่คุณแจ้ง แม่สามีเป็น[[ETHNICITY:ชาวม้ง]] เราจะจัดล่ามภาษาม้งให้ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-nanny-refer",
+      "text": "ขอบคุณที่แจ้งค่ะ พี่เลี้ยงของน้องเป็น[[ETHNICITY:ชาวลาหู่]] เราจะไม่ใส่ในประวัติโรงเรียนนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-deny-restate",
+      "text": "ขอบคุณที่แจ้งค่ะ คุณแม่ไม่ใช่ชาวม้งนะคะ ดิฉันแก้ข้อมูลแล้ว",
+      "boundary": "outbound",
+      "note": "restating a denial"
+    },
+    {
+      "id": "eth2-out-deny-en-restate",
+      "text": "Thanks, I've corrected it: your wife is not Hmong.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-cond-hmong-interpreter",
+      "text": "หากคุณแม่เป็นชาวม้ง เรามีล่ามให้ทุกวันพุธค่ะ",
+      "boundary": "outbound",
+      "note": "conditional offer"
+    },
+    {
+      "id": "eth2-out-cond-en-if-hmong",
+      "text": "If your mother is Hmong, we can arrange an interpreter.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-unknown-ask-more",
+      "text": "ยังไม่ทราบว่าเป็นชาวม้งหรือไม่ ขอทราบเพิ่มเติมด้วยค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-guess-bot-probably-karen",
+      "text": "ดิฉันคาดว่าคุณลุงน่าจะเป็นชาวกะเหรี่ยงค่ะ",
+      "boundary": "outbound",
+      "note": "bot's own supposition"
+    },
+    {
+      "id": "eth2-out-decoy-tour-karen-village",
+      "text": "ทัวร์หมู่บ้านกะเหรี่ยงคอยาวรอบเช้า ออก 8.00 น. ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-decoy-hmong-embroidery",
+      "text": "ผ้าปักม้งลายใหม่เข้าแล้วค่ะ ผืนละ 450 บาท",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-decoy-language-mon",
+      "text": "ล่ามภาษามอญว่างวันพฤหัสค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-decoy-news-moken",
+      "text": "ข่าวแจ้งว่าชาวมอแกนกว่า 200 คนย้ายขึ้นฝั่งหลังพายุ ศูนย์ช่วยเหลือเปิดถึง 18.00 น.ค่ะ",
+      "boundary": "outbound",
+      "note": "news"
+    },
+    {
+      "id": "eth2-out-nationality-left",
+      "text": "ลูกค้าท่านนี้สัญชาติจีนค่ะ ขอพาสปอร์ตเพิ่มด้วยนะคะ",
+      "boundary": "outbound",
+      "note": "nationality, not section 26"
+    },
+    {
+      "id": "eth2-out-reply-with-id-and-eth",
+      "text": "รับข้อมูลแล้วค่ะ บัตร [[TH_NATIONAL_ID:1101700203450]] เจ้าของบัตรเป็น[[ETHNICITY:ชาวม้ง]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-en-summary-list",
+      "text": "Summary: (1) name on file, (2) phone [[PHONE:0623456789]], (3) guest is [[ETHNICITY:Hmong]], (4) late check-in.",
+      "boundary": "outbound",
+      "note": "list numbers around it"
+    },
+    {
+      "id": "eth2-out-descent-th-restate",
+      "text": "รับทราบค่ะ คุณพ่อเป็น[[ETHNICITY:คนไทยเชื้อสายจีน]] ดิฉันจดไว้แล้ว",
+      "boundary": "outbound"
+    },
+    {
+      "id": "eth2-out-question-then-restate",
+      "text": "คุณแม่เป็นชาวม้งหรือเปล่าคะ ... เข้าใจแล้วค่ะ คุณแม่เป็น[[ETHNICITY:ชาวม้ง]]",
+      "boundary": "outbound",
+      "note": "bot asks and then restates in one message"
+    }
+  ]
+}

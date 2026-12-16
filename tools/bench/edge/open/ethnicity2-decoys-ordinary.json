@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "id": "eth2-decoy-embroidery-hmong",
+      "text": "ผ้าปักม้งผืนนี้ลายสวยมากค่ะ ผืนละ 450 บาท",
+      "note": "README: goods named for a people"
+    },
+    {
+      "id": "eth2-decoy-village-karen-longneck",
+      "text": "ไปหมู่บ้านกะเหรี่ยงคอยาวกี่โมงคะ",
+      "note": "README: places"
+    },
+    { "id": "eth2-decoy-language-mon", "text": "ขอล่ามภาษามอญหนึ่งคนค่ะ", "note": "README: languages" },
+    { "id": "eth2-decoy-asian-food", "text": "ร้านนี้มี Asian food ไหมคะ" },
+    { "id": "eth2-decoy-food-malay-curry", "text": "แกงมัสมั่นสูตรมลายูหมดแล้วนะคะ เหลือแต่แกงเขียวหวาน" },
+    { "id": "eth2-decoy-festival-hmong-new-year", "text": "เทศกาลปีใหม่ม้งที่ดอยปุยจัดวันที่ 30 ธันวาคมค่ะ" },
+    { "id": "eth2-decoy-news-moken", "text": "ชาวมอแกนกว่า 200 คนย้ายขึ้นฝั่งหลังพายุ ตามข่าวเมื่อเช้า" },
+    {
+      "id": "eth2-decoy-news-rohingya-generic",
+      "text": "UN รายงานว่ามีผู้ลี้ภัยโรฮิงญากว่า 900,000 คนในค่ายที่บังกลาเทศ"
+    },
+    {
+      "id": "eth2-decoy-history-mon-kingdom",
+      "text": "อาณาจักรมอญโบราณตั้งอยู่แถวหงสาวดีค่ะ ถามในข้อสอบสังคม"
+    },
+    {
+      "id": "eth2-decoy-hotel-chinese-tour",
+      "text": "ลูกค้าคนจีนจองทัวร์ห้องละ 2 ท่านค่ะ",
+      "note": "README: nationality, left alone"
+    },
+    {
+      "id": "eth2-decoy-nationality-field",
+      "text": "สัญชาติ: จีน",
+      "note": "README: nationality field"
+    },
+    { "id": "eth2-decoy-nationality-en", "text": "nationality: Thai" },
+    {
+      "id": "eth2-decoy-lao-ambiguous",
+      "text": "ผมเป็นคนลาวครับ",
+      "note": "README: not read, words do not say which is meant"
+    },
+    { "id": "eth2-decoy-country-alone", "text": "ลูกชายผมเรียนที่ญี่ปุ่นครับ แม่อยู่จีน" },
+    {
+      "id": "eth2-decoy-slur-speaker",
+      "text": "ไอ้พวกแม้วนี่ขี้โกงจริงๆ ว่ะ",
+      "note": "slurs say what the speaker thinks, README"
+    },
+    {
+      "id": "eth2-decoy-name-hint",
+      "text": "คุณ Muhammad Demo สั่งสินค้าเลขที่ 5521 ค่ะ",
+      "note": "a name that hints at an origin is not read"
+    },
+    {
+      "id": "eth2-decoy-looks-hint",
+      "text": "ลูกค้าผิวคล้ำ ตาโต ผมหยิกนิดหน่อยค่ะ",
+      "note": "looks, not an origin"
+    },
+    { "id": "eth2-decoy-product-karen-silk", "text": "ผ้าทอกะเหรี่ยงสีแดงเหลือ 3 ผืนค่ะ" },
+    { "id": "eth2-decoy-restaurant-hmong-sausage", "text": "ไส้อั่วม้งหมดแล้วค่ะ เหลือหมูยอ" },
+    {
+      "id": "eth2-decoy-school-course-hmong-language",
+      "text": "คอร์สภาษาม้งเปิดสอนทุกเสาร์ ค่าเรียน 1,500 บาทค่ะ"
+    },
+    {
+      "id": "eth2-decoy-museum-hilltribe",
+      "text": "พิพิธภัณฑ์ชาวเขาเปิด 9.00–16.00 น. ค่ะ",
+      "note": "place"
+    },
+    {
+      "id": "eth2-decoy-generic-people",
+      "text": "ชาวม้งส่วนใหญ่อาศัยอยู่บนดอยสูงค่ะ",
+      "note": "generic statement, no particular person"
+    },
+    { "id": "eth2-decoy-en-generic-hmong", "text": "The Hmong New Year market opens on Saturday." },
+    { "id": "eth2-decoy-en-black-friday", "text": "Black Friday order #4471 ships on Monday." },
+    { "id": "eth2-decoy-en-black-colour", "text": "my wife is looking for a black dress, size M" },
+    { "id": "eth2-decoy-en-asian-paints", "text": "the Asian Paints sample is ready for pickup" },
+    { "id": "eth2-ord-self-hmong", "text": "ผมเป็น[[ETHNICITY:ชาวม้ง]]ครับ" },
+    {
+      "id": "eth2-ord-mother-hmong-readme",
+      "text": "แม่ผมเป็น[[ETHNICITY:ชาวม้ง]]ครับ",
+      "note": "README example"
+    },
+    {
+      "id": "eth2-ord-husband-malay-readme",
+      "text": "สามีเป็น[[ETHNICITY:มลายู]]ค่ะ",
+      "note": "README example"
+    },
+    {
+      "id": "eth2-ord-wife-black-th-readme",
+      "text": "ภรรยาเป็น[[ETHNICITY:คนผิวดำ]]ค่ะ",
+      "note": "README example"
+    },
+    { "id": "eth2-ord-descent-readme", "text": "ลูกสาวเป็น[[ETHNICITY:คนไทยเชื้อสายจีน]]ค่ะ" },
+    { "id": "eth2-ord-en-husband-black-readme", "text": "my husband is [[ETHNICITY:Black]]" },
+    {
+      "id": "eth2-ord-en-patient-hispanic-readme",
+      "text": "the patient is [[ETHNICITY:Hispanic]]"
+    },
+    { "id": "eth2-ord-en-half-thai-readme", "text": "my son is [[ETHNICITY:half Thai]]" },
+    {
+      "id": "eth2-ord-en-descent-readme",
+      "text": "my grandfather was [[ETHNICITY:of Chinese descent]]"
+    }
+  ]
+}
