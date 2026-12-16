@@ -6,7 +6,7 @@
 // would silently measure the same thing.
 //
 // Every dataset added here must have its source and licence recorded in
-// docs/data-licences.md. The dictionary ships inside core, so unlike the optional
+// data/LICENCES.md. The dictionary ships inside core, so unlike the optional
 // NER model it is something every single user installs.
 
 export interface DictionaryEntry {
