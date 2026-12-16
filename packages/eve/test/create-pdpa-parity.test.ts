@@ -2,7 +2,7 @@
 // in through a channel, the hook, a tool that resolves a token, the model's
 // prompt, a reply posted out — run through both, with the same expectations,
 // and the same audit trail at the end.
-import { type AuditRecord, createMemoryTokenStore } from '@eve-pdpa-extension/core'
+import { type AuditRecord, createMemoryTokenStore } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it, vi } from 'vitest'
 
 const slots = new Map<string, unknown>()

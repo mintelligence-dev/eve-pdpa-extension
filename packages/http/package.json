@@ -1,5 +1,5 @@
 {
-  "name": "@eve-pdpa-extension/http",
+  "name": "@mintelligence/eve-pdpa-http",
   "version": "0.0.0",
   "private": true,
   "description": "A signed gateway that protects Thai personal data in chat messages on their way to an AI model, and in its replies.",
@@ -44,7 +44,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:^"
+    "@mintelligence/eve-pdpa-core": "workspace:^"
   },
   "scripts": {
     "prepack": "node ../../tools/scripts/copy-legal.mjs",

@@ -1,4 +1,4 @@
-# @eve-pdpa-extension/http
+# @mintelligence/eve-pdpa-http
 
 A gateway that sits between a chat app and the system that answers it — an AI model, a helpdesk — and protects Thai personal data **both ways**: in the customer's message before the answering system reads it, and in the answer before the customer gets it.
 
@@ -8,7 +8,7 @@ A gateway that sits between a chat app and the system that answers it — an AI 
 - Each bot gets a **named policy** · a request chooses among policies you reviewed, and can never write its own rules
 - Optional `tokenise`: a value the answering system needs — a phone number for an OTP — can be exchanged back at `/resolve`, for an allowed purpose only, and every attempt is audited
 - Web standards only (`Request` · `Response` · `fetch` · `crypto.subtle`) · Vercel (Node and Edge) · Next.js · Hono · Deno · Bun · Cloudflare Workers · Node 20+
-- Detection and protection come from [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core)
+- Detection and protection come from [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
 
 > **This is a technical tool, not a certification of compliance with Thailand's Personal Data Protection Act (PDPA).**
 
@@ -35,8 +35,8 @@ The answering system sends its reply through `/outbound` instead of straight to 
 ## Quick start
 
 ```ts
-import { parsePolicy } from '@eve-pdpa-extension/core'
-import { createUpstashTokenStore, createGateway } from '@eve-pdpa-extension/http'
+import { parsePolicy } from '@mintelligence/eve-pdpa-core'
+import { createUpstashTokenStore, createGateway } from '@mintelligence/eve-pdpa-http'
 
 const gateway = createGateway({
   policies: {
@@ -67,7 +67,7 @@ Systems that call a deployed gateway read [`docs/API.md`](./docs/API.md) and [`d
 ## Sending a message in
 
 ```ts
-import { signRequest } from '@eve-pdpa-extension/http'
+import { signRequest } from '@mintelligence/eve-pdpa-http'
 
 const body = JSON.stringify({
   policy: 'otp',
@@ -99,7 +99,7 @@ Any other field is refused, so a value in a field the gateway does not read cann
 What the receiver gets, signed with the same secret: `{ "policy": "otp", "sessionId": "conv_8f2a", "ref": "msg_10293", "text": "เบอร์ [tok:…] ค่ะ", "replyTo": "https://chat.example.com/reply" }`. It sends its answer to `/outbound` with the same `policy`, `sessionId` and `replyTo`, signed for `outbound`. Check what arrives with `verifyRequest`:
 
 ```ts
-import { verifyRequest } from '@eve-pdpa-extension/http'
+import { verifyRequest } from '@mintelligence/eve-pdpa-http'
 
 const body = await request.text()
 if (!(await verifyRequest(PDPA_SECRET, 'forward', request.headers, body))) return new Response(null, { status: 401 })
@@ -212,7 +212,7 @@ Startup problems throw `PdpaHttpError` with `code: 'ERR_PDPA_HTTP_CONFIG'`, or `
 
 ## Limitations
 
-- Every detector limitation of core applies · see [Known limitations](https://www.npmjs.com/package/@eve-pdpa-extension/core#known-limitations)
+- Every detector limitation of core applies · see [Known limitations](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core#known-limitations)
 - One JSON format · no adapter that takes a LINE or Slack webhook directly yet
 - Text only · attachments are not part of the format
 

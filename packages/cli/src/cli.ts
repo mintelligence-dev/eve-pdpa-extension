@@ -1,7 +1,7 @@
 import { readFile, stat } from 'node:fs/promises'
 import { extname } from 'node:path'
 import { parseArgs } from 'node:util'
-import { type CompiledPolicy, PdpaError, parsePolicy, VERSION } from '@eve-pdpa-extension/core'
+import { type CompiledPolicy, PdpaError, parsePolicy, VERSION } from '@mintelligence/eve-pdpa-core'
 import { readCsv } from './readers/csv.js'
 import { InputError } from './readers/decode.js'
 import { readJsonl } from './readers/jsonl.js'

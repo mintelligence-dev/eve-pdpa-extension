@@ -1,6 +1,6 @@
 // What happens when a developer tweaks a loaded policy with object spread?
 //   tools/bench/user/run examples/probe-spread-policy.mjs
-import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 const loaded = definePolicy({ entitySet: '0.1', entities: { PHONE: { action: 'redact' } } })
 const events = []

@@ -74,8 +74,8 @@ export default function Page() {
             </b>
             <span className="text-sm text-muted-foreground">
               {t({
-                en: `The real @eve-pdpa-extension/core v${P.VERSION}, running in this browser · nothing you type leaves it, except in “Talk to the agent”`,
-                th: `ใช้ @eve-pdpa-extension/core v${P.VERSION} ตัวจริง ทำงานในเบราว์เซอร์นี้ · ข้อความไม่ถูกส่งออกไปไหน ยกเว้นขั้น “คุยกับ agent”`,
+                en: `The real @mintelligence/eve-pdpa-core v${P.VERSION}, running in this browser · nothing you type leaves it, except in “Talk to the agent”`,
+                th: `ใช้ @mintelligence/eve-pdpa-core v${P.VERSION} ตัวจริง ทำงานในเบราว์เซอร์นี้ · ข้อความไม่ถูกส่งออกไปไหน ยกเว้นขั้น “คุยกับ agent”`,
               })}
             </span>
           </div>

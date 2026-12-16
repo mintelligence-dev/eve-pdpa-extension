@@ -3,7 +3,7 @@ import {
   createMemoryTokenStore,
   definePolicy,
   type TokenStore,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { PdpaHttpError } from '../src/errors.js'
 import { createGateway, type GatewayOptions } from '../src/gateway.js'

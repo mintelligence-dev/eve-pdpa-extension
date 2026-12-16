@@ -1,5 +1,5 @@
 {
-  "name": "@eve-pdpa-extension/mcp",
+  "name": "@mintelligence/eve-pdpa-mcp",
   "version": "0.0.0",
   "private": true,
   "description": "An MCP server with pdpa_scan and pdpa_redact tools, so an AI agent can find and hide Thai personal data before text leaves it.",
@@ -52,7 +52,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:^",
+    "@mintelligence/eve-pdpa-core": "workspace:^",
     "@modelcontextprotocol/server": "2.4.0",
     "zod": "^4.6.6"
   },

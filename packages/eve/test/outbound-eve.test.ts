@@ -23,13 +23,13 @@ let dir = ''
 let file = ''
 // The fixture is its own eve project, so it reaches this package the way an agent
 // does: through node_modules. The link is made here and removed after.
-const LINK = join(AGENT, 'node_modules/@eve-pdpa-extension/eve')
+const LINK = join(AGENT, 'node_modules/@mintelligence/eve-pdpa')
 
 beforeAll(async () => {
   if (skip !== null) return
   dir = mkdtempSync(join(tmpdir(), 'pdpa-outbound-'))
   rmSync(join(AGENT, 'node_modules'), { recursive: true, force: true })
-  mkdirSync(join(AGENT, 'node_modules/@eve-pdpa-extension'), { recursive: true })
+  mkdirSync(join(AGENT, 'node_modules/@mintelligence'), { recursive: true })
   symlinkSync(fileURLToPath(new URL('..', import.meta.url)), LINK)
   file = join(dir, 'posted.jsonl')
   eve = await startEveDev(AGENT, { OUTBOUND_FILE: file, PDPA_SESSION_KEY: SESSION_KEY })

@@ -1,4 +1,4 @@
-import { createPdpa } from "@eve-pdpa-extension/eve/guard";
+import { createPdpa } from "@mintelligence/eve-pdpa/guard";
 import policy from "../../policies/pdpa-policy.json" with { type: "json" };
 
 // One guard for the whole agent. Keys come from PDPA_HMAC_KEY and

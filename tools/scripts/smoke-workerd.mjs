@@ -20,7 +20,7 @@ const PKG = process.argv[2] ?? 'core'
 const read = (path) => readFileSync(resolve(ROOT, path), 'utf8')
 // workerd resolves modules by name, not through node_modules: every import of
 // core, bare or relative, points at the one core.js module.
-const toCore = (src) => src.replace(/(['"])@eve-pdpa-extension\/core\1/g, "'./core.js'")
+const toCore = (src) => src.replace(/(['"])@mintelligence\/eve-pdpa-core\1/g, "'./core.js'")
 const lib = read('packages/core/dist/index.js')
 const modules =
   PKG === 'http' || PKG === 'middleware'

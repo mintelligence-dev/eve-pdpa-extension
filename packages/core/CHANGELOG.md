@@ -1,4 +1,6 @@
-# @eve-pdpa-extension/core
+# @mintelligence/eve-pdpa-core
+
+Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-source packages under the `@mintelligence` npm scope. The first release under the new name is 0.3.0, the same code as `@eve-pdpa-extension/core` 0.3.0. The old package stays on npm, deprecated, with a pointer to the new name.
 
 ## Unreleased
 

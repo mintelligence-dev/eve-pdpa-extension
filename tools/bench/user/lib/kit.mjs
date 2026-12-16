@@ -3,8 +3,8 @@
 import { writeFileSync } from 'node:fs'
 import { basename } from 'node:path'
 import { test } from 'node:test'
-import { createGuard, definePolicy, ENTITY_TYPES, PdpaError } from '@eve-pdpa-extension/core'
-import auditSchema from '@eve-pdpa-extension/core/schema/audit-event.schema.json' with {
+import { createGuard, definePolicy, ENTITY_TYPES, PdpaError } from '@mintelligence/eve-pdpa-core'
+import auditSchema from '@mintelligence/eve-pdpa-core/schema/audit-event.schema.json' with {
   type: 'json',
 }
 import { validate } from './schema.mjs'

@@ -31,7 +31,7 @@
  * answer — the token store is down — nothing is posted.
  */
 import { createRequire } from 'node:module'
-import type { Guard } from '@eve-pdpa-extension/core'
+import type { Guard } from '@mintelligence/eve-pdpa-core'
 import { PdpaConfigError } from './errors.js'
 import { type Language, outboundBlockedReason } from './reason.js'
 import { currentPdpaSessionId } from './session-state.js'
@@ -225,7 +225,7 @@ export function checkAdapter(adapter: object, check: AdapterCheck): void {
   if (unknown.length > 0) {
     throw new PdpaConfigError(
       'ERR_PDPA_EVE_ADAPTER',
-      `withPdpaGuard: this channel posts through events this package cannot mask (${unknown.join(', ')}), so its replies would leave unmasked. Found eve ${eveVersion()}; @eve-pdpa-extension/eve supports eve 1.5 and later 1.x releases with the same events.`,
+      `withPdpaGuard: this channel posts through events this package cannot mask (${unknown.join(', ')}), so its replies would leave unmasked. Found eve ${eveVersion()}; @mintelligence/eve-pdpa supports eve 1.5 and later 1.x releases with the same events.`,
     )
   }
   const fromRecord = handlers.filter((k) => FROM_RECORD.has(k))

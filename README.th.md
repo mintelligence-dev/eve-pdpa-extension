@@ -4,10 +4,12 @@
 
 [![CI](https://github.com/mintelligence-dev/eve-pdpa-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![core](https://img.shields.io/npm/v/@eve-pdpa-extension/core?label=core)](https://www.npmjs.com/package/@eve-pdpa-extension/core)
-[![cli](https://img.shields.io/npm/v/@eve-pdpa-extension/cli?label=cli)](https://www.npmjs.com/package/@eve-pdpa-extension/cli)
-[![eve](https://img.shields.io/npm/v/@eve-pdpa-extension/eve?label=eve)](https://www.npmjs.com/package/@eve-pdpa-extension/eve)
+[![core](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-core?label=core)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
+[![cli](https://img.shields.io/npm/v/@mintelligence/eve-pdpa-cli?label=cli)](https://www.npmjs.com/package/@mintelligence/eve-pdpa-cli)
+[![eve](https://img.shields.io/npm/v/@mintelligence/eve-pdpa?label=eve)](https://www.npmjs.com/package/@mintelligence/eve-pdpa)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+
+> เปลี่ยนชื่อแพ็กเกจแล้ว: ย้ายไป scope `@mintelligence` บน npm — `@eve-pdpa-extension/core` เป็น `@mintelligence/eve-pdpa-core`, `/cli` เป็น `@mintelligence/eve-pdpa-cli` และ `/eve` เป็น `@mintelligence/eve-pdpa` ชื่อเดิม deprecate แล้ว
 
 [English](README.md) · **ภาษาไทย**
 
@@ -20,9 +22,9 @@
 
 **[ลองใช้ในเบราว์เซอร์ →](https://eve-pdpa-extension.vercel.app)** ไลบรารีตัวจริงทำงานอยู่ในหน้าเว็บ ไม่ต้องติดตั้ง และข้อความที่พิมพ์ไม่ถูกส่งออกไปไหน ส่วนขั้นสุดท้าย [คุยกับ agent](https://eve-pdpa-extension.vercel.app/#s11) คุยกับ eve agent ตัวจริงที่ห่อด้วยแพ็กเกจนี้ แล้วแสดงว่าโมเดล tool และลูกค้าแต่ละฝ่ายเห็นอะไร
 
-หรือ deploy eve agent ตัวอย่างขึ้น Vercel ของคุณเอง ปุ่มจะให้กรอก key 2 ตัว แล้วสร้าง Redis สำหรับเก็บ token ให้ ([ค่าแต่ละตัวทำอะไร](examples/pdpa-agent#deploy-to-vercel))
+หรือ deploy eve agent ตัวอย่างขึ้น Vercel ของคุณเอง ปุ่มจะให้กรอก key 2 ตัวและ key ของ AI Gateway แล้วสร้าง Redis สำหรับเก็บ token ให้ ([ค่าแต่ละตัวทำอะไร](examples/pdpa-agent#deploy-to-vercel))
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent&project-name=pdpa-agent&repository-name=pdpa-agent&env=PDPA_HMAC_KEY%2CPDPA_SESSION_KEY&envDescription=Two%20different%20random%20secrets%20of%2032%20bytes%20or%20more%2C%20one%20for%20each%20key.%20Make%20each%20with%3A%20openssl%20rand%20-hex%2032&envLink=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent%23environment-variables&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22upstash%22%2C%22productSlug%22%3A%22upstash-kv%22%2C%22protocol%22%3A%22storage%22%7D%5D)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent&project-name=pdpa-agent&repository-name=pdpa-agent&env=PDPA_HMAC_KEY%2CPDPA_SESSION_KEY%2CAI_GATEWAY_API_KEY&envDescription=Two%20different%20random%20secrets%20of%2032%20bytes%20or%20more%2C%20one%20for%20each%20PDPA%20key.%20Make%20each%20with%3A%20openssl%20rand%20-hex%2032.%20AI_GATEWAY_API_KEY%3A%20Vercel%20%3E%20AI%20Gateway%20%3E%20API%20Keys%2C%20with%20a%20budget.&envLink=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent%23environment-variables&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22upstash%22%2C%22productSlug%22%3A%22upstash-kv%22%2C%22protocol%22%3A%22storage%22%7D%5D)
 
 > **เป็นเครื่องมือทางเทคนิค ไม่ใช่ใบรับรองการปฏิบัติตาม พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล**
 
@@ -30,8 +32,8 @@
 
 | | คืออะไร | ใช้ที่ไหน | ลองใช้ |
 |---|---|---|---|
-| [`packages/core`](packages/core) | ไลบรารีที่แอปเรียกกับทุกข้อความ: ตรวจหา ปิด 6 แบบ token และบันทึก ไม่มี dependency | Node 18.18+, Deno, Bun, Cloudflare Workers, browser | `npm install @eve-pdpa-extension/core` |
-| [`packages/cli`](packages/cli) | ตรวจไฟล์แชทเก่า (JSONL, CSV, LINE OA) และตรวจไฟล์กติกา โดยไม่ต้องเขียนโค้ด | Node 18.18+ | `npx @eve-pdpa-extension/cli scan chats.csv` |
+| [`packages/core`](packages/core) | ไลบรารีที่แอปเรียกกับทุกข้อความ: ตรวจหา ปิด 6 แบบ token และบันทึก ไม่มี dependency | Node 18.18+, Deno, Bun, Cloudflare Workers, browser | `npm install @mintelligence/eve-pdpa-core` |
+| [`packages/cli`](packages/cli) | ตรวจไฟล์แชทเก่า (JSONL, CSV, LINE OA) และตรวจไฟล์กติกา โดยไม่ต้องเขียนโค้ด | Node 18.18+ | `npx @mintelligence/eve-pdpa-cli scan chats.csv` |
 | [`packages/eve`](packages/eve) | ตัวห่อ agent ที่สร้างด้วย [eve](https://eve.dev): ห่อทุก channel, โมเดล, tool และ session | Node 24+, eve 1.5+ | `eve add` (ดู[เริ่มใช้งาน](#เริ่มใช้งาน)) |
 | [`packages/middleware`](packages/middleware) | middleware สำหรับ Express, Hono และ Next.js: ปิดข้อมูลส่วนบุคคลใน body ของ request แชทก่อนถึง handler และตรวจคำตอบแบบ JSON ก่อนส่งออก | Node 18.18+, Deno, Bun, Cloudflare Workers | ยังไม่อยู่บน npm |
 | [`packages/mcp`](packages/mcp) | MCP server ที่มี `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor) หาและปิดข้อมูลส่วนบุคคลก่อนข้อความถูกส่งต่อ | Node 20+ | ยังไม่อยู่บน npm |
@@ -77,27 +79,27 @@ guard เป็นด่านที่คั่นระหว่างลู�
 
 ### ห่อ agent ที่สร้างด้วย eve
 
-ต้องใช้ Node 24 ขึ้นไป และ agent บน eve 1.5 หรือ 1.x ที่ใหม่กว่า (`npx eve@latest init my-agent`) ถ้ายังใช้ eve 0.80.x ให้ใช้ `@eve-pdpa-extension/eve@0.2.0`
+ต้องใช้ Node 24 ขึ้นไป และ agent บน eve 1.5 หรือ 1.x ที่ใหม่กว่า (`npx eve@latest init my-agent`) ถ้ายังใช้ eve 0.80.x ให้ใช้ `@mintelligence/eve-pdpa@0.2.0`
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json --overwrite
 ```
 
 คำสั่งนี้เขียนไฟล์กติกา ห่อ channel และเพิ่ม hook ให้ จากนั้นห่อโมเดลใน `agent/agent.ts` และตั้ง key 2 ตัว ขั้นตอนครบอยู่ใน [README ของ eve](packages/eve/README.th.md#ติดตั้งใน-3-ขั้น) และ [`examples/pdpa-agent`](examples/pdpa-agent) คือ agent ที่ทำตามขั้นตอนนี้จนเสร็จ
 
-หรือ deploy agent ตัวอย่างนั้นขึ้น Vercel ของคุณด้วยปุ่มเดียว ปุ่มจะให้กรอก key 2 ตัว สร้าง Redis สำหรับเก็บ token ให้ และอธิบายตัวแปรแต่ละตัวไว้[ใน README ของตัวอย่าง](examples/pdpa-agent#deploy-to-vercel)
+หรือ deploy agent ตัวอย่างนั้นขึ้น Vercel ของคุณด้วยปุ่มเดียว ปุ่มจะให้กรอก key 2 ตัวและ key ของ AI Gateway สร้าง Redis สำหรับเก็บ token ให้ และอธิบายตัวแปรแต่ละตัวไว้[ใน README ของตัวอย่าง](examples/pdpa-agent#deploy-to-vercel)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent&project-name=pdpa-agent&repository-name=pdpa-agent&env=PDPA_HMAC_KEY%2CPDPA_SESSION_KEY&envDescription=Two%20different%20random%20secrets%20of%2032%20bytes%20or%20more%2C%20one%20for%20each%20key.%20Make%20each%20with%3A%20openssl%20rand%20-hex%2032&envLink=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent%23environment-variables&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22upstash%22%2C%22productSlug%22%3A%22upstash-kv%22%2C%22protocol%22%3A%22storage%22%7D%5D)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent&project-name=pdpa-agent&repository-name=pdpa-agent&env=PDPA_HMAC_KEY%2CPDPA_SESSION_KEY%2CAI_GATEWAY_API_KEY&envDescription=Two%20different%20random%20secrets%20of%2032%20bytes%20or%20more%2C%20one%20for%20each%20PDPA%20key.%20Make%20each%20with%3A%20openssl%20rand%20-hex%2032.%20AI_GATEWAY_API_KEY%3A%20Vercel%20%3E%20AI%20Gateway%20%3E%20API%20Keys%2C%20with%20a%20budget.&envLink=https%3A%2F%2Fgithub.com%2Fmintelligence-dev%2Feve-pdpa-extension%2Ftree%2Fmain%2Fexamples%2Fpdpa-agent%23environment-variables&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22upstash%22%2C%22productSlug%22%3A%22upstash-kv%22%2C%22protocol%22%3A%22storage%22%7D%5D)
 
 ### ใช้ไลบรารีในโค้ดของคุณเอง
 
 ```bash
-npm install @eve-pdpa-extension/core
+npm install @mintelligence/eve-pdpa-core
 ```
 
 ```ts
 import { readFileSync } from 'node:fs'
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 const guard = createGuard({
   policy: parsePolicy(readFileSync('pdpa-policy.json', 'utf8')),
@@ -114,7 +116,7 @@ inbound.text // 'เบอร์ [tok:rfdbkfrtnsmbvpsh] ค่ะ'  ← สิ�
 ### ตรวจไฟล์แชทเก่า
 
 ```bash
-npx @eve-pdpa-extension/cli scan chats.csv
+npx @mintelligence/eve-pdpa-cli scan chats.csv
 ```
 
 รายงานว่าไฟล์มีข้อมูลส่วนบุคคลประเภทไหน อยู่บรรทัดไหน โดยไม่พิมพ์ค่าจริงออกมา ดู [README ของ cli](packages/cli/README.th.md)
@@ -134,8 +136,8 @@ npx @eve-pdpa-extension/cli scan chats.csv
 ยังไม่มีกำหนดเวอร์ชัน ลำดับอาจเปลี่ยนได้
 
 - **ปิดข้อมูลขาออกของ HTTP channel** ใน eve
-- **โหลดกติกาจากไฟล์** (`@eve-pdpa-extension/policy`) อ่าน YAML และตรวจเต็มรูปแบบ ใช้ได้เฉพาะ Node จึงแยกจาก core ที่ไม่มี dependency
-- **ตรวจชื่อด้วยโมเดล NER** (`@eve-pdpa-extension/ner`) แยกจาก core เพราะโมเดลใหญ่หลายร้อย MB ยังไม่ได้เลือกโมเดล ต้องตรวจ license ก่อน
+- **โหลดกติกาจากไฟล์** (`@mintelligence/eve-pdpa-policy`) อ่าน YAML และตรวจเต็มรูปแบบ ใช้ได้เฉพาะ Node จึงแยกจาก core ที่ไม่มี dependency
+- **ตรวจชื่อด้วยโมเดล NER** (`@mintelligence/eve-pdpa-ner`) แยกจาก core เพราะโมเดลใหญ่หลายร้อย MB ยังไม่ได้เลือกโมเดล ต้องตรวจ license ก่อน
 
 ### Release 0.3
 
@@ -158,7 +160,7 @@ core และ cli 0.3.0 มี:
 
 | รายการ | สถานะ | หมายเหตุ |
 |---|---|---|
-| stream ใน eve adapter | ยังไม่เริ่ม | `createStreamGuard` ยังไม่ได้ต่อเข้า `@eve-pdpa-extension/eve` |
+| stream ใน eve adapter | ยังไม่เริ่ม | `createStreamGuard` ยังไม่ได้ต่อเข้า `@mintelligence/eve-pdpa` |
 | ข้อมูลมาตรา 26 อื่น | ยังไม่เริ่ม | การเป็นสมาชิกสหภาพแรงงานและประวัติอาชญากรรม เมื่อประโยคผูกกับคน · **ใช้กฎทำไม่ได้:** ความคิดเห็นทางการเมือง พฤติกรรมทางเพศ ข้อมูลพันธุกรรม · **ไม่ใช่ข้อความ:** ข้อมูลชีวภาพจริง (ลายนิ้วมือ ใบหน้า เสียง) |
 | Thai NER (ไม่บังคับ) | **ติดอยู่** | ต้องยืนยัน license ของโมเดลฐาน และต้องลองกับแชท LINE OA จริงให้เห็นว่าคุ้ม · วัดวันนี้ปิดชื่อในแชทสังเคราะห์ได้ราว 40% · ไม่อยู่ใน `core` ไม่อยู่ในเบราว์เซอร์ |
 | middleware และ mcp บน npm | ยังไม่ปล่อย | อยู่ใน repository นี้และมีเทสต์แล้ว |
@@ -166,12 +168,12 @@ core และ cli 0.3.0 มี:
 ## โครงสร้าง repository
 
 ```
-packages/core/            @eve-pdpa-extension/core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 230 KB
-packages/cli/             @eve-pdpa-extension/cli    Node เท่านั้น
-packages/eve/             @eve-pdpa-extension/eve    ตัวห่อ eve: channel · tool · model · ขาออก · hook
-packages/http/            @eve-pdpa-extension/http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
-packages/middleware/      @eve-pdpa-extension/middleware   Express · Hono · Next.js · ยังไม่อยู่บน npm
-packages/mcp/             @eve-pdpa-extension/mcp    MCP server · pdpa_scan · pdpa_redact · stdio · ยังไม่อยู่บน npm
+packages/core/            @mintelligence/eve-pdpa-core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 230 KB
+packages/cli/             @mintelligence/eve-pdpa-cli    Node เท่านั้น
+packages/eve/             @mintelligence/eve-pdpa    ตัวห่อ eve: channel · tool · model · ขาออก · hook
+packages/http/            @mintelligence/eve-pdpa-http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
+packages/middleware/      @mintelligence/eve-pdpa-middleware   Express · Hono · Next.js · ยังไม่อยู่บน npm
+packages/mcp/             @mintelligence/eve-pdpa-mcp    MCP server · pdpa_scan · pdpa_redact · stdio · ยังไม่อยู่บน npm
 examples/demo/            หน้า live demo · Next.js + Mintel UI · มี eve agent ใน agent/ · อยู่บน Vercel
 examples/pdpa-agent/      eve agent ตัวอย่างที่ติดตั้งแพ็กเกจจาก npm · มีปุ่ม Deploy to Vercel
 examples/pdpa-policy.json ไฟล์ policy ตัวอย่าง

@@ -20,8 +20,8 @@ import { join, relative, resolve } from 'node:path'
 const ROOT = resolve(import.meta.dirname, '../..')
 const PACKAGES = {
   core: { imports: [], fetch: false },
-  http: { imports: ['@eve-pdpa-extension/core'], fetch: true },
-  middleware: { imports: ['@eve-pdpa-extension/core'], fetch: false },
+  http: { imports: ['@mintelligence/eve-pdpa-core'], fetch: true },
+  middleware: { imports: ['@mintelligence/eve-pdpa-core'], fetch: false },
 }
 const PKG = process.argv[2] ?? 'core'
 const allowed = PACKAGES[PKG]

@@ -1,8 +1,8 @@
-# @eve-pdpa-extension/eve
+# @mintelligence/eve-pdpa
 
 > Mask Thai personal data in an [eve](https://eve.dev) agent before it reaches the model, gets recorded, or goes back to the customer.
 
-[![npm](https://img.shields.io/npm/v/@eve-pdpa-extension/eve)](https://www.npmjs.com/package/@eve-pdpa-extension/eve)
+[![npm](https://img.shields.io/npm/v/@mintelligence/eve-pdpa)](https://www.npmjs.com/package/@mintelligence/eve-pdpa)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/mintelligence-dev/eve-pdpa-extension/blob/main/LICENSE)
 [![Node](https://img.shields.io/badge/Node-24%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![eve](https://img.shields.io/badge/eve-1.5-black)](https://eve.dev)
@@ -28,7 +28,7 @@ Reply the customer sees   ส่ง OTP ไปที่ xxx-xxx-7777 แล้�
 2. **Gives the real value only to the tools you allow**, so an OTP tool can send to the real number while the model only ever sees `[tok:…]`.
 3. **Installs in 3 steps** with `eve add`. See [Install in 3 steps](#install-in-3-steps).
 4. **Checks your project:** `eve-pdpa-check` says by name which channel, model or hook you forgot to wrap.
-5. **Audits without real values:** detection comes from [`@eve-pdpa-extension/core`](../core) (Thai national ID, phone number, email, bank account, credit card, LINE user ID, license plate, date of birth and passport number), and audit events **never contain the real value**.
+5. **Audits without real values:** detection comes from [`@mintelligence/eve-pdpa-core`](../core) (Thai national ID, phone number, email, bank account, credit card, LINE user ID, license plate, date of birth and passport number), and audit events **never contain the real value**.
 
 Node 24+, tested with eve **1.5.0**. From 0.3.0 the package supports eve 1.5 and later 1.x releases (peer dependency `>=1.5.0 <2.0.0`); for eve 0.80.x, stay on 0.2.0.
 
@@ -78,7 +78,7 @@ From an agent made with `eve init`: add the item, edit `agent/agent.ts`, set two
 
 <!-- pdpa-install -->
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json --overwrite
 # Then fill in the two keys eve add put in .env.local, one `openssl rand -hex 32` each:
 # PDPA_HMAC_KEY=...
 # PDPA_SESSION_KEY=...
@@ -97,7 +97,7 @@ export default defineAgent({
 ```
 <!-- /pdpa-install -->
 
-**1. `eve add` writes four files** and adds `@eve-pdpa-extension/eve` to `package.json`:
+**1. `eve add` writes four files** and adds `@mintelligence/eve-pdpa` to `package.json`:
 
 | File | What it is |
 |---|---|
@@ -117,7 +117,7 @@ npx eve-pdpa-check                # channels, model, hook, eve version
 npx eve-pdpa-check --production   # also both keys and a shared token store
 ```
 
-If jsDelivr is down, the same file is at `https://unpkg.com/@eve-pdpa-extension/eve@0.4.0/r/pdpa.json`.
+If jsDelivr is down, the same file is at `https://unpkg.com/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json`.
 
 ### Deploy on Vercel
 
@@ -172,7 +172,7 @@ This file is the one place that decides what happens to each kind of data. Every
 
 ```ts
 // agent/lib/guard.ts
-import { createGuard, createMemoryTokenStore, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, createMemoryTokenStore, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 export const policy = definePolicy({
   entitySet: '0.1',
@@ -210,7 +210,7 @@ export const pdpa = { guard, sessionKey: process.env.PDPA_SESSION_KEY ?? '' }
 
 ```ts
 // agent/channels/slack.ts
-import { withPdpaGuard } from '@eve-pdpa-extension/eve/guard'
+import { withPdpaGuard } from '@mintelligence/eve-pdpa/guard'
 import { slackChannel } from 'eve/channels/slack'
 import { pdpa } from '../lib/guard.js'
 
@@ -226,7 +226,7 @@ Wrap every file in `agent/channels/`, whichever channel it is: Slack, Telegram, 
 
 ```ts
 // agent/hooks/pdpa.ts
-import { pdpaHook } from '@eve-pdpa-extension/eve/guard'
+import { pdpaHook } from '@mintelligence/eve-pdpa/guard'
 import { pdpa } from '../lib/guard.js'
 
 export default pdpaHook(pdpa)
@@ -240,7 +240,7 @@ A tool that needs real values from the chat: wrap it with `withTokenResolution`.
 
 ```ts
 // agent/tools/otp_send.ts
-import { withTokenResolution } from '@eve-pdpa-extension/eve/guard'
+import { withTokenResolution } from '@mintelligence/eve-pdpa/guard'
 import { defineTool } from 'eve/tools'
 import { pdpa } from '../lib/guard.js'
 
@@ -261,7 +261,7 @@ A tool that fetches personal data from elsewhere, such as a CRM or a database: w
 
 ```ts
 // agent/tools/crm_lookup.ts
-import { withOutputGuard } from '@eve-pdpa-extension/eve/guard'
+import { withOutputGuard } from '@mintelligence/eve-pdpa/guard'
 import { defineTool } from 'eve/tools'
 import { pdpa } from '../lib/guard.js'
 
@@ -284,7 +284,7 @@ Both are needed because eve keeps and streams a tool's result as it is; `guardMo
 
 ```ts
 // agent/agent.ts
-import { guardModel } from '@eve-pdpa-extension/eve/guard'
+import { guardModel } from '@mintelligence/eve-pdpa/guard'
 import { defineAgent } from 'eve'
 import { pdpa } from './lib/guard.js'
 
@@ -304,7 +304,7 @@ The last check before data leaves your system: it masks whatever the earlier ste
 ### `createPdpa(options)`
 
 ```ts
-import { createPdpa } from '@eve-pdpa-extension/eve/guard'
+import { createPdpa } from '@mintelligence/eve-pdpa/guard'
 ```
 
 | Option | Default |

@@ -1,6 +1,6 @@
-# @eve-pdpa-extension/mcp
+# @mintelligence/eve-pdpa-mcp
 
-An MCP server with two tools, `pdpa_scan` and `pdpa_redact`, so an AI agent — Claude Code, Claude Desktop, Cursor or any other MCP client — can find and hide Thai personal data before text leaves it. Built on [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core): everything runs on your machine, and nothing is sent anywhere.
+An MCP server with two tools, `pdpa_scan` and `pdpa_redact`, so an AI agent — Claude Code, Claude Desktop, Cursor or any other MCP client — can find and hide Thai personal data before text leaves it. Built on [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core): everything runs on your machine, and nothing is sent anywhere.
 
 [ภาษาไทย](./README.th.md)
 
@@ -24,7 +24,7 @@ Needs Node 20 or later. The client starts the server itself; you only tell it ho
 **Claude Code**
 
 ```bash
-claude mcp add pdpa -- npx -y @eve-pdpa-extension/mcp
+claude mcp add pdpa -- npx -y @mintelligence/eve-pdpa-mcp
 ```
 
 **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor/mcp.json`)
@@ -34,7 +34,7 @@ claude mcp add pdpa -- npx -y @eve-pdpa-extension/mcp
   "mcpServers": {
     "pdpa": {
       "command": "npx",
-      "args": ["-y", "@eve-pdpa-extension/mcp", "--policy", "/path/to/pdpa-policy.json"]
+      "args": ["-y", "@mintelligence/eve-pdpa-mcp", "--policy", "/path/to/pdpa-policy.json"]
     }
   }
 }
@@ -99,8 +99,8 @@ Audit events never hold a value: they record the type, the position and the acti
 The server is exported, not yet connected, for a host that runs its own transport:
 
 ```ts
-import { createGuard } from '@eve-pdpa-extension/core'
-import { createPdpaServer, defaultPolicy } from '@eve-pdpa-extension/mcp'
+import { createGuard } from '@mintelligence/eve-pdpa-core'
+import { createPdpaServer, defaultPolicy } from '@mintelligence/eve-pdpa-mcp'
 
 const server = createPdpaServer({ guard: createGuard({ policy: defaultPolicy(), onAudit: log }) })
 await server.connect(transport)
@@ -111,4 +111,4 @@ await server.connect(transport)
 - **stdio only** · no HTTP transport yet
 - **No `tokenise`** · see Policy
 - **Error messages are generic** · if the text cannot be checked, the tool answers `pdpa: the text could not be checked` and nothing more, so no part of the text can travel in an error
-- **The agent decides when to call it** · the tools protect what they are given; they do not watch what an agent sends elsewhere. To protect every message an eve agent handles, use [`@eve-pdpa-extension/eve`](../eve/README.md)
+- **The agent decides when to call it** · the tools protect what they are given; they do not watch what an agent sends elsewhere. To protect every message an eve agent handles, use [`@mintelligence/eve-pdpa`](../eve/README.md)

@@ -17,7 +17,7 @@
  * to, creates the session first and sends the masked message as its first
  * follow-up.
  */
-import type { CompiledPolicy } from '@eve-pdpa-extension/core'
+import type { CompiledPolicy } from '@mintelligence/eve-pdpa-core'
 import type { UserContent } from 'ai'
 import type { ChannelReceiveContext, RouteDefinition, RouteHandlerArgs } from 'eve/channels'
 import {
@@ -329,7 +329,7 @@ async function maskBody(
   if (out.tokenised && !http.allowRawTokens) {
     if (!warnedTokens) {
       warnedTokens = true
-      console.error(`[@eve-pdpa-extension/eve] ${TOKENS_IN_OUTPUT}`)
+      console.error(`[@mintelligence/eve-pdpa] ${TOKENS_IN_OUTPUT}`)
     }
     return {
       response: answer(500, {

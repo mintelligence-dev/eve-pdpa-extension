@@ -1,6 +1,6 @@
-# @eve-pdpa-extension/mcp
+# @mintelligence/eve-pdpa-mcp
 
-MCP server ที่มี tool 2 ตัว คือ `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor หรือ client MCP ตัวอื่น) หาและปิดข้อมูลส่วนบุคคลไทยก่อนข้อความจะถูกส่งต่อ ใช้ [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core) อยู่ข้างใน ทำงานในเครื่องคุณทั้งหมด ไม่ส่งอะไรออกไปไหน
+MCP server ที่มี tool 2 ตัว คือ `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor หรือ client MCP ตัวอื่น) หาและปิดข้อมูลส่วนบุคคลไทยก่อนข้อความจะถูกส่งต่อ ใช้ [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core) อยู่ข้างใน ทำงานในเครื่องคุณทั้งหมด ไม่ส่งอะไรออกไปไหน
 
 [English](./README.md)
 
@@ -24,7 +24,7 @@ MCP server ที่มี tool 2 ตัว คือ `pdpa_scan` และ `pdp
 **Claude Code**
 
 ```bash
-claude mcp add pdpa -- npx -y @eve-pdpa-extension/mcp
+claude mcp add pdpa -- npx -y @mintelligence/eve-pdpa-mcp
 ```
 
 **Claude Desktop** (`claude_desktop_config.json`) หรือ **Cursor** (`.cursor/mcp.json`)
@@ -34,7 +34,7 @@ claude mcp add pdpa -- npx -y @eve-pdpa-extension/mcp
   "mcpServers": {
     "pdpa": {
       "command": "npx",
-      "args": ["-y", "@eve-pdpa-extension/mcp", "--policy", "/path/to/pdpa-policy.json"]
+      "args": ["-y", "@mintelligence/eve-pdpa-mcp", "--policy", "/path/to/pdpa-policy.json"]
     }
   }
 }
@@ -99,8 +99,8 @@ audit ไม่มีค่าจริง บันทึกแค่ประ�
 server ถูก export ออกมาแบบยังไม่เชื่อมต่อ สำหรับโปรแกรมที่มี transport ของตัวเอง
 
 ```ts
-import { createGuard } from '@eve-pdpa-extension/core'
-import { createPdpaServer, defaultPolicy } from '@eve-pdpa-extension/mcp'
+import { createGuard } from '@mintelligence/eve-pdpa-core'
+import { createPdpaServer, defaultPolicy } from '@mintelligence/eve-pdpa-mcp'
 
 const server = createPdpaServer({ guard: createGuard({ policy: defaultPolicy(), onAudit: log }) })
 await server.connect(transport)
@@ -111,4 +111,4 @@ await server.connect(transport)
 - **stdio อย่างเดียว** · ยังไม่มีแบบ HTTP
 - **ไม่รองรับ `tokenise`** · ดูหัวข้อ policy
 - **ข้อความ error เป็นแบบทั่วไป** · ถ้าตรวจข้อความไม่ได้ tool ตอบแค่ `pdpa: the text could not be checked` เพื่อไม่ให้ส่วนไหนของข้อความหลุดไปกับ error
-- **agent เป็นคนเลือกว่าจะเรียกเมื่อไร** · tool ปิดเฉพาะข้อความที่ส่งมาให้ ไม่ได้คอยดูว่า agent ส่งอะไรไปที่อื่น · ถ้าอยากปิดทุกข้อความที่ eve agent จัดการ ใช้ [`@eve-pdpa-extension/eve`](../eve/README.th.md)
+- **agent เป็นคนเลือกว่าจะเรียกเมื่อไร** · tool ปิดเฉพาะข้อความที่ส่งมาให้ ไม่ได้คอยดูว่า agent ส่งอะไรไปที่อื่น · ถ้าอยากปิดทุกข้อความที่ eve agent จัดการ ใช้ [`@mintelligence/eve-pdpa`](../eve/README.th.md)

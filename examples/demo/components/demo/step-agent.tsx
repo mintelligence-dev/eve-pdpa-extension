@@ -205,8 +205,8 @@ export function StepAgent() {
     <Step
       eyebrow={t({ en: 'eve agent · the real thing', th: 'eve agent · ของจริง' })}
       title={t({
-        en: 'Talk to an agent wrapped in @eve-pdpa-extension/eve',
-        th: 'คุยกับ agent ที่ห่อด้วย @eve-pdpa-extension/eve',
+        en: 'Talk to an agent wrapped in @mintelligence/eve-pdpa',
+        th: 'คุยกับ agent ที่ห่อด้วย @mintelligence/eve-pdpa',
       })}
       lede={t({
         en: 'This step sends your message to an eve agent on the server, which talks to a real model, and shows what each layer sees',

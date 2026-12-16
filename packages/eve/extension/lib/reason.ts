@@ -1,4 +1,4 @@
-import type { EntityType } from '@eve-pdpa-extension/core'
+import type { EntityType } from '@mintelligence/eve-pdpa-core'
 
 // What the person who sent the message is told. Kinds of data only, never a
 // value: the reason travels into errors, logs and chat replies.

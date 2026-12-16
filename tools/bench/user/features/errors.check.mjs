@@ -8,7 +8,7 @@ import {
   definePolicy,
   PdpaError,
   parsePolicy,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import { check, expectCode, expectCodeAsync, makeGuard } from '../lib/kit.mjs'
 
 const tokenise = definePolicy({

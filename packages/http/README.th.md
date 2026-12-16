@@ -1,4 +1,4 @@
-# @eve-pdpa-extension/http
+# @mintelligence/eve-pdpa-http
 
 gateway ที่ตั้งคั่นระหว่างแอปแชทกับระบบที่ตอบ (AI model หรือ helpdesk) และปิดข้อมูลส่วนบุคคลไทย**ทั้งสองขา**: ในข้อความของลูกค้าก่อนระบบที่ตอบจะได้อ่าน และในคำตอบก่อนถึงลูกค้า
 
@@ -8,7 +8,7 @@ gateway ที่ตั้งคั่นระหว่างแอปแชท
 - บอทแต่ละตัวได้ **ชุดกฎที่มีชื่อ** · request เลือกได้แค่จากชุดกฎที่คุณรีวิวแล้ว เขียนกฎเองไม่ได้
 - `tokenise` เป็นตัวเลือก: ค่าที่ระบบที่ตอบต้องใช้ เช่นเบอร์สำหรับส่ง OTP แลกกลับได้ที่ `/resolve` เฉพาะ purpose ที่อนุญาต และทุกครั้งถูกบันทึก audit
 - ใช้แค่มาตรฐานเว็บ (`Request` · `Response` · `fetch` · `crypto.subtle`) · Vercel (Node และ Edge) · Next.js · Hono · Deno · Bun · Cloudflare Workers · Node 20+
-- การตรวจและการปิดข้อมูลมาจาก [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core)
+- การตรวจและการปิดข้อมูลมาจาก [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core)
 
 > **เป็นเครื่องมือทางเทคนิค ไม่ใช่ใบรับรองการปฏิบัติตาม พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล**
 
@@ -35,8 +35,8 @@ gateway ที่ตั้งคั่นระหว่างแอปแชท
 ## เริ่มใช้
 
 ```ts
-import { parsePolicy } from '@eve-pdpa-extension/core'
-import { createUpstashTokenStore, createGateway } from '@eve-pdpa-extension/http'
+import { parsePolicy } from '@mintelligence/eve-pdpa-core'
+import { createUpstashTokenStore, createGateway } from '@mintelligence/eve-pdpa-http'
 
 const gateway = createGateway({
   policies: {
@@ -67,7 +67,7 @@ export function POST(request: Request) {
 ## ส่งข้อความเข้า
 
 ```ts
-import { signRequest } from '@eve-pdpa-extension/http'
+import { signRequest } from '@mintelligence/eve-pdpa-http'
 
 const body = JSON.stringify({
   policy: 'otp',
@@ -99,7 +99,7 @@ await fetch(GATEWAY_URL + '/inbound', {
 ฝั่งที่รับได้แบบนี้ เซ็นด้วย secret เดียวกัน: `{ "policy": "otp", "sessionId": "conv_8f2a", "ref": "msg_10293", "text": "เบอร์ [tok:…] ค่ะ", "replyTo": "https://chat.example.com/reply" }` · ส่งคำตอบไปที่ `/outbound` ด้วย `policy` `sessionId` และ `replyTo` เดิม เซ็นเป็น `outbound` · ตรวจของที่ได้รับด้วย `verifyRequest`:
 
 ```ts
-import { verifyRequest } from '@eve-pdpa-extension/http'
+import { verifyRequest } from '@mintelligence/eve-pdpa-http'
 
 const body = await request.text()
 if (!(await verifyRequest(PDPA_SECRET, 'forward', request.headers, body))) return new Response(null, { status: 401 })
@@ -212,7 +212,7 @@ Vercel เก็บ log ของ function 1 ชั่วโมง (Hobby) ห�
 
 ## ข้อจำกัด
 
-- ข้อจำกัดของตัวตรวจใน core ใช้กับที่นี่ทั้งหมด · ดู [Known limitations](https://www.npmjs.com/package/@eve-pdpa-extension/core#known-limitations)
+- ข้อจำกัดของตัวตรวจใน core ใช้กับที่นี่ทั้งหมด · ดู [Known limitations](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core#known-limitations)
 - รูปแบบ JSON แบบเดียว · ยังไม่มี adapter ที่รับ webhook ของ LINE หรือ Slack ตรง ๆ
 - ข้อความอย่างเดียว · ไฟล์แนบไม่อยู่ในรูปแบบ
 

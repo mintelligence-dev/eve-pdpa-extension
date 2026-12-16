@@ -1,4 +1,4 @@
-import type { Boundary, EntityType } from '@eve-pdpa-extension/core'
+import type { Boundary, EntityType } from '@mintelligence/eve-pdpa-core'
 import { checkFields } from './fields.js'
 import { type AdapterOptions, blockedBody, blockedStatus, mayBeJson, namesJson } from './options.js'
 import { protectBody } from './protect.js'

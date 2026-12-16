@@ -49,7 +49,7 @@ const tarballs = packAll()
 const app = mkdtempSync(join(tmpdir(), 'pdpa-readme-'))
 const modules = join(app, 'node_modules')
 for (const [name, tarball] of Object.entries(tarballs)) {
-  const dir = join(modules, '@eve-pdpa-extension', name)
+  const dir = join(modules, '@mintelligence', name === 'eve' ? 'eve-pdpa' : `eve-pdpa-${name}`)
   mkdirSync(dir, { recursive: true })
   execFileSync('tar', ['-xzf', tarball, '-C', dir, '--strip-components=1'])
 }
@@ -86,9 +86,9 @@ function typecheck(file) {
 
 const ajv = new Ajv2020({ strict: false, validateFormats: false })
 const policySchema = JSON.parse(
-  readFileSync(join(modules, '@eve-pdpa-extension/core/schema/policy.schema.json'), 'utf8'),
+  readFileSync(join(modules, '@mintelligence/eve-pdpa-core/schema/policy.schema.json'), 'utf8'),
 )
-const { parsePolicy } = await import(join(modules, '@eve-pdpa-extension/core/dist/index.js'))
+const { parsePolicy } = await import(join(modules, '@mintelligence/eve-pdpa-core/dist/index.js'))
 
 /** `inbound.text   // 'value'` → an assertion. Token ids are random: matched by shape. */
 function withAssertions(code) {
@@ -167,7 +167,7 @@ for (const readme of ['packages/core/README.md', 'packages/core/README.th.md']) 
     join(app, 'redis.ts'),
     [
       ...imports,
-      "import { definePolicy } from '@eve-pdpa-extension/core'",
+      "import { definePolicy } from '@mintelligence/eve-pdpa-core'",
       "const policy = definePolicy({ entitySet: '0.1', entities: {} })",
       'const onAudit = () => {}',
       "const text = ''",
@@ -205,7 +205,7 @@ writeFileSync(
   ].join('\r\n'),
 )
 
-const CLI = join(modules, '@eve-pdpa-extension/cli/dist/index.js')
+const CLI = join(modules, '@mintelligence/eve-pdpa-cli/dist/index.js')
 const lines = (s) => s.split('\n').filter((l) => l.trim() !== '')
 
 function cli(node, args) {
@@ -273,10 +273,10 @@ for (const name of ['eve', 'ai']) {
   symlinkSync(realpathSync(join(eveModules, name)), join(modules, name))
 }
 const eveItem = JSON.parse(
-  readFileSync(join(modules, '@eve-pdpa-extension/eve/r/pdpa.json'), 'utf8'),
+  readFileSync(join(modules, '@mintelligence/eve-pdpa/r/pdpa.json'), 'utf8'),
 )
 const eveVersion = JSON.parse(
-  readFileSync(join(modules, '@eve-pdpa-extension/eve/package.json'), 'utf8'),
+  readFileSync(join(modules, '@mintelligence/eve-pdpa/package.json'), 'utf8'),
 ).version
 
 function eveProject(name, files) {
@@ -324,7 +324,7 @@ for (const [lang, readme, install, byHand, reference] of [
   installs[readme] = { adds, agent }
   ok(`${readme}: the block has eve add and agent/agent.ts`, adds.length > 0 && agent !== '')
   // An RC is packed as 0.1.1-rc.N while the README names the release, 0.1.1.
-  const named = adds.map((l) => /@eve-pdpa-extension\/eve@([^/\s]+)\/r\/pdpa\.json/.exec(l)?.[1])
+  const named = adds.map((l) => /@mintelligence\/eve-pdpa@([^/\s]+)\/r\/pdpa\.json/.exec(l)?.[1])
   ok(
     `${readme}: eve add names this version`,
     named.length > 0 && named.every((v) => v === eveVersion.replace(/-.*$/, '')),

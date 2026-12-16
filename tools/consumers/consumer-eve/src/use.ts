@@ -1,8 +1,8 @@
 // What an agent project writes, resolved the strict way (node16) against the
 // built package: the mount factory at the package root, the helpers at ./guard.
 // A wrong exports map or a declaration that does not line up fails here.
-import { createGuard, createMemoryTokenStore, definePolicy } from '@eve-pdpa-extension/core'
-import pdpa from '@eve-pdpa-extension/eve'
+
+import pdpa from '@mintelligence/eve-pdpa'
 import {
   type BlockInfo,
   derivePdpaSessionId,
@@ -14,7 +14,8 @@ import {
   pdpaHook,
   withPdpaGuard,
   withTokenResolution,
-} from '@eve-pdpa-extension/eve/guard'
+} from '@mintelligence/eve-pdpa/guard'
+import { createGuard, createMemoryTokenStore, definePolicy } from '@mintelligence/eve-pdpa-core'
 import type { LanguageModel } from 'ai'
 import { defineAgent } from 'eve'
 import { type Channel, defineChannel, POST } from 'eve/channels'

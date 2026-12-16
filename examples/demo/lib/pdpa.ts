@@ -1,4 +1,4 @@
-// What the demo needs on top of @eve-pdpa-extension/core: labels for each data
+// What the demo needs on top of @mintelligence/eve-pdpa-core: labels for each data
 // type, the guard set-up every step uses, and a way to line the guard's output
 // up with the original text so each replacement can be marked.
 import {
@@ -11,10 +11,10 @@ import {
   type EntityType,
   type GuardOptions,
   type ProcessResult,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import type { Lang, Tx } from './i18n'
 
-export * as P from '@eve-pdpa-extension/core'
+export * as P from '@mintelligence/eve-pdpa-core'
 
 /** For hash: a sample key, public on purpose. Never use it outside the demo. */
 export const DEMO_KEY = 'a3f1c9e07b2d4f6a8c1e3b5d7f9a0c2e4b6d8f1a3c5e7b9d0f2a4c6e8b1d3f5a'

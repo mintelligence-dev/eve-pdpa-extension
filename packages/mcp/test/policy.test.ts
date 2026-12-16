@@ -1,4 +1,4 @@
-import { definePolicy, ENTITY_TYPES } from '@eve-pdpa-extension/core'
+import { definePolicy, ENTITY_TYPES } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import { defaultPolicy, policyProblem } from '../src/policy.js'
 

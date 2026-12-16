@@ -3,7 +3,7 @@
 //
 //   tools/bench/user/run examples/readme-quickstart.mjs
 import { readFileSync } from 'node:fs'
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-core'
 
 const events = []
 const guard = createGuard({

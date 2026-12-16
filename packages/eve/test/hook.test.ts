@@ -1,4 +1,4 @@
-import { definePolicy } from '@eve-pdpa-extension/core'
+import { definePolicy } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it, vi } from 'vitest'
 
 // Session state outside eve: one slot per name, reset by each test. Inside eve

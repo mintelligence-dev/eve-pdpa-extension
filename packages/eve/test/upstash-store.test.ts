@@ -3,7 +3,7 @@
 // behaviour, and what createPdpa does with it — its prefix, and a store that
 // is down.
 import { readFileSync } from 'node:fs'
-import type { TokenRecord } from '@eve-pdpa-extension/core'
+import type { TokenRecord } from '@mintelligence/eve-pdpa-core'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 const slots = new Map<string, unknown>()

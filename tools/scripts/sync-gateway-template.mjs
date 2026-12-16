@@ -67,9 +67,9 @@ if (dirty !== '' && !allowDirty) {
 
 run('pnpm', [
   '--filter',
-  '@eve-pdpa-extension/core',
+  '@mintelligence/eve-pdpa-core',
   '--filter',
-  '@eve-pdpa-extension/http',
+  '@mintelligence/eve-pdpa-http',
   'build',
 ])
 
@@ -88,8 +88,8 @@ try {
     // Nothing runs on install: the files are built already.
     delete pkg.scripts
     delete pkg.devDependencies
-    if (pkg.dependencies?.['@eve-pdpa-extension/core'] !== undefined) {
-      pkg.dependencies['@eve-pdpa-extension/core'] = 'file:../core'
+    if (pkg.dependencies?.['@mintelligence/eve-pdpa-core'] !== undefined) {
+      pkg.dependencies['@mintelligence/eve-pdpa-core'] = 'file:../core'
     }
     writeFileSync(join(out, 'package/package.json'), `${JSON.stringify(pkg, null, 2)}\n`)
     cpSync(join(out, 'package'), join(vendor, name), { recursive: true })

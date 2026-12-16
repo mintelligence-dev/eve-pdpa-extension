@@ -25,7 +25,7 @@ import {
   normalise,
   type ProcessResult,
   type TokenStore,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import { type AllowedPrefix, checkDestination, describe, parseAllowed } from './destination.js'
 import { PdpaHttpError } from './errors.js'
 import {

@@ -1,4 +1,4 @@
-import { PdpaBlockedError } from '@eve-pdpa-extension/eve/guard'
+import { PdpaBlockedError } from '@mintelligence/eve-pdpa/guard'
 import { defineChannel, POST } from 'eve/channels'
 import { count, put, take } from '../lib/demo-store.js'
 import { pdpa } from '../lib/pdpa.js'

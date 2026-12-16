@@ -3,7 +3,7 @@ import {
   createGuard,
   definePolicy,
   type PolicyInput,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 
 /** A guard and the audit events it wrote. Synthetic values only in these tests. */
 export function build(entities: PolicyInput['entities'] = {}) {

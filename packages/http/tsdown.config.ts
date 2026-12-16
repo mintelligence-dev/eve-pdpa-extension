@@ -13,6 +13,6 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   failOnWarn: true,
-  deps: { neverBundle: ['@eve-pdpa-extension/core'] },
+  deps: { neverBundle: ['@mintelligence/eve-pdpa-core'] },
   outExtensions: () => ({ js: '.js', dts: '.d.ts' }),
 })

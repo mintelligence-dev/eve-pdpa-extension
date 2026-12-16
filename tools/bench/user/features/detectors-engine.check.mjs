@@ -15,7 +15,7 @@ import {
   normalise,
   phoneDetector,
   thaiNationalIdDetector,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 import { allRules, check, makeGuard } from '../lib/kit.mjs'
 
 const ctx = { sessionId: 's', boundary: 'inbound' }

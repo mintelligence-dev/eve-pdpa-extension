@@ -1,5 +1,5 @@
 {
-  "name": "@eve-pdpa-extension/middleware",
+  "name": "@mintelligence/eve-pdpa-middleware",
   "version": "0.0.0",
   "private": true,
   "description": "Express, Hono and Next.js middleware that protects Thai personal data in chat request bodies before your handler, and in JSON replies on the way out.",
@@ -55,7 +55,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@eve-pdpa-extension/core": "workspace:^"
+    "@mintelligence/eve-pdpa-core": "workspace:^"
   },
   "scripts": {
     "prepack": "node ../../tools/scripts/copy-legal.mjs",

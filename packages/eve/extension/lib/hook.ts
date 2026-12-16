@@ -1,4 +1,4 @@
-import type { Guard } from '@eve-pdpa-extension/core'
+import type { Guard } from '@mintelligence/eve-pdpa-core'
 import type { UserContent } from 'ai'
 import { defineHook, type HookDefinition } from 'eve/hooks'
 import { checkFiles, checkGuard, type EveGuardOptions, scanDelivery } from './content.js'
@@ -159,7 +159,7 @@ export function pdpaHook(
           } else if (!warned.has(info.channel)) {
             warned.add(info.channel)
             console.warn(
-              `[@eve-pdpa-extension/eve] a message from channel "${info.channel}" reached eve with personal data in it (${info.entities.join(', ')}). ` +
+              `[@mintelligence/eve-pdpa] a message from channel "${info.channel}" reached eve with personal data in it (${info.entities.join(', ')}). ` +
                 `Wrap agent/channels/${info.channel}.ts with withPdpaGuard.`,
             )
           }

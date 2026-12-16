@@ -1,6 +1,6 @@
-# @eve-pdpa-extension/middleware
+# @mintelligence/eve-pdpa-middleware
 
-middleware สำหรับ Express, Hono และ Next.js ที่ปิดข้อมูลส่วนบุคคลไทยใน body ของ request แชท ก่อนถึง handler ของคุณ และตรวจคำตอบแบบ JSON ก่อนส่งออก ใช้ [`@eve-pdpa-extension/core`](https://www.npmjs.com/package/@eve-pdpa-extension/core) อยู่ข้างใน guard และ policy ของคุณเป็นตัวตัดสินว่าจะปิดอะไร ปิดแบบไหน
+middleware สำหรับ Express, Hono และ Next.js ที่ปิดข้อมูลส่วนบุคคลไทยใน body ของ request แชท ก่อนถึง handler ของคุณ และตรวจคำตอบแบบ JSON ก่อนส่งออก ใช้ [`@mintelligence/eve-pdpa-core`](https://www.npmjs.com/package/@mintelligence/eve-pdpa-core) อยู่ข้างใน guard และ policy ของคุณเป็นตัวตัดสินว่าจะปิดอะไร ปิดแบบไหน
 
 [English](./README.md)
 
@@ -18,7 +18,7 @@ middleware สำหรับ Express, Hono และ Next.js ที่ปิด
 ## วิธีใช้
 
 ```bash
-npm install @eve-pdpa-extension/middleware
+npm install @mintelligence/eve-pdpa-middleware
 ```
 
 ติดตั้งตัวเดียวพอ `createGuard` `definePolicy` `parsePolicy` และ `PdpaError` มากับ package นี้ (จาก core ที่ติดตั้งตามมา) ให้ import จากที่นี่แทน core แอปกับ middleware จะได้ใช้ core ชุดเดียวกัน
@@ -26,18 +26,18 @@ npm install @eve-pdpa-extension/middleware
 ยังต้องสร้าง guard เอง เพราะ policy เป็นของคุณ middleware แค่ต่อ guard เข้ากับ server
 
 ```ts
-import { createGuard, parsePolicy } from '@eve-pdpa-extension/middleware'
+import { createGuard, parsePolicy } from '@mintelligence/eve-pdpa-middleware'
 const guard = createGuard({ policy: parsePolicy(policyJson), onAudit: (e) => log(e) })
 ```
 
-ถ้าต้องใช้อย่างอื่นของ core เช่น token store หรือ `guard.resolve` ให้ติดตั้ง `@eve-pdpa-extension/core` เพิ่ม เวอร์ชันเดียวกับที่ package นี้ใช้ · type ของ core ก็มากับ package นี้ด้วย: `Guard` `GuardOptions` `PolicyInput` `EntityType` `AuditRecord`
+ถ้าต้องใช้อย่างอื่นของ core เช่น token store หรือ `guard.resolve` ให้ติดตั้ง `@mintelligence/eve-pdpa-core` เพิ่ม เวอร์ชันเดียวกับที่ package นี้ใช้ · type ของ core ก็มากับ package นี้ด้วย: `Guard` `GuardOptions` `PolicyInput` `EntityType` `AuditRecord`
 
 ต้องใช้ Node 18.18 ขึ้นไป · ใช้ได้ทั้ง `import` และ `require()` · ตัวที่ build แล้วผ่านการทดสอบบน Node 18.18 ถึง 26, Deno, Bun และ Cloudflare Workers (workerd) · adapter ทดสอบกับ Express 5, Hono 4 และ Next.js 16 · Express 4 ยังไม่ได้ทดสอบ
 
 ### Express
 
 ```ts
-import { pdpaExpress } from '@eve-pdpa-extension/middleware'
+import { pdpaExpress } from '@mintelligence/eve-pdpa-middleware'
 
 app.post(
   '/chat',
@@ -50,7 +50,7 @@ app.post(
 ### Hono
 
 ```ts
-import { pdpaHono } from '@eve-pdpa-extension/middleware'
+import { pdpaHono } from '@mintelligence/eve-pdpa-middleware'
 
 app.post('/chat', pdpaHono({ guard, sessionId: (r, body) => body.chatId }), async (c) => {
   const body = await c.req.json() // ปิดแล้ว
@@ -66,7 +66,7 @@ app.post('/chat', pdpaHono({ guard, sessionId: (r, body) => body.chatId }), asyn
 handler ได้ request ชนิดเดิมที่เขียนรับไว้ `NextRequest` ยังเป็น `NextRequest` · argument ที่ตามหลัง request เช่น `{ params }` ของ Next ส่งต่อให้ handler ตามเดิม
 
 ```ts
-import { withPdpa } from '@eve-pdpa-extension/middleware'
+import { withPdpa } from '@mintelligence/eve-pdpa-middleware'
 
 export const POST = withPdpa(handler, { guard, responseFields: ['reply'] })
 ```
@@ -76,7 +76,7 @@ export const POST = withPdpa(handler, { guard, responseFields: ['reply'] })
 Deno · Bun · Cloudflare Workers · Remix · SvelteKit · Astro หรืออะไรก็ได้ที่ให้ `Request` มา
 
 ```ts
-import { protectRequest, protectResponse } from '@eve-pdpa-extension/middleware'
+import { protectRequest, protectResponse } from '@mintelligence/eve-pdpa-middleware'
 
 const r = await protectRequest(request, { guard })
 if (!r.ok) return r.response
@@ -89,7 +89,7 @@ return protectResponse(response, r.request, { guard, responseFields: ['reply'] }
 `protectBody` รับ JSON ที่อ่านแล้ว คืน JSON ที่ปิดแล้ว ใช้กับ Fastify · Koa · NestJS · worker ของคิวได้
 
 ```ts
-import { protectBody } from '@eve-pdpa-extension/middleware'
+import { protectBody } from '@mintelligence/eve-pdpa-middleware'
 
 const r = await protectBody(req.body, { guard, sessionId: 'conv_8f2a' })
 if (!r.ok) return reply.code(422).send({ blockedBy: r.blockedBy })
@@ -139,7 +139,7 @@ const r = await protectBody(req.body, { guard, sessionId: 'conv_8f2a', context: 
 ถ้าจะเพิ่ม path ของตัวเองต่อจากชุดสำเร็จ ให้เริ่มจาก `PRESETS`
 
 ```ts
-import { PRESETS, pdpaExpress } from '@eve-pdpa-extension/middleware'
+import { PRESETS, pdpaExpress } from '@mintelligence/eve-pdpa-middleware'
 app.use(pdpaExpress({ guard, sessionId, fields: [...PRESETS.chat, 'metadata.note'] }))
 ```
 

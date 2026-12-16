@@ -10,7 +10,7 @@
  * Redis holds the real values until they expire. Keep tokens short-lived, and
  * guard the REST token as closely as the gateway's resolveSecret.
  */
-import type { TokenRecord, TokenStore } from '@eve-pdpa-extension/core'
+import type { TokenRecord, TokenStore } from '@mintelligence/eve-pdpa-core'
 import { PdpaHttpError } from './errors.js'
 
 export interface UpstashTokenStoreOptions {

@@ -1,6 +1,6 @@
 // Are audit eventIds unique? Within one guard, across guards, with a fixed randomSource.
 //   tools/bench/user/run examples/probe-eventid.mjs
-import { createGuard, definePolicy } from '@eve-pdpa-extension/core'
+import { createGuard, definePolicy } from '@mintelligence/eve-pdpa-core'
 
 const policy = definePolicy({
   entitySet: '0.1',

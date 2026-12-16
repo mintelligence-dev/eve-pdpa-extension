@@ -1,4 +1,6 @@
-# @eve-pdpa-extension/http
+# @mintelligence/eve-pdpa-http
+
+Renamed from `@eve-pdpa-extension/http`: M Intelligence publishes its open-source packages under the `@mintelligence` npm scope.
 
 ## Unreleased
 

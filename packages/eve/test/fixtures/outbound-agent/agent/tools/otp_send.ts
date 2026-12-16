@@ -1,4 +1,4 @@
-import { withTokenResolution } from '@eve-pdpa-extension/eve/guard'
+import { withTokenResolution } from '@mintelligence/eve-pdpa/guard'
 import { defineTool } from 'eve/tools'
 import { always } from 'eve/tools/approval'
 import { pdpa } from '../lib/guard.js'

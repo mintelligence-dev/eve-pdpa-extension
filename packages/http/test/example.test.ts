@@ -1,7 +1,7 @@
 // docs/policies are the policies the deploy template ships (D29). They must load,
 // and a gateway must start with them the way the template's lib/gateway.ts does.
 import { readFileSync } from 'node:fs'
-import { createMemoryTokenStore, parsePolicy } from '@eve-pdpa-extension/core'
+import { createMemoryTokenStore, parsePolicy } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import { createGateway } from '../src/gateway.js'
 import { FORWARD_TO, REPLY_TO, RESOLVE_SECRET, SECRET } from './helpers.js'

@@ -13,7 +13,7 @@ export default defineConfig({
   clean: true,
   failOnWarn: true,
   deps: {
-    neverBundle: ['@eve-pdpa-extension/core', /^@modelcontextprotocol\//, 'zod'],
+    neverBundle: ['@mintelligence/eve-pdpa-core', /^@modelcontextprotocol\//, 'zod'],
   },
   // type: module, so .js is ESM. Explicit so "bin" cannot drift from what is emitted.
   outExtensions: () => ({ js: '.js', dts: '.d.ts' }),

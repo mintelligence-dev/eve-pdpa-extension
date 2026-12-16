@@ -2,7 +2,7 @@
 // what went wrong. The synthetic benchmark (generate.mjs + evaluate.mjs) answers
 // "how good is it on average"; this answers "which exact sentences break it".
 //
-//   pnpm --filter @eve-pdpa-extension/core build
+//   pnpm --filter @mintelligence/eve-pdpa-core build
 //   node tools/bench/edge.mjs [--set open|sealed] [--detail]
 //
 // Cases live in tools/bench/edge/<set>/*.json, written by a tester that has never read

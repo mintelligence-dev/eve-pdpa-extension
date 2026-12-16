@@ -1,4 +1,4 @@
-import * as core from '@eve-pdpa-extension/core'
+import * as core from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it } from 'vitest'
 import * as mw from '../src/index.js'
 

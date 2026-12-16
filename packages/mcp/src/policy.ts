@@ -3,7 +3,7 @@ import {
   definePolicy,
   ENTITY_TYPES,
   type EntityType,
-} from '@eve-pdpa-extension/core'
+} from '@mintelligence/eve-pdpa-core'
 
 /**
  * The policy used when none is given: every type redacted. The safest default

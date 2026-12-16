@@ -1,5 +1,5 @@
 {
-  "$schema": "https://cdn.jsdelivr.net/npm/@eve-pdpa-extension/core@0.2.0/schema/policy.schema.json",
+  "$schema": "https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa-core@0.2.0/schema/policy.schema.json",
   "entitySet": "0.2",
   "onUnmapped": "redact",
   "placeholderLanguage": "th",

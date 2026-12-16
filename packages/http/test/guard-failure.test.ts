@@ -1,13 +1,13 @@
 // A guard that throws. Core throws only on input the gateway already refuses,
 // so the guard is replaced here — in its own file, to keep the mock away from
 // every other test.
-import { definePolicy } from '@eve-pdpa-extension/core'
+import { definePolicy } from '@mintelligence/eve-pdpa-core'
 import { describe, expect, it, vi } from 'vitest'
 import { createGateway } from '../src/gateway.js'
 import { FORWARD_TO, REPLY_TO, recorder, SECRET, signed } from './helpers.js'
 
-vi.mock('@eve-pdpa-extension/core', async (original) => {
-  const core = await original<typeof import('@eve-pdpa-extension/core')>()
+vi.mock('@mintelligence/eve-pdpa-core', async (original) => {
+  const core = await original<typeof import('@mintelligence/eve-pdpa-core')>()
   return {
     ...core,
     createGuard: (options: Parameters<typeof core.createGuard>[0]) => ({
