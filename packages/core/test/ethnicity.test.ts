@@ -5,6 +5,7 @@ import { createGuard } from '../src/guard.js'
 import { normalise } from '../src/normalise.js'
 import { definePolicy } from '../src/policy.js'
 import type { AuditRecord, Candidate } from '../src/types.js'
+import { LINEAR_AT_4X, slowdownAt4x } from './helpers/grows-linearly.js'
 
 const detector = createSensitiveDetector(ETHNICITY_LEXICON)
 
@@ -211,13 +212,11 @@ describe('in a guard', () => {
 })
 
 describe('linear time', () => {
-  it('one people repeated with no space', () => {
-    const t = performance.now()
-    detector.detect(normalise('ชาวม้ง'.repeat(15_000)), { sessionId: 's', boundary: 'inbound' })
-    detector.detect(normalise('เชื้อสายจีน'.repeat(10_000)), {
-      sessionId: 's',
-      boundary: 'inbound',
-    })
-    expect(performance.now() - t).toBeLessThan(4_000)
+  const repeated = (word: string) => (n: number) =>
+    detector.detect(normalise(word.repeat(n)), { sessionId: 's', boundary: 'inbound' })
+
+  it('one people repeated with no space', { timeout: 60_000 }, () => {
+    expect(slowdownAt4x(repeated('ชาวม้ง'), 3_000)).toBeLessThan(LINEAR_AT_4X)
+    expect(slowdownAt4x(repeated('เชื้อสายจีน'), 2_000)).toBeLessThan(LINEAR_AT_4X)
   })
 })
