@@ -196,8 +196,7 @@ export function checkFiles(files: unknown): 'pass' | 'block' {
 }
 
 export type GuardResult<T> =
-  | { readonly blocked: false; readonly content: T }
-  | ({ readonly blocked: true } & BlockInfo)
+  { readonly blocked: false; readonly content: T } | ({ readonly blocked: true } & BlockInfo)
 
 export interface GuardContentOptions {
   readonly guard: Guard

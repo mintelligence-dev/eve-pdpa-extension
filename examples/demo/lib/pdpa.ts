@@ -23,16 +23,7 @@ export const DEMO_KEY = 'a3f1c9e07b2d4f6a8c1e3b5d7f9a0c2e4b6d8f1a3c5e7b9d0f2a4c6
 export const DEFAULT_THRESHOLD = 0.95
 
 type Tone =
-  | 'id'
-  | 'phone'
-  | 'email'
-  | 'bank'
-  | 'card'
-  | 'line'
-  | 'plate'
-  | 'dob'
-  | 'passport'
-  | 'kept'
+  'id' | 'phone' | 'email' | 'bank' | 'card' | 'line' | 'plate' | 'dob' | 'passport' | 'kept'
 
 export const ENTITY: Record<string, { label: Tx; tone: Tone }> = {
   TH_NATIONAL_ID: { label: { en: 'National ID', th: 'เลขบัตรประชาชน' }, tone: 'id' },

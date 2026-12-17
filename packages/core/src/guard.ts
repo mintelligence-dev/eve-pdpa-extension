@@ -114,8 +114,7 @@ function sha256Hex(value: string): string {
 
 /** Everything scan() asks its driver to do: run the detectors, or call the token store. */
 type Step =
-  | { readonly op: 'detect'; readonly input: NormalisedText; readonly ctx: DetectContext }
-  | StoreStep
+  { readonly op: 'detect'; readonly input: NormalisedText; readonly ctx: DetectContext } | StoreStep
 
 /**
  * A token store call that threw or rejected, as the drivers hand it back into
