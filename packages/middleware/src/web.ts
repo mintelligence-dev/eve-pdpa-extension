@@ -23,8 +23,7 @@ export interface WebOptions extends AdapterOptions<Request> {
 }
 
 export type ProtectRequestResult<R extends Request = Request> =
-  | { readonly ok: true; readonly request: R }
-  | { readonly ok: false; readonly response: Response }
+  { readonly ok: true; readonly request: R } | { readonly ok: false; readonly response: Response }
 
 /** The headers of a message whose body is about to be replaced. */
 function withoutLength(headers: Headers): Headers {

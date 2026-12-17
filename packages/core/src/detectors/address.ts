@@ -42,15 +42,7 @@ import { squeezing } from './squeeze.js'
  */
 
 type Kind =
-  | 'HOUSE'
-  | 'MOO'
-  | 'BUILDING'
-  | 'SOI'
-  | 'ROAD'
-  | 'TAMBON'
-  | 'AMPHOE'
-  | 'PROVINCE'
-  | 'POSTCODE'
+  'HOUSE' | 'MOO' | 'BUILDING' | 'SOI' | 'ROAD' | 'TAMBON' | 'AMPHOE' | 'PROVINCE' | 'POSTCODE'
 
 interface Part {
   readonly kind: Kind
