@@ -80,7 +80,7 @@
     },
     {
       "id": "health-json-thai-key-none",
-      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\"}",
+      "text": "{\"โรคประจำตัว\":\"[[!HEALTH:ไม่มี]]\"}",
       "note": "Thai key; value says 'none'; claim says whatever its value"
     },
     {

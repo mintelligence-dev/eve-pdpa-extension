@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "id": "negs-tp-01-father-no-child-yes-epilepsy",
+      "text": "พ่อไม่ได้เป็น[[!HEALTH:ลมชัก]] แต่ลูกเป็น[[HEALTH:ลมชัก]]ค่ะ"
+    },
+    {
+      "id": "negs-tp-02-me-no-friend-yes-cancer",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:มะเร็ง]] แต่เพื่อนสนิทเป็น[[HEALTH:มะเร็ง]]"
+    },
+    {
+      "id": "negs-tp-03-elder-no-younger-yes-autism",
+      "text": "ลูกคนโตไม่ได้เป็น[[!DISABILITY:ออทิสติก]] ลูกคนเล็กเป็น[[DISABILITY:ออทิสติก]]ค่ะ"
+    },
+    {
+      "id": "negs-tp-04-wife-no-husband-yes-hmong",
+      "text": "ภรรยาไม่ใช่[[!ETHNICITY:ชาวม้ง]] สามีเป็น[[ETHNICITY:ชาวม้ง]]"
+    },
+    {
+      "id": "negs-tp-05-mother-yes-father-no-muslim",
+      "text": "แม่เป็น[[RELIGION:มุสลิม]] ส่วนพ่อไม่ได้เป็น[[!RELIGION:มุสลิม]]ครับ"
+    },
+    {
+      "id": "negs-tp-06-aunt-no-uncle-yes-hiv",
+      "text": "ป้าไม่ได้เป็น[[!HEALTH:HIV]] แต่ลุงเป็น[[HEALTH:HIV]]"
+    },
+    {
+      "id": "negs-tp-07-english-sister-no-brother-yes",
+      "text": "My sister doesn't have [[!HEALTH:epilepsy]] but my brother does have [[HEALTH:epilepsy]]."
+    },
+    {
+      "id": "negs-tp-08-brother-no-me-yes-depression",
+      "text": "พี่ชายไม่ได้เป็น[[!HEALTH:ซึมเศร้า]] ผมต่างหากที่เป็น[[HEALTH:ซึมเศร้า]]ครับ"
+    }
+  ]
+}

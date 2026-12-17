@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "id": "neg-so-01-rel-tae",
+      "text": "ผมไม่ได้เป็น[[!RELIGION:มุสลิม]] แต่เป็น[[RELIGION:คริสเตียน]]ครับ"
+    },
+    {
+      "id": "neg-so-02-rel-mai-chai-no-tae",
+      "text": "ไม่ใช่[[!RELIGION:คาทอลิก]] เป็น[[RELIGION:มุสลิม]]ค่ะ"
+    },
+    {
+      "id": "neg-so-03-rel-only",
+      "text": "แม่ไม่ได้เป็น[[!RELIGION:คริสเตียน]]เป็น[[RELIGION:มุสลิม]]อย่างเดียวค่ะ"
+    },
+    {
+      "id": "neg-so-04-rel-practice-denied-other-affirmed",
+      "text": "ผมไม่ได้นับถือ[[!RELIGION:ศาสนาพุทธ]] นับถือ[[RELIGION:ศาสนาอิสลาม]]ครับ",
+      "note": "span guess includes ศาสนา"
+    },
+    {
+      "id": "neg-so-05-rel-denial-pork-other",
+      "text": "ไม่ได้กินหมูนะคะ ภรรยาเป็น[[RELIGION:มุสลิม]]",
+      "note": "denial about food earlier; pork is not itself read"
+    },
+    {
+      "id": "neg-so-06-rel-two-sentences",
+      "text": "ผมไม่ใช่[[!RELIGION:ฮินดู]]ครับ ผมเป็น[[RELIGION:ซิกข์]]"
+    },
+    {
+      "id": "neg-so-07-rel-newline",
+      "text": "พ่อไม่ได้เป็น[[!RELIGION:มุสลิม]]\nพ่อเป็น[[RELIGION:คริสเตียน]]"
+    },
+    {
+      "id": "neg-so-08-rel-english-but",
+      "text": "I am not [[!RELIGION:Buddhist]] but I am [[RELIGION:Catholic]]."
+    },
+    {
+      "id": "neg-so-09-rel-no-time-because",
+      "text": "ไม่ได้ไปทำงานวันศุกร์เพราะผมเป็น[[RELIGION:มุสลิม]]ครับ",
+      "note": "ไม่ได้ negates the action, religion affirmed"
+    },
+    {
+      "id": "neg-so-10-rel-ctx-deny-affirm",
+      "text": "ไม่ใช่[[!RELIGION:พุทธ]]ค่ะ เป็น[[RELIGION:คริสเตียน]]",
+      "context": "ลูกค้านับถือศาสนาพุทธใช่ไหมคะ",
+      "note": "พุทธ alone as span is a guess"
+    },
+    {
+      "id": "neg-so-11-eth-tae",
+      "text": "ผมไม่ใช่[[!ETHNICITY:ชาวม้ง]] เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ครับ"
+    },
+    {
+      "id": "neg-so-12-eth-no-tae-only",
+      "text": "ไม่ได้เป็น[[!ETHNICITY:ชาวม้ง]]เป็น[[ETHNICITY:ชาวมอญ]]อย่างเดียวค่ะ"
+    },
+    {
+      "id": "neg-so-13-eth-denial-elsewhere",
+      "text": "ไม่ได้ไปบ้านเกิดนานแล้ว ผมเป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ครับ"
+    },
+    {
+      "id": "neg-so-14-eth-newline",
+      "text": "แม่ไม่ใช่[[!ETHNICITY:ชาวม้ง]]\nแม่เป็น[[ETHNICITY:ชาวมอญ]]"
+    },
+    {
+      "id": "neg-so-15-eth-two-sentences-english",
+      "text": "I am not [[!ETHNICITY:Hmong]]. I am [[ETHNICITY:Karen]]."
+    },
+    {
+      "id": "neg-so-16-eth-descent-denied-other",
+      "text": "ผมไม่ได้มี[[!ETHNICITY:เชื้อสายจีน]] แต่มี[[ETHNICITY:เชื้อสายญี่ปุ่น]]ครับ",
+      "note": "descent said outright"
+    },
+    {
+      "id": "neg-so-17-eth-double-space",
+      "text": "สามีไม่ใช่[[!ETHNICITY:มลายู]]  สามีเป็น[[ETHNICITY:ชาวม้ง]]"
+    },
+    { "id": "neg-so-18-dis-tae", "text": "ลูกไม่ได้[[!DISABILITY:ตาบอด]] แต่[[DISABILITY:หูหนวก]]ค่ะ" },
+    {
+      "id": "neg-so-19-dis-autism-vs-down",
+      "text": "ลูกไม่ได้เป็น[[!DISABILITY:ออทิสติก]] แต่เป็น[[DISABILITY:ดาวน์ซินโดรม]]ค่ะ"
+    },
+    {
+      "id": "neg-so-20-dis-sister-blind-deaf-marked",
+      "text": "พี่สาวไม่ได้[[!DISABILITY:ตาบอด]] เป็น[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    {
+      "id": "neg-so-21-dis-paralysed-cant-walk",
+      "text": "เดินไม่ได้ครับ ท่านเป็น[[DISABILITY:อัมพาตครึ่งล่าง]]",
+      "note": "denial of walking, then disability affirmed; อัมพาตครึ่งล่าง is on README's disability list"
+    },
+    { "id": "neg-so-22-dis-cant-hear-mother", "text": "ฟังไม่ได้ยินเลยค่ะ แม่[[DISABILITY:หูหนวก]]" },
+    {
+      "id": "neg-so-23-dis-cant-see-father",
+      "text": "เขามองไม่เห็นอะไรเลย พ่อเป็น[[DISABILITY:ตาบอด]]ครับ"
+    },
+    {
+      "id": "neg-so-24-dis-newline",
+      "text": "ผมไม่ได้[[!DISABILITY:พิการ]]\nน้องชายผม[[DISABILITY:พิการ]]"
+    },
+    {
+      "id": "neg-so-25-dis-english-but",
+      "text": "My dad is not [[!DISABILITY:blind]], but he is [[DISABILITY:deaf]]."
+    },
+    {
+      "id": "neg-so-26-dis-no-card-yet",
+      "text": "ยังไม่ได้ทำบัตรครับ ผมเป็น[[DISABILITY:คนพิการ]]ทางการเคลื่อนไหว",
+      "note": "span guess; ไม่ได้ negates the card application"
+    },
+    {
+      "id": "neg-so-27-mixed-category-health-denied-dis-affirmed",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:อัมพาต]] แต่[[DISABILITY:พิการ]]ทางสายตาครับ",
+      "note": "cross-category; อัมพาต as HEALTH is a guess; judgement"
+    },
+    {
+      "id": "neg-so-28-rel-health-cross",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]] ผมเป็น[[RELIGION:มุสลิม]]ครับ",
+      "note": "denied health, affirmed religion"
+    },
+    {
+      "id": "neg-so-29-eth-health-cross",
+      "text": "ผมไม่ได้เป็น[[!RELIGION:คริสเตียน]] แต่เป็น[[ETHNICITY:ชาวม้ง]]ครับ",
+      "note": "cross-category denial scope"
+    },
+    {
+      "id": "neg-so-30-dis-health-cross-affirm",
+      "text": "ลูกไม่ได้[[!DISABILITY:พิการ]]นะคะ แต่เป็น[[HEALTH:ลมชัก]]",
+      "note": "cross-category"
+    }
+  ]
+}

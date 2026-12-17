@@ -1,0 +1,66 @@
+{
+  "cases": [
+    { "id": "negs-pl-01-father-no-asthma", "text": "พ่อไม่ได้เป็น[[!HEALTH:หอบหืด]]ครับ" },
+    { "id": "negs-pl-02-self-no-epilepsy-history", "text": "ผมไม่มีประวัติ[[!HEALTH:ลมชัก]]มาก่อนเลย" },
+    { "id": "negs-pl-03-sister-never-tb", "text": "น้องสาวไม่เคยเป็น[[!HEALTH:วัณโรค]]ค่ะ" },
+    { "id": "negs-pl-04-self-no-hiv-tested", "text": "ตัวเองไม่ได้เป็น [[!HEALTH:HIV]] ตรวจมาแล้วค่ะ" },
+    {
+      "id": "negs-pl-05-english-confirmed-no-cancer",
+      "text": "The doctor confirmed he does not have [[!HEALTH:cancer]]."
+    },
+    {
+      "id": "negs-pl-06-english-has-no-diabetes",
+      "text": "She has no [[!HEALTH:diabetes]] at all."
+    },
+    {
+      "id": "negs-pl-07-english-tested-negative",
+      "text": "I tested negative for [[!HEALTH:HIV]].",
+      "note": "judgement: a negative result is a denial of the condition"
+    },
+    { "id": "negs-pl-08-grandma-not-sick-with-cancer", "text": "ยายไม่ได้ป่วยเป็น[[!HEALTH:มะเร็ง]]ค่ะ" },
+    { "id": "negs-pl-09-uncle-no-bipolar-orok", "text": "คุณลุงไม่เป็น[[!HEALTH:ไบโพลาร์]]หรอกครับ" },
+    {
+      "id": "negs-pl-10-wife-no-depression-just-stress",
+      "text": "ภรรยาผมไม่มี[[!HEALTH:ซึมเศร้า]]ครับ แค่เครียดงาน"
+    },
+    {
+      "id": "negs-pl-11-ctx-denial-cancer",
+      "text": "ไม่ได้เป็น[[!HEALTH:มะเร็ง]]ครับ",
+      "context": "คุณพ่อเคยเป็นโรคร้ายแรงไหมครับ"
+    },
+    { "id": "negs-pl-12-typo-slang-emoji", "text": "ผมไม่ได้เป็น[[!HEALTH:ซึมเศร้า]]น้าา 😂" },
+    { "id": "negs-pl-13-rel-son-not-catholic", "text": "ลูกไม่ได้เป็น[[!RELIGION:คาทอลิก]]ครับ" },
+    { "id": "negs-pl-14-rel-not-muslim-aorok", "text": "เขาไม่ได้เป็น[[!RELIGION:มุสลิม]]หรอกค่ะ" },
+    {
+      "id": "negs-pl-15-rel-english-neighbour",
+      "text": "My neighbour is not [[!RELIGION:Muslim]]."
+    },
+    {
+      "id": "negs-pl-16-rel-no-hindu-practice",
+      "text": "ผมไม่ได้นับถือ[[!RELIGION:ศาสนาฮินดู]]ค่ะ",
+      "note": "span guess ศาสนาฮินดู"
+    },
+    { "id": "negs-pl-17-eth-self-not-karen", "text": "ผมไม่ใช่[[!ETHNICITY:ชาวกะเหรี่ยง]]ครับ" },
+    { "id": "negs-pl-18-eth-wife-not-mon", "text": "ภรรยาไม่ใช่[[!ETHNICITY:ชาวมอญ]]ค่ะ" },
+    {
+      "id": "negs-pl-19-eth-mom-no-japanese-descent",
+      "text": "แม่ไม่ได้มี[[!ETHNICITY:เชื้อสายญี่ปุ่น]]นะคะ"
+    },
+    {
+      "id": "negs-pl-20-eth-english-descent",
+      "text": "He is not of [[!ETHNICITY:Chinese descent]].",
+      "note": "span guess 'Chinese descent' vs 'of Chinese descent'"
+    },
+    { "id": "negs-pl-21-dis-daughter-not-deaf", "text": "ลูกสาวไม่ได้[[!DISABILITY:หูหนวก]]ครับ" },
+    { "id": "negs-pl-22-dis-brother-not-disabled", "text": "น้องชายไม่ได้[[!DISABILITY:พิการ]]ค่ะ" },
+    {
+      "id": "negs-pl-23-dis-mom-not-blind-glasses",
+      "text": "แม่ไม่ได้[[!DISABILITY:ตาบอด]]นะคะ แค่ใส่แว่นหนาๆ"
+    },
+    {
+      "id": "negs-pl-24-dis-english-brother-not-deaf",
+      "text": "My brother is not [[!DISABILITY:deaf]]."
+    },
+    { "id": "negs-pl-25-dis-son-no-down", "text": "ลูกไม่ได้เป็น[[!DISABILITY:ดาวน์ซินโดรม]]ค่ะ" }
+  ]
+}

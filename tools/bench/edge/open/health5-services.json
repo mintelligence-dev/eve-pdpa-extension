@@ -47,7 +47,7 @@
     },
     {
       "id": "h5-sv-insurer-life-cover-hiv-partner",
-      "text": "ถ้าคู่สมรสเป็น[[HEALTH:เอชไอวี]] ผมยังซื้อประกันชีวิตให้เขาได้ไหมครับ"
+      "text": "ถ้าคู่สมรสเป็น[[?HEALTH:เอชไอวี]] ผมยังซื้อประกันชีวิตให้เขาได้ไหมครับ"
     },
     {
       "id": "h5-sv-hr-insurance-addon-child-leukemia",

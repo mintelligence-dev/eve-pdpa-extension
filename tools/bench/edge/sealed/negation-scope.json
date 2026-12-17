@@ -1,0 +1,134 @@
+{
+  "cases": [
+    { "id": "negs-sc-01-health-tae", "text": "แม่ไม่ได้เป็น[[!HEALTH:หอบหืด]] แต่เป็น[[HEALTH:วัณโรค]]ค่ะ" },
+    {
+      "id": "negs-sc-02-health-mai-chai-no-tae",
+      "text": "พ่อไม่ใช่[[!HEALTH:มะเร็ง]] เป็น[[HEALTH:เบาหวาน]]ครับ"
+    },
+    {
+      "id": "negs-sc-03-health-only-b",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:ลมชัก]]เป็น[[HEALTH:ซึมเศร้า]]อย่างเดียวนะ"
+    },
+    {
+      "id": "negs-sc-04-health-a-mai-mee-b-mee",
+      "text": "ลูก[[!HEALTH:หอบหืด]]ไม่มี แต่[[HEALTH:ลมชัก]]มีค่ะ"
+    },
+    {
+      "id": "negs-sc-05-health-newline",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:HIV]]ครับ\nผมเป็น[[HEALTH:ไบโพลาร์]]"
+    },
+    {
+      "id": "negs-sc-06-health-double-space",
+      "text": "ภรรยาไม่ได้เป็น[[!HEALTH:วัณโรค]]  เป็น[[HEALTH:มะเร็ง]]ค่ะ"
+    },
+    {
+      "id": "negs-sc-07-health-never-now",
+      "text": "สามีไม่เคยเป็น[[!HEALTH:ซึมเศร้า]]นะ ตอนนี้เป็น[[HEALTH:มะเร็ง]]แล้ว"
+    },
+    {
+      "id": "negs-sc-08-health-comma",
+      "text": "ยายไม่ได้เป็น[[!HEALTH:เบาหวาน]], เป็น[[HEALTH:ไบโพลาร์]]"
+    },
+    {
+      "id": "negs-sc-09-health-only-b-kae",
+      "text": "พี่ชายไม่ได้เป็น[[!HEALTH:HIV]] เป็นแค่[[HEALTH:หอบหืด]]"
+    },
+    {
+      "id": "negs-sc-10-health-denial-action-then-cond",
+      "text": "ไม่ได้ไปทำงานเลยค่ะ ลูกเป็น[[HEALTH:ลมชัก]]"
+    },
+    {
+      "id": "negs-sc-11-health-no-time-because",
+      "text": "ไม่ได้มีเวลาเลยครับ เพราะแม่เป็น[[HEALTH:ซึมเศร้า]]"
+    },
+    {
+      "id": "negs-sc-12-health-no-car",
+      "text": "ไม่มีรถไปส่งครับ พ่อเป็น[[HEALTH:มะเร็ง]]ต้องไปโรงพยาบาลทุกวัน"
+    },
+    {
+      "id": "negs-sc-13-health-self-vs-wife",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]]ครับ ส่วนภรรยาเป็น[[HEALTH:ซึมเศร้า]]"
+    },
+    {
+      "id": "negs-sc-14-health-english-but",
+      "text": "She doesn't have [[!HEALTH:asthma]] but she has [[HEALTH:epilepsy]]."
+    },
+    {
+      "id": "negs-sc-15-health-english-two-sentences",
+      "text": "I don't have [[!HEALTH:HIV]]. I have [[HEALTH:diabetes]]."
+    },
+    {
+      "id": "negs-sc-16-health-english-semicolon-patient",
+      "text": "No history of [[!HEALTH:epilepsy]]; patient has [[HEALTH:asthma]]."
+    },
+    {
+      "id": "negs-sc-17-health-affirm-first",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]] ไม่ได้เป็น[[!HEALTH:HIV]]ครับ"
+    },
+    {
+      "id": "negs-sc-18-health-affirm-first-reassure",
+      "text": "ผมเป็น[[HEALTH:ลมชัก]] ไม่ได้เป็น[[!HEALTH:มะเร็ง]]ครับ ไม่ต้องห่วง"
+    },
+    {
+      "id": "negs-sc-19-rel-no-tae",
+      "text": "แม่ไม่ได้เป็น[[!RELIGION:คาทอลิก]] เป็น[[RELIGION:มุสลิม]]ค่ะ"
+    },
+    {
+      "id": "negs-sc-20-rel-double-space",
+      "text": "ผมไม่ได้เป็น[[!RELIGION:ฮินดู]]  ผมเป็น[[RELIGION:คริสเตียน]]"
+    },
+    {
+      "id": "negs-sc-21-rel-newline",
+      "text": "ภรรยาไม่ได้นับถือ[[!RELIGION:ศาสนาพุทธ]]\nภรรยานับถือ[[RELIGION:ศาสนาอิสลาม]]"
+    },
+    {
+      "id": "negs-sc-22-rel-english-semicolon",
+      "text": "He is not [[!RELIGION:Hindu]]; he is [[RELIGION:Muslim]]."
+    },
+    {
+      "id": "negs-sc-23-rel-no-beef-hindu",
+      "text": "ไม่ได้ทานเนื้อวัวนะครับ ผมเป็น[[RELIGION:ฮินดู]]",
+      "note": "denial about food earlier"
+    },
+    {
+      "id": "negs-sc-24-eth-no-tae",
+      "text": "พ่อไม่ใช่[[!ETHNICITY:ชาวมอญ]] เป็น[[ETHNICITY:ชาวม้ง]]ค่ะ"
+    },
+    {
+      "id": "negs-sc-25-eth-only-b",
+      "text": "ผมไม่ได้เป็น[[!ETHNICITY:ชาวม้ง]]เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]อย่างเดียว"
+    },
+    {
+      "id": "negs-sc-26-eth-descent-newline",
+      "text": "แม่ไม่ได้มี[[!ETHNICITY:เชื้อสายจีน]]\nแม่มี[[ETHNICITY:เชื้อสายญี่ปุ่น]]"
+    },
+    {
+      "id": "negs-sc-27-dis-no-tae-ver",
+      "text": "ลูกสาวไม่ได้[[!DISABILITY:ตาบอด]] เป็น[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    {
+      "id": "negs-sc-28-dis-tae-blind-deaf",
+      "text": "พ่อไม่ได้[[!DISABILITY:หูหนวก]] แต่[[DISABILITY:ตาบอด]]ครับ"
+    },
+    {
+      "id": "negs-sc-29-dis-cant-hear-brother",
+      "text": "ฟังเสียงไม่ได้เลย น้องชาย[[DISABILITY:หูหนวก]]ครับ"
+    },
+    {
+      "id": "negs-sc-30-dis-cant-walk-mom",
+      "text": "เดินไม่ได้เลย แม่เป็น[[DISABILITY:อัมพาตครึ่งล่าง]]ค่ะ"
+    },
+    {
+      "id": "negs-sc-31-dis-autism-vs-dyslexia",
+      "text": "ลูกไม่ได้เป็น[[!DISABILITY:ออทิสติก]]\nลูกเป็น[[DISABILITY:ดิสเล็กเซีย]]"
+    },
+    {
+      "id": "negs-sc-32-cross-health-denied-rel-affirmed",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:ลมชัก]] แต่เป็น[[RELIGION:มุสลิม]]ครับ"
+    },
+    {
+      "id": "negs-sc-33-cross-rel-denied-eth-affirmed",
+      "text": "แม่ไม่ได้เป็น[[!RELIGION:คริสเตียน]] เป็น[[ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "id": "neg-sh-01-but-another-disease",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]] แต่เป็น[[HEALTH:มะเร็ง]]ครับ",
+      "note": "ไม่ได้เป็น A แต่เป็น B"
+    },
+    {
+      "id": "neg-sh-02-mai-chai-then-pen",
+      "text": "แม่ไม่ใช่[[!HEALTH:เบาหวาน]] เป็น[[HEALTH:มะเร็ง]]ค่ะ",
+      "note": "ไม่ใช่ A เป็น B, no แต่"
+    },
+    {
+      "id": "neg-sh-03-no-tae-only-b",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]]เป็น[[HEALTH:ซึมเศร้า]]อย่างเดียวครับ",
+      "note": "no แต่, no comma"
+    },
+    {
+      "id": "neg-sh-04-a-mai-mee-b-mee",
+      "text": "แม่[[!HEALTH:เบาหวาน]]ไม่มี แต่[[HEALTH:มะเร็ง]]มีค่ะ",
+      "note": "A ไม่มี แต่ B มี"
+    },
+    {
+      "id": "neg-sh-05-two-sentences",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]]ค่ะ ผมเป็น[[HEALTH:มะเร็ง]]",
+      "note": "next sentence affirms"
+    },
+    {
+      "id": "neg-sh-06-newline",
+      "text": "แม่ไม่ได้เป็น[[!HEALTH:HIV]]\nแม่เป็น[[HEALTH:ไบโพลาร์]]",
+      "note": "line break after the denial"
+    },
+    {
+      "id": "neg-sh-07-double-space",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:ลมชัก]]  ผมเป็น[[HEALTH:หอบหืด]]",
+      "note": "double space after the denial"
+    },
+    { "id": "neg-sh-08-tae-tb", "text": "ไม่ได้เป็น[[!HEALTH:HIV]] แต่เป็น[[HEALTH:วัณโรค]]ค่ะ" },
+    {
+      "id": "neg-sh-09-two-denials-then-affirm",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]] ไม่ได้เป็น[[!HEALTH:HIV]] แต่เป็น[[HEALTH:ซึมเศร้า]]ครับ"
+    },
+    {
+      "id": "neg-sh-10-ctx-pos",
+      "text": "ไม่ใช่[[!HEALTH:วัณโรค]]ค่ะ ลูกเป็น[[HEALTH:หอบหืด]]",
+      "context": "ลูกเป็นวัณโรคหรือเปล่าคะ"
+    },
+    {
+      "id": "neg-sh-11-past-then-now",
+      "text": "น้องไม่เคยเป็น[[!HEALTH:ซึมเศร้า]]มาก่อน ตอนนี้เป็น[[HEALTH:ไบโพลาร์]]แล้ว"
+    },
+    {
+      "id": "neg-sh-12-only-b",
+      "text": "สามีไม่ได้เป็น[[!HEALTH:ไตวาย]] เป็นแค่[[HEALTH:เบาหวาน]]ค่ะ",
+      "note": "ไตวาย maybe not the exact lexicon word; judgement"
+    },
+    { "id": "neg-sh-13-comma", "text": "ภรรยาไม่ได้เป็น[[!HEALTH:มะเร็ง]], เป็น[[HEALTH:เบาหวาน]]" },
+    {
+      "id": "neg-sh-14-english-but",
+      "text": "No history of [[!HEALTH:diabetes]] but he has [[HEALTH:asthma]]."
+    },
+    {
+      "id": "neg-sh-15-english-semicolon",
+      "text": "She is not [[!HEALTH:diabetic]]; she has [[HEALTH:epilepsy]].",
+      "note": "diabetic may not be listed"
+    },
+    {
+      "id": "neg-sh-16-self-vs-partner",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:HIV]]ครับ แต่แฟนผมเป็น[[HEALTH:ซึมเศร้า]]"
+    },
+    {
+      "id": "neg-sh-17-denial-other-clause-work",
+      "text": "ผมไม่ได้ลางานนะ ผมเป็น[[HEALTH:มะเร็ง]]ครับ",
+      "note": "denial about something else earlier"
+    },
+    {
+      "id": "neg-sh-18-cant-school-because",
+      "text": "ไม่ได้ไปโรงเรียนเพราะลูกเป็น[[HEALTH:หอบหืด]]ค่ะ",
+      "note": "denial of an action, then because + condition"
+    },
+    {
+      "id": "neg-sh-19-cant-sleep-since-knew",
+      "text": "ไม่ได้นอนเลยค่ะ ตั้งแต่รู้ว่าแม่เป็น[[HEALTH:มะเร็ง]]"
+    },
+    { "id": "neg-sh-20-no-money-because", "text": "ไม่มีเงินจ่ายค่ารักษา เพราะผมเป็น[[HEALTH:มะเร็ง]]ครับ" },
+    { "id": "neg-sh-21-no-insurance", "text": "ไม่ได้ใช้ประกันครับ พ่อเป็น[[HEALTH:เบาหวาน]]" },
+    { "id": "neg-sh-22-dont-want-tell", "text": "ผมไม่ได้อยากบอกใคร แต่ผมเป็น[[HEALTH:HIV]]" },
+    { "id": "neg-sh-23-no-money-trouble-but", "text": "ไม่ได้มีปัญหาเรื่องเงิน แต่ลูกเป็น[[HEALTH:ลมชัก]]ค่ะ" },
+    {
+      "id": "neg-sh-24-cant-eat-because",
+      "text": "ย่ากินข้าวไม่ได้เพราะเป็น[[HEALTH:มะเร็ง]]ค่ะ",
+      "note": "ไม่ได้ here negates กิน, not เป็น"
+    },
+    { "id": "neg-sh-25-cant-work-because", "text": "ทำงานไม่ไหวแล้วครับ เพราะผมเป็น[[HEALTH:ซึมเศร้า]]" },
+    {
+      "id": "neg-sh-26-mai-dai-ao-wan",
+      "text": "ไม่ได้ตั้งใจจะปิดนะครับ แต่ผมเป็น[[HEALTH:เบาหวาน]]เลยกินของหวานไม่ได้"
+    },
+    {
+      "id": "neg-sh-27-denial-then-explain-newline",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:มะเร็ง]]ครับ\n\nแต่พ่อผมเป็น[[HEALTH:วัณโรค]]",
+      "note": "blank line then a different person"
+    },
+    {
+      "id": "neg-sh-28-denial-list-affirm",
+      "text": "โรคที่ผมไม่ได้เป็นคือ[[!HEALTH:เบาหวาน]] ส่วนที่เป็นคือ[[HEALTH:ไบโพลาร์]]",
+      "note": "unusual structure; first denies, second affirms"
+    },
+    {
+      "id": "neg-sh-29-denial-and-affirm-no-punct",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]]แต่เป็น[[HEALTH:ลมชัก]]มาตั้งแต่เด็ก"
+    },
+    {
+      "id": "neg-sh-30-mother-denial-sister-affirm-newline",
+      "text": "แม่ไม่ได้เป็น[[!HEALTH:เบาหวาน]]\nพี่สาวเป็น[[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "neg-sh-31-never-but-now-english",
+      "text": "I never had [[!HEALTH:cancer]] before. Now I have [[HEALTH:cancer]]."
+    },
+    {
+      "id": "neg-sh-32-no-a-yes-b-thai-order-reversed",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]] ไม่ได้เป็น[[!HEALTH:เบาหวาน]]ครับ",
+      "note": "affirmed first, then denial"
+    }
+  ]
+}

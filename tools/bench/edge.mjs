@@ -23,7 +23,16 @@
 //
 //   [[ENTITY:value]]   personal data that must be found, whole, as ENTITY
 //   [[~KIND:value]]    a decoy: looks like personal data, is not; must not be found
+//   [[!ENTITY:value]]  section 26 only: the sentence denies it ("ไม่ได้เป็นเบาหวาน");
+//                      must be read with qualifier "negated", never hidden as affirmed
+//   [[?ENTITY:value]]  as ! for a sentence that supposes it ("ถ้าเป็นเบาหวาน…")
 //   anything else      must not be found either — any finding there is an FP
+//
+// Denied and supposed mentions are counted on their own (see QUALIFIED below).
+// The one number that matters is "affirmed read as denied": a value that
+// should be hidden, let through because the detector thought it was denied.
+// Sets written before these marks left denials unmarked; a qualified finding
+// on unmarked text is therefore counted, not failed.
 //
 // Scoring follows D5: a value found only in part is a miss.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -67,8 +76,15 @@ const THRESHOLD = 0.95
 const policy = core.definePolicy({
   entitySet: '0.1',
   onUnmapped: 'redact',
+  // Denied and supposed section 26 mentions are flagged, so the findings show
+  // how each was read without changing what is hidden.
   entities: Object.fromEntries(
-    MEASURED.map((e) => [e, { action: 'redact', minConfidence: THRESHOLD }]),
+    MEASURED.map((e) => [
+      e,
+      SECTION_26.has(e)
+        ? { action: 'redact', minConfidence: THRESHOLD, negated: 'flag', hypothetical: 'flag' }
+        : { action: 'redact', minConfidence: THRESHOLD },
+    ]),
   ),
 })
 const guard = core.createGuard({
@@ -83,7 +99,8 @@ const guard = core.createGuard({
   onAudit: () => {},
 })
 
-const MARK = /\[\[(~?)([A-Z_]+):(.*?)\]\]/gs
+const MARK = /\[\[([~!?]?)([A-Z_]+):(.*?)\]\]/gs
+const QUALIFIER_MARK = { '!': 'negated', '?': 'hypothetical' }
 
 /** Strips the markers and returns the plain text with the spans they marked. */
 function parse(marked) {
@@ -91,21 +108,39 @@ function parse(marked) {
   let at = 0
   const gold = []
   const decoys = []
+  const qualified = []
   for (const m of marked.matchAll(MARK)) {
     text += marked.slice(at, m.index)
     const span = { kind: m[2], start: text.length, end: text.length + m[3].length }
     text += m[3]
     at = m.index + m[0].length
     if (m[1] === '~') decoys.push(span)
-    else if (MEASURED.includes(m[2])) gold.push(span)
+    else if (m[1] === '!' || m[1] === '?') {
+      if (!SECTION_26.has(m[2]))
+        throw new Error(`"${m[1]}" marks section 26 only: ${[...SECTION_26].join(', ')}`)
+      qualified.push({ ...span, qualifier: QUALIFIER_MARK[m[1]] })
+    } else if (MEASURED.includes(m[2])) gold.push(span)
     else throw new Error(`unknown entity "${m[2]}" — use one of ${MEASURED.join(', ')}`)
   }
-  return { text: text + marked.slice(at), gold, decoys }
+  return { text: text + marked.slice(at), gold, decoys, qualified }
 }
 
 /** Per entity: marked values, how many were found, findings that matched nothing of that entity. */
 const tallies = {}
 const tally = (e) => (tallies[e] ??= { gold: 0, found: 0, wrong: 0 })
+
+/**
+ * Per section 26 entity, denied and supposed mentions:
+ *   marked     [[!…]] and [[?…]] marks
+ *   labelled   read with a qualifier (any: a denial read as supposed is still not hidden)
+ *   exact      read with the qualifier the mark names
+ *   hidden     read as affirmed and hidden: over-redaction
+ *   leaked     an affirmed [[ENTITY:…]] read as denied or supposed, so not hidden
+ *   unmarked   a qualified finding on text no mark covers (older sets did not mark denials)
+ */
+const QUALIFIED = {}
+const qtally = (e) =>
+  (QUALIFIED[e] ??= { marked: 0, labelled: 0, exact: 0, hidden: 0, leaked: 0, unmarked: 0 })
 
 const covers = (p, g) => p.start <= g.start && p.end >= g.end
 
@@ -118,14 +153,17 @@ const sameKind = (g, p) => p.entity === g.kind || (g.kind === 'HEALTH' && p.enti
 const overlaps = (p, g) => p.start < g.end && g.start < p.end
 
 function judge(c) {
-  const { text, gold, decoys } = parse(c.text)
-  const found = guard
+  const { text, gold, decoys, qualified } = parse(c.text)
+  const all = guard
     .processSync(text, {
       boundary: c.boundary ?? 'inbound',
       ...(c.context ? { context: c.context } : {}),
     })
-    .findings.map((f) => ({ entity: f.entity, start: f.start, end: f.end }))
+    .findings.map((f) => ({ entity: f.entity, start: f.start, end: f.end, qualifier: f.qualifier }))
     .filter((f) => MEASURED.includes(f.entity))
+  // A qualified finding is flagged, not hidden: it is scored apart, below.
+  const found = all.filter((f) => f.qualifier === undefined)
+  const readQualified = all.filter((f) => f.qualifier !== undefined)
 
   const problems = []
   const spans = []
@@ -150,7 +188,30 @@ function judge(c) {
     }
     const other = found.find((p) => p.entity !== g.kind && covers(p, g))
     if (other) problems.push({ type: 'wrong-type', entity: g.kind, value, got: other.entity })
-    else problems.push({ type: 'missed', entity: g.kind, value })
+    else if (readQualified.some((p) => sameKind(g, p) && overlaps(p, g))) {
+      qtally(g.kind).leaked++
+      const q = readQualified.find((p) => sameKind(g, p) && overlaps(p, g))
+      problems.push({ type: 'read-as-qualified', entity: g.kind, value, got: q.qualifier })
+    } else problems.push({ type: 'missed', entity: g.kind, value })
+  }
+  for (const q of qualified) {
+    const value = text.slice(q.start, q.end)
+    const t = qtally(q.kind)
+    t.marked++
+    const labelled = readQualified.filter((p) => sameKind(q, p) && overlaps(p, q))
+    if (found.some((p) => sameKind(q, p) && overlaps(p, q))) {
+      t.hidden++
+      problems.push({ type: 'qualified-hidden', entity: q.kind, value, decoy: q.qualifier })
+    } else if (labelled.length > 0) {
+      t.labelled++
+      if (labelled.some((p) => p.qualifier === q.qualifier)) t.exact++
+    } else {
+      problems.push({ type: 'qualified-missed', entity: q.kind, value, decoy: q.qualifier })
+    }
+  }
+  for (const p of readQualified) {
+    const marked = [...gold, ...qualified].some((g) => sameKind(g, p) && overlaps(p, g))
+    if (!marked) qtally(p.entity).unmarked++
   }
   for (const d of decoys) {
     const hit = found.find((p) => overlaps(p, d))
@@ -165,6 +226,7 @@ function judge(c) {
   }
   for (const p of found) {
     if (gold.some((g) => sameKind(g, p) && overlaps(p, g))) continue
+    if (qualified.some((q) => sameKind(q, p) && overlaps(p, q))) continue
     tally(p.entity).wrong++
     if (gold.some((g) => overlaps(p, g)) || decoys.some((d) => overlaps(p, d))) continue
     problems.push({ type: 'false-positive', entity: p.entity, value: text.slice(p.start, p.end) })
@@ -218,6 +280,22 @@ const lines = [
     }),
   '',
 ]
+if (Object.keys(QUALIFIED).length > 0) {
+  const pct = (n, d) => (d === 0 ? '—' : `${((100 * n) / d).toFixed(1)}%`)
+  lines.push(
+    'Denied and supposed (section 26). leaked = affirmed read as denied or supposed, so not hidden: must be 0.',
+    '',
+    '| entity | leaked | marked | labelled | recall | exact label | hidden as affirmed | precision | unmarked |',
+    '|---|---|---|---|---|---|---|---|---|',
+    ...Object.entries(QUALIFIED)
+      .sort(([a], [b]) => a.localeCompare(b))
+      .map(
+        ([e, t]) =>
+          `| ${e} | ${t.leaked} | ${t.marked} | ${t.labelled} | ${pct(t.labelled, t.marked)} | ${t.exact} | ${t.hidden} | ${pct(t.labelled, t.labelled + t.leaked)} | ${t.unmarked} |`,
+      ),
+    '',
+  )
+}
 const spanNotes = results.flatMap((r) => (r.spans ?? []).map((s) => ({ id: r.id, ...s })))
 if (spanNotes.length > 0) {
   lines.push(`Section 26 found with a different span: ${spanNotes.length}`, '')
@@ -237,7 +315,11 @@ for (const r of failed) {
   if (r.context) lines.push(`context: ${r.context}`)
   if (r.note) lines.push(`note: ${r.note}`)
   for (const p of r.problems) {
-    const extra = p.got ? ` → got ${JSON.stringify(p.got)}` : p.decoy ? ` (decoy ${p.decoy})` : ''
+    const extra = p.got
+      ? ` → got ${JSON.stringify(p.got)}`
+      : p.decoy
+        ? ` (${p.type.startsWith('qualified') ? 'marked' : 'decoy'} ${p.decoy})`
+        : ''
     lines.push(`- **${p.type}** ${p.entity ?? ''} ${JSON.stringify(p.value)}${extra}`)
   }
   lines.push('')
@@ -248,5 +330,7 @@ writeFileSync(here(`./out/edge-${SET}.md`), lines.join('\n'))
 if (DETAIL) {
   writeFileSync(here(`./out/edge-${SET}.json`), JSON.stringify(failed, null, 2))
 }
-console.log(lines.slice(0, 7 + Object.keys(byType).length + Object.keys(tallies).length).join('\n'))
+const head = 7 + Object.keys(byType).length + Object.keys(tallies).length
+const qrows = Object.keys(QUALIFIED).length
+console.log(lines.slice(0, head + (qrows > 0 ? qrows + 5 : 0)).join('\n'))
 console.log(`report: tools/bench/out/edge-${SET}.md`)
