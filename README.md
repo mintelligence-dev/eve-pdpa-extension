@@ -154,7 +154,7 @@ In this repository, not yet on npm (the next core and cli):
 
 | Item | Where | Notes |
 |---|---|---|
-| Health, religion, ethnicity and disability (PDPA section 26) | core · `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` | On by default, with built-in word lists (about 65 KB of core) · found when the sentence ties them to a person, so "คลินิกเบาหวานเปิดกี่โมง", "อาหารฮาลาล" and "ผ้าปักม้ง" are not · nationality is not ethnicity: a country's name alone ("ลูกค้าคนจีน") is never read · a disability is its own type, the condition that causes it is health · a denied, supposed or asked one ("ผมไม่ได้เป็นเบาหวาน") is reported at 0.6 with a `qualifier`, under the default threshold · **a policy with no rule for them redacts them** (`onUnmapped`) · **Cannot:** understand a sentence; see Known limits above |
+| Health, religion, ethnicity and disability (PDPA section 26) | core · `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` | On by default, with built-in word lists (about 65 KB of core) · found when the sentence ties them to a person, so "คลินิกเบาหวานเปิดกี่โมง", "อาหารฮาลาล" and "ผ้าปักม้ง" are not · nationality is not ethnicity: a country's name alone ("ลูกค้าคนจีน") is never read · a disability is its own type, the condition that causes it is health · a denied, supposed or asked one ("ผมไม่ได้เป็นเบาหวาน") is reported at 0.6 with a `qualifier`, under the default threshold; a rule's `negated` / `hypothetical` can redact or flag it · **a policy with no rule for them redacts them** (`onUnmapped`) · **Cannot:** understand a sentence; see Known limits above |
 
 Planned, not in 0.3:
 
@@ -168,7 +168,7 @@ Planned, not in 0.3:
 ## Repository layout
 
 ```
-packages/core/            @mintelligence/eve-pdpa-core   zero deps · every runtime · 230 KB size budget
+packages/core/            @mintelligence/eve-pdpa-core   zero deps · every runtime · 233 KB size budget
 packages/cli/             @mintelligence/eve-pdpa-cli    Node only
 packages/eve/             @mintelligence/eve-pdpa    eve adapter: channel · tool · model · outbound · hook
 packages/http/            @mintelligence/eve-pdpa-http   gateway · not on npm · deployed with a Deploy to Vercel button

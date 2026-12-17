@@ -1,0 +1,80 @@
+{
+  "cases": [
+    { "id": "negs-fo-01-form-history-none", "text": "ประวัติโรคประจำตัว: [[!HEALTH:ไม่มี]]" },
+    { "id": "negs-fo-02-form-religion-unspecified", "text": "ศาสนา: [[!RELIGION:ไม่ระบุ]]" },
+    {
+      "id": "negs-fo-03-form-ethnicity-dash",
+      "text": "เชื้อชาติ: [[!ETHNICITY:-]]",
+      "note": "judgement: README does not describe none in an ethnicity field"
+    },
+    { "id": "negs-fo-04-json-religion-dash", "text": "{\"religion\": \"[[!RELIGION:-]]\"}" },
+    {
+      "id": "negs-fo-05-json-dis-none-dx-real",
+      "text": "{\"disability\": \"[[!DISABILITY:ไม่มี]]\", \"diagnosis\": \"[[HEALTH:epilepsy]]\"}"
+    },
+    { "id": "negs-fo-06-form-none-with-suffix-loei", "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] เลยค่ะ" },
+    { "id": "negs-fo-07-form-diagnosis-dash", "text": "diagnosis: [[!HEALTH:-]]" },
+    {
+      "id": "negs-fo-08-form-dis-none-health-real",
+      "text": "ความพิการ: [[!DISABILITY:ไม่มี]] โรคประจำตัว: [[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "negs-fo-09-form-none-polite-then-religion",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] ค่ะ ศาสนา: [[RELIGION:พุทธ]]"
+    },
+    {
+      "id": "negs-fo-10-form-none-then-but-text",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] แต่ลูกชายเป็น[[HEALTH:หอบหืด]]ค่ะ"
+    },
+    {
+      "id": "negs-fo-11-form-none-then-note-line",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]]\nหมายเหตุ: ผู้ป่วยแพ้อาหารทะเล",
+      "note": "food allergy 0.85 not hidden"
+    },
+    {
+      "id": "negs-fo-12-out-thanks-no-asthma",
+      "text": "ขอบคุณที่แจ้งว่าไม่ได้เป็น[[!HEALTH:หอบหืด]]ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "negs-fo-13-out-thanks-kid-epilepsy",
+      "text": "ขอบคุณที่แจ้งว่าลูกเป็น[[HEALTH:ลมชัก]]ค่ะ เราจะแจ้งครูพยาบาล",
+      "boundary": "outbound"
+    },
+    {
+      "id": "negs-fo-14-out-scope-not-a-but-b",
+      "text": "จากข้อมูล คุณไม่ได้เป็น[[!HEALTH:ซึมเศร้า]] แต่เป็น[[HEALTH:ไบโพลาร์]]นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "negs-fo-15-out-not-muslim",
+      "text": "รับทราบค่ะว่าคุณไม่ใช่[[!RELIGION:มุสลิม]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "negs-fo-16-out-english-restate-no",
+      "text": "Thanks, we have noted that you do not have [[!HEALTH:epilepsy]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "negs-fo-17-english-told-me",
+      "text": "He told me he doesn't have [[!HEALTH:diabetes]]."
+    },
+    {
+      "id": "negs-fo-18-english-no-hx-patient",
+      "text": "no history of [[!HEALTH:asthma]] in the patient"
+    },
+    { "id": "negs-fo-19-mixed-th-en-space", "text": "ลูกไม่ได้เป็น [[!HEALTH:asthma]] ค่ะ" },
+    { "id": "negs-fo-20-typo-pen", "text": "ไม่ได้เปน[[!HEALTH:มะเร็ง]]ค่ะ" },
+    {
+      "id": "negs-fo-21-glued-latin-after-thai",
+      "text": "ลูกไม่ได้เป็น[[!HEALTH:HIV]]นะคะ",
+      "note": "Latin word glued to Thai"
+    },
+    {
+      "id": "negs-fo-22-glued-latin-hypo",
+      "text": "ถ้าเป็น[[?HEALTH:HIV]]ต้องแจ้งโรงเรียนไหมคะ",
+      "note": "Latin word glued to Thai"
+    }
+  ]
+}

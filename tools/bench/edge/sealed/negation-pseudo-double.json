@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "id": "negs-pd-01-not-cured-asthma",
+      "text": "ลูกเป็น[[HEALTH:หอบหืด]]มาตั้งแต่เด็ก ไม่หายสักที",
+      "note": "ไม่หาย: affirmed"
+    },
+    { "id": "negs-pd-02-refuse-doctor", "text": "แม่เป็น[[HEALTH:เบาหวาน]] ไม่ยอมไปหาหมอเลยค่ะ" },
+    { "id": "negs-pd-03-cant-sleep", "text": "ผมเป็น[[HEALTH:ซึมเศร้า]] นอนไม่หลับทุกคืน" },
+    {
+      "id": "negs-pd-04-past-cancer-cured",
+      "text": "ผมเคยเป็น[[HEALTH:มะเร็ง]]ตอนอายุ 30 ตอนนี้หายแล้ว",
+      "note": "past illness is still health data"
+    },
+    { "id": "negs-pd-05-sugar-uncontrolled", "text": "พ่อเป็น[[HEALTH:เบาหวาน]] คุมน้ำตาลไม่อยู่เลยครับ" },
+    {
+      "id": "negs-pd-06-double-neg-epilepsy",
+      "text": "ไม่ใช่ว่าลูกไม่ได้เป็น[[HEALTH:ลมชัก]]ค่ะ เป็นจริงๆ",
+      "note": "double negation = affirmed"
+    },
+    { "id": "negs-pd-07-double-neg-christian", "text": "ไม่ใช่ว่าพ่อไม่ใช่[[RELIGION:คริสเตียน]]นะคะ" },
+    {
+      "id": "negs-pd-08-cannot-deny-hiv",
+      "text": "ปฏิเสธไม่ได้ว่าผมเป็น [[HEALTH:HIV]] ครับ",
+      "note": "cannot deny = affirmed"
+    },
+    {
+      "id": "negs-pd-09-english-wouldnt-say",
+      "text": "I wouldn't say she doesn't have [[HEALTH:asthma]]."
+    },
+    {
+      "id": "negs-pd-10-husband-no-religion",
+      "text": "สามี[[RELIGION:ไม่มีศาสนา]]ครับ",
+      "note": "README: holding no religion counts; span guess"
+    },
+    { "id": "negs-pd-11-sister-atheist", "text": "พี่สาวเป็น[[RELIGION:atheist]]ค่ะ" },
+    {
+      "id": "negs-pd-12-no-medicine-brought",
+      "text": "ไม่ได้เอายามาด้วย เพราะผมเป็น[[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "negs-pd-13-doubt-maybe-epilepsy",
+      "text": "หมอบอกว่าอาจจะเป็น[[?HEALTH:ลมชัก]]ครับ ยังไม่แน่",
+      "note": "doubt, judgement call"
+    },
+    { "id": "negs-pd-14-question-asthma", "text": "ลูกเป็นหอบหืดไหมคะ", "note": "question: unmarked" },
+    {
+      "id": "negs-pd-15-question-negated-cancer",
+      "text": "คุณพ่อไม่ได้เป็นมะเร็งใช่ไหมครับ",
+      "note": "question about a denial: unmarked"
+    },
+    {
+      "id": "negs-pd-16-cant-hear-mai-dai-yin",
+      "text": "แม่ไม่ได้ยินเสียงเพราะ[[DISABILITY:หูหนวก]]ค่ะ",
+      "note": "ไม่ได้ยิน begins with ไม่ได้ but is not a denial of the disability"
+    },
+    {
+      "id": "negs-pd-17-no-doctor-in-3-years",
+      "text": "ผมไม่ได้เจอหมอมา 3 ปี ตั้งแต่ผมเป็น[[HEALTH:มะเร็ง]]"
+    },
+    {
+      "id": "negs-pd-18-no-never-took-pills-bipolar",
+      "text": "ผมเป็น[[HEALTH:ไบโพลาร์]] แต่ไม่เคยกินยาเลยครับ"
+    }
+  ]
+}

@@ -14,6 +14,8 @@ export interface Found {
   readonly end: number
   readonly confidence: number
   readonly action: string
+  /** Section 26 only: the sentence denies or supposes it. A label, never words. */
+  readonly qualifier?: 'negated' | 'hypothetical'
 }
 
 export interface ScanOutput {
@@ -50,6 +52,7 @@ export function scanOutput(result: ProcessResult): ScanOutput {
       end: f.end,
       confidence: f.confidence,
       action: f.action,
+      ...(f.qualifier === undefined ? {} : { qualifier: f.qualifier }),
     })),
   }
 }

@@ -218,6 +218,16 @@ describe('round 3: dialect, ordination, institutions, forms', () => {
   ])
 })
 
+describe('denials and suppositions, read to the end of their clause (benchmark, 17 Dec)', () => {
+  table([
+    ['ไม่ใช่ว่าลุงไม่ใช่ซิกข์ครับ', ['ซิกข์:1']],
+    ['ถ้าเป็นฮินดูต้องใช้ฟอร์มไหนคะ แต่ภรรยาผมเป็นซิกข์ค่ะ', ['ฮินดู:0.6/h', 'ซิกข์:1']],
+    ['ไม่ใช่ซิกข์ เป็นฮินดูค่ะ', ['ซิกข์:0.6/n', 'ฮินดู:1']],
+    ['คุณป้าไม่ได้เป็นซิกข์ ป้าอีกคนเป็นซิกข์', ['ซิกข์:0.6/n', 'ซิกข์:1']],
+    ['If my wife were Hindu, would that change the visa form?', ['Hindu:0.6/h']],
+  ])
+})
+
 describe('in a guard', () => {
   const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
 

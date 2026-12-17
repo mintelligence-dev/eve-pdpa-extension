@@ -75,6 +75,7 @@ Without `--policy`, every type is redacted: `โทร 0812345678` becomes `โ�
 ```
 
 `start` and `end` count characters of the text that was sent. `action` is what the policy would do; scan changes nothing.
+A finding for `HEALTH`, `RELIGION`, `ETHNICITY` or `DISABILITY` that the sentence denies or supposes ("ไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน") also has `"qualifier": "negated"` or `"hypothetical"`; it is listed only when the policy acts on it, with its `negated` or `hypothetical` field or a lowered `minConfidence` (core README, "Denied and supposed").
 
 `pdpa_redact` with the same text: the text `โทร [เบอร์โทร] หรือ [อีเมล]`, and as structured content `{ "text": "…", "byType": { "PHONE": 1, "EMAIL": 1 } }`.
 

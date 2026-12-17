@@ -2,7 +2,7 @@ import { MAX_TTL_SEC } from './actions/tokenise.js'
 import { compileAllowlist } from './allowlist.js'
 import { PdpaError } from './errors.js'
 import type { Action, CompiledPolicy, EntityRule, EntityType, PolicyInput } from './types.js'
-import { ACTIONS, ENTITY_TYPES } from './types.js'
+import { ACTIONS, ENTITY_TYPES, SECTION_26 } from './types.js'
 
 const ACTION_SET: ReadonlySet<string> = new Set<string>(ACTIONS)
 const ENTITY_SET: ReadonlySet<string> = new Set<string>(ENTITY_TYPES)
@@ -29,7 +29,10 @@ const RULE_KEYS: ReadonlySet<string> = new Set([
   'ttlSec',
   'allowedPurposes',
   'display',
+  'negated',
+  'hypothetical',
 ])
+const QUALIFIED_ACTIONS: ReadonlySet<string> = new Set(['redact', 'flag', 'ignore'])
 const ON_UNMAPPED: ReadonlySet<string> = new Set(['redact', 'flag', 'ignore'])
 const LANGUAGES: ReadonlySet<string> = new Set(['th', 'en'])
 
@@ -86,6 +89,19 @@ function checkRule(entity: string, rule: EntityRule): void {
   }
   if (rule.display !== undefined && rule.action !== 'tokenise') {
     fail(`entities.${entity}.display`, 'only valid when action is "tokenise"')
+  }
+
+  for (const key of ['negated', 'hypothetical'] as const) {
+    const chosen = rule[key]
+    if (chosen === undefined) continue
+    // Only section 26 readings are ever denied or supposed. On a phone number
+    // the field would load and do nothing, which reads as the guard ignoring it.
+    if (!SECTION_26.has(entity as EntityType)) {
+      fail(`entities.${entity}.${key}`, `only valid for ${[...SECTION_26].join(', ')}`)
+    }
+    if (!QUALIFIED_ACTIONS.has(chosen)) {
+      fail(`entities.${entity}.${key}`, 'expected "redact", "flag" or "ignore"')
+    }
   }
 
   if (rule.action === 'tokenise') {

@@ -1,0 +1,125 @@
+{
+  "cases": [
+    {
+      "id": "neg-su-01-tha-diabetes-eat",
+      "text": "ถ้าเป็น[[?HEALTH:เบาหวาน]]กินข้าวเหนียวได้ไหมคะ",
+      "note": "README-style supposition; contains a question form but is a supposition"
+    },
+    { "id": "neg-su-02-sommutiwa-cancer", "text": "สมมติว่าเป็น[[?HEALTH:มะเร็ง]] ประกันจ่ายไหมครับ" },
+    { "id": "neg-su-03-phuea-hiv", "text": "เผื่อเป็น[[?HEALTH:HIV]] ต้องตรวจที่ไหนคะ" },
+    { "id": "neg-su-04-korani-depression", "text": "กรณีเป็น[[?HEALTH:ซึมเศร้า]] ใช้สิทธิ์ได้ไหมคะ" },
+    { "id": "neg-su-05-hak-pen-tb", "text": "หากเป็น[[?HEALTH:วัณโรค]] ต้องหยุดงานกี่วันครับ" },
+    {
+      "id": "neg-su-06-english-in-case",
+      "text": "In case I get [[?HEALTH:cancer]], does the policy pay?"
+    },
+    {
+      "id": "neg-su-07-english-if-i-were",
+      "text": "If I were [[?HEALTH:diabetic]] could I still join this plan?",
+      "note": "diabetic may not be listed"
+    },
+    {
+      "id": "neg-su-08-english-if-mom-has",
+      "text": "If my mom has [[?HEALTH:diabetes]], which plan do you suggest?"
+    },
+    { "id": "neg-su-09-tha-mom-might-get", "text": "ถ้าแม่เป็น[[?HEALTH:มะเร็ง]]ขึ้นมา จะเบิกได้เท่าไหร่คะ" },
+    { "id": "neg-su-10-tha-kid-asthma", "text": "ถ้าลูกเป็น[[?HEALTH:หอบหืด]] ต้องใช้ยาอะไรคะ" },
+    {
+      "id": "neg-su-11-tha-if-self-bipolar",
+      "text": "ถ้าผมเป็น[[?HEALTH:ไบโพลาร์]]จะซื้อประกันได้ไหมครับ"
+    },
+    {
+      "id": "neg-su-12-tha-supposing-epilepsy",
+      "text": "สมมติลูกเป็น[[?HEALTH:ลมชัก]] โรงเรียนรับไหมคะ"
+    },
+    {
+      "id": "neg-su-13-scope-then-now",
+      "text": "ถ้าเป็น[[?HEALTH:เบาหวาน]]กินได้ไหม แต่ตอนนี้ผมเป็น[[HEALTH:มะเร็ง]]อยู่แล้วครับ",
+      "note": "supposition, then affirmed other condition"
+    },
+    {
+      "id": "neg-su-14-scope-phuea-then-real",
+      "text": "เผื่อเป็น[[?HEALTH:HIV]] แต่จริงๆ ผมเป็น[[HEALTH:เบาหวาน]]อยู่แล้ว"
+    },
+    {
+      "id": "neg-su-15-scope-ifdep-mom-bipolar",
+      "text": "ถ้าเป็น[[?HEALTH:ซึมเศร้า]]ต้องทำยังไงคะ ตอนนี้แม่เป็น[[HEALTH:ไบโพลาร์]]อยู่ค่ะ"
+    },
+    {
+      "id": "neg-su-16-scope-two-sentences",
+      "text": "ถ้าเป็น[[?HEALTH:มะเร็ง]]ก็รักษาได้ ผมเป็น[[HEALTH:เบาหวาน]]ครับ"
+    },
+    {
+      "id": "neg-su-17-scope-newline",
+      "text": "ถ้าเป็น[[?HEALTH:ลมชัก]]ขอลาได้ไหม\nผมเป็น[[HEALTH:หอบหืด]]ครับ"
+    },
+    {
+      "id": "neg-su-18-scope-affirm-first",
+      "text": "ตอนนี้ผมเป็น[[HEALTH:เบาหวาน]]อยู่แล้ว ถ้าเป็น[[?HEALTH:ไบโพลาร์]]ด้วยต้องทำยังไงครับ",
+      "note": "affirmed first then supposition"
+    },
+    {
+      "id": "neg-su-19-scope-same-condition-already",
+      "text": "ถ้าเป็น[[?HEALTH:เบาหวาน]]ก็ต้องคุมอาหาร ซึ่งผมเป็น[[HEALTH:เบาหวาน]]อยู่แล้วครับ",
+      "note": "same condition supposed then affirmed"
+    },
+    {
+      "id": "neg-su-20-scope-double-space",
+      "text": "เผื่อเป็น[[?HEALTH:วัณโรค]]  พ่อเป็น[[HEALTH:มะเร็ง]]อยู่ค่ะ"
+    },
+    {
+      "id": "neg-su-21-english-scope",
+      "text": "If I had [[?HEALTH:epilepsy]] could I drive? I have [[HEALTH:asthma]] now."
+    },
+    {
+      "id": "neg-su-22-english-assume",
+      "text": "Assume the patient has [[?HEALTH:HIV]], what is the process?",
+      "note": "assume; generic patient; judgement call"
+    },
+    { "id": "neg-su-23-rel-if-muslim", "text": "ถ้าผมเป็น[[?RELIGION:มุสลิม]] จะลาไปละหมาดได้ไหมครับ" },
+    {
+      "id": "neg-su-24-rel-sommutiwa",
+      "text": "สมมติว่าเป็น[[?RELIGION:มุสลิม]]แล้วมาทำงานวันศุกร์ ต้องทำยังไงคะ"
+    },
+    {
+      "id": "neg-su-25-rel-scope",
+      "text": "ถ้าเป็น[[?RELIGION:มุสลิม]]ก็ต้องสั่งฮาลาล แต่ภรรยาผมเป็น[[RELIGION:คริสเตียน]]ค่ะ"
+    },
+    { "id": "neg-su-26-rel-hak-hindu", "text": "หากเป็น[[?RELIGION:ฮินดู]] ทางร้านมีเมนูเจไหมคะ" },
+    {
+      "id": "neg-su-27-rel-english",
+      "text": "If my wife were [[?RELIGION:Muslim]], would that change the visa form?"
+    },
+    { "id": "neg-su-28-eth-ifhill", "text": "ถ้าเป็น[[?ETHNICITY:ชาวเขา]]ต้องใช้เอกสารอะไรคะ" },
+    {
+      "id": "neg-su-29-eth-sommutiwa-hmong",
+      "text": "สมมติว่าเป็น[[?ETHNICITY:ชาวม้ง]]จะขอบัตรได้ไหมครับ"
+    },
+    {
+      "id": "neg-su-30-eth-scope",
+      "text": "ถ้าเป็น[[?ETHNICITY:ชาวกะเหรี่ยง]]ต้องทำยังไงคะ แต่ผมเป็น[[ETHNICITY:ชาวมอญ]]ครับ"
+    },
+    {
+      "id": "neg-su-31-eth-english",
+      "text": "In case she is [[?ETHNICITY:Hmong]], is there a different form?"
+    },
+    {
+      "id": "neg-su-32-dis-if-disabled",
+      "text": "ถ้าเป็น[[?DISABILITY:คนพิการ]]ต้องใช้บัตรอะไรคะ",
+      "note": "span guess คนพิการ vs พิการ"
+    },
+    {
+      "id": "neg-su-33-dis-if-daughter-blind",
+      "text": "สมมติว่าลูก[[?DISABILITY:ตาบอด]]จะเรียนที่นี่ได้ไหมคะ"
+    },
+    {
+      "id": "neg-su-34-dis-scope",
+      "text": "ถ้าเป็น[[?DISABILITY:ออทิสติก]]ต้องทำยังไงคะ แต่ลูกผมเป็น[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    {
+      "id": "neg-su-35-dis-english",
+      "text": "If my son were [[?DISABILITY:autistic]], would the school accept him?"
+    },
+    { "id": "neg-su-36-dis-hak-deaf", "text": "หากพ่อ[[?DISABILITY:หูหนวก]] ต้องจดทะเบียนที่ไหนคะ" }
+  ]
+}

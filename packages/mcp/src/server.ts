@@ -33,6 +33,7 @@ const scanSchema = z.object({
       end: z.number(),
       confidence: z.number(),
       action: z.string(),
+      qualifier: z.enum(['negated', 'hypothetical']).optional(),
     }),
   ),
 })

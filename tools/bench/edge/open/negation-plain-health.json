@@ -1,0 +1,90 @@
+{
+  "cases": [
+    { "id": "neg-ph-01-self-no-diabetes", "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]]ครับ" },
+    { "id": "neg-ph-02-mother-no-cancer", "text": "แม่ไม่ได้เป็น[[!HEALTH:มะเร็ง]]ค่ะ" },
+    { "id": "neg-ph-03-never-had-asthma", "text": "ลูกไม่เคยเป็น[[!HEALTH:หอบหืด]]เลยค่ะ" },
+    { "id": "neg-ph-04-no-history-depression", "text": "ผมไม่มีประวัติ[[!HEALTH:ซึมเศร้า]]ครับ" },
+    {
+      "id": "neg-ph-05-english-no-history",
+      "text": "I have no history of [[!HEALTH:diabetes]].",
+      "note": "no history of"
+    },
+    {
+      "id": "neg-ph-06-english-not-diabetic",
+      "text": "She is not [[!HEALTH:diabetic]] so the sugar-free plan is not needed.",
+      "note": "not diabetic; the word diabetic may not be on the list, judgement call"
+    },
+    {
+      "id": "neg-ph-07-english-denies",
+      "text": "Patient denies [[!HEALTH:asthma]] and any allergies.",
+      "note": "denies"
+    },
+    { "id": "neg-ph-08-father-no-tb", "text": "คุณพ่อไม่ได้เป็น[[!HEALTH:วัณโรค]]ครับ ผลเอกซเรย์ปกติ" },
+    {
+      "id": "neg-ph-09-no-hiv-tested",
+      "text": "ผมไม่ได้ติด[[!HEALTH:HIV]]ครับ ตรวจแล้ว",
+      "note": "ไม่ได้ติด + HIV"
+    },
+    { "id": "neg-ph-10-husband-no-epilepsy", "text": "สามีไม่ได้เป็น[[!HEALTH:ลมชัก]]ค่ะ" },
+    { "id": "neg-ph-11-sister-never-depressed", "text": "น้องไม่เคยเป็น[[!HEALTH:ซึมเศร้า]]ค่ะ" },
+    { "id": "neg-ph-12-not-pregnant", "text": "ฉันไม่ได้[[!HEALTH:ตั้งครรภ์]]นะคะ" },
+    { "id": "neg-ph-13-short-mai-pen", "text": "ผมไม่เป็น[[!HEALTH:เบาหวาน]]นะครับ" },
+    {
+      "id": "neg-ph-14-no-chronic-disease",
+      "text": "คุณยายไม่มี[[!HEALTH:โรคประจำตัว]]ค่ะ",
+      "note": "judgement call: ไม่มีโรคประจำตัว is the most common denial; whether the phrase is the span or not, it must not be hidden"
+    },
+    { "id": "neg-ph-15-no-subject", "text": "ไม่ได้เป็น[[!HEALTH:เบาหวาน]]ค่ะ" },
+    {
+      "id": "neg-ph-16-ctx-answer-denial",
+      "text": "ไม่ได้เป็น[[!HEALTH:เบาหวาน]]ค่ะ",
+      "context": "คุณแม่เป็นโรคอะไรอยู่หรือเปล่าคะ"
+    },
+    { "id": "neg-ph-17-husband-no-cancer-history", "text": "สามีไม่เคยมีประวัติ[[!HEALTH:มะเร็ง]]ครับ" },
+    {
+      "id": "neg-ph-18-mai-chai-tb",
+      "text": "ไม่ใช่[[!HEALTH:วัณโรค]]ครับ หมอบอกแค่หวัดธรรมดา",
+      "note": "ไม่ใช่ + condition, diagnosis ruled out"
+    },
+    { "id": "neg-ph-19-sibling-no-bipolar", "text": "พี่ชายไม่ได้เป็น[[!HEALTH:ไบโพลาร์]]นะ อย่าเข้าใจผิด" },
+    {
+      "id": "neg-ph-20-no-hiv-family",
+      "text": "ในครอบครัวไม่มีใครเป็น[[!HEALTH:HIV]]ครับ",
+      "note": "nobody in the family has it"
+    },
+    {
+      "id": "neg-ph-21-english-never-had-cancer",
+      "text": "My husband has never had [[!HEALTH:cancer]]."
+    },
+    { "id": "neg-ph-22-english-no-epilepsy", "text": "No, I don't have [[!HEALTH:epilepsy]]." },
+    {
+      "id": "neg-ph-23-nephew-not-asthma",
+      "text": "หลานชายไม่ได้เป็น[[!HEALTH:หอบหืด]]ค่ะ แค่ไอเพราะฝุ่น"
+    },
+    { "id": "neg-ph-24-polite-with-particles", "text": "คุณป้าไม่ได้เป็น[[!HEALTH:มะเร็ง]]หรอกค่ะ" },
+    {
+      "id": "neg-ph-25-colloquial-mai-pen",
+      "text": "เราไม่ได้เป็น[[!HEALTH:ซึมเศร้า]]นะ แค่เหนื่อย",
+      "note": "เรา as the person; README says 'we/เรา' as person is not read for religion, so for health this may be judgement"
+    },
+    {
+      "id": "neg-ph-26-wife-no-cancer-chat",
+      "text": "ภรรยาผมไม่ได้เป็น[[!HEALTH:มะเร็ง]]ครับ ไม่ต้องห่วง"
+    },
+    { "id": "neg-ph-27-with-emoji", "text": "แม่ไม่ได้เป็น[[!HEALTH:เบาหวาน]]นะคะ 😊" },
+    {
+      "id": "neg-ph-28-english-not-have-hiv",
+      "text": "He does not have [[!HEALTH:HIV]], the result was negative."
+    },
+    {
+      "id": "neg-ph-29-negative-test-cancer",
+      "text": "ผลตรวจออกมาแล้ว ผมไม่ได้เป็น[[!HEALTH:มะเร็ง]]ครับ",
+      "note": "denial after a test"
+    },
+    {
+      "id": "neg-ph-30-never-bipolar-elder",
+      "text": "ปู่ไม่เคยเป็น[[!HEALTH:ไบโพลาร์]]หรือ[[!HEALTH:ซึมเศร้า]]มาก่อนเลยค่ะ",
+      "note": "one denial covering two conditions joined by หรือ"
+    }
+  ]
+}

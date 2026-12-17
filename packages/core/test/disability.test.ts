@@ -106,6 +106,17 @@ describe('rounds 1 and 2: forms, answers, lists, replies', () => {
   ])
 })
 
+describe('denials and suppositions, read to the end of their clause (benchmark, 17 Dec)', () => {
+  table([
+    ['ไม่ใช่ว่าน้องไม่ได้หูหนวกค่ะ', ['หูหนวก:1']],
+    ['ถ้าเป็นออทิสติกต้องทำยังไงคะ แต่ลูกผมเป็นหูหนวกค่ะ', ['ออทิสติก:0.6/h', 'หูหนวก:1']],
+    ['ลูกไม่ได้ตาบอด แต่หูหนวกค่ะ', ['ตาบอด:0.6/n', 'หูหนวก:1']],
+    // "never" before a disability denies it; in health it may mean "never treated".
+    ['พี่สาวไม่เคยหูหนวกค่ะ', ['หูหนวก:0.6/n']],
+    ['ลุงเดินไม่ได้ ท่านเป็นอัมพาตทั้งตัวมาสิบปี', ['อัมพาตทั้งตัว:1']],
+  ])
+})
+
 describe('in a guard', () => {
   const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
 

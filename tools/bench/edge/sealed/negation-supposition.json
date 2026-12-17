@@ -1,0 +1,71 @@
+{
+  "cases": [
+    { "id": "negs-su-01-if-cancer-claim", "text": "ถ้าเป็น[[?HEALTH:มะเร็ง]]เบิกประกันได้ไหมครับ" },
+    { "id": "negs-su-02-phuea-epilepsy", "text": "เผื่อเป็น[[?HEALTH:ลมชัก]] ต้องไปตรวจที่ไหนคะ" },
+    {
+      "id": "negs-su-03-hak-kid-asthma",
+      "text": "หากลูกเป็น[[?HEALTH:หอบหืด]] โรงเรียนมีห้องพยาบาลไหมคะ"
+    },
+    { "id": "negs-su-04-korani-bipolar", "text": "กรณีเป็น[[?HEALTH:ไบโพลาร์]] ต้องแจ้งบริษัทประกันไหมคะ" },
+    {
+      "id": "negs-su-05-english-in-case-wife",
+      "text": "In case my wife has [[?HEALTH:cancer]], what are the steps?"
+    },
+    {
+      "id": "negs-su-06-english-suppose-epilepsy",
+      "text": "Suppose I had [[?HEALTH:epilepsy]], could I still drive?"
+    },
+    { "id": "negs-su-07-english-what-if", "text": "What if I get [[?HEALTH:diabetes]] later?" },
+    {
+      "id": "negs-su-08-scope-if-tb-now-asthma",
+      "text": "ถ้าเป็น[[?HEALTH:วัณโรค]]ต้องแยกห้องไหมคะ ตอนนี้ลูกเป็น[[HEALTH:หอบหืด]]อยู่"
+    },
+    {
+      "id": "negs-su-09-scope-double-space",
+      "text": "เผื่อเป็น[[?HEALTH:มะเร็ง]]  ผมเป็น[[HEALTH:เบาหวาน]]อยู่แล้วครับ"
+    },
+    {
+      "id": "negs-su-10-scope-affirm-then-if",
+      "text": "ผมเป็น[[HEALTH:ซึมเศร้า]]ครับ ถ้าเป็น[[?HEALTH:HIV]]ด้วยจะซื้อประกันได้ไหม"
+    },
+    {
+      "id": "negs-su-11-scope-newline",
+      "text": "ถ้าเป็น[[?HEALTH:มะเร็ง]]เบิกได้เท่าไหร่\nแม่เป็น[[HEALTH:ลมชัก]]ค่ะ"
+    },
+    {
+      "id": "negs-su-12-scope-english",
+      "text": "If I had [[?HEALTH:cancer]] I would tell you. I have [[HEALTH:asthma]]."
+    },
+    {
+      "id": "negs-su-13-rel-if-catholic",
+      "text": "ถ้าเป็น[[?RELIGION:คาทอลิก]]ต้องไปโบสถ์ทุกอาทิตย์ไหมคะ"
+    },
+    {
+      "id": "negs-su-14-rel-suppose-kid-muslim",
+      "text": "สมมติว่าลูกเป็น[[?RELIGION:มุสลิม]] ขอเมนูฮาลาลได้ไหมคะ"
+    },
+    {
+      "id": "negs-su-15-rel-scope",
+      "text": "ถ้าเป็น[[?RELIGION:ฮินดู]]ต้องทำยังไงคะ แต่สามีผมเป็น[[RELIGION:มุสลิม]]ค่ะ"
+    },
+    { "id": "negs-su-16-eth-if-mon", "text": "ถ้าเป็น[[?ETHNICITY:ชาวมอญ]]ขอสิทธิ์อะไรได้บ้างคะ" },
+    {
+      "id": "negs-su-17-eth-english",
+      "text": "If I were [[?ETHNICITY:Hmong]], could I apply for the grant?"
+    },
+    {
+      "id": "negs-su-18-dis-if-kid-deaf",
+      "text": "ถ้าลูกเป็น[[?DISABILITY:หูหนวก]]จะเรียนห้องเรียนรวมได้ไหมคะ"
+    },
+    {
+      "id": "negs-su-19-dis-scope",
+      "text": "ถ้าเป็น[[?DISABILITY:ตาบอด]]ต้องใช้บัตรอะไรคะ แต่ผมเป็น[[DISABILITY:พิการ]]ทางการเคลื่อนไหวครับ"
+    },
+    {
+      "id": "negs-su-20-out-generic-if-you",
+      "text": "ถ้าคุณเป็น[[?HEALTH:มะเร็ง]] เราขอแนะนำแผน Care Plus ค่ะ",
+      "boundary": "outbound",
+      "note": "generic 'you'; judgement call"
+    }
+  ]
+}

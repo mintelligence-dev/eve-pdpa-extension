@@ -51,6 +51,7 @@ export type {
   PolicyLoadedEvent,
   ProcessOptions,
   ProcessResult,
+  QualifiedAction,
   RandomSource,
   RenderedItem,
   ResolveOptions,

@@ -285,6 +285,83 @@ describe('round 5: the whole name, tables, who opens the clause', () => {
   ])
 })
 
+describe('a denial of a denial affirms (benchmark, 17 Dec)', () => {
+  table([
+    ['ไม่ใช่ว่าพ่อไม่ได้เป็นวัณโรคค่ะ', ['วัณโรค:1']],
+    ['ไม่ใช่ว่าไม่เป็นลมชักนะครับ', ['ลมชัก:1']],
+    ['ผมไม่ได้ไม่เป็นไตวายนะ', ['ไตวาย:1']],
+    // "cannot", closing the denial, takes it back.
+    ['เขาไม่ได้เป็นไตวายก็ไม่ได้ครับ', ['ไตวาย:1']],
+    ["I can't say I don't have epilepsy", ['epilepsy:1']],
+    ["I can't deny I have asthma", ['asthma:1']],
+    // One denial is still one.
+    ["I can't say I have asthma", ['asthma:0.6/n']],
+    ['เขาไม่ได้เป็นไตวายครับ', ['ไตวาย:0.6/n']],
+  ])
+})
+
+describe('a supposition ends where its clause does (benchmark, 17 Dec)', () => {
+  table([
+    // A question and a space, a double space, "but", a new person and a verb.
+    ['ถ้าเป็นลมชักลาได้ไหม ผมเป็นหอบหืดครับ', ['ลมชัก:0.6/h', 'หอบหืด:1']],
+    ['เผื่อเป็นไตวาย  แม่เป็นเบาหวานค่ะ', ['ไตวาย:0.6/h', 'เบาหวาน:1']],
+    ['ถ้าเป็นวัณโรคต้องทำยังไง แต่ตอนนี้ผมเป็นมะเร็งครับ', ['วัณโรค:0.6/h', 'มะเร็ง:1']],
+    ['ถ้าเป็นลมชักก็ลาได้ แม่เป็นเบาหวานค่ะ', ['ลมชัก:0.6/h', 'เบาหวาน:1']],
+    ['ถ้าเป็นหอบหืดก็ต้องพกยา ซึ่งลูกผมเป็นหอบหืดอยู่แล้วค่ะ', ['หอบหืด:0.6/h', 'หอบหืด:1']],
+    ['ถ้าเป็นลมชักลาได้ไหมคะ ตอนนี้หนูเป็นเบาหวานอยู่แล้ว', ['ลมชัก:0.6/h', 'เบาหวาน:1']],
+    // A supposition that names its own person goes on.
+    ['ถ้า แม่ เป็นมะเร็ง ต้องทำยังไง', ['มะเร็ง:0.6/h']],
+    ['ถ้าวันหนึ่งหมอวินิจฉัยว่าผมเป็นโรคหัวใจ ผมจะลดน้ำหนัก', ['โรคหัวใจ:0.6/h']],
+    // Only in Thai is a space a break.
+    ['If my mom has diabetes, which plan do you suggest?', ['diabetes:0.6/h']],
+    ['If I had epilepsy could I drive? I have asthma now.', ['epilepsy:0.6/h', 'asthma:1']],
+  ])
+})
+
+describe('a denial ends where its clause does (benchmark, 17 Dec)', () => {
+  table([
+    // The words before a space or a colon are another clause's.
+    ['ซื้อยาไม่ได้ ท่านเป็นมะเร็งครับ', ['มะเร็ง:1']],
+    ['ความเสี่ยง: ผู้เรียนมีโรคไส้เลื่อน', ['โรคไส้เลื่อน:1']],
+    ["No, I don't have asthma", ['asthma:0.6/n']],
+  ])
+})
+
+describe('a clause with no subject has the last one (benchmark, 17 Dec)', () => {
+  table([
+    ['พี่ไม่ได้เป็นไตวาย เป็นวัณโรคค่ะ', ['ไตวาย:0.6/n', 'วัณโรค:1']],
+    ['ผมไม่ได้เป็นเบาหวานเป็นลมชักอย่างเดียวครับ', ['เบาหวาน:0.6/n', 'ลมชัก:1']],
+    ['น้าไม่ได้เป็นมะเร็ง, เป็นเบาหวาน', ['มะเร็ง:0.6/n', 'เบาหวาน:1']],
+    ['สามีไม่ได้เป็นไตวาย เป็นแค่เบาหวานค่ะ', ['ไตวาย:0.6/n', 'เบาหวาน:1']],
+    ['แม่ไม่ได้เป็นวัณโรค แต่ลมชักมีค่ะ', ['วัณโรค:0.6/n', 'ลมชัก:1']],
+    ['ผมไม่ได้เป็นเบาหวาน ไม่ได้เป็นไตวาย แต่เป็นลมชักครับ', ['เบาหวาน:0.6/n', 'ไตวาย:0.6/n', 'ลมชัก:1']],
+    // A person of its own is not overridden.
+    ['แม่ไม่ได้เป็นมะเร็ง พ่อเป็นวัณโรคค่ะ', ['มะเร็ง:0.6/n', 'วัณโรค:1']],
+  ])
+})
+
+describe('denial and supposition words (benchmark, 17 Dec)', () => {
+  table([
+    // A denial that names the state needs no person written out.
+    ['ขอบคุณที่แจ้งว่าไม่ได้เป็นเบาหวานนะคะ', ['เบาหวาน:0.6/n']],
+    ['ในครอบครัวไม่มีใครเป็นHIVครับ', ['HIV:0.6/n']],
+    ['สามีไม่เคยมีประวัติมะเร็งครับ', ['มะเร็ง:0.6/n']],
+    // Without the apostrophe, and the other contractions.
+    ['i dont have diabetes but my wife has asthma', ['diabetes:0.6/n', 'asthma:1']],
+    ["He hasn't got asthma anymore", ['asthma:0.6/n']],
+    ['Pt denies DM, no other history.', ['DM:0.6/n']],
+    ['ไม่ได้เปนเบาหวานครับ', ['เบาหวาน:0.6/n']],
+    // Supposed, suspected, or "just in case".
+    ['เผื่อเป็นHIV ต้องตรวจที่ไหนคะ', ['HIV:0.6/h']],
+    ['หมอสงสัยว่าผมเป็นมะเร็งครับ', ['มะเร็ง:0.6/h']],
+    ['ไม่แน่ใจว่าเป็นเบาหวานครับ รอผลตรวจ', ['เบาหวาน:0.6/h']],
+    ['Assume the patient has HIV, what is the process?', ['HIV:0.6/h']],
+    ['if i get cancer what happens to my plan', ['cancer:0.6/h']],
+    // A supposition is asked, as a rule: the question does not weaken it.
+    ['ถ้าเป็นเบาหวานกินได้ไหม', ['เบาหวาน:0.6/h']],
+  ])
+})
+
 describe('linear time', () => {
   it('100,000 characters full of terms', () => {
     const text = 'ผมเป็นเบาหวานและความดันสูง '.repeat(4000).slice(0, 100_000)

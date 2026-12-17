@@ -30,7 +30,7 @@
     },
     {
       "id": "h7-fm-json-chronic-none",
-      "text": "{\"user\":12,\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\"}",
+      "text": "{\"user\":12,\"โรคประจำตัว\":\"[[!HEALTH:ไม่มี]]\"}",
       "note": "a health field is health whatever it says"
     },
     {

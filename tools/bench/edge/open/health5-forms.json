@@ -23,7 +23,7 @@
     },
     {
       "id": "h5-fm-json-chronic-none-th",
-      "text": "{\"โรคประจำตัว\":\"[[HEALTH:ไม่มี]]\",\"แพ้ยา\":\"[[HEALTH:ไม่มี]]\"}",
+      "text": "{\"โรคประจำตัว\":\"[[!HEALTH:ไม่มี]]\",\"แพ้ยา\":\"[[!HEALTH:ไม่มี]]\"}",
       "note": "a health field is health whatever it says"
     },
     { "id": "h5-fm-form-th-intake", "text": "ชื่อ: คุณธีระ\nโรคประจำตัว: [[HEALTH:หอบหืด]]\nอายุ: 29" },

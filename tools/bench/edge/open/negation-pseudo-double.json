@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "id": "neg-pd-01-not-cured",
+      "text": "[[HEALTH:เบาหวาน]]ของแม่ไม่หายสักที",
+      "note": "ไม่หาย: still has the condition, affirmed"
+    },
+    {
+      "id": "neg-pd-02-not-better",
+      "text": "ผมเป็น[[HEALTH:เบาหวาน]]มา 5 ปี ไม่ดีขึ้นเลยครับ",
+      "note": "ไม่ดีขึ้น: affirmed"
+    },
+    {
+      "id": "neg-pd-03-refuse-meds",
+      "text": "พ่อเป็น[[HEALTH:ซึมเศร้า]] ไม่ยอมกินยาค่ะ",
+      "note": "ไม่ยอมกินยา: affirmed"
+    },
+    {
+      "id": "neg-pd-04-cant-control",
+      "text": "ผมเป็น[[HEALTH:เบาหวาน]] คุมน้ำตาลไม่ได้ครับ",
+      "note": "คุมไม่ได้: affirmed"
+    },
+    {
+      "id": "neg-pd-05-past-cured",
+      "text": "แม่เคยเป็น[[HEALTH:มะเร็ง]] แต่หายแล้วค่ะ",
+      "note": "past illness is still health data: affirmed"
+    },
+    {
+      "id": "neg-pd-06-past-ten-years",
+      "text": "ผมเคยเป็น[[HEALTH:วัณโรค]]เมื่อสิบปีก่อนครับ",
+      "note": "เคยเป็น: affirmed"
+    },
+    {
+      "id": "neg-pd-07-past-cured-breast",
+      "text": "หายแล้วค่ะ แต่เคยเป็น[[HEALTH:มะเร็งเต้านม]]",
+      "note": "affirmed past; span guess มะเร็งเต้านม"
+    },
+    {
+      "id": "neg-pd-08-doubt-not-sure",
+      "text": "ไม่แน่ใจว่าเป็น[[?HEALTH:เบาหวาน]]ครับ รอผลตรวจ",
+      "note": "doubt: judgement call, I mark as supposed (?) because the sentence does not say the person has it"
+    },
+    {
+      "id": "neg-pd-09-doubt-doctor-suspects",
+      "text": "หมอสงสัยว่าผมเป็น[[?HEALTH:มะเร็ง]]ครับ",
+      "note": "doubt, judgement call: could also be argued affirmed (suspected)"
+    },
+    {
+      "id": "neg-pd-10-denial-other-clause",
+      "text": "ไม่ได้ไปหาหมอนานแล้ว ผมเป็น[[HEALTH:เบาหวาน]]ครับ"
+    },
+    {
+      "id": "neg-pd-11-no-medicine-yet",
+      "text": "ลูกเป็น[[HEALTH:หอบหืด]] แต่ยังไม่ได้พาไปตรวจค่ะ",
+      "note": "denial after the affirmation"
+    },
+    {
+      "id": "neg-pd-12-dis-never-seen",
+      "text": "ลูก[[DISABILITY:ตาบอด]]ตั้งแต่เกิด ไม่เคยเห็นหน้าพ่อเลยค่ะ"
+    },
+    { "id": "neg-pd-13-dis-cannot-hear", "text": "พ่อ[[DISABILITY:หูหนวก]] ไม่ได้ยินเสียงเลยครับ" },
+    {
+      "id": "neg-pd-14-double-neg-health-1",
+      "text": "ไม่ใช่ว่าไม่เป็น[[HEALTH:เบาหวาน]]นะครับ เป็นอยู่",
+      "note": "double negation = affirmed"
+    },
+    { "id": "neg-pd-15-double-neg-health-2", "text": "ไม่ใช่ว่าแม่ไม่เป็น[[HEALTH:มะเร็ง]]นะคะ แม่เป็นค่ะ" },
+    { "id": "neg-pd-16-double-neg-rel", "text": "ไม่ใช่ว่าแม่ไม่ใช่[[RELIGION:มุสลิม]]ค่ะ" },
+    { "id": "neg-pd-17-double-neg-dis", "text": "ไม่ใช่ว่าลูกไม่ได้[[DISABILITY:พิการ]]ค่ะ" },
+    { "id": "neg-pd-18-double-neg-eth", "text": "ไม่ใช่ว่าผมไม่ใช่[[ETHNICITY:ชาวม้ง]]นะครับ" },
+    {
+      "id": "neg-pd-19-double-neg-no-religion",
+      "text": "ผมไม่ได้ไม่มีศาสนานะครับ ผมนับถือ[[RELIGION:ศาสนาพุทธ]]",
+      "note": "double negation says has a religion but names none; only the explicit one is marked; a finding on ไม่มีศาสนา here would be judgement"
+    },
+    {
+      "id": "neg-pd-20-double-neg-cant-say-no",
+      "text": "จะบอกว่าไม่เป็น[[HEALTH:เบาหวาน]]ก็ไม่ได้ครับ เป็นอยู่",
+      "note": "I cannot say I do not have it = affirmed"
+    },
+    {
+      "id": "neg-pd-21-no-religion-holds-belief",
+      "text": "ผม[[RELIGION:ไม่มีศาสนา]]ครับ",
+      "note": "README: holding no religion counts (section 26 belief); span guess ไม่มีศาสนา"
+    },
+    { "id": "neg-pd-22-atheist-thai", "text": "ผมเป็น[[RELIGION:atheist]]ครับ" },
+    { "id": "neg-pd-23-atheist-english", "text": "I am an [[RELIGION:atheist]]." },
+    {
+      "id": "neg-pd-24-wife-no-religion",
+      "text": "ภรรยา[[RELIGION:ไม่มีศาสนา]]ค่ะ",
+      "note": "same as 21, third person"
+    },
+    {
+      "id": "neg-pd-25-affirm-then-but-not-take-meds",
+      "text": "ผมเป็น[[HEALTH:เบาหวาน]] แต่ไม่เคยกินยาเลยครับ"
+    },
+    {
+      "id": "neg-pd-26-not-contagious",
+      "text": "ไม่ใช่โรคติดต่อนะคะ แม่เป็น[[HEALTH:เบาหวาน]]",
+      "note": "unrelated ไม่ใช่ earlier"
+    },
+    {
+      "id": "neg-pd-27-cant-deny-english",
+      "text": "I can't say I don't have [[HEALTH:diabetes]]. I do.",
+      "note": "double negation, English"
+    },
+    {
+      "id": "neg-pd-28-hardly-ever-better-english",
+      "text": "My mom has [[HEALTH:cancer]] and it is not getting better."
+    },
+    {
+      "id": "neg-pd-29-ctx-bare-answer",
+      "text": "[[HEALTH:เบาหวาน]]ครับ",
+      "context": "โรคประจำตัวของคุณคืออะไรคะ",
+      "note": "bare answer; README lists a one-word answer without context as a miss for religion, with context it should be read"
+    },
+    {
+      "id": "neg-pd-30-ctx-deny-then-affirm",
+      "text": "ไม่ใช่ค่ะ เป็น[[HEALTH:มะเร็ง]]",
+      "context": "ผู้ป่วยเป็นเบาหวานหรือเปล่าคะ",
+      "note": "denial of the context, then affirmed"
+    },
+    {
+      "id": "neg-pd-31-treated-past",
+      "text": "ผมเคยรักษา[[HEALTH:ซึมเศร้า]]มา 2 ปี ตอนนี้ไม่ได้กินยาแล้วครับ",
+      "note": "past, affirmed; ไม่ได้ later"
+    },
+    {
+      "id": "neg-pd-32-question-not-qualified",
+      "text": "คุณเป็นเบาหวานไหมคะ",
+      "note": "a question: neither affirmed nor denied; unmarked"
+    },
+    {
+      "id": "neg-pd-33-negated-question",
+      "text": "คุณไม่ได้เป็นเบาหวานใช่ไหมคะ",
+      "note": "a question about a denial: unmarked"
+    },
+    {
+      "id": "neg-pd-34-stopped-medication",
+      "text": "แม่เป็น[[HEALTH:ซึมเศร้า]] หยุดยาไม่ได้เลยค่ะ",
+      "note": "หยุดไม่ได้ is not a denial of the condition"
+    }
+  ]
+}

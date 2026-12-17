@@ -22,7 +22,7 @@
     },
     {
       "id": "h6-fm-json-no-chronic",
-      "text": "{\"chronic_disease\":\"[[HEALTH:none]]\",\"smoker\":false}",
+      "text": "{\"chronic_disease\":\"[[!HEALTH:none]]\",\"smoker\":false}",
       "note": "a health field is health whatever it says"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "id": "h6-fm-form-th-registration-card",
-      "text": "บัตรประวัติผู้ป่วย\nชื่อ: นางมะลิ\nโรคประจำตัว: [[HEALTH:โรคไตเรื้อรัง]]\nแพ้ยา: [[HEALTH:ไม่มี]]"
+      "text": "บัตรประวัติผู้ป่วย\nชื่อ: นางมะลิ\nโรคประจำตัว: [[HEALTH:โรคไตเรื้อรัง]]\nแพ้ยา: [[!HEALTH:ไม่มี]]"
     },
     {
       "id": "h6-fm-form-en-gym-par-q",

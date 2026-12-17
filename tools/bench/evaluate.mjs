@@ -54,9 +54,10 @@ const guard = core.createGuard({
 
 /**
  * HEALTH slots carry a row (generate.mjs). plain, terse and form are health
- * data and scored. negated and hypothetical wait on Q1 — whether "I don't have
- * X" is health data — so they are left out of the main table and shown both
- * ways below. decoy-* rows name a condition and are not about anyone: a find
+ * data and scored. negated and hypothetical are not hidden by default: a
+ * policy decides them with its negated and hypothetical fields (core README,
+ * "Denied and supposed"), so they are left out of the main table and shown
+ * both ways below. decoy-* rows name a condition and are not about anyone: a find
  * there is an FP.
  */
 const OPEN_ROWS = new Set(['negated', 'hypothetical'])
@@ -334,7 +335,7 @@ for (const entity of SECTION_26) {
   L.push(`## ${entity} by row`)
   L.push('')
   L.push(
-    'Any overlap with the marked words counts as found. `negated` and `hypothetical` are not in the table above: whether they are section 26 data waits on Q1, so both readings are given. `decoy-*` rows name the topic about no one (a clinic, a product, a festival); every find there is an FP above.',
+    'Any overlap with the marked words counts as found. `negated` and `hypothetical` are not in the table above: they are not hidden by default, and a policy decides them with its `negated` and `hypothetical` fields, so both readings are given. `decoy-*` rows name the topic about no one (a clinic, a product, a festival); every find there is an FP above.',
   )
   L.push('')
   L.push('| row | values | found | if data: recall | if not data: false flags |')

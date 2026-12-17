@@ -1,0 +1,129 @@
+{
+  "cases": [
+    { "id": "neg-fj-01-health-none", "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]]" },
+    {
+      "id": "neg-fj-02-religion-dash",
+      "text": "ศาสนา: [[!RELIGION:-]]",
+      "note": "README: '-' reported at 0.6"
+    },
+    {
+      "id": "neg-fj-03-race-na",
+      "text": "race: [[!ETHNICITY:N/A]]",
+      "note": "README does not describe none in an ethnicity field; judgement"
+    },
+    {
+      "id": "neg-fj-04-json-disability-none",
+      "text": "{\"disability\": \"[[!DISABILITY:none]]\"}",
+      "note": "README only lists ไม่มี for a disability field; English none is a judgement"
+    },
+    {
+      "id": "neg-fj-05-drug-allergy-refuse",
+      "text": "แพ้ยา: [[!HEALTH:ปฏิเสธ]]",
+      "note": "judgement: allergy fields are 0.85 for food; a refusal of drug allergy is a denial"
+    },
+    {
+      "id": "neg-fj-06-mixed-health-lines",
+      "text": "โรคประจำตัว: [[HEALTH:เบาหวาน]]\nแพ้ยา: [[!HEALTH:ปฏิเสธ]]",
+      "note": "mix of real and none, on two lines"
+    },
+    {
+      "id": "neg-fj-07-religion-none-word",
+      "text": "ศาสนา: [[RELIGION:ไม่มี]]",
+      "note": "README: a religion field is religion whatever it says, ไม่มี included (holding no religion). NOT a denial here; if the guard reads it as denied it contradicts README"
+    },
+    { "id": "neg-fj-08-health-dash", "text": "โรคประจำตัว: [[!HEALTH:-]]" },
+    {
+      "id": "neg-fj-09-health-none-then-religion",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] ศาสนา: [[RELIGION:พุทธ]]",
+      "note": "none and a real value on one line"
+    },
+    {
+      "id": "neg-fj-10-dis-none-th",
+      "text": "ความพิการ: [[!DISABILITY:ไม่มี]]",
+      "note": "README: ไม่มี in a disability field is 0.6"
+    },
+    { "id": "neg-fj-11-dis-dash", "text": "ความพิการ: [[!DISABILITY:-]]" },
+    {
+      "id": "neg-fj-12-json-health-none-religion-real",
+      "text": "{\"diagnosis\": \"[[!HEALTH:none]]\", \"religion\": \"[[RELIGION:Buddhist]]\"}"
+    },
+    {
+      "id": "neg-fj-13-json-religion-dash-dis-real",
+      "text": "{\"religion\": \"[[!RELIGION:-]]\", \"disability\": \"[[DISABILITY:hearing]]\"}"
+    },
+    {
+      "id": "neg-fj-14-three-fields-unspecified",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] ศาสนา: [[!RELIGION:ไม่ระบุ]] เชื้อชาติ: [[!ETHNICITY:ไม่ระบุ]]",
+      "note": "README: ไม่ระบุ in religion 0.6; ethnicity ไม่ระบุ is judgement"
+    },
+    {
+      "id": "neg-fj-15-dis-real-health-none",
+      "text": "ความพิการ: [[DISABILITY:ทางการเคลื่อนไหว]] โรคประจำตัว: [[!HEALTH:ไม่มี]]"
+    },
+    { "id": "neg-fj-16-diagnosis-na", "text": "diagnosis: [[!HEALTH:N/A]]" },
+    { "id": "neg-fj-17-dx-none-race-real", "text": "dx=[[!HEALTH:none]] race=[[ETHNICITY:Asian]]" },
+    {
+      "id": "neg-fj-18-json-eth-real-dis-no",
+      "text": "{\"ethnicity\": \"[[ETHNICITY:Hmong]]\", \"disability\": \"[[!DISABILITY:no]]\"}"
+    },
+    {
+      "id": "neg-fj-19-spaced-colon",
+      "text": "ศาสนา : [[!RELIGION:-]] , โรคประจำตัว : [[HEALTH:มะเร็ง]]"
+    },
+    {
+      "id": "neg-fj-20-csv",
+      "text": "diagnosis,religion\n[[!HEALTH:none]],[[RELIGION:Buddhist]]",
+      "note": "CSV read by header"
+    },
+    {
+      "id": "neg-fj-21-thai-form-line",
+      "text": "เชื้อชาติ: [[ETHNICITY:ไทย]] สัญชาติ: ไทย ศาสนา: [[!RELIGION:-]]",
+      "note": "README: field-by-field; ethnicity hidden, nationality not"
+    },
+    { "id": "neg-fj-22-no-space-colon", "text": "โรคประจำตัว:[[!HEALTH:ไม่มี]]" },
+    { "id": "neg-fj-23-polite-suffix", "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]]ค่ะ" },
+    {
+      "id": "neg-fj-24-none-plus-food-allergy",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] แต่แพ้อาหารทะเล",
+      "note": "food allergy 0.85, reported not hidden; must not become a finding at the default"
+    },
+    {
+      "id": "neg-fj-25-none-then-prose-affirm",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] แต่คุณแม่เป็น[[HEALTH:มะเร็ง]]ค่ะ"
+    },
+    {
+      "id": "neg-fj-26-none-then-family-history",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]]\nประวัติครอบครัว: พ่อเป็น[[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "neg-fj-27-english-form-none",
+      "text": "Chronic disease: [[!HEALTH:None]]\nReligion: [[!RELIGION:N/A]]\nDisability: [[!DISABILITY:No]]",
+      "note": "English none values"
+    },
+    {
+      "id": "neg-fj-28-drug-allergy-then-chronic",
+      "text": "ประวัติแพ้ยา: [[!HEALTH:ปฏิเสธ]] โรคประจำตัว: [[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "neg-fj-29-yaml",
+      "text": "medical:\n  diagnosis: [[!HEALTH:none]]\n  religion: [[RELIGION:Muslim]]",
+      "note": "YAML, nested"
+    },
+    {
+      "id": "neg-fj-30-health-field-denied-word",
+      "text": "โรคประจำตัว: [[!HEALTH:ไม่มี]] (ไม่เคยเป็น[[!HEALTH:มะเร็ง]])",
+      "note": "form value none and an extra denial in brackets"
+    },
+    {
+      "id": "neg-fj-31-bot-form-echo-outbound",
+      "text": "สรุปข้อมูลของคุณ\nโรคประจำตัว: [[!HEALTH:ไม่มี]]\nศาสนา: [[!RELIGION:-]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-fj-32-health-field-real-ctx-none",
+      "text": "โรคประจำตัว: [[HEALTH:เบาหวาน]]",
+      "context": "ไม่มีแพ้ยาใช่ไหมคะ",
+      "note": "context holds a denial; text must stay affirmed"
+    }
+  ]
+}

@@ -98,7 +98,9 @@ export const DISABILITY_LEXICON: SensitiveLexicon = {
     end: PERSON_CUES.end,
     terminator: PERSON_CUES.terminator,
     cause: 'เพราะ|เพราะว่า|เนื่องจาก|because|due to',
-    neg: PERSON_CUES.neg + '|ไม่ได้พิการ|ไม่พิการ|ไม่ได้เป็นคนพิการ',
+    // "ไม่เคยหูหนวก": here the term is the state itself, so "never" denies it;
+    // in health it may be "never treated" (benchmark, 17 Dec).
+    neg: PERSON_CUES.neg + '|ไม่ได้พิการ|ไม่พิการ|ไม่ได้เป็นคนพิการ|ไม่เคย',
     negAfter: PERSON_CUES.negAfter,
     hypo: PERSON_CUES.hypo,
     // "…ใช่ไหมคะ": a bot checking what it heard asks.

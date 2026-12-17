@@ -55,6 +55,17 @@ describe('pdpa_scan', () => {
     })
     expect(JSON.stringify(result)).not.toContain(CARD)
   })
+
+  it('says when the sentence denies it, as a label', async () => {
+    const client = await connect(build({ HEALTH: { action: 'redact', negated: 'flag' } }).guard)
+    const text = 'ผมไม่ได้เป็นเบาหวาน'
+    const result = await client.callTool({ name: 'pdpa_scan', arguments: { text } })
+    expect(result.structuredContent).toMatchObject({
+      found: 1,
+      findings: [{ entity: 'HEALTH', action: 'flag', qualifier: 'negated' }],
+    })
+    expect(JSON.stringify(result)).not.toContain('เบาหวาน')
+  })
 })
 
 describe('pdpa_redact', () => {

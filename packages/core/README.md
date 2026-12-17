@@ -151,6 +151,7 @@ A JSON file that says what to do with each type of data:
 | `entitySet` | The set of data types this policy was written against (`"0.1"`) · required |
 | `entities.<TYPE>.action` | What to do with that type · see the next section |
 | `minConfidence` | Findings the detector is less sure of than this are left alone · default `0.95` |
+| `negated` · `hypothetical` | `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` only · what to do when the sentence denies ("ผมไม่ได้เป็นเบาหวาน") or supposes ("ถ้าเป็นเบาหวาน…") it · `redact` · `flag` · `ignore` · unset: left alone and counted in `belowThreshold`, as before · see [Denied and supposed](#denied-and-supposed) |
 | `onUnmapped` | Types not listed in `entities` · `redact` (default) · `flag` · `ignore` · data types added in a future version stay protected until you write a rule for them |
 | `allowlist` | Values let through, such as the shop's own phone and email · `exact` ignores formatting (`02-123-4567` = `021234567` = `๐๒๑๒๓๔๕๖๗`) · `pattern` must match the whole value |
 | `placeholderLanguage` | `th` → `[เบอร์โทร]` · `en` → `[phone]` |
@@ -190,7 +191,7 @@ const { text } = guard.processSync('แม่ผมเป็นเบาหว�
 
 - **A word is not enough:** `HEALTH` is found when the sentence says a particular person has a condition — the writer ("ผมเป็นเบาหวาน", or no pronoun at all), a relative, a customer, someone named with a title, "my husband is on dialysis". "คลินิกเบาหวานเปิดกี่โมง", "สนใจประกันมะเร็ง", "คนที่เป็นเบาหวานควรกินอะไร", news, adverts and animals are not
 - **What counts:** long-term and serious illness, mental health, infections such as HIV, pregnancy, a blood group, treatments that give the condition away (chemotherapy, dialysis, insulin), in Thai, English and lay terms ("น้ำตาลขึ้น") · a disease not on the list is read after "เป็นโรค…" · the value of a health field in JSON, a form, a table, a log line or YAML (`diagnosis`, `allergy`, `โรคประจำตัว`, `medical`, `dx=`) is health whatever it says; a food-allergy or symptom field is reported at 0.85 · in a record with a name, guest, room or customer field, a field holding only a condition is that person's · the words that narrow a condition are hidden with it ("เบาหวานชนิดที่ 1", "มะเร็งปอดระยะ 4", "type 1 diabetes", "ยาลดความดัน")
-- **Under the default 0.95, reported but not hidden:** a denied or supposed condition ("ผมไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน…", 0.6) · a question ("คุณเป็นเบาหวานไหม") · everyday illness, sick leave, being admitted and allergies (0.85) · set `minConfidence` on `HEALTH` to hide more
+- **Under the default 0.95, reported but not hidden:** a denied or supposed condition ("ผมไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน…", 0.6; see [Denied and supposed](#denied-and-supposed)) · a question ("คุณเป็นเบาหวานไหม") · everyday illness, sick leave, being admitted and allergies (0.85) · set `minConfidence` on `HEALTH` to hide more
 - **Every action works.** Before you choose one:
   - `mask` and tokenise with `display: 'mask'` show the last four characters of the word (`xxxหวาน`), which can give the condition away · use `redact`, or `display: 'redact'`
   - `hash` and token reuse read every name of one condition as one value ("DM", "น้ำตาลขึ้น" and "เบาหวาน" hash alike), so anyone holding `hmacKey` can hash the few hundred words on the list and read every hash back
@@ -247,6 +248,34 @@ guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inb
 - **Not:** ramps, toilets, parking, schools and charities for disabled people ("ทางลาดสำหรับคนพิการ") · idioms ("ใบ้หวย", "ตาบอดคลำช้าง", "อึ้งเป็นใบ้", "turn a blind eye", "blind spot") · colour blindness · news and statistics · animals · slurs
 - **A policy that does not name `DISABILITY` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
 
+## Denied and supposed
+
+A sentence can name a condition, a religion, a people or a disability only to deny it ("ผมไม่ได้เป็นเบาหวาน", "ผมไม่ใช่คนม้ง") or suppose it ("ถ้าเป็นเบาหวานกินได้ไหม"). These are read with a `qualifier`, `negated` or `hypothetical`, at 0.6: under the default threshold, so not hidden.
+
+Only the part the denial covers is left: in "ไม่ได้เป็นเบาหวาน แต่เป็นความดัน" the second condition is hidden; "ถ้าเป็นมะเร็งก็รักษาได้ ผมเป็นเบาหวานครับ" hides เบาหวาน; a double denial ("ไม่ใช่ว่าไม่เป็นเบาหวาน") is no denial.
+
+Choose what happens to them per type:
+
+```ts
+HEALTH: { action: 'redact', negated: 'flag', hypothetical: 'ignore' }
+```
+
+| Text | Result |
+|---|---|
+| แม่เป็นเบาหวาน | `แม่เป็น[ข้อมูลสุขภาพ]` |
+| ผมไม่ได้เป็นเบาหวาน | left as is · a finding with `action: "flag"` and `qualifier: "negated"` |
+| ถ้าผมเป็นเบาหวานต้องทำยังไง | left as is · no finding, not counted |
+
+- `redact` hides it as well · for a hospital or insurer that treats "not HIV positive" as a test result
+- `flag` lets it through and records it, so the audit says why a word was left
+- `ignore` drops it, and it is not counted in `belowThreshold`
+- Unset, nothing changes from before: not acted on, counted in `belowThreshold`
+- Applies to a reading sure of the words and held back only by the denial (0.6) · a weaker one, such as a supposition that is also a question ("ถ้าเป็นเบาหวานกินได้ไหม", 0.5), still goes to `minConfidence`
+- Not `tokenise`, `hash`, `mask` or `block`: a token for "เบาหวาน" in a denial hands nothing useful back, and stopping a message because the customer said they are not ill goes too far · `definePolicy` refuses them, and refuses `negated` / `hypothetical` on any other type
+- A form value that says none (`โรคประจำตัว: ไม่มี`) is a denial too
+
+Measured on sets written by a tester who never saw the source: in 126 sealed cases, 3 affirmed mentions were read as denied or supposed and so not hidden (9 before this reading was fixed) · of 102 sealed denials and suppositions, `HEALTH` read 90.3%, `RELIGION`, `ETHNICITY` and `DISABILITY` 100%.
+
 ## Audit
 
 Every time the guard runs, it calls `onAudit` with one event:
@@ -259,7 +288,7 @@ Every time the guard runs, it calls `onAudit` with one event:
 
 ```json
 {
-  "schemaVersion": "2.1",
+  "schemaVersion": "2.2",
   "type": "scan",
   "timestamp": "2026-11-20T04:20:10.339Z",
   "sessionId": "conv_8f2a",
@@ -276,6 +305,7 @@ Every time the guard runs, it calls `onAudit` with one event:
 (Some fields left out for brevity · the full shape is in `@mintelligence/eve-pdpa-core/schema/audit-event.schema.json`, which you can use to validate events in your log pipeline)
 
 - `action` is what the policy asked for · `result` is what happened: `applied` · `allowlisted` (let through, text as typed) · `failed` (could not be carried out, so the message was blocked) · `widened` (hidden together with an overlapping value; `tokenise` became `redact`)
+- `qualifier` (`HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` findings): `negated` or `hypothetical`, when the sentence denies or supposes it · a label, never words from the message
 - `belowThreshold` (scan, when there were some): how many readings of each type were too weak to act on, e.g. `{ "PASSPORT": 2 }` — counts only, for deciding whether to lower `minConfidence`
 - `blockedBy` (blocked scans): the types that stopped the message · `errorCode` (error scans): the `PdpaError` code or `unexpected`, never the message
 

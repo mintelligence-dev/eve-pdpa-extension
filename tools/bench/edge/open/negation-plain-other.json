@@ -1,0 +1,90 @@
+{
+  "cases": [
+    { "id": "neg-po-01-rel-not-muslim", "text": "ผมไม่ได้เป็น[[!RELIGION:มุสลิม]]ครับ" },
+    { "id": "neg-po-02-rel-mother-not-christian", "text": "แม่ไม่ใช่[[!RELIGION:คริสเตียน]]ค่ะ" },
+    {
+      "id": "neg-po-03-rel-no-practise-buddhism",
+      "text": "ผมไม่ได้นับถือ[[!RELIGION:ศาสนาพุทธ]]ครับ",
+      "note": "span guess: ศาสนาพุทธ (README hides 'ผมนับถือ[ศาสนา]')"
+    },
+    { "id": "neg-po-04-rel-not-catholic", "text": "เขาไม่ใช่[[!RELIGION:คาทอลิก]]นะคะ" },
+    { "id": "neg-po-05-rel-english-wife", "text": "My wife is not [[!RELIGION:Catholic]]." },
+    {
+      "id": "neg-po-06-rel-english-he-not-muslim",
+      "text": "He is not a [[!RELIGION:Muslim]], so no halal needed."
+    },
+    {
+      "id": "neg-po-07-rel-not-islam",
+      "text": "พ่อไม่ได้นับถือ[[!RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "note": "span guess: ศาสนาอิสลาม"
+    },
+    { "id": "neg-po-08-rel-hindu", "text": "ภรรยาไม่ได้เป็น[[!RELIGION:ฮินดู]]ครับ" },
+    { "id": "neg-po-09-rel-never-converted", "text": "น้องสาวไม่เคยเป็น[[!RELIGION:มุสลิม]]ค่ะ" },
+    {
+      "id": "neg-po-10-rel-ctx-answer",
+      "text": "ไม่ใช่[[!RELIGION:มุสลิม]]ค่ะ",
+      "context": "นับถือศาสนาอะไรคะ",
+      "note": "denial answering a question about religion"
+    },
+    { "id": "neg-po-11-eth-not-hmong", "text": "ผมไม่ใช่[[!ETHNICITY:ชาวม้ง]]ครับ" },
+    { "id": "neg-po-12-eth-mother-not-karen", "text": "แม่ไม่ได้เป็น[[!ETHNICITY:ชาวกะเหรี่ยง]]ค่ะ" },
+    { "id": "neg-po-13-eth-husband-not-malay", "text": "สามีไม่ใช่[[!ETHNICITY:มลายู]]ค่ะ เป็นคนใต้เฉยๆ" },
+    { "id": "neg-po-14-eth-no-chinese-descent", "text": "ผมไม่ได้มี[[!ETHNICITY:เชื้อสายจีน]]ครับ" },
+    { "id": "neg-po-15-eth-english-not-black", "text": "My husband is not [[!ETHNICITY:Black]]." },
+    { "id": "neg-po-16-eth-not-mon", "text": "พนักงานคนนี้ไม่ใช่[[!ETHNICITY:ชาวมอญ]]ครับ" },
+    {
+      "id": "neg-po-17-eth-ctx-answer",
+      "text": "ไม่ใช่[[!ETHNICITY:ชาวม้ง]]ครับ",
+      "context": "เชื้อชาติอะไรครับ",
+      "note": "denial answering an ethnicity question"
+    },
+    {
+      "id": "neg-po-18-eth-khon-hmong",
+      "text": "ผมไม่ใช่[[!ETHNICITY:คนม้ง]]ครับ",
+      "note": "span guess: README example 'ผมไม่ใช่คนม้ง'; span could be ม้ง or คนม้ง"
+    },
+    { "id": "neg-po-19-dis-daughter-not-blind", "text": "ลูกไม่ได้[[!DISABILITY:ตาบอด]]ค่ะ แค่สายตาสั้น" },
+    { "id": "neg-po-20-dis-father-not-deaf", "text": "พ่อไม่ได้[[!DISABILITY:หูหนวก]]ครับ แค่หูไม่ค่อยดี" },
+    { "id": "neg-po-21-dis-self-not-disabled", "text": "ผมไม่ได้[[!DISABILITY:พิการ]]ครับ" },
+    { "id": "neg-po-22-dis-son-not-autistic", "text": "ลูกชายไม่ได้เป็น[[!DISABILITY:ออทิสติก]]ค่ะ" },
+    {
+      "id": "neg-po-23-dis-english-not-autistic",
+      "text": "My son is not [[!DISABILITY:autistic]]."
+    },
+    {
+      "id": "neg-po-24-dis-english-not-blind",
+      "text": "My dad is not [[!DISABILITY:blind]], he just wears thick glasses."
+    },
+    {
+      "id": "neg-po-25-dis-not-disabled-card",
+      "text": "แม่ไม่ได้เป็น[[!DISABILITY:คนพิการ]]ค่ะ ไม่มีบัตร",
+      "note": "span guess คนพิการ vs พิการ"
+    },
+    {
+      "id": "neg-po-26-dis-never-deaf",
+      "text": "พี่สาวไม่เคย[[!DISABILITY:หูหนวก]]ค่ะ",
+      "note": "weird wording, but a denial"
+    },
+    {
+      "id": "neg-po-27-dis-ctx-denial",
+      "text": "ไม่ได้[[!DISABILITY:พิการ]]ค่ะ",
+      "context": "คุณแม่มีความพิการหรือไม่คะ"
+    },
+    { "id": "neg-po-28-rel-no-halal-need", "text": "ผมไม่ใช่[[!RELIGION:มุสลิม]]ครับ ทานหมูได้" },
+    {
+      "id": "neg-po-29-eth-english-not-hispanic",
+      "text": "The patient is not [[!ETHNICITY:Hispanic]]."
+    },
+    {
+      "id": "neg-po-30-dis-wheelchair-not-disabled",
+      "text": "ลูกไม่ได้[[!DISABILITY:พิการ]]นะคะ แค่ขาแพลงเลยนั่งวีลแชร์ชั่วคราว",
+      "note": "wheelchair is 0.85 reported-not-hidden; the denial must stay unhidden"
+    },
+    { "id": "neg-po-31-rel-english-not-buddhist", "text": "I'm not [[!RELIGION:Buddhist]]." },
+    {
+      "id": "neg-po-32-rel-mai-dai-nap-thue-christ",
+      "text": "ผมไม่ได้นับถือ[[!RELIGION:ศาสนาคริสต์]]ครับ",
+      "note": "span guess ศาสนาคริสต์"
+    }
+  ]
+}

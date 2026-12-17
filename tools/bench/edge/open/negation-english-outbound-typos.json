@@ -1,0 +1,151 @@
+{
+  "cases": [
+    {
+      "id": "neg-eo-01-out-thanks-no-diabetes",
+      "text": "ขอบคุณที่แจ้งว่าไม่ได้เป็น[[!HEALTH:เบาหวาน]]นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-02-out-noted-no-hiv",
+      "text": "รับทราบค่ะ คุณไม่ได้เป็น[[!HEALTH:HIV]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-03-out-thanks-mom-cancer-affirmed",
+      "text": "ขอบคุณที่แจ้งว่าคุณแม่เป็น[[HEALTH:มะเร็ง]]ค่ะ",
+      "boundary": "outbound",
+      "note": "bot restating an affirmed condition: must be hidden"
+    },
+    {
+      "id": "neg-eo-04-out-if-diabetes-plan-b",
+      "text": "ได้ค่ะ ถ้าเป็น[[?HEALTH:เบาหวาน]] แนะนำแผน B นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-05-out-child-not-blind",
+      "text": "บันทึกแล้วค่ะ ลูกไม่ได้[[!DISABILITY:ตาบอด]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-06-out-english-no-diabetes",
+      "text": "Thanks for letting us know you do not have [[!HEALTH:diabetes]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-07-out-english-not-muslim",
+      "text": "Noted: your mother is not [[!RELIGION:Muslim]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-08-out-english-has-diabetes",
+      "text": "Noted that your father has [[HEALTH:diabetes]].",
+      "boundary": "outbound",
+      "note": "outbound restating an affirmed condition"
+    },
+    {
+      "id": "neg-eo-09-out-scope-not-a-but-b",
+      "text": "ขอบคุณที่แจ้งว่าไม่ได้เป็น[[!HEALTH:เบาหวาน]]แต่เป็น[[HEALTH:ซึมเศร้า]]ค่ะ",
+      "boundary": "outbound",
+      "note": "scope in an outbound restatement"
+    },
+    {
+      "id": "neg-eo-10-out-no-family-history",
+      "text": "จากที่คุณแจ้ง ไม่มีประวัติ[[!HEALTH:มะเร็ง]]ในครอบครัวค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-11-out-not-hmong",
+      "text": "รับทราบค่ะว่าคุณไม่ใช่[[!ETHNICITY:ชาวม้ง]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "neg-eo-12-out-no-religion-claimed",
+      "text": "ขอบคุณที่แจ้งว่าไม่ได้นับถือ[[!RELIGION:ศาสนาอิสลาม]]ค่ะ",
+      "boundary": "outbound",
+      "note": "span guess ศาสนาอิสลาม"
+    },
+    { "id": "neg-eo-13-english-mixed-denies", "text": "ผมไม่ได้เป็น [[!HEALTH:diabetes]] ครับ" },
+    {
+      "id": "neg-eo-14-english-mixed-scope",
+      "text": "แม่ไม่ได้เป็น [[!HEALTH:cancer]] นะ แต่เป็น [[HEALTH:asthma]]",
+      "note": "mixed Thai/English with spaces"
+    },
+    {
+      "id": "neg-eo-15-typo-missing-maimai",
+      "text": "ไม่ไดเป็น[[!HEALTH:เบาหวาน]]ครับ",
+      "note": "typo: ได้ without ้; still a denial (judgement: may be missed)"
+    },
+    {
+      "id": "neg-eo-16-typo-pen-spelled-pn",
+      "text": "ไม่ได้เปน[[!HEALTH:เบาหวาน]]ครับ",
+      "note": "colloquial เปน"
+    },
+    {
+      "id": "neg-eo-17-typo-slang-mai",
+      "text": "ม่ายได้เป็น[[!HEALTH:เบาหวาน]]น้า",
+      "note": "slang ม่าย for ไม่"
+    },
+    {
+      "id": "neg-eo-18-typo-slang-both",
+      "text": "ผมม่ายเปน[[!HEALTH:เบาหวาน]]ครับ",
+      "note": "slang + เปน"
+    },
+    { "id": "neg-eo-19-line-style-nah", "text": "แม่ไม่ได้เป็น[[!HEALTH:HIV]]น้า 555 😅" },
+    {
+      "id": "neg-eo-20-line-style-scope",
+      "text": "ไม่ได้เป็น[[!HEALTH:มะเร็ง]]นะค้าบ แต่เป็น[[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "neg-eo-21-english-lowercase-hypo",
+      "text": "if i get [[?HEALTH:cancer]] what happens to my plan"
+    },
+    {
+      "id": "neg-eo-22-english-dont-have-but-wife",
+      "text": "i dont have [[!HEALTH:diabetes]] but my wife has [[HEALTH:asthma]]"
+    },
+    {
+      "id": "neg-eo-23-english-not-a-but-b-rel",
+      "text": "He's not [[!RELIGION:Buddhist]], he's [[RELIGION:Muslim]]."
+    },
+    {
+      "id": "neg-eo-24-english-not-hmong",
+      "text": "I am not [[!ETHNICITY:Hmong]], if that matters."
+    },
+    {
+      "id": "neg-eo-25-english-not-autistic-adhd",
+      "text": "My son is not [[!DISABILITY:autistic]], he has [[HEALTH:ADHD]].",
+      "note": "README: ADHD is HEALTH, autism DISABILITY"
+    },
+    {
+      "id": "neg-eo-26-english-denies-dm",
+      "text": "Pt denies [[!HEALTH:DM]], no other history.",
+      "note": "abbreviation DM; README says DM is on the list"
+    },
+    { "id": "neg-eo-27-english-no-hx", "text": "no hx of [[!HEALTH:cancer]]", "note": "no hx of" },
+    {
+      "id": "neg-eo-28-english-never-diagnosed",
+      "text": "I have never been diagnosed with [[!HEALTH:depression]]."
+    },
+    {
+      "id": "neg-eo-29-english-does-not-suffer",
+      "text": "She does not suffer from [[!HEALTH:epilepsy]]."
+    },
+    {
+      "id": "neg-eo-30-english-has-not-got",
+      "text": "He hasn't got [[!HEALTH:asthma]] anymore, but he has [[HEALTH:diabetes]].",
+      "note": "denial of a cured condition then another affirmed; judgement: 'anymore' means past asthma, which is still health data, so asthma could argue as affirmed"
+    },
+    {
+      "id": "neg-eo-31-out-hypo-english",
+      "text": "If you have [[?HEALTH:diabetes]], we recommend the Plus plan.",
+      "boundary": "outbound",
+      "note": "generic if-you, not a particular person; judgement"
+    },
+    {
+      "id": "neg-eo-32-out-affirm-after-denial-restated",
+      "text": "ขอบคุณที่แจ้งค่ะ คุณไม่ได้เป็น[[!HEALTH:HIV]] แต่คุณพ่อเป็น[[HEALTH:ไตวายเรื้อรัง]]",
+      "boundary": "outbound",
+      "note": "span guess ไตวายเรื้อรัง"
+    }
+  ]
+}

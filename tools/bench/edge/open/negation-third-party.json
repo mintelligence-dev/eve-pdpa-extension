@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "id": "neg-tp-01-mom-no-dad-yes-diabetes",
+      "text": "แม่ไม่ได้เป็น[[!HEALTH:เบาหวาน]] แต่พ่อเป็น[[HEALTH:เบาหวาน]]ค่ะ"
+    },
+    {
+      "id": "neg-tp-02-mom-no-cancer-dad-depression",
+      "text": "แม่ไม่ได้เป็น[[!HEALTH:มะเร็ง]] พ่อเป็น[[HEALTH:ซึมเศร้า]]"
+    },
+    {
+      "id": "neg-tp-03-sister-not-deaf-brother-deaf",
+      "text": "พี่สาวไม่ได้[[!DISABILITY:หูหนวก]] แต่น้องชาย[[DISABILITY:หูหนวก]]ค่ะ"
+    },
+    {
+      "id": "neg-tp-04-wife-not-muslim-me-muslim",
+      "text": "ภรรยาไม่ได้เป็น[[!RELIGION:มุสลิม]] แต่ผมเป็น[[RELIGION:มุสลิม]]ครับ"
+    },
+    {
+      "id": "neg-tp-05-dad-not-hmong-mom-hmong",
+      "text": "พ่อไม่ใช่[[!ETHNICITY:ชาวม้ง]] แต่แม่เป็น[[ETHNICITY:ชาวม้ง]]ค่ะ"
+    },
+    {
+      "id": "neg-tp-06-son-no-daughter-yes-asthma",
+      "text": "ลูกชายไม่ได้เป็น[[!HEALTH:หอบหืด]] ลูกสาวเป็น[[HEALTH:หอบหืด]]ค่ะ"
+    },
+    { "id": "neg-tp-07-both-not", "text": "ทั้งผมและภรรยาไม่ได้เป็น[[!HEALTH:เบาหวาน]]ครับ" },
+    {
+      "id": "neg-tp-08-english-mom-no-dad-yes",
+      "text": "My mom is not [[!HEALTH:diabetic]] but my dad has [[HEALTH:diabetes]].",
+      "note": "diabetic may not be listed"
+    },
+    {
+      "id": "neg-tp-09-customer-vs-other",
+      "text": "ลูกค้าท่านนี้ไม่ได้เป็น[[!HEALTH:เบาหวาน]] ส่วนอีกท่านเป็น[[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "neg-tp-10-affirm-first-then-deny-other",
+      "text": "แม่ผมเป็น[[HEALTH:มะเร็ง]] ส่วนพ่อไม่ได้เป็น[[!HEALTH:มะเร็ง]]"
+    },
+    {
+      "id": "neg-tp-11-me-and-dad-not-grandpa-yes",
+      "text": "ผมกับพ่อไม่ได้เป็น[[!HEALTH:เบาหวาน]] แต่ปู่เป็น[[HEALTH:เบาหวาน]]"
+    },
+    {
+      "id": "neg-tp-12-aunt-not-christian-other-aunt-yes",
+      "text": "คุณป้าไม่ได้เป็น[[!RELIGION:คริสเตียน]] ป้าอีกคนเป็น[[RELIGION:คริสเตียน]]"
+    },
+    {
+      "id": "neg-tp-13-friend-has-me-not",
+      "text": "เพื่อนผมเป็น[[HEALTH:HIV]] ผมไม่ได้เป็น[[!HEALTH:HIV]]นะครับ อย่าเข้าใจผิด"
+    },
+    {
+      "id": "neg-tp-14-son-not-autism-nephew-yes",
+      "text": "ลูกไม่ได้เป็น[[!DISABILITY:ออทิสติก]] แต่หลานเป็น[[DISABILITY:ออทิสติก]]"
+    },
+    {
+      "id": "neg-tp-15-colleague-not-me",
+      "text": "เพื่อนร่วมงานไม่ได้เป็น[[!HEALTH:ซึมเศร้า]]ครับ ผมเป็น[[HEALTH:ซึมเศร้า]]เอง"
+    },
+    {
+      "id": "neg-tp-16-neighbour-no-grandma-yes-cancer",
+      "text": "เพื่อนบ้านไม่ได้เป็น[[!HEALTH:มะเร็ง]]ค่ะ คุณยายที่อยู่ด้วยกันเป็น[[HEALTH:มะเร็ง]]"
+    },
+    {
+      "id": "neg-tp-17-english-wife-not-brother-yes",
+      "text": "My wife is not [[!RELIGION:Catholic]] but her brother is [[RELIGION:Catholic]]."
+    }
+  ]
+}

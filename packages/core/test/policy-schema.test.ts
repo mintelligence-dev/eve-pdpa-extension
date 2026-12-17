@@ -141,6 +141,8 @@ describe('the schema file', () => {
 
   it('names every action the library supports, and no others', async () => {
     const { ACTIONS } = await import('../src/types.js')
-    expect([...schema.$defs.rule.properties.action.enum].sort()).toEqual([...ACTIONS].sort())
+    expect([...schema.$defs.sensitiveRule.properties.action.enum].sort()).toEqual(
+      [...ACTIONS].sort(),
+    )
   })
 })
