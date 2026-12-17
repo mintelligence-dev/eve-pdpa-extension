@@ -109,6 +109,12 @@ export interface ThresholdCount {
  */
 const DEFAULT_MIN_CONFIDENCE = 0.95
 
+/**
+ * From here up, a denied or supposed section 26 reading follows the rule's
+ * `negated` / `hypothetical` field when it has one. Mirrors guard.ts.
+ */
+const QUALIFIED_CONFIDENCE = 0.6
+
 /** Every entity flagged: found and counted, nothing rewritten. */
 export const DEFAULT_POLICY: CompiledPolicy = definePolicy({
   entitySet: '0.1',
@@ -257,6 +263,14 @@ export async function scan(items: AsyncIterable<ReadItem>, opts: ScanOptions): P
     for (const c of detected.candidates) {
       // An entity the policy ignores is ignored at any confidence.
       if (actionFor(policy, c.entity) === null) continue
+      // A denial the rule says what to do with was acted on (or dropped) by
+      // the guard, not left under the threshold.
+      if (
+        c.qualifier !== undefined &&
+        c.confidence >= QUALIFIED_CONFIDENCE &&
+        policy.entities[c.entity]?.[c.qualifier] !== undefined
+      )
+        continue
       const threshold = policy.entities[c.entity]?.minConfidence ?? DEFAULT_MIN_CONFIDENCE
       if (c.confidence >= threshold) continue
       const was = weak[c.entity]

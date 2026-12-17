@@ -246,6 +246,25 @@ describe('below the confidence threshold', () => {
     expect(r.belowThreshold.entities.CREDIT_CARD?.threshold).toBe(0.95)
   })
 
+  it('a denial the rule acts on is a finding, not below the threshold', async () => {
+    const denied = file(jsonl({ id: 'm1', text: 'ผมไม่ได้เป็นเบาหวานครับ' }))
+    const rule = (extra: object) =>
+      file(
+        JSON.stringify({ entitySet: '0.1', entities: { HEALTH: { action: 'redact', ...extra } } }),
+        '.json',
+      )
+    const before = await report('scan', denied, '--policy', rule({}))
+    expect(before.entities.HEALTH).toBe(0)
+    expect(before.belowThreshold.entities.HEALTH?.count).toBe(1)
+    const flagged = await report('scan', denied, '--policy', rule({ negated: 'flag' }))
+    expect(flagged.entities.HEALTH).toBe(1)
+    expect(flagged.actions).toEqual({ flag: 1 })
+    expect(flagged.belowThreshold.entities).toEqual({})
+    const ignored = await report('scan', denied, '--policy', rule({ negated: 'ignore' }))
+    expect(ignored.entities.HEALTH).toBe(0)
+    expect(ignored.belowThreshold.entities).toEqual({})
+  })
+
   it('leaves out an entity the policy ignores', async () => {
     const ignoring = file(
       JSON.stringify({ entitySet: '0.1', onUnmapped: 'ignore', entities: {} }),
