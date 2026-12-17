@@ -125,7 +125,25 @@ export interface EntityRule {
    * last four characters hidden; `redact` shows the placeholder. D10.1.
    */
   readonly display?: 'mask' | 'redact'
+  /**
+   * Section 26 only: what to do when the sentence denies it ("ผมไม่ได้เป็น
+   * เบาหวาน"). Unset, a denial is not acted on: it is capped
+   * under the threshold and counted in `belowThreshold`. `ignore` drops it
+   * without counting it. Applies to a reading that is sure of the words and
+   * held back only by the denial (confidence 0.6).
+   */
+  readonly negated?: QualifiedAction
+  /** Section 26 only: as `negated`, for a sentence that supposes it ("ถ้าเป็นเบาหวาน…"). */
+  readonly hypothetical?: QualifiedAction
 }
+
+/**
+ * What a policy may do with a section 26 mention the sentence denies or
+ * supposes. No tokenise, hash or mask: a token for "เบาหวาน" in "ไม่ได้เป็น
+ * เบาหวาน" hands nothing useful back, and no block: stopping a message because
+ * the customer said they are not ill goes too far.
+ */
+export type QualifiedAction = 'redact' | 'flag' | 'ignore'
 
 export interface PolicyInput {
   /** For editors: the path or URL of policy.schema.json. Ignored by the guard. */
@@ -192,11 +210,18 @@ export interface AuditFinding {
    * store caused from one the policy asked for. D15.
    */
   readonly failed?: 'token_store'
+  /**
+   * Section 26 only: the sentence denies ("ไม่ได้เป็น…") or supposes
+   * ("ถ้าเป็น…") what was found. Such a finding is acted on only when the
+   * policy's `negated` or `hypothetical` rule (or a lowered `minConfidence`)
+   * says so. A label, never words from the message.
+   */
+  readonly qualifier?: 'negated' | 'hypothetical'
 }
 
 /** Carries positions and types. Never a real value. D2. */
 export interface AuditEvent {
-  readonly schemaVersion: '2.1'
+  readonly schemaVersion: '2.2'
   readonly eventId: string
   readonly type: 'scan'
   /** When the event was written: UTC, milliseconds, as Date.prototype.toISOString writes it. */
@@ -286,7 +311,7 @@ export type ResolveReason =
  * the token format, so a raw number passed by mistake cannot reach the log.
  */
 export interface TokenResolveEvent {
-  readonly schemaVersion: '2.1'
+  readonly schemaVersion: '2.2'
   readonly eventId: string
   readonly type: 'token.resolve'
   /** When the event was written: UTC, milliseconds, as Date.prototype.toISOString writes it. */
@@ -319,7 +344,7 @@ export interface TokenResolveEvent {
  * It does not hide a phone number from someone willing to try all of them.
  */
 export interface PolicyLoadedEvent {
-  readonly schemaVersion: '2.1'
+  readonly schemaVersion: '2.2'
   readonly eventId: string
   readonly type: 'policy.loaded'
   /** When the event was written: UTC, milliseconds, as Date.prototype.toISOString writes it. */

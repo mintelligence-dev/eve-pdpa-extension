@@ -165,11 +165,18 @@ const AGAINST = 50
 const MINOR_CEILING = 85
 /** Negated or hypothetical: reported, never acted on at the default threshold. */
 const QUALIFIED_CEILING = 60
+/**
+ * The confidence of a reading held back only by a denial or a supposition. The
+ * guard acts on a policy's `negated` / `hypothetical` rule from here up.
+ */
+export const QUALIFIED_CONFIDENCE: number = QUALIFIED_CEILING / 100
 const REPORT_FROM = 50
 
 const BACK = 50
 const AHEAD = 20
 const LINK_GAP = 12
+/** How far back the last clause's person is carried to a clause with none. */
+const CARRY_GAP = 24
 const OPEN_MAX = 12
 const NAME_MAX = 20
 const KEYED_VALUE_MAX = 64
@@ -480,6 +487,12 @@ function tokeniseBack(back: Node<number>, text: string, from: number, to: number
   return out.reverse()
 }
 
+const isColon = (text: string, tok: Token): boolean =>
+  tok.bits > 0 && tok.end - tok.start === 1 && (text[tok.start] === ':' || text[tok.start] === '：')
+
+const isComma = (text: string, tok: Token): boolean =>
+  tok.bits > 0 && tok.end - tok.start === 1 && (text[tok.start] === ',' || text[tok.start] === '，')
+
 /** A full stop only ends a sentence before a space: น.ส. and รพ. are words. */
 function isHardStop(text: string, i: number): boolean {
   const ch = text[i]
@@ -515,6 +528,12 @@ interface Evidence {
   visit: boolean
   animal: boolean
   slang: boolean
+  /** Where the unbroken run of known words starts: -1 when no word was read. */
+  from: number
+  /** The run opens on a state word or a denial: a clause that names no subject. */
+  opens: boolean
+  /** The run was cut at "but": what is said next may be of the same person. */
+  afterStop: boolean
 }
 
 /** Read back from `anchor` along the unbroken run of known words. */
@@ -545,13 +564,36 @@ function readBack(
   const owned = last !== undefined && /^(?:my|her|his|our)$/i.test(text.slice(last.start, last.end))
   for (let t = tokens.length - 1; t >= 0; t--) {
     const tok = tokens[t] as Token
-    if (tok.bits === SPACE) {
+    if (tok.bits === SPACE || isColon(text, tok) || isComma(text, tok)) {
       const before = tokens[t - 1]
-      if (before !== undefined && before.bits > 0 && (before.bits & END) !== 0) {
+      if (
+        tok.bits === SPACE &&
+        before !== undefined &&
+        before.bits > 0 &&
+        (before.bits & END) !== 0
+      ) {
         reachedStart = true
         break
       }
-      continue
+      // A clause that has its own subject and verb ends at its left edge: a
+      // denial before the space, or a label before a colon, is about something
+      // else ("เดินไม่ได้ ท่านเป็นอัมพาต", "ความเสี่ยง: ผู้เรียนมี…"). "if" is
+      // not stopped here: it is read to the end of its own clause below
+      // (benchmark, 17 Dec).
+      if (
+        e.who &&
+        e.state &&
+        (isColon(text, tok) ||
+          (before !== undefined &&
+            before.bits > 0 &&
+            (before.bits & NEG) !== 0 &&
+            // "can't say I don't have…": in English a space is no break.
+            (tok.bits !== SPACE || isThai(text[before.end - 1]))))
+      ) {
+        reachedStart = true
+        break
+      }
+      if (tok.bits === SPACE) continue
     }
     if (tok.bits === 0) {
       // A list number, or a small number inside a phrase: "1. เบาหวาน", "type 2".
@@ -583,6 +625,7 @@ function readBack(
         (before.bits & TITLE) !== 0
       ) {
         e.who = true
+        e.from = before.start
         earliest = before.bits
         onlyBridges = false
         t = b
@@ -610,6 +653,7 @@ function readBack(
     }
     if ((tok.bits & (END | STOP)) !== 0) {
       reachedStart = true
+      e.afterStop = (tok.bits & STOP) !== 0
       break
     }
     if ((tok.bits & CHAIN) === 0) {
@@ -617,10 +661,12 @@ function readBack(
       break
     }
     const b = tok.bits
+    if ((b & ~CONN) !== 0) e.from = tok.start
     if ((b & (WHO | TITLE)) !== 0) e.who = true
     if ((b & STATE) !== 0) e.state = true
     if ((b & REPORT) !== 0) e.who = e.state = true
-    if ((b & NEG) !== 0) e.neg = true
+    // "ไม่ใช่ว่าไม่เป็นเบาหวาน": a denial of a denial affirms (benchmark, 17 Dec).
+    if ((b & NEG) !== 0) e.neg = !e.neg
     if ((b & HYPO) !== 0) e.hypo = true
     // "สวัสดีทุกคน เพิ่งรู้ว่าตัวเองมี…": anyone, only when no one nearer was named.
     if ((b & GENERIC) !== 0 && !e.who) e.generic = true
@@ -632,11 +678,12 @@ function readBack(
     if (nearest && (b & PLACE) !== 0 && (b & (STATE | WHO)) === 0) e.place = true
     nearest = false
     // "วันนี้ต้องไปคีโม": small words may come before the one that opens it.
-    if ((b & ~BRIDGE) !== 0 || earliest === 0) earliest = b
+    if ((b & ~(BRIDGE | CONN)) !== 0 || earliest === 0) earliest = b
     if ((b & ~BRIDGE) !== 0) onlyBridges = false
     if (t === 0) reachedStart = atStart
   }
   if (tokens.length === 0) reachedStart = atStart
+  e.opens = (earliest & (STATE | NEG)) !== 0
   // A sentence that starts with "is", "if" or "not" speaks of the writer.
   // Not when it asks: "แล้วต้องไปหาจิตแพทย์เมื่อไหร่ครับ" may be for anyone.
   if (
@@ -779,6 +826,13 @@ function readAhead(cues: Node<number>, text: string, end: number, e: Evidence): 
       }
       return
     }
+    // "จะบอกว่าไม่เป็นเบาหวานก็ไม่ได้": "cannot", closing a denial, takes it back.
+    if (e.neg && (b & NEG) !== 0) {
+      const next = tokens[t + 1]
+      if (next === undefined || next.bits === SPACE || (next.bits > 0 && (next.bits & END) !== 0))
+        e.neg = false
+      return
+    }
     if ((b & END) !== 0) return
     if ((b & BRIDGE) === 0) return
   }
@@ -807,6 +861,9 @@ const fresh = (): Evidence => ({
   visit: false,
   animal: false,
   slang: false,
+  from: -1,
+  opens: false,
+  afterStop: false,
 })
 
 const BLOOD_GROUP =
@@ -1058,7 +1115,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
             L.cuesBack,
             text,
             i,
-            lexicon.pressedByState === true ? STATE : WHO | STATE | BRIDGE,
+            lexicon.pressedByState === true ? STATE | NEG : WHO | STATE | BRIDGE | NEG,
           )
         ) {
           i = end
@@ -1151,7 +1208,24 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         readAhead(L.cues, text, r.end, r.e)
         // "ถ้าวันหนึ่งหมอวินิจฉัยว่าเป็นโรคหัวใจ…": "if" opening the sentence
         // holds for all of it.
-        if (/^\s*(?:ถ้า|หาก|สมมติ|สมมุติ|if\b)/i.test(sentenceBefore(text, r.anchor))) r.e.hypo = true
+        // Until a new clause opens: "ถ้าเป็นมะเร็งก็รักษาได้ ผมเป็นเบาหวานครับ".
+        const sentence = sentenceBefore(text, r.anchor)
+        const opening = IF_OPENS.exec(sentence)
+        if (opening !== null) {
+          const from = r.anchor - sentence.length + opening[0].length
+          if (!opensClause(L.cues, text, from, r.anchor)) {
+            r.e.hypo = true
+            // "if i get cancer": the person is named, only the verb is not listed.
+            if (!r.e.who) {
+              const bits = looseBack(L.cuesBack, text, r.anchor)
+              if (
+                (bits & (WHO | TITLE)) !== 0 &&
+                (bits & (GENERIC | PLACE | SERVICE | ANIMAL)) === 0
+              )
+                r.e.who = r.e.state = true
+            }
+          }
+        }
         // "พนักงานสมศรี ฝ่ายขาย นับถือศาสนาอิสลาม": words the list does not
         // know broke the chain between the person and "holds it", but the
         // sentence names a person, and nothing in it speaks against that.
@@ -1194,6 +1268,28 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           !prev.e.generic &&
           !prev.e.animal &&
           !stopBetween(text, prev.end, r.start)
+        )
+          r.e.who = true
+      }
+
+      // "แม่ไม่ใช่เบาหวาน เป็นมะเร็งค่ะ", "ลูกไม่ได้ตาบอด แต่หูหนวก": a clause that
+      // opens on its verb, or on "but", is about the last clause's person.
+      for (let k = 1; k < raws.length; k++) {
+        const r = raws[k] as Raw
+        const prev = raws[k - 1] as Raw
+        if (
+          !r.e.who &&
+          (r.e.afterStop || ((r.forced || r.e.state || r.e.neg) && r.e.opens)) &&
+          !r.e.generic &&
+          !r.e.animal &&
+          !r.e.hypo &&
+          prev.e.who &&
+          !prev.e.generic &&
+          !prev.e.animal &&
+          !stopBetween(text, prev.end, r.start) &&
+          r.anchor - prev.end <= CARRY_GAP &&
+          // The clause begins where the last one ended, or after a space or comma.
+          (r.e.afterStop || r.e.from === prev.end || /[\s,]/.test(text[r.e.from - 1] ?? ''))
         )
           r.e.who = true
       }
@@ -1460,6 +1556,56 @@ function joinBroken(L: Compiled, text: string): string {
   return out
 }
 
+const IF_OPENS = /^\s*(?:ถ้า|หาก|สมมติ|สมมุติ|เผื่อ|if\b|in case\b|suppose\b|assume\b)/i
+
+/**
+ * Whether a new clause opens in text[from, to): "if" or a denial no longer
+ * holds for what follows it. A clause opens at "but", after a polite ending or
+ * a question word and a space, after a gap of two spaces, or at a space
+ * followed by someone and a state word, with or without a connective first
+ * ("ถ้าเป็นเบาหวานก็ต้องคุมอาหาร ซึ่งผมเป็น…"). Benchmark, 17 Dec: a supposition
+ * ran on into the next sentence and hid nothing of what was said as fact.
+ */
+function opensClause(cues: Node<number>, text: string, from: number, to: number): boolean {
+  const tokens = tokenise(cues, text, from, to)
+  for (let t = 0; t < tokens.length; t++) {
+    const tok = tokens[t] as Token
+    if (tok.bits === SPACE) {
+      // "ถ้า ผมเป็น…": a space right after the "if" is not a break.
+      if (t === 0) continue
+      if (tok.end - tok.start > 1) return true
+      const before = tokens[t - 1] as Token
+      if (before.bits > 0 && (before.bits & (END | QUESTION)) !== 0) return true
+      // Only in Thai is a space a break: "If my mom has…" and "If a guest is…"
+      // have spaces inside one clause. And a person or an "if" right before it
+      // is still the same clause's.
+      if (!isThai(text[before.end - 1])) continue
+      if (before.bits > 0 && (before.bits & (WHO | TITLE | HYPO | NEG)) !== 0) continue
+      if (hasOwnSubject(tokens, t + 1)) return true
+      continue
+    }
+    // Not "เพราะ": a cause is part of the sentence it is in.
+    if (tok.bits > 0 && (tok.bits & (STOP | CAUSE)) === STOP) return true
+  }
+  return false
+}
+
+/** From tokens[at]: a connective or two, then a person and a state word. */
+function hasOwnSubject(tokens: Token[], at: number): boolean {
+  let t = at
+  // "ซึ่ง", "ตอนนี้", "จริงๆ": a short word, or one the list knows only as a bridge.
+  for (let skipped = 0; skipped < 2 && t < tokens.length; skipped++) {
+    const tok = tokens[t] as Token
+    if ((tok.bits === 0 && tok.end - tok.start <= 5) || tok.bits === BRIDGE) t++
+    else break
+  }
+  const who = tokens[t]
+  if (who === undefined || who.bits <= 0 || (who.bits & (WHO | TITLE)) === 0) return false
+  for (t++; t < tokens.length; t++)
+    if ((tokens[t] as Token).bits > 0 && ((tokens[t] as Token).bits & STATE) !== 0) return true
+  return false
+}
+
 function stopBetween(text: string, from: number, to: number): boolean {
   for (let k = from; k < to; k++) if (isHardStop(text, k)) return true
   return false
@@ -1569,7 +1715,8 @@ function score(
   if (e.who) points += WHO_POINTS
   if (e.state) points += STATE_POINTS
   if (asked) points += ASKED_POINTS
-  if (e.question) points -= AGAINST
+  // "ถ้าเป็นเบาหวานกินได้ไหม": a supposition is asked, as a rule.
+  if (e.question && !e.hypo) points -= AGAINST
   if (e.place) points -= AGAINST
   if (e.service) points -= AGAINST
   if (e.generic) points -= AGAINST

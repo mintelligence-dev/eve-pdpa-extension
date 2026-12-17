@@ -282,6 +282,13 @@ describe('every event the guard emits passes the schema', () => {
     expect(() => guard.processSync('เบอร์ 0918887777')).toThrow(PdpaError)
   })
 
+  it('a denied condition the policy flags', () => {
+    build({
+      entitySet: '0.1',
+      entities: { HEALTH: { action: 'redact', negated: 'flag', hypothetical: 'ignore' } },
+    }).guard.processSync('ผมไม่ได้เป็นเบาหวาน ถ้าเป็นความดันล่ะ')
+  })
+
   it('every way a resolve can end', () => {
     vi.useFakeTimers({ toFake: ['Date'] })
     const { guard } = build({
@@ -347,8 +354,10 @@ describe('the schema file', () => {
     expect(schema.$defs.action.enum).toEqual([...ACTIONS])
   })
 
+  // The widest rule: policy.loaded copies rules as written, and the loader has
+  // already refused negated or hypothetical on anything but section 26.
   it('describes a policy rule exactly as policy.schema.json does', () => {
-    expect(schema.$defs.rule).toEqual(readSchema('policy.schema.json').$defs.rule)
+    expect(schema.$defs.rule).toEqual(readSchema('policy.schema.json').$defs.sensitiveRule)
   })
 })
 

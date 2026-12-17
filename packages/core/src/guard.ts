@@ -16,7 +16,7 @@ import { ETHNICITY_LEXICON } from './data/ethnicity.js'
 import { HEALTH_LEXICON } from './data/health.js'
 import { RELIGION_LEXICON } from './data/religion.js'
 import { BUILTIN_DETECTORS } from './detectors/index.js'
-import { createSensitiveDetector } from './detectors/sensitive.js'
+import { createSensitiveDetector, QUALIFIED_CONFIDENCE } from './detectors/sensitive.js'
 import { createEngine, type EngineResult } from './engine.js'
 import { PdpaError } from './errors.js'
 import { normalise, toOriginalSpan } from './normalise.js'
@@ -348,7 +348,7 @@ export function createGuard(options: GuardOptions): Guard {
   // explains itself. Emitted last, once nothing above can still refuse to build.
   if (onAudit !== undefined) {
     const loaded: PolicyLoadedEvent = {
-      schemaVersion: '2.1',
+      schemaVersion: '2.2',
       eventId: newEventId(Date.now()),
       type: 'policy.loaded',
       timestamp: nowIso(),
@@ -398,7 +398,7 @@ export function createGuard(options: GuardOptions): Guard {
 
     if (onAudit !== undefined) {
       const event: TokenResolveEvent = {
-        schemaVersion: '2.1',
+        schemaVersion: '2.2',
         eventId: newEventId(Date.now()),
         type: 'token.resolve',
         timestamp: nowIso(),
@@ -457,9 +457,19 @@ export function createGuard(options: GuardOptions): Guard {
     // read but too weakly to act on. Types the policy ignores are not counted.
     const belowThreshold: Partial<Record<EntityType, number>> = {}
     for (const c of detected.raw) {
-      const action = actionFor(policy, c.entity)
+      let action = actionFor(policy, c.entity)
       if (action === null) continue
-      if (c.confidence < (policy.entities[c.entity]?.minConfidence ?? 0.95)) {
+      // A section 26 mention the sentence denies or supposes, when the rule
+      // says what to do with one. Only a reading sure of the words and held
+      // back by the qualifier alone (QUALIFIED_CONFIDENCE) qualifies; a weaker
+      // one is still weak, and goes on to the threshold like any other.
+      const chosen =
+        c.qualifier !== undefined && c.confidence >= QUALIFIED_CONFIDENCE
+          ? policy.entities[c.entity]?.[c.qualifier]
+          : undefined
+      if (chosen === 'ignore') continue
+      if (chosen !== undefined) action = chosen
+      else if (c.confidence < (policy.entities[c.entity]?.minConfidence ?? 0.95)) {
         belowThreshold[c.entity] = (belowThreshold[c.entity] ?? 0) + 1
         continue
       }
@@ -509,6 +519,7 @@ export function createGuard(options: GuardOptions): Guard {
         action,
         result: c.widened ? 'widened' : 'applied',
         ...(rule === undefined ? { unmapped: true as const } : {}),
+        ...(c.qualifier === undefined ? {} : { qualifier: c.qualifier }),
       }
 
       // D1: found, and allowed through. Reported so the audit shows the value
@@ -666,7 +677,7 @@ export function createGuard(options: GuardOptions): Guard {
     if (onAudit !== undefined) {
       // Built only when someone will receive it.
       const event: AuditEvent = {
-        schemaVersion: '2.1',
+        schemaVersion: '2.2',
         eventId: newEventId(startedAt),
         type: 'scan',
         timestamp: nowIso(),
@@ -736,7 +747,7 @@ export function createGuard(options: GuardOptions): Guard {
     } catch {}
     const given = opts?.sessionId
     const event: AuditEvent = {
-      schemaVersion: '2.1',
+      schemaVersion: '2.2',
       eventId: newEventId(startedAt),
       type: 'scan',
       timestamp: nowIso(),

@@ -171,6 +171,15 @@ describe('round 2: guesses, checks, requests, roles', () => {
   ])
 })
 
+describe('denials and suppositions, read to the end of their clause (benchmark, 17 Dec)', () => {
+  table([
+    ['ไม่ใช่ว่าผมไม่ใช่ชาวม้งนะครับ', ['ชาวม้ง:1']],
+    ['ถ้าเป็นชาวม้งต้องทำยังไงคะ แต่ผมเป็นชาวมอญครับ', ['ชาวม้ง:0.6/h', 'ชาวมอญ:1']],
+    ['ผมไม่ใช่ชาวม้ง เป็นชาวกะเหรี่ยงครับ', ['ชาวม้ง:0.6/n', 'ชาวกะเหรี่ยง:1']],
+    ['My husband is not Black.', ['Black:0.6/n']],
+  ])
+})
+
 describe('in a guard', () => {
   const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
 

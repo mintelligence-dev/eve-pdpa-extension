@@ -53,7 +53,7 @@ export const PERSON_CUES: PersonCues = {
     '|มารดา|บิดา|คุณมารดา|คุณบิดา|บุตร|บุตรสาว|บุตรชาย|ภริยา|น้าสาว|น้าชาย|อาสาว|อาชาย|พี่สะใภ้|น้องสะใภ้|พี่เขย|น้องเขย|ลูกสะใภ้|ลูกเขย|แม่ยาย|พ่อตา|แม่สามี|พ่อสามี|นักศึกษา|ผู้เรียน|ผู้เสียหาย|ผู้ใช้|แรงงาน|คนงาน|partner|kid|our daughter|our son|รูมเมท|roommate|เพื่อนร่วมห้อง|พ่อเฮา|แม่เฮา|ลูกเฮา|ลูกๆ|พี่ๆ|น้องๆ|เพื่อนๆ' +
     '|ผู้เสียชีวิต|ผู้วายชนม์|ผู้ตาย|ผู้ล่วงลับ|ผัว|เบิ้น|เปิ้น|ข้าเจ้า|ป้อหลวง|แม่หลวง' +
     // English kin and roles; his and her own what follows.
-    '|her|his|aunt|uncle|grandma|grandmother|grandpa|grandfather|cousin|nephew|niece|groom|bride|insured|staff|colleague|resident|deceased|the deceased',
+    '|อีกคน|อีกท่าน|อีกคนเป็น|อีกท่านเป็น|her|his|aunt|uncle|grandma|grandmother|grandpa|grandfather|cousin|nephew|niece|groom|bride|insured|staff|colleague|resident|deceased|the deceased',
   // May be followed by a name: คุณสมชาย, นายสมชาย, พี่ต้น, ลุงชัย.
   // Not ป้า, น้า, ย่า, ยาย, ตา or อา: read inside ป้าย, หน้า, อย่าง, ขยาย, ตาม, อาการ
   // they would let any name-like word before a term count as someone.
@@ -62,8 +62,11 @@ export const PERSON_CUES: PersonCues = {
     // Kin and roles written before a name: คุณยายสมทรง, พนักงานสมศรี, Patient K.
     '|คุณยาย|คุณตา|คุณย่า|คุณปู่|คุณลุง|คุณป้า|คุณน้า|พนักงาน|ลูกค้า|คนไข้|หนาน|บัก|mr|mrs|ms|miss|dr|dr.|khun|father|patient|employee|guest|passenger',
   // Says the person is or has it. Each category adds its own verbs.
+  // A denial that names the state is a state too: "ไม่ได้เป็น" speaks of being.
   state:
-    "เป็น|เปน|เป๋น|มี|เคยเป็น|ยังเป็น|เพิ่งเป็น|has|have|had|got|i'm|i am|she's|he's|my|her|his|used to be|became|become",
+    "เป็น|เปน|เป๋น|มี|เคยเป็น|ยังเป็น|เพิ่งเป็น|has|have|had|got|i'm|i am|she's|he's|my|her|his|used to be|became|become" +
+    '|ไม่ได้เป็น|ไม่เป็น|ไม่เคยเป็น|ไม่มี|ไม่ได้มี|ไม่เปน|ไม่ได้เปน|ไม่เคยมี|ไม่เคยมีประวัติ|ไม่มีประวัติ' +
+    '|ไม่มีใครเป็น|ไม่มีใครมี|denies|denying|deny|อีกคนเป็น|อีกท่านเป็น',
   // Words that may sit between a person and a term without breaking the chain.
   bridge:
     'ก็|ยัง|เคย|จะ|ได้|มี|อยู่|แล้ว|มา|ด้วย|ของ|เรื่อง|เพิ่ง|ว่า|รู้ว่า' +
@@ -72,6 +75,9 @@ export const PERSON_CUES: PersonCues = {
     '|เมื่อวาน|ทุกวัน|ทุกเดือน|ทุกสัปดาห์|ของเรา|ของผม|ของฉัน|ของดิฉัน' +
     '|ของหนู|แจ้งว่า|เล่าว่า|ระบุว่า|ให้ข้อมูลว่า|a|an|the|of|from|been|is' +
     '|are|was|also|on|in|now|still|currently|as|เจ้า|พาหะ|เป็นพาหะ' +
+    // "can't say that I don't have…": a denial's frame (benchmark, 17 Dec).
+    // "can't deny", "ปฏิเสธไม่ได้ว่า": a denial of a denial, so no denial at all.
+    "|แค่|เพียง|just|only|say|saying|that|can't deny|cannot deny|can’t deny|ปฏิเสธไม่ได้ว่า|ไม่ปฏิเสธว่า|ไม่ได้ปฏิเสธว่า" +
     // Words that start like a title and are not one: คุณภาพ is no person.
     '|คุณภาพ|คุณสมบัติ|คุณค่า|คุณธรรม|คุณประโยชน์|คุณลักษณะ|คุณูปการ|นายหน้า|นายทุน' +
     // A room, bed or seat, before its number: "แขกห้อง 1204".
@@ -86,11 +92,20 @@ export const PERSON_CUES: PersonCues = {
   neg:
     'ไม่ได้เป็น|ไม่เป็น|ไม่เคยเป็น|ไม่ใช่|ไม่มี|ไม่ได้มี|ไม่ได้|no|not|never|without' +
     "|don't|doesn't|didn't|isn't|wasn't|aren't|do not|does not|did not|don’t|doesn’t" +
-    '|บ่|บ่ได้|บ่ได้เป็น|บ่แม่น',
+    '|บ่|บ่ได้|บ่ได้เป็น|บ่แม่น|ไม่เคยมี|ไม่เคยมีประวัติ|ไม่มีประวัติ|ไม่มีใครเป็น|ไม่มีใครมี' +
+    // Without the apostrophe, or the other contractions (benchmark, 17 Dec).
+    // "ม่าย" is left out: it is also "widowed", and "แม่ม่ายเป็น…" is a mother.
+    "|can't|cannot|won't|haven't|hasn't|hadn't|weren't|can’t|won’t|haven’t|hasn’t|hadn’t|weren’t" +
+    '|dont|doesnt|didnt|isnt|wasnt|arent|cant|havent|hasnt|hadnt|denies|denying|deny' +
+    '|ไม่เปน|ไม่ได้เปน|ไม่ได|ไม่ไช่',
   // Denies it, read after the term.
   negAfter: 'ไม่มี|ไม่ใช่',
   // Supposes it.
-  hypo: 'ถ้า|หาก|เมื่อ|ใครที่|ท่านใด|ผู้ใด|สมมติ|สมมุติ|กรณี|ในกรณีที่' + '|อยากรู้ว่า|if|whether|in case',
+  hypo:
+    'ถ้า|หาก|เมื่อ|ใครที่|ท่านใด|ผู้ใด|สมมติ|สมมุติ|กรณี|ในกรณีที่|เผื่อ|เผื่อว่า' +
+    '|อยากรู้ว่า|if|whether|in case' +
+    // Supposed, or suspected, but not said to be so (benchmark, 17 Dec).
+    '|สงสัยว่า|ไม่แน่ใจว่า|assume|assuming|suppose|supposing|suspect|suspects|suspected',
   // Asks it, right after the term.
   // Not ใช่ไหม: "ภรรยาเป็นคาทอลิก ใช่ไหมคะ" confirms what was said.
   question: 'ไหม|มั้ย|ไม๊|หรือเปล่า|รึเปล่า|หรือไม่|ป่าว|รึป่าว|?|？',
