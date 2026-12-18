@@ -20,6 +20,7 @@ const NAMES_TH: Readonly<Record<EntityType, string>> = {
   RELIGION: 'ข้อมูลศาสนา',
   ETHNICITY: 'ข้อมูลเชื้อชาติ',
   DISABILITY: 'ข้อมูลความพิการ',
+  CRIMINAL_RECORD: 'ข้อมูลประวัติอาชญากรรม',
 }
 
 const NAMES_EN: Readonly<Record<EntityType, string>> = {
@@ -39,6 +40,7 @@ const NAMES_EN: Readonly<Record<EntityType, string>> = {
   RELIGION: 'religious belief',
   ETHNICITY: 'race or ethnic origin',
   DISABILITY: 'a disability',
+  CRIMINAL_RECORD: 'a criminal record',
 }
 
 export type Language = 'th' | 'en'

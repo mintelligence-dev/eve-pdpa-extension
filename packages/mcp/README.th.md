@@ -75,7 +75,7 @@ claude mcp add pdpa -- npx -y @mintelligence/eve-pdpa-mcp
 ```
 
 `start` และ `end` นับเป็นตัวอักษรของข้อความที่ส่งมา · `action` คือสิ่งที่ policy จะทำ scan ไม่แก้อะไร
-ค่า `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` ที่ประโยคปฏิเสธหรือสมมติ ("ไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน") มี `"qualifier": "negated"` หรือ `"hypothetical"` เพิ่ม · จะอยู่ในรายการก็ต่อเมื่อ policy ทำอะไรกับค่านั้น คือตั้ง `negated` หรือ `hypothetical` ไว้ หรือลด `minConfidence` (ดู core README หัวข้อ "ปฏิเสธและสมมติ")
+ค่า `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` `CRIMINAL_RECORD` ที่ประโยคปฏิเสธหรือสมมติ ("ไม่ได้เป็นเบาหวาน", "ถ้าเป็นเบาหวาน") มี `"qualifier": "negated"` หรือ `"hypothetical"` เพิ่ม · จะอยู่ในรายการก็ต่อเมื่อ policy ทำอะไรกับค่านั้น คือตั้ง `negated` หรือ `hypothetical` ไว้ หรือลด `minConfidence` (ดู core README หัวข้อ "ปฏิเสธและสมมติ")
 
 `pdpa_redact` กับข้อความเดียวกัน: ได้ข้อความ `โทร [เบอร์โทร] หรือ [อีเมล]` และ structured content `{ "text": "…", "byType": { "PHONE": 1, "EMAIL": 1 } }`
 

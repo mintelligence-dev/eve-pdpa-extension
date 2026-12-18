@@ -51,6 +51,7 @@ describe('public surface', () => {
       'RELIGION',
       'ETHNICITY',
       'DISABILITY',
+      'CRIMINAL_RECORD',
     ])
   })
 })

@@ -21,6 +21,7 @@ export function hasDictionary(id: string): boolean {
   return DICTIONARIES.some((d) => d.id === id)
 }
 
+export { CRIMINAL_RECORD_LEXICON } from './criminal-record.js'
 export { DISABILITY_LEXICON } from './disability.js'
 export { ETHNICITY_LEXICON } from './ethnicity.js'
 export { HEALTH_LEXICON } from './health.js'

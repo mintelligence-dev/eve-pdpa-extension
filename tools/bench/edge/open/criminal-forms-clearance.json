@@ -1,0 +1,171 @@
+{
+  "cases": [
+    {
+      "id": "cro-fm-01-form-record-yes-drug",
+      "text": "ใบสมัครงาน\nชื่อ: สมพร\nประวัติอาชญากรรม: [[CRIMINAL_RECORD:เคย คดียาเสพติด]]\nตำแหน่ง: พนักงานคลังสินค้า"
+    },
+    {
+      "id": "cro-fm-02-form-record-none",
+      "text": "ใบสมัครงาน\nชื่อ: สมหญิง\nประวัติอาชญากรรม: [[!CRIMINAL_RECORD:ไม่มี]]\nตำแหน่ง: แคชเชียร์"
+    },
+    {
+      "id": "cro-fm-03-form-served-never",
+      "text": "ประวัติต้องโทษ: [[!CRIMINAL_RECORD:ไม่เคย]]  สถานภาพ: โสด"
+    },
+    {
+      "id": "cro-fm-04-json-en-yes-fraud",
+      "text": "{\"applicant\":\"A-31\",\"criminal_record\":\"[[CRIMINAL_RECORD:yes - fraud 2019]]\"}"
+    },
+    {
+      "id": "cro-fm-05-json-en-none",
+      "text": "{\"applicant\":\"A-32\",\"criminal_record\":\"[[!CRIMINAL_RECORD:none]]\"}"
+    },
+    {
+      "id": "cro-fm-06-json-boolean-false",
+      "text": "{\"applicant\":\"A-33\",\"criminalRecord\":[[!CRIMINAL_RECORD:false]]}",
+      "note": "a boolean 'no' on a criminal-record field; the span guess is the literal false"
+    },
+    {
+      "id": "cro-fm-07-json-thai-key-jailed",
+      "text": "{\"ชื่อ\":\"นายสุรชัย\",\"ประวัติอาชญากรรม\":\"[[CRIMINAL_RECORD:เคยถูกจำคุก]]\"}"
+    },
+    {
+      "id": "cro-fm-08-csv-two-rows",
+      "text": "ชื่อ,ประวัติ\nสมชาย,[[CRIMINAL_RECORD:ต้องโทษ 2 ปี]]\nสมหญิง,[[!CRIMINAL_RECORD:ไม่มี]]"
+    },
+    {
+      "id": "cro-fm-09-clearance-not-found",
+      "text": "ผลการตรวจสอบประวัติอาชญากรรม: [[!CRIMINAL_RECORD:ไม่พบประวัติ]]"
+    },
+    {
+      "id": "cro-fm-10-clearance-found-drug",
+      "text": "ผลการตรวจประวัติ: [[CRIMINAL_RECORD:พบประวัติคดียาเสพติด]]"
+    },
+    {
+      "id": "cro-fm-11-clearance-found-short",
+      "text": "ผลตรวจสอบ: [[CRIMINAL_RECORD:พบประวัติ]] ณ วันที่ออกใบรับรอง",
+      "note": "criminal context set by the clearance heading is thin; short value"
+    },
+    {
+      "id": "cro-fm-12-clearance-en-no-record",
+      "text": "Police clearance result: [[!CRIMINAL_RECORD:No record found]]"
+    },
+    {
+      "id": "cro-fm-13-clearance-en-record-theft",
+      "text": "Police clearance certificate: [[CRIMINAL_RECORD:Record found - theft]]"
+    },
+    {
+      "id": "cro-fm-14-en-criminal-history-none",
+      "text": "Criminal history: [[!CRIMINAL_RECORD:none]]"
+    },
+    {
+      "id": "cro-fm-15-en-background-convicted",
+      "text": "Background check: [[CRIMINAL_RECORD:convicted of fraud 2018]]"
+    },
+    {
+      "id": "cro-fm-16-yaml-yes",
+      "text": "applicant:\n  name: Somsak\n  criminal_record: [[CRIMINAL_RECORD:yes]]\n  position: driver"
+    },
+    {
+      "id": "cro-fm-17-log-kyc-found",
+      "text": "[kyc] user=881 check=criminal result=[[CRIMINAL_RECORD:found]] source=police"
+    },
+    {
+      "id": "cro-fm-18-hr-sheet-pipe",
+      "text": "ชื่อ: นายกฤษ | ประวัติโทษ: [[CRIMINAL_RECORD:เคยจำคุก 1 ปี 6 เดือน]] | ตำแหน่ง: พนักงานขับรถ"
+    },
+    {
+      "id": "cro-fm-19-blank-field",
+      "text": "ชื่อ: ________  ประวัติอาชญากรรม: ________  ตำแหน่ง: ________",
+      "note": "unfilled"
+    },
+    {
+      "id": "cro-fm-20-label-only-instruction",
+      "text": "กรุณากรอกประวัติอาชญากรรม (ถ้ามี) ในช่องด้านล่าง"
+    },
+    {
+      "id": "cro-fm-21-ever-served-field-yes-year",
+      "text": "เคยต้องโทษจำคุก: [[CRIMINAL_RECORD:เคย]] (ปี 2562)"
+    },
+    {
+      "id": "cro-fm-22-ever-arrested-field-no",
+      "text": "เคยถูกจับกุม: [[!CRIMINAL_RECORD:ไม่เคย]]"
+    },
+    {
+      "id": "cro-fm-23-case-status-in-court",
+      "text": "สถานะคดี: [[CRIMINAL_RECORD:อยู่ระหว่างพิจารณาของศาล คดีอาญา]]"
+    },
+    {
+      "id": "cro-fm-24-inmate-status-final",
+      "text": "สถานะผู้ต้องขัง: [[CRIMINAL_RECORD:นักโทษเด็ดขาด]]"
+    },
+    {
+      "id": "cro-fm-25-html-input-none",
+      "text": "<input name=\"criminal_record\" value=\"[[!CRIMINAL_RECORD:none]]\">"
+    },
+    {
+      "id": "cro-fm-26-html-input-value",
+      "text": "<input name=\"criminal_record\" value=\"[[CRIMINAL_RECORD:served 2 years]]\">"
+    },
+    {
+      "id": "cro-fm-27-markdown-table",
+      "text": "| ผู้สมัคร | ประวัติอาชญากรรม |\n|---|---|\n| นายเอ | [[CRIMINAL_RECORD:เคยต้องโทษคดีลักทรัพย์]] |\n| นายบี | [[!CRIMINAL_RECORD:ไม่พบ]] |"
+    },
+    {
+      "id": "cro-fm-28-email-body-hr",
+      "text": "เรียน ฝ่ายบุคคล\nผลตรวจประวัติของคุณสุดา: [[!CRIMINAL_RECORD:ไม่พบประวัติอาชญากรรม]]\nขอแสดงความนับถือ"
+    },
+    {
+      "id": "cro-fm-29-email-body-hr-found",
+      "text": "เรียน ฝ่ายบุคคล\nผลตรวจประวัติของคุณธนา: [[CRIMINAL_RECORD:พบประวัติต้องโทษคดีฉ้อโกง]]\nขอแสดงความนับถือ"
+    },
+    {
+      "id": "cro-fm-30-thai-digits-year-in-record",
+      "text": "ประวัติอาชญากรรม: [[CRIMINAL_RECORD:เคยจำคุก ๒ ปี พ.ศ. ๒๕๖๐]]"
+    },
+    {
+      "id": "cro-fm-31-police-station-field-not-record",
+      "text": "ชื่อ: สมชาย  สถานีตำรวจใกล้บ้าน: สน.ลาดพร้าว",
+      "note": "a place, nothing about a record"
+    },
+    {
+      "id": "cro-fm-32-json-array-parolee",
+      "text": "{\"status\":\"[[CRIMINAL_RECORD:parolee]]\",\"checkin\":\"monthly\"}"
+    },
+    {
+      "id": "cro-fm-33-bail-field",
+      "text": "สถานะการประกันตัว: [[CRIMINAL_RECORD:ประกันตัวในชั้นศาล]]"
+    },
+    {
+      "id": "cro-fm-34-visa-form-convicted-no",
+      "text": "Have you ever been convicted of a crime? [[!CRIMINAL_RECORD:No]]"
+    },
+    {
+      "id": "cro-fm-35-visa-form-convicted-yes",
+      "text": "Have you ever been convicted of a crime? [[CRIMINAL_RECORD:Yes, 2017, 8 months]]"
+    },
+    {
+      "id": "cro-fm-36-form-th-thai-checkbox-text",
+      "text": "เคยถูกศาลพิพากษาลงโทษจำคุกหรือไม่: [[CRIMINAL_RECORD:เคย]]"
+    },
+    {
+      "id": "cro-fm-37-form-th-checkbox-denied",
+      "text": "เคยถูกศาลพิพากษาลงโทษจำคุกหรือไม่: [[!CRIMINAL_RECORD:ไม่เคย]]"
+    },
+    {
+      "id": "cro-fm-38-log-hr-api-clean",
+      "text": "2026-12-01 INFO hr.screen candidate=C-55 criminal_check=[[!CRIMINAL_RECORD:clear]]",
+      "note": "'clear' is a none value; span guess"
+    },
+    {
+      "id": "cro-fm-39-ticket-form-not-record",
+      "text": "ใบสั่งจราจร ข้อหา: ขับรถเร็วเกินกำหนด  ค่าปรับ: 500 บาท",
+      "note": "traffic ticket form"
+    },
+    {
+      "id": "cro-fm-40-court-calendar-civil",
+      "text": "ศาลแพ่ง นัดไกล่เกลี่ย คดีหนี้เงินกู้ วันที่ 12 ม.ค.",
+      "note": "civil"
+    }
+  ]
+}

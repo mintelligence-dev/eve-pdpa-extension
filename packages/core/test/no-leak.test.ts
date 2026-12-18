@@ -76,6 +76,7 @@ describe('no real value ever leaves the guard', () => {
       'RELIGION',
       'ETHNICITY',
       'DISABILITY',
+      'CRIMINAL_RECORD',
     ])
   })
 })

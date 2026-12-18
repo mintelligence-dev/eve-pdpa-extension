@@ -25,6 +25,7 @@ import {
   type TokenStore,
 } from '@mintelligence/eve-pdpa-core'
 import {
+  CRIMINAL_RECORD_LEXICON,
   DISABILITY_LEXICON,
   ETHNICITY_LEXICON,
   HEALTH_LEXICON,
@@ -221,7 +222,13 @@ export function createPdpa(options: CreatePdpaOptions): Pdpa {
     onAudit: options.onAudit ?? auditToStdout,
     // Health data (PDPA section 26) is read too: an agent runs on a server,
     // where the word list's size costs nothing.
-    dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON, DISABILITY_LEXICON],
+    dictionaries: [
+      HEALTH_LEXICON,
+      RELIGION_LEXICON,
+      ETHNICITY_LEXICON,
+      DISABILITY_LEXICON,
+      CRIMINAL_RECORD_LEXICON,
+    ],
   })
   const sessionKey = session.value
   const purposes = new Set(

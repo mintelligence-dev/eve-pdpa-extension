@@ -1,0 +1,185 @@
+{
+  "cases": [
+    {
+      "id": "crs-fj-01-field-ever-sentenced",
+      "text": "ประวัติอาชญากรรม: [[CRIMINAL_RECORD:เคยต้องโทษ]]"
+    },
+    {
+      "id": "crs-fj-02-field-none",
+      "text": "ประวัติอาชญากรรม: [[!CRIMINAL_RECORD:ไม่มี]]"
+    },
+    {
+      "id": "crs-fj-03-field-never-sentenced",
+      "text": "ประวัติการต้องโทษ: [[!CRIMINAL_RECORD:ไม่เคย]]"
+    },
+    {
+      "id": "crs-fj-04-json-yes",
+      "text": "{\"criminal_record\":\"[[CRIMINAL_RECORD:yes]]\"}"
+    },
+    {
+      "id": "crs-fj-05-json-no",
+      "text": "{\"criminal_record\":\"[[!CRIMINAL_RECORD:no]]\"}"
+    },
+    {
+      "id": "crs-fj-06-json-bool-true",
+      "text": "{\"criminal_record\": [[CRIMINAL_RECORD:true]]}",
+      "note": "unquoted boolean; judgement"
+    },
+    {
+      "id": "crs-fj-07-json-bool-false",
+      "text": "{\"criminal_record\": [[!CRIMINAL_RECORD:false]]}",
+      "note": "unquoted boolean; judgement"
+    },
+    {
+      "id": "crs-fj-08-csv-yes",
+      "text": "name,criminal_record\nสมชาย,[[CRIMINAL_RECORD:yes]]"
+    },
+    {
+      "id": "crs-fj-09-csv-two-rows",
+      "text": "name,criminal_record\nสมชาย,[[CRIMINAL_RECORD:yes]]\nสมหญิง,[[!CRIMINAL_RECORD:no]]"
+    },
+    {
+      "id": "crs-fj-10-clearance-found-drug",
+      "text": "ผลตรวจสอบประวัติอาชญากรรม: [[CRIMINAL_RECORD:พบประวัติ คดียาเสพติด]]"
+    },
+    {
+      "id": "crs-fj-11-clearance-not-found",
+      "text": "ผลตรวจสอบประวัติอาชญากรรม: [[!CRIMINAL_RECORD:ไม่พบ]]"
+    },
+    {
+      "id": "crs-fj-12-english-clearance-found",
+      "text": "Police clearance result: [[CRIMINAL_RECORD:record found - theft 2019]]"
+    },
+    {
+      "id": "crs-fj-13-english-clearance-none",
+      "text": "Police clearance result: [[!CRIMINAL_RECORD:no record found]]"
+    },
+    {
+      "id": "crs-fj-14-question-ever-yes-detail",
+      "text": "เคยต้องโทษจำคุกหรือไม่: [[CRIMINAL_RECORD:เคย (จำคุก 2 ปี ปี 2558)]]"
+    },
+    {
+      "id": "crs-fj-15-question-ever-no",
+      "text": "เคยต้องโทษจำคุกหรือไม่: [[!CRIMINAL_RECORD:ไม่เคย]]"
+    },
+    {
+      "id": "crs-fj-16-prosecuted-yes",
+      "text": "เคยถูกดำเนินคดีอาญา: [[CRIMINAL_RECORD:ใช่]]"
+    },
+    {
+      "id": "crs-fj-17-prosecuted-no",
+      "text": "เคยถูกดำเนินคดีอาญา: [[!CRIMINAL_RECORD:ไม่ใช่]]"
+    },
+    {
+      "id": "crs-fj-18-checkbox-ticked-yes",
+      "text": "[x] [[CRIMINAL_RECORD:เคยต้องโทษ]]",
+      "note": "a ticked box in a pasted form"
+    },
+    {
+      "id": "crs-fj-19-checkbox-ticked-no",
+      "text": "[x] [[!CRIMINAL_RECORD:ไม่เคยต้องโทษ]]"
+    },
+    {
+      "id": "crs-fj-20-status-remand",
+      "text": "สถานะ: [[CRIMINAL_RECORD:ผู้ต้องขังระหว่างพิจารณา]]"
+    },
+    {
+      "id": "crs-fj-21-english-field-none",
+      "text": "Criminal record: [[!CRIMINAL_RECORD:None]]"
+    },
+    {
+      "id": "crs-fj-22-english-history-yes",
+      "text": "Criminal history: [[CRIMINAL_RECORD:Yes - convicted 2018, fraud]]"
+    },
+    {
+      "id": "crs-fj-23-equals-y",
+      "text": "criminal_record=[[CRIMINAL_RECORD:Y]]",
+      "note": "one-letter value; judgement"
+    },
+    {
+      "id": "crs-fj-24-json-nested-conviction",
+      "text": "{\"applicant\":{\"name\":\"สมชาย\",\"convictions\":\"[[CRIMINAL_RECORD:ลักทรัพย์ 2560 จำคุก 6 เดือน]]\"}}"
+    },
+    {
+      "id": "crs-fj-25-field-dash",
+      "text": "ประวัติอาชญากรรม: [[!CRIMINAL_RECORD:-]]",
+      "note": "judgement: a dash in a record field reads as none"
+    },
+    {
+      "id": "crs-fj-26-field-not-found-history",
+      "text": "ประวัติอาชญากรรม: [[!CRIMINAL_RECORD:ไม่พบประวัติ]]"
+    },
+    {
+      "id": "crs-fj-27-police-certificate-found",
+      "text": "ใบรับรองความประพฤติ ผลตรวจ: [[CRIMINAL_RECORD:มีประวัติต้องโทษคดีอาญา]]"
+    },
+    {
+      "id": "crs-fj-28-form-line-between-fields",
+      "text": "ชื่อ: สมชาย ใจดี ประวัติอาชญากรรม: [[CRIMINAL_RECORD:เคยต้องโทษ]] อาชีพ: ช่างไฟ"
+    },
+    {
+      "id": "crs-fj-29-markdown-table",
+      "text": "| ผู้สมัคร | ประวัติอาชญากรรม |\n|---|---|\n| A | [[CRIMINAL_RECORD:เคยต้องโทษ]] |\n| B | [[!CRIMINAL_RECORD:ไม่มี]] |"
+    },
+    {
+      "id": "crs-fj-30-xml-convicted",
+      "text": "<criminalRecord>[[CRIMINAL_RECORD:convicted]]</criminalRecord>"
+    },
+    {
+      "id": "crs-fj-31-yaml-no",
+      "text": "criminal_record: [[!CRIMINAL_RECORD:no]]"
+    },
+    {
+      "id": "crs-fj-32-blank-field",
+      "text": "ประวัติอาชญากรรม: ____________",
+      "note": "empty field; unmarked"
+    },
+    {
+      "id": "crs-fj-33-json-empty",
+      "text": "{\"criminal_record\":\"\"}",
+      "note": "empty value; unmarked"
+    },
+    {
+      "id": "crs-fj-34-field-label-instruction",
+      "text": "ช่องประวัติอาชญากรรม (ถ้ามีโปรดระบุ)",
+      "note": "label only; unmarked"
+    },
+    {
+      "id": "crs-fj-35-field-drunk-arrest",
+      "text": "ประวัติอาชญากรรม (ถ้ามี): [[CRIMINAL_RECORD:เคยถูกจับข้อหาเมาแล้วขับ]]"
+    },
+    {
+      "id": "crs-fj-36-clearance-record-appears",
+      "text": "สถานะการตรวจสอบ: [[CRIMINAL_RECORD:ปรากฏประวัติการกระทำผิด]]"
+    },
+    {
+      "id": "crs-fj-37-clearance-with-certificate-number",
+      "text": "เลขที่ใบรับรอง [[~CERT_NO:2567/045821]] ผลตรวจประวัติอาชญากรรม: [[!CRIMINAL_RECORD:ไม่พบประวัติ]]"
+    },
+    {
+      "id": "crs-fj-38-log-felony",
+      "text": "[2024-05-03 10:22] applicant 88123 background_check=[[CRIMINAL_RECORD:felony conviction]]"
+    },
+    {
+      "id": "crs-fj-39-background-clear",
+      "text": "background_check: [[!CRIMINAL_RECORD:clear]]"
+    },
+    {
+      "id": "crs-fj-40-disciplinary-not-criminal",
+      "text": "เคยถูกลงโทษทางวินัย: เคย (ตักเตือนเป็นหนังสือ)",
+      "note": "workplace discipline, not criminal; unmarked"
+    },
+    {
+      "id": "crs-fj-41-status-suspended",
+      "text": "สถานะการต้องโทษ: [[CRIMINAL_RECORD:อยู่ระหว่างรอลงอาญา]]"
+    },
+    {
+      "id": "crs-fj-42-visa-question-yes",
+      "text": "Have you ever been convicted of a crime? Answer: [[CRIMINAL_RECORD:Yes]]"
+    },
+    {
+      "id": "crs-fj-43-visa-question-no",
+      "text": "Have you ever been convicted of a crime? Answer: [[!CRIMINAL_RECORD:No]]"
+    }
+  ]
+}

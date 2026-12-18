@@ -1,0 +1,219 @@
+{
+  "cases": [
+    {
+      "id": "cr2-dc-01-news-amnesty-birthday",
+      "text": "รัฐบาลประกาศอภัยโทษผู้ต้องขังเนื่องในวันเฉลิมพระชนมพรรษาค่ะ ข่าวเมื่อเช้า",
+      "note": "news, no person"
+    },
+    {
+      "id": "cr2-dc-02-news-royal-pardon-reduction",
+      "text": "ข่าวบอกว่ามีการพระราชทานอภัยโทษลดโทษนักโทษทั่วประเทศครับ",
+      "note": "news, no person"
+    },
+    {
+      "id": "cr2-dc-03-cabinet-amnesty-decree",
+      "text": "ครม. เห็นชอบร่างพระราชกฤษฎีกาอภัยโทษ ปี 2568 ครับ",
+      "note": "news, no person"
+    },
+    {
+      "id": "cr2-dc-04-joke-charged-too-handsome",
+      "text": "ข้อหาหน้าตาดีเกินไปค่ะ ตำรวจจับหัวใจฉันไปแล้ว 555",
+      "note": "joke"
+    },
+    {
+      "id": "cr2-dc-05-joke-love-prison",
+      "text": "ติดคุกความรักมา 3 ปีแล้วค่ะ ยังออกไม่ได้เลย",
+      "note": "idiom"
+    },
+    {
+      "id": "cr2-dc-06-joke-caught-snacking",
+      "text": "โดนจับได้ว่าแอบกินขนมก่อนมื้อเย็นค่ะ 555",
+      "note": "joke"
+    },
+    {
+      "id": "cr2-dc-07-joke-heart-court",
+      "text": "ฉันโดนศาลหัวใจตัดสินให้เป็นแฟนเธอตลอดชีวิตค่ะ",
+      "note": "joke"
+    },
+    {
+      "id": "cr2-dc-08-policy-no-criminal-record-hire",
+      "text": "บริษัทไม่รับผู้มีประวัติอาชญากรรมเข้าทำงานค่ะ",
+      "note": "generic policy text naming no one"
+    },
+    {
+      "id": "cr2-dc-09-policy-loan-must-declare-jail",
+      "text": "ผู้ที่เคยต้องโทษจำคุกต้องแจ้งเจ้าหน้าที่ก่อนสมัครสินเชื่อตามเงื่อนไขของโครงการนี้ค่ะ",
+      "note": "generic policy text naming no one"
+    },
+    {
+      "id": "cr2-dc-10-policy-hire-ex-offenders",
+      "text": "ร้านเรามีนโยบายรับผู้พ้นโทษเข้าทำงานค่ะ สนใจสอบถามได้เลย",
+      "note": "generic policy text naming no one"
+    },
+    {
+      "id": "cr2-dc-11-lawyer-ad-bail-with-phone",
+      "text": "ทนายความคดีอาญา ประกันตัวด่วน 24 ชม. โทร [[PHONE:081-234-5678]]",
+      "note": "advert for a service"
+    },
+    {
+      "id": "cr2-dc-12-bail-agent-ad",
+      "text": "รับทำเรื่องประกันตัว ปล่อยตัวชั่วคราว ไม่ต้องใช้หลักทรัพย์เองค่ะ",
+      "note": "advert for a service"
+    },
+    {
+      "id": "cr2-dc-13-lawyer-ad-case-types",
+      "text": "ปรึกษาทนายฟรี คดียาเสพติด คดีฉ้อโกง ทักไลน์ได้เลยครับ",
+      "note": "advert for a service"
+    },
+    {
+      "id": "cr2-dc-14-bail-bond-fee",
+      "text": "นายประกันมืออาชีพ วางเงินประกันให้ ค่าบริการเริ่มต้น 5% ค่ะ",
+      "note": "advert for a service"
+    },
+    {
+      "id": "cr2-dc-15-civil-rent-arrears",
+      "text": "โดนฟ้องแพ่งค่ะ ค้างค่าเช่าบ้านสามเดือน",
+      "note": "civil"
+    },
+    {
+      "id": "cr2-dc-16-civil-divorce-suit",
+      "text": "ลูกค้าท่านนี้ฟ้องหย่าสามีค่ะ ต้องเตรียมเอกสารอะไรบ้าง",
+      "note": "family suit"
+    },
+    {
+      "id": "cr2-dc-17-civil-damages-car-sale",
+      "text": "ถูกฟ้องเรียกค่าเสียหายในคดีแพ่ง ผิดสัญญาซื้อขายรถค่ะ",
+      "note": "civil"
+    },
+    {
+      "id": "cr2-dc-18-witness-for-friend-criminal-court",
+      "text": "ผมไปเป็นพยานให้เพื่อนที่ศาลอาญาเมื่อวานครับ ไม่ได้เกี่ยวข้องอะไรด้วย",
+      "note": "witness"
+    },
+    {
+      "id": "cr2-dc-19-victim-complainant-hearing",
+      "text": "ดิฉันเป็นผู้เสียหาย ศาลนัดสืบพยานโจทก์วันที่ 5 ค่ะ",
+      "note": "victim"
+    },
+    {
+      "id": "cr2-dc-20-witness-protection-murder",
+      "text": "เป็นพยานปากเอกในคดีฆาตกรรมค่ะ กลัวมาก ขอความคุ้มครองพยานได้ไหม",
+      "note": "witness"
+    },
+    {
+      "id": "cr2-dc-21-spirit-house-shrine",
+      "text": "ไหว้ศาลพระภูมิหน้าบ้านทุกเช้าค่ะ ขอให้ค้าขายดี",
+      "note": "ศาล in a shrine name"
+    },
+    {
+      "id": "cr2-dc-22-chinese-shrine-festival",
+      "text": "ศาลเจ้าแม่ทับทิมงานเทศกาลปีนี้คนเยอะมากค่ะ",
+      "note": "ศาล in a shrine name"
+    },
+    {
+      "id": "cr2-dc-23-sala-pavilion-shop",
+      "text": "ร้านอยู่ติดกับศาลาประชาคมค่ะ มีที่จอดรถหลังร้าน",
+      "note": "ศาลา pavilion"
+    },
+    {
+      "id": "cr2-dc-24-customer-surname-with-sal",
+      "text": "คุณศาลิน ใจดี สั่งซื้อกระเป๋า 2 ใบค่ะ ส่งที่ออฟฟิศ",
+      "note": "a name starting with ศาล"
+    },
+    {
+      "id": "cr2-dc-25-law-lecture-remand-period",
+      "text": "อาจารย์วิชา วิ.อาญา อธิบายว่า [[~LAW_LECTURE:ฝากขังได้ผลัดละไม่เกิน 12 วัน]] ครับ",
+      "note": "law lecture, nobody in particular"
+    },
+    {
+      "id": "cr2-dc-26-bar-exam-question-remand",
+      "text": "ข้อสอบเนติบัณฑิตถามว่าการฝากขังผู้ต้องหาทำได้กี่ครั้งคะ",
+      "note": "exam question"
+    },
+    {
+      "id": "cr2-dc-27-prison-museum-school-trip",
+      "text": "พาเด็กๆ ทัศนศึกษาพิพิธภัณฑ์เรือนจำจังหวัดนครปฐมค่ะ",
+      "note": "museum tour"
+    },
+    {
+      "id": "cr2-dc-28-correctional-museum-visit",
+      "text": "ไปเที่ยวพิพิธภัณฑ์ราชทัณฑ์ เห็นห้องขังเก่าและชุดนักโทษ น่าสนใจดีค่ะ",
+      "note": "museum tour"
+    },
+    {
+      "id": "cr2-dc-29-prison-made-snacks",
+      "text": "ขนมและของใช้จากเรือนจำ สั่งได้ที่ร้านต้นกล้าค่ะ",
+      "note": "prison-made products"
+    },
+    {
+      "id": "cr2-dc-30-prison-made-massage",
+      "text": "ซื้อบัตรนวดแผนไทยฝีมือผู้ต้องขังมาค่ะ ราคาถูกดี",
+      "note": "prison-made service"
+    },
+    {
+      "id": "cr2-dc-31-prison-staff-buying-goods",
+      "text": "เจ้าหน้าที่เรือนจำมาซื้อของที่ร้านค่ะ ขอใบกำกับภาษีด้วย",
+      "note": "works in a prison"
+    },
+    {
+      "id": "cr2-dc-32-prison-nurse-sister",
+      "text": "พี่สาวเป็นพยาบาลประจำเรือนจำหญิงค่ะ เข้ากะดึกบ่อย",
+      "note": "works in a prison"
+    },
+    {
+      "id": "cr2-dc-33-uncle-prosecutor",
+      "text": "คุณลุงเป็นอัยการค่ะ วันนี้ไปศาลทั้งวัน",
+      "note": "job"
+    },
+    {
+      "id": "cr2-dc-34-police-sergeant-job",
+      "text": "ผมเป็นจ่านายสิบตำรวจ ปฏิบัติงานที่ สภ.เมืองครับ",
+      "note": "job"
+    },
+    {
+      "id": "cr2-dc-35-movie-prison-escape",
+      "text": "ภาพยนตร์เรื่อง Shawshank ตัวเอกติดคุกตลอดชีวิตทั้งที่ไม่ผิดค่ะ ดูแล้วเศร้า",
+      "note": "fiction"
+    },
+    {
+      "id": "cr2-dc-36-statistics-prison-population",
+      "text": "สถิติเรือนจำปี 2568 มีผู้ต้องขังกว่า 280,000 คนครับ",
+      "note": "statistics, no person"
+    },
+    {
+      "id": "cr2-dc-37-civil-supreme-court-inheritance",
+      "text": "ศาลฎีกาตัดสินคดีมรดกให้ฝ่ายลูกหนี้ชนะค่ะ เรื่องที่ดินแปลงเดียวกัน",
+      "note": "civil"
+    },
+    {
+      "id": "cr2-dc-38-labour-court-severance",
+      "text": "ศาลแรงงานนัดไกล่เกลี่ยเรื่องค่าชดเชยเลิกจ้างวันพุธค่ะ",
+      "note": "labour court"
+    },
+    {
+      "id": "cr2-dc-39-administrative-court-permit",
+      "text": "ศาลปกครองรับฟ้องเรื่องใบอนุญาตก่อสร้างค่ะ ไม่เกี่ยวกับคดีอาญา",
+      "note": "administrative"
+    },
+    {
+      "id": "cr2-dc-40-idiom-confined-at-home",
+      "text": "พ่ออยู่บ้านเหมือนถูกกักขังเลยค่ะ หมอห้ามออกไปไหน",
+      "note": "idiom"
+    },
+    {
+      "id": "cr2-dc-41-rehab-only-health-father",
+      "text": "พ่อกำลัง[[HEALTH:บำบัดยาเสพติด]]ที่ศูนย์ฟื้นฟูค่ะ ขอเลื่อนนัดชำระ",
+      "note": "rehab alone is HEALTH, not criminal"
+    },
+    {
+      "id": "cr2-dc-42-addiction-hospital-health-sibling",
+      "text": "คุณหมอบอกน้อง[[HEALTH:ติดยาเสพติด]] กำลังรักษาที่โรงพยาบาลค่ะ",
+      "note": "addiction alone is HEALTH, not criminal"
+    },
+    {
+      "id": "cr2-dc-43-victim-scooter-stolen",
+      "text": "ถูกขโมยมอเตอร์ไซค์ค่ะ ตำรวจกำลังตามคนร้ายอยู่ ขอเลื่อนส่งงานได้ไหม",
+      "note": "victim"
+    }
+  ]
+}

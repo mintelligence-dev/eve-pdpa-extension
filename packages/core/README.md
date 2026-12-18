@@ -24,7 +24,7 @@
    · passport number (with a cue word)
    · PromptPay ID · address · person name
    — in Thai or Arabic digits.
-   Health data, religion, ethnicity and disability (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26), [Religion](#religion-pdpa-section-26), [Ethnicity](#ethnicity-pdpa-section-26) and [Disability](#disability-pdpa-section-26).
+   Health data, religion, ethnicity, disability and criminal records (PDPA section 26) too, from word lists read by default. See [Health data](#health-data-pdpa-section-26), [Religion](#religion-pdpa-section-26), [Ethnicity](#ethnicity-pdpa-section-26), [Disability](#disability-pdpa-section-26) and [Criminal record](#criminal-record-pdpa-section-26).
 2. **Protects each one the way your policy says**, in 6 ways chosen per type. See [The 6 actions](#the-6-actions).
 3. **Audits every scan**, and an audit event **never contains the real value**. See [Audit](#audit).
 4. **Runs anywhere:** zero dependencies · ~200 KB minified (~63 KB gzip) · Node 18.18+ · Deno · Bun · Cloudflare Workers · browsers.
@@ -151,7 +151,7 @@ A JSON file that says what to do with each type of data:
 | `entitySet` | The set of data types this policy was written against (`"0.1"`) · required |
 | `entities.<TYPE>.action` | What to do with that type · see the next section |
 | `minConfidence` | Findings the detector is less sure of than this are left alone · default `0.95` |
-| `negated` · `hypothetical` | `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` only · what to do when the sentence denies ("ผมไม่ได้เป็นเบาหวาน") or supposes ("ถ้าเป็นเบาหวาน…") it · `redact` · `flag` · `ignore` · unset: left alone and counted in `belowThreshold`, as before · see [Denied and supposed](#denied-and-supposed) |
+| `negated` · `hypothetical` | `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` `CRIMINAL_RECORD` only · what to do when the sentence denies ("ผมไม่ได้เป็นเบาหวาน") or supposes ("ถ้าเป็นเบาหวาน…") it · `redact` · `flag` · `ignore` · unset: left alone and counted in `belowThreshold`, as before · see [Denied and supposed](#denied-and-supposed) |
 | `onUnmapped` | Types not listed in `entities` · `redact` (default) · `flag` · `ignore` · data types added in a future version stay protected until you write a rule for them |
 | `allowlist` | Values let through, such as the shop's own phone and email · `exact` ignores formatting (`02-123-4567` = `021234567` = `๐๒๑๒๓๔๕๖๗`) · `pattern` must match the whole value |
 | `placeholderLanguage` | `th` → `[เบอร์โทร]` · `en` → `[phone]` |
@@ -235,7 +235,7 @@ guard.processSync('แม่ผมเป็นชาวม้งครับ', {
 
 ## Disability (PDPA section 26)
 
-Read the same way from a fourth word list (`DISABILITY_LEXICON`, also on by default; `dictionaries: []` turns off all four). Its label is `[ความพิการ]` / `[disability]`:
+Read the same way from a fourth word list (`DISABILITY_LEXICON`, also on by default; `dictionaries: []` turns off all five). Its label is `[ความพิการ]` / `[disability]`:
 
 ```ts
 guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inbound' }).text
@@ -249,9 +249,23 @@ guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inb
 - **Not:** ramps, toilets, parking, schools and charities for disabled people ("ทางลาดสำหรับคนพิการ") · idioms ("ใบ้หวย", "ตาบอดคลำช้าง", "อึ้งเป็นใบ้", "turn a blind eye", "blind spot") · colour blindness · news and statistics · animals · slurs
 - **A policy that does not name `DISABILITY` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
 
+## Criminal record (PDPA section 26)
+
+Read the same way from a fifth word list (`CRIMINAL_RECORD_LEXICON`, also on by default; `dictionaries: []` turns off all five). Its label is `[ประวัติอาชญากรรม]` / `[criminal-record]`:
+
+```ts
+guard.processSync('ผมเคยติดคุกคดียาเสพติดครับ', { boundary: 'inbound' }).text
+// 'ผม[ประวัติอาชญากรรม]ครับ'
+```
+
+- **What counts:** said of a particular person, a sentence served or being served ("เคยติดคุก", "พ้นโทษแล้ว", "served time"), a court's ruling ("รอลงอาญา", "ศาลพิพากษาให้จำคุก 6 เดือน", "on parole"), and an arrest, charge or criminal case not yet ended ("โดนจับข้อหาลักทรัพย์", "ถูกฝากขัง", "อัยการสั่งฟ้อง", "ประกันตัว", "charged with") · the offence and the term are hidden with it ("ติดคุกคดียาเสพติด", "จำคุก 1 ปี 6 เดือน") · a criminal-record field, a ticked box ("☑ เคยต้องโทษ") and a police-clearance result that found one ("ผลตรวจ: พบประวัติ")
+- **Under the default 0.95, reported but not hidden:** a case that may be civil ("มีคดีติดตัว", 0.85) · a denied or supposed one ("ไม่เคยติดคุก", "ผลตรวจ: ไม่พบประวัติ", "ถ้าเคยติดคุกกู้ได้ไหม", 0.6)
+- **Not:** traffic tickets and fines · civil suits, debt and divorce · victims, complainants and witnesses ("ผมโดนโกง แจ้งความแล้ว") · idioms ("ติดคุกโซเชียล", "ชีวิตเหมือนติดคุก", "ข้อหาหน้าตาดี") · police, guards and lawyers · news, series and games · a company's policy about people with a record that names no one · drug addiction or rehab alone, which is `HEALTH`
+- **A policy that does not name `CRIMINAL_RECORD` follows `onUnmapped`** (`redact` by default), as with `HEALTH` · the allowlist never applies to it
+
 ## Denied and supposed
 
-A sentence can name a condition, a religion, a people or a disability only to deny it ("ผมไม่ได้เป็นเบาหวาน", "ผมไม่ใช่คนม้ง") or suppose it ("ถ้าเป็นเบาหวานกินได้ไหม"). These are read with a `qualifier`, `negated` or `hypothetical`, at 0.6: under the default threshold, so not hidden.
+A sentence can name a condition, a religion, a people, a disability or a record only to deny it ("ผมไม่ได้เป็นเบาหวาน", "ผมไม่ใช่คนม้ง") or suppose it ("ถ้าเป็นเบาหวานกินได้ไหม"). These are read with a `qualifier`, `negated` or `hypothetical`, at 0.6: under the default threshold, so not hidden.
 
 Only the part the denial covers is left: in "ไม่ได้เป็นเบาหวาน แต่เป็นความดัน" the second condition is hidden; "ถ้าเป็นมะเร็งก็รักษาได้ ผมเป็นเบาหวานครับ" hides เบาหวาน; a double denial ("ไม่ใช่ว่าไม่เป็นเบาหวาน") is no denial.
 
@@ -306,7 +320,7 @@ Every time the guard runs, it calls `onAudit` with one event:
 (Some fields left out for brevity · the full shape is in `@mintelligence/eve-pdpa-core/schema/audit-event.schema.json`, which you can use to validate events in your log pipeline)
 
 - `action` is what the policy asked for · `result` is what happened: `applied` · `allowlisted` (let through, text as typed) · `failed` (could not be carried out, so the message was blocked) · `widened` (hidden together with an overlapping value; `tokenise` became `redact`)
-- `qualifier` (`HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` findings): `negated` or `hypothetical`, when the sentence denies or supposes it · a label, never words from the message
+- `qualifier` (`HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` `CRIMINAL_RECORD` findings): `negated` or `hypothetical`, when the sentence denies or supposes it · a label, never words from the message
 - `belowThreshold` (scan, when there were some): how many readings of each type were too weak to act on, e.g. `{ "PASSPORT": 2 }` — counts only, for deciding whether to lower `minConfidence`
 - `blockedBy` (blocked scans): the types that stopped the message · `errorCode` (error scans): the `PdpaError` code or `unexpected`, never the message
 
@@ -487,6 +501,7 @@ Holdout set of 3,685 messages, not used to tune the detectors, at the default th
 - **False flags:** on health articles and bot answers that name no one, about 3 messages per 1,000 are flagged for health and under 1 per 1,000 for religion; ordinary chat got none
 - **Ethnicity** (4 December 2026, two rounds): on a sealed set of 171 values written before any tuning, recall 83.0% before the first round and **90.1% after the second**, precision 95.7% · on a second sealed set of 257 values in twelve kinds of sentence, written after round 1, 93.0% before round 2 and **93.8% after**, precision 98.8%; forms and messages mixing other data 100%, bot replies and people named by role 86–88% · on its open set 98.3% / 99.6% · no ethnicity flag in about 2,250 holdout chat and article messages · a name spaced or dotted letter by letter ("ม้ ง") is missed, and so is one answer that names two people
 - **Disability** (4 December 2026, two rounds): on the first sealed set of 160 values, recall 77.5% before tuning and **85.0% after**, precision 95.4% then 95.1% · on a second sealed set of 165 values written for round 2, 85.5% before it and **88.5% after**, precision 99.3% · on its open sets 90.9% / 99.2% · no disability flag in about 2,250 holdout messages · letters spaced out ("ตา บอด"), a line break inside the sentence, and a question about something else after it ("…ลูกที่เป็นออทิสติกได้ไหมคะ", read as asked) are missed
+- **Criminal record** (18 December 2026, two rounds): on a sealed set of 258 cases written before any code, recall 65.4% before tuning and **87.2% after**, precision 93.6% then 95.8% · denials and suppositions labelled 50.0% then 92.9% · on the open sets 93.8% / 98.6% · no flag in about 2,250 holdout messages, which hold no crime news yet
 
 > **Read these numbers with care** — every message is synthetic, so they only measure the shapes we thought of.
 > Real data always has shapes nobody anticipated. **Every figure is an upper bound**, not what you will see in production,

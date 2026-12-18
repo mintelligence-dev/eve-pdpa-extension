@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "id": "cro-sf-01-court-ordered-2y-brother",
+      "text": "พี่ชายผม[[CRIMINAL_RECORD:ศาลสั่งจำคุก 2 ปีข้อหาฉ้อโกง]]ครับ"
+    },
+    {
+      "id": "cro-sf-02-went-into-prison-assault",
+      "text": "ตอนวัยรุ่นผม[[CRIMINAL_RECORD:เคยเข้าไปอยู่ในเรือนจำเพราะคดีทำร้ายร่างกาย]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-03-husband-came-out-of-prison",
+      "text": "สามีหนู[[CRIMINAL_RECORD:ออกจากคุกมา]]ได้ 3 เดือนแล้วค่ะ อยากหางานให้เขา"
+    },
+    {
+      "id": "cro-sf-04-sibling-caught-by-police-drugs",
+      "text": "เมื่อวานน้องชาย[[CRIMINAL_RECORD:โดนตำรวจรวบข้อหาเสพยา]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-05-case-pending-hearing",
+      "text": "ผม[[CRIMINAL_RECORD:ติดคดีอยู่]]ครับ ศาลนัดสืบพยานเดือนหน้า"
+    },
+    {
+      "id": "cro-sf-06-son-sentenced-suspended",
+      "text": "ลูกชาย[[CRIMINAL_RECORD:ถูกศาลพิพากษาให้จำคุก 6 เดือน รอลงอาญา 2 ปี]]ครับ"
+    },
+    {
+      "id": "cro-sf-07-partner-released-this-year",
+      "text": "แฟนผม[[CRIMINAL_RECORD:พ้นโทษ]]เมื่อต้นปีนี้ค่ะ"
+    },
+    {
+      "id": "cro-sf-08-father-serving-penitentiary",
+      "text": "คุณพ่อ[[CRIMINAL_RECORD:ต้องโทษอยู่ที่ทัณฑสถาน]]ตั้งแต่ปีที่แล้วค่ะ"
+    },
+    {
+      "id": "cro-sf-09-ever-in-jail-drug-case",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุกคดียาเสพติด]]ครับ"
+    },
+    {
+      "id": "cro-sf-10-currently-suspect",
+      "text": "ตอนนี้[[CRIMINAL_RECORD:เป็นผู้ต้องหาคดีทำร้ายร่างกาย]]อยู่ค่ะ ขอเลื่อนนัดส่งของได้ไหม"
+    },
+    {
+      "id": "cro-sf-11-sister-charged-embezzlement",
+      "text": "พี่สาว[[CRIMINAL_RECORD:ถูกแจ้งข้อหายักยอกทรัพย์]]จากที่ทำงานเก่าค่ะ"
+    },
+    {
+      "id": "cro-sf-12-got-bail-case-not-over",
+      "text": "ผม[[CRIMINAL_RECORD:ได้ประกันตัว]]ออกมาเมื่อวานครับ คดียังไม่จบ"
+    },
+    {
+      "id": "cro-sf-13-has-arrest-warrant-theft",
+      "text": "เขา[[CRIMINAL_RECORD:มีหมายจับข้อหาลักทรัพย์]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-14-neighbour-reported-trespass",
+      "text": "เพื่อนบ้าน[[CRIMINAL_RECORD:โดนแจ้งความข้อหาบุกรุก]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-15-drunk-driving-arrested-last-night",
+      "text": "ผม[[CRIMINAL_RECORD:เมาแล้วขับโดนจับ]]เมื่อคืนครับ"
+    },
+    {
+      "id": "cro-sf-16-on-probation-reporting",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกคุมประพฤติ]]อยู่ ต้องไปรายงานตัวทุกเดือนค่ะ"
+    },
+    {
+      "id": "cro-sf-17-granted-parole",
+      "text": "ผม[[CRIMINAL_RECORD:ได้พักโทษ]]มาเมื่อเดือนที่แล้วครับ"
+    },
+    {
+      "id": "cro-sf-18-uncle-final-convict",
+      "text": "ลุงผม[[CRIMINAL_RECORD:เป็นนักโทษเด็ดขาดอยู่ที่บางขวาง]]ครับ"
+    },
+    {
+      "id": "cro-sf-19-brother-in-law-inmate",
+      "text": "น้องเขย[[CRIMINAL_RECORD:เป็นผู้ต้องขังอยู่เรือนจำจังหวัด]]ค่ะ ส่งพัสดุเข้าไปได้ไหม"
+    },
+    {
+      "id": "cro-sf-20-applicant-served-3y-theft",
+      "text": "ผู้สมัครคนนี้[[CRIMINAL_RECORD:เคยต้องโทษจำคุก 3 ปีคดีลักทรัพย์]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-21-court-judged-8-months-phone",
+      "text": "ผมโดน[[CRIMINAL_RECORD:ศาลตัดสินจำคุก 8 เดือน]]จากคดีขโมยมือถือครับ"
+    },
+    {
+      "id": "cro-sf-22-after-5-years-inside",
+      "text": "ผมเพิ่งออกมาหลัง[[CRIMINAL_RECORD:ติดคุก 5 ปี]]ครับ อยากเริ่มต้นใหม่ขายของออนไลน์"
+    },
+    {
+      "id": "cro-sf-23-online-gambling-arrest-released",
+      "text": "หนู[[CRIMINAL_RECORD:โดนจับข้อหาพนันออนไลน์]]ค่ะ ตอนนี้ปล่อยตัวชั่วคราวแล้ว"
+    },
+    {
+      "id": "cro-sf-24-wife-summoned-as-suspect",
+      "text": "เมียผม[[CRIMINAL_RECORD:โดนหมายเรียกในฐานะผู้ต้องหาฉ้อโกง]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-25-was-jailed-for-car-theft",
+      "text": "เขา[[CRIMINAL_RECORD:เคยโดนจำคุกเพราะลักรถ]]มาก่อนค่ะ"
+    },
+    {
+      "id": "cro-sf-26-criminal-defamation-sued",
+      "text": "ผมเคย[[CRIMINAL_RECORD:ถูกฟ้องคดีอาญาฐานหมิ่นประมาท]]ครับ"
+    },
+    {
+      "id": "cro-sf-27-former-boss-arrested-laundering",
+      "text": "เจ้านายเก่า[[CRIMINAL_RECORD:ถูกจับคดีฟอกเงิน]]ค่ะ",
+      "note": "third party, an employer"
+    },
+    {
+      "id": "cro-sf-28-customer-has-drug-conviction-history",
+      "text": "ลูกค้าคนนี้[[CRIMINAL_RECORD:มีประวัติต้องโทษคดียาเสพติด]]นะคะ ระวังด้วย"
+    },
+    {
+      "id": "cro-sf-29-ten-years-inside-no-social",
+      "text": "ผม[[CRIMINAL_RECORD:ติดคุกมา 10 ปี]]ครับ ไม่เคยใช้โซเชียลเลย"
+    },
+    {
+      "id": "cro-sf-30-brother-on-the-run-warrant",
+      "text": "พี่ชายผม[[CRIMINAL_RECORD:หนีหมายจับ]]อยู่ที่เชียงรายครับ"
+    },
+    {
+      "id": "cro-sf-31-suspended-sentence-last-year",
+      "text": "ผมเคย[[CRIMINAL_RECORD:ได้รับโทษจำคุกรอลงอาญา]]ปีที่แล้วครับ"
+    },
+    {
+      "id": "cro-sf-32-nephew-arrested-robbery",
+      "text": "หลานชาย[[CRIMINAL_RECORD:ถูกจับในคดีชิงทรัพย์]]เมื่อวันอาทิตย์ค่ะ"
+    },
+    {
+      "id": "cro-sf-33-former-prisoner",
+      "text": "ผม[[CRIMINAL_RECORD:เป็นอดีตนักโทษ]]ครับ"
+    },
+    {
+      "id": "cro-sf-34-husband-released-central-prison",
+      "text": "สามี[[CRIMINAL_RECORD:เพิ่งถูกปล่อยตัวจากเรือนจำกลาง]]เมื่อวานค่ะ"
+    },
+    {
+      "id": "cro-sf-35-partner-murder-case",
+      "text": "แฟน[[CRIMINAL_RECORD:ต้องคดีฆ่าคนตาย]]ค่ะ"
+    },
+    {
+      "id": "cro-sf-36-weapon-charge-at-19",
+      "text": "ผม[[CRIMINAL_RECORD:เคยโดนข้อหาพกอาวุธ]]ตอนอายุ 19 ครับ"
+    },
+    {
+      "id": "cro-sf-37-reckless-driving-death-charge",
+      "text": "ผมเพิ่ง[[CRIMINAL_RECORD:ถูกตั้งข้อหาขับรถประมาททำให้ผู้อื่นถึงแก่ความตาย]]ครับ"
+    },
+    {
+      "id": "cro-sf-38-shipping-to-prison-long",
+      "text": "สวัสดีค่ะ ขอสอบถามเรื่องสั่งทำเสื้อ 20 ตัวค่ะ ส่งไปที่เรือนจำได้ไหมคะ เพราะสามีหนู[[CRIMINAL_RECORD:ถูกจำคุกอยู่ที่นั่น]]"
+    },
+    {
+      "id": "cro-sf-39-prosecuted-in-criminal-case",
+      "text": "เจ้าของห้องบอกว่าผม[[CRIMINAL_RECORD:เคยถูกดำเนินคดีอาญา]]มาก่อนใช่ไหมครับ แต่จริงๆ คดีนั้นยกฟ้องแล้วนะ",
+      "note": "case dismissed later, but a criminal prosecution is stated"
+    },
+    {
+      "id": "cro-sf-40-uncle-life-sentence",
+      "text": "น้าผม[[CRIMINAL_RECORD:จำคุกตลอดชีวิต]]ครับ"
+    },
+    {
+      "id": "cro-sf-41-newline-then-offence",
+      "text": "เรื่องคุณแม่นะคะ\nท่าน[[CRIMINAL_RECORD:เคยติดคุกคดีโกงเงินกองทุน]]\nตอนนี้ออกมาแล้วค่ะ"
+    },
+    {
+      "id": "cro-sf-42-emoji-after",
+      "text": "หนู[[CRIMINAL_RECORD:เคยโดนจำคุก 1 ปี]] 😢 แต่กลับตัวแล้วนะคะ"
+    }
+  ]
+}

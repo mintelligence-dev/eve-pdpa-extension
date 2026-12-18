@@ -274,6 +274,9 @@ describe('round 5: the whole name, tables, who opens the clause', () => {
     ['| HN | Dx |\n|---|---|\n| 4471 | Pulmonary TB |', ['Pulmonary TB:1']],
     ['ราคา,จำนวน\n100,2', []],
     ['{"termsAndConditions":"accepted"}', []],
+    // A cell holding a condition and the words that narrow it is read whole (benchmark, 18 Dec).
+    ['emp,leave_type,reason\nE5,sick,ไตวายเรื้อรัง', ['ไตวายเรื้อรัง:1']],
+    ['emp,leave_type,reason\nE6,sick,มะเร็งปอดระยะ 3', ['มะเร็งปอดระยะ 3:1']],
     // The person opens the clause; the term says "has it" itself.
     ['ผู้ประกันตนรายนี้ขอเบิกค่าฟอกไตย้อนหลัง 3 เดือน', ['ฟอกไต:1']],
     // ...but "ตา" is the front of "ตามหลัก", and a clause that denies is not one.

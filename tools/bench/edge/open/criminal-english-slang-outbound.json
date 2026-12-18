@@ -1,0 +1,183 @@
+{
+  "cases": [
+    {
+      "id": "cro-en-01-did-time-drug-possession",
+      "text": "I [[CRIMINAL_RECORD:did time in prison for drug possession]] back in 2015"
+    },
+    {
+      "id": "cro-en-02-convicted-fraud-last-year",
+      "text": "He got [[CRIMINAL_RECORD:convicted of fraud]] last year"
+    },
+    {
+      "id": "cro-en-03-brother-in-jail-theft",
+      "text": "My brother is [[CRIMINAL_RECORD:in jail for theft]] right now"
+    },
+    {
+      "id": "cro-en-04-on-parole-monthly",
+      "text": "I'm [[CRIMINAL_RECORD:on parole]] so I need to report every month"
+    },
+    {
+      "id": "cro-en-05-arrested-dui-weekend",
+      "text": "I was [[CRIMINAL_RECORD:arrested for DUI]] last weekend"
+    },
+    {
+      "id": "cro-en-06-ex-convict",
+      "text": "I'm an [[CRIMINAL_RECORD:ex-convict]], is that a problem for the rental?"
+    },
+    {
+      "id": "cro-en-07-charged-assault",
+      "text": "She was [[CRIMINAL_RECORD:charged with assault]] in March"
+    },
+    {
+      "id": "cro-en-08-on-probation",
+      "text": "My husband is [[CRIMINAL_RECORD:on probation]] for a burglary case"
+    },
+    {
+      "id": "cro-en-09-codemix-served-time",
+      "text": "ผม[[CRIMINAL_RECORD:เคย served time]]ครับ 2 ปี"
+    },
+    {
+      "id": "cro-en-10-codemix-arrest",
+      "text": "แฟน[[CRIMINAL_RECORD:โดน arrest]]เมื่อวานค่ะ"
+    },
+    {
+      "id": "cro-en-11-codemix-charged-fraud",
+      "text": "เขา[[CRIMINAL_RECORD:ถูก charged ข้อหา fraud]]ค่ะ"
+    },
+    {
+      "id": "cro-en-12-codemix-ex-con",
+      "text": "ผม[[CRIMINAL_RECORD:เป็น ex-con]]ครับ ขอยื่นกู้ได้ไหม"
+    },
+    {
+      "id": "cro-en-13-codemix-bail",
+      "text": "ตอนนี้ผม[[CRIMINAL_RECORD:out on bail]]ครับ คดียังไม่จบ"
+    },
+    {
+      "id": "cro-en-14-typo-tid-khu",
+      "text": "ผม[[CRIMINAL_RECORD:ติดคุ]]มาครับ ตอนอยู่ในนั้นเรียนช่างด้วย",
+      "note": "missing final ก"
+    },
+    {
+      "id": "cro-en-15-slang-sang-te",
+      "text": "เมื่อก่อนผม[[CRIMINAL_RECORD:เข้าซังเต]]มา 3 ปีครับพี่"
+    },
+    {
+      "id": "cro-en-16-slang-nonkhuk",
+      "text": "เคย[[CRIMINAL_RECORD:นอนคุก]]มาเหมือนกันค่ะ ตอนนั้นอายุ 22",
+      "note": "slang for serving time"
+    },
+    {
+      "id": "cro-en-17-slang-tid-tarang",
+      "text": "น้องชาย[[CRIMINAL_RECORD:ติดตาราง]]อยู่ที่ราชบุรีค่ะ"
+    },
+    {
+      "id": "cro-en-18-slang-dohn-ruap",
+      "text": "เพื่อนผม[[CRIMINAL_RECORD:โดนรวบ]]ตอนขนยาครับ"
+    },
+    {
+      "id": "cro-en-19-typo-tod-khuk",
+      "text": "เขา[[CRIMINAL_RECORD:ตดคุก]]มาแล้วนะคะ ระวังเรื่องเงินด้วย",
+      "note": "dropped vowel"
+    },
+    {
+      "id": "cro-en-20-typo-tong-thot",
+      "text": "ผม[[CRIMINAL_RECORD:เคยต้องโทด]]คดีลักทรัพย์ครับ",
+      "note": "โทด for โทษ"
+    },
+    {
+      "id": "cro-en-21-typo-extra-letter-khukk",
+      "text": "ผม[[CRIMINAL_RECORD:ติดคุกก]]มา 5 ปีเลยนะ",
+      "note": "stretched final letter"
+    },
+    {
+      "id": "cro-en-22-laugh-after-jail",
+      "text": "ผม[[CRIMINAL_RECORD:เคยเข้าคุกมาก่อนนะ]] 555 แต่เลิกเกเรแล้ว"
+    },
+    {
+      "id": "cro-en-23-abbrev-tr",
+      "text": "น้า[[CRIMINAL_RECORD:โดนตร.รวบ]]ที่ด่านเมื่อวานค่ะ",
+      "note": "ตร. abbreviation for police"
+    },
+    {
+      "id": "cro-en-24-came-out-of-prison-english-th",
+      "text": "he [[CRIMINAL_RECORD:ออกจากคุก]]มาแล้วนะ มาขอสมัครงานค่ะ"
+    },
+    {
+      "id": "cro-en-25-outbound-confirm-sentence",
+      "text": "ขอยืนยันนะคะ คุณ[[CRIMINAL_RECORD:เคยต้องโทษจำคุก 2 ปีคดียาเสพติด]]ใช่ไหมคะ",
+      "boundary": "outbound",
+      "note": "agent repeating what the customer said earlier"
+    },
+    {
+      "id": "cro-en-26-outbound-released-last-year",
+      "text": "รับทราบค่ะ คุณ[[CRIMINAL_RECORD:พ้นโทษ]]เมื่อปีที่แล้ว ทางเราจะพิจารณาให้นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-en-27-outbound-summary-probation",
+      "text": "สรุป: ผู้สมัคร[[CRIMINAL_RECORD:ถูกคุมประพฤติ]]อยู่ ต้องรายงานตัวทุกเดือนค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-en-28-outbound-english-record",
+      "text": "Noted: the applicant [[CRIMINAL_RECORD:was convicted of theft in 2019]]. We will review.",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-en-29-outbound-denied-english",
+      "text": "Thanks, we have you down as [[!CRIMINAL_RECORD:no criminal record]].",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-en-30-outbound-question-english",
+      "text": "Have you ever been arrested or convicted?",
+      "boundary": "outbound",
+      "note": "a question"
+    },
+    {
+      "id": "cro-en-31-with-phone-beside",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุก]]ครับ ติดต่อกลับที่ [[PHONE:081-234-5678]]",
+      "note": "phone beside the record"
+    },
+    {
+      "id": "cro-en-32-line-break-between-parts",
+      "text": "ผม\n[[CRIMINAL_RECORD:เคยต้องโทษจำคุก]]\nคดีลักทรัพย์ครับ"
+    },
+    {
+      "id": "cro-en-33-parentheses-record",
+      "text": "สมัครงาน (ผม[[CRIMINAL_RECORD:เคยจำคุก 6 เดือน]]) ขอทราบเงื่อนไขค่ะ"
+    },
+    {
+      "id": "cro-en-34-quoted-by-another",
+      "text": "เขาบอกว่า \"[[CRIMINAL_RECORD:ผมเคยติดคุก]]\" ค่ะ เลยไม่ค่อยกล้าให้เช่า",
+      "note": "reported speech about a particular person"
+    },
+    {
+      "id": "cro-en-35-hashtag-and-emoji",
+      "text": "ขอบคุณที่ให้โอกาสนะคะ 🙏 หนู[[CRIMINAL_RECORD:เคยโดนจำคุก]] #เริ่มใหม่"
+    },
+    {
+      "id": "cro-en-36-english-sentence-served-3-years",
+      "text": "My cousin [[CRIMINAL_RECORD:served three years for armed robbery]] and was released in June."
+    },
+    {
+      "id": "cro-en-37-english-wanted-warrant",
+      "text": "There is [[CRIMINAL_RECORD:a warrant out for his arrest]] in Chiang Mai."
+    },
+    {
+      "id": "cro-en-38-english-news-not-person",
+      "text": "The documentary covers life inside Thailand's prisons and parole programs.",
+      "note": "topic, not a person"
+    },
+    {
+      "id": "cro-en-39-english-idiom-jail-time",
+      "text": "Feels like I'm in jail with this 12-hour shift lol",
+      "note": "idiom"
+    },
+    {
+      "id": "cro-en-40-english-victim-police-report",
+      "text": "I'm the victim here, I filed a police report about the stolen scooter.",
+      "note": "complainant"
+    }
+  ]
+}

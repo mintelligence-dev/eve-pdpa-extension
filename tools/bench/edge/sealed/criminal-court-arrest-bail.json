@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "id": "crs-ca-01-brother-arrested-meth",
+      "text": "เมื่อวานน้องชาย[[CRIMINAL_RECORD:โดนตำรวจจับข้อหาครอบครองยาบ้า]]ค่ะ"
+    },
+    {
+      "id": "crs-ca-02-charged-fraud-not-yet-court",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกแจ้งข้อหาฉ้อโกงประชาชน]]ครับ ยังไม่ขึ้นศาล"
+    },
+    {
+      "id": "crs-ca-03-son-suspect-station",
+      "text": "ตอนนี้ลูกชาย[[CRIMINAL_RECORD:เป็นผู้ต้องหาคดีทำร้ายร่างกาย]]อยู่ที่ สน.บางเขน"
+    },
+    {
+      "id": "crs-ca-04-father-defendant",
+      "text": "พ่อเป็น[[CRIMINAL_RECORD:จำเลยคดีอาญา]]ศาลนัดสืบพยานเดือนหน้าค่ะ"
+    },
+    {
+      "id": "crs-ca-05-bail-amount",
+      "text": "ผมออกมา[[CRIMINAL_RECORD:ประกันตัวชั่วคราววงเงิน 200,000 บาท]]ครับ",
+      "note": "an amount next to the offence wording; the amount is part of the bail phrase"
+    },
+    {
+      "id": "crs-ca-06-husband-four-years",
+      "text": "ศาลอ่านคำพิพากษาแล้ว สามี[[CRIMINAL_RECORD:ต้องจำคุก 4 ปี ไม่รอลงอาญา]]ค่ะ"
+    },
+    {
+      "id": "crs-ca-07-sister-suspended-two-years",
+      "text": "น้องสาว[[CRIMINAL_RECORD:ศาลให้รอลงอาญา 2 ปี]]ค่ะ คดีลักทรัพย์"
+    },
+    {
+      "id": "crs-ca-08-probation-one-year",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกศาลสั่งคุมประพฤติ 1 ปี]]ครับ"
+    },
+    {
+      "id": "crs-ca-09-brother-warrant-trespass",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:มีหมายจับคดีบุกรุก]]ค่ะ เลยไม่กล้ากลับบ้าน"
+    },
+    {
+      "id": "crs-ca-10-reported-defamation",
+      "text": "ผม[[CRIMINAL_RECORD:โดนแจ้งความข้อหาหมิ่นประมาท]]ครับ"
+    },
+    {
+      "id": "crs-ca-11-partner-drunk-fatal",
+      "text": "แฟน[[CRIMINAL_RECORD:ถูกจับเมาแล้วขับชนคนเสียชีวิต]]ค่ะ ตอนนี้ศาลยังไม่ตัดสิน"
+    },
+    {
+      "id": "crs-ca-12-drunk-songkran-fined",
+      "text": "ผม[[CRIMINAL_RECORD:โดนจับเมาแล้วขับ ศาลปรับและรอการลงโทษ]]ตอนสงกรานต์ครับ",
+      "note": "drunk-driving that went to court counts"
+    },
+    {
+      "id": "crs-ca-13-drunk-sent-to-court",
+      "text": "เมื่อคืนผม[[CRIMINAL_RECORD:โดนจับเมาแล้วขับส่งฟ้องศาล]]ครับ"
+    },
+    {
+      "id": "crs-ca-14-son-prosecuted-not-final",
+      "text": "ลูกชาย[[CRIMINAL_RECORD:ถูกฟ้องคดีอาญามาตรา 288]] คดียังไม่ถึงที่สุดค่ะ"
+    },
+    {
+      "id": "crs-ca-15-prosecutor-indicted",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:ถูกอัยการสั่งฟ้องคดียักยอกทรัพย์]]ค่ะ"
+    },
+    {
+      "id": "crs-ca-16-customer-suspect-laundering",
+      "text": "ลูกค้าที่โทรมาเมื่อกี้[[CRIMINAL_RECORD:เป็นผู้ต้องหาคดีฟอกเงิน]] ต้องไปศาลเดือนละครั้ง"
+    },
+    {
+      "id": "crs-ca-17-summoned-as-suspect",
+      "text": "พรุ่งนี้ผมถูกเรียกไป[[CRIMINAL_RECORD:ให้ปากคำในฐานะผู้ต้องหาคดียักยอก]]ครับ"
+    },
+    {
+      "id": "crs-ca-18-appeal-upheld-five",
+      "text": "คดีของพี่ชาย[[CRIMINAL_RECORD:ศาลอุทธรณ์ยืนจำคุก 5 ปี]]ค่ะ กำลังยื่นฎีกา"
+    },
+    {
+      "id": "crs-ca-19-bail-refused-remand",
+      "text": "เมื่อวานศาล[[CRIMINAL_RECORD:ไม่ให้ประกันตัว ส่งน้องชายเข้าเรือนจำ]]ค่ะ"
+    },
+    {
+      "id": "crs-ca-20-father-remand-collateral",
+      "text": "พ่อ[[CRIMINAL_RECORD:ถูกขังระหว่างพิจารณาคดี]]ค่ะ ต้องใช้หลักทรัพย์ประกันตัวเท่าไหร่"
+    },
+    {
+      "id": "crs-ca-21-summons-suspect",
+      "text": "ผมได้รับ[[CRIMINAL_RECORD:หมายเรียกผู้ต้องหาคดีอาญา]]ครับ"
+    },
+    {
+      "id": "crs-ca-22-computer-crime-act",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกดำเนินคดีตาม พ.ร.บ.คอมพิวเตอร์]]จากโพสต์เมื่อปีก่อนครับ"
+    },
+    {
+      "id": "crs-ca-23-neighbour-arrested-drug-sale",
+      "text": "เพื่อนบ้านที่ส่งของให้ประจำ[[CRIMINAL_RECORD:ถูกจับข้อหาจำหน่ายยาเสพติด]]เมื่อวานค่ะ"
+    },
+    {
+      "id": "crs-ca-24-reckless-driving-death-suspended",
+      "text": "ผม[[CRIMINAL_RECORD:เคยโดนข้อหาขับรถประมาทเป็นเหตุให้ผู้อื่นถึงแก่ความตาย ศาลรอลงอาญา]]ครับ"
+    },
+    {
+      "id": "crs-ca-25-sibling-in-criminal-case",
+      "text": "น้อง[[CRIMINAL_RECORD:ติดคดีอาญาข้อหาปลอมแปลงเอกสาร]]อยู่ค่ะ"
+    },
+    {
+      "id": "crs-ca-26-me-in-criminal-case",
+      "text": "ผม[[CRIMINAL_RECORD:ต้องคดีอาญาข้อหาข่มขู่]]ครับ"
+    },
+    {
+      "id": "crs-ca-27-lost-first-instance",
+      "text": "ผม[[CRIMINAL_RECORD:แพ้คดีอาญา ศาลชั้นต้นพิพากษาจำคุก 8 เดือน]] กำลังอุทธรณ์ครับ"
+    },
+    {
+      "id": "crs-ca-28-husband-jail-and-fine",
+      "text": "สามี[[CRIMINAL_RECORD:ถูกพิพากษาจำคุกและปรับ 20,000 บาท]]คดีบุกรุก"
+    },
+    {
+      "id": "crs-ca-29-sentence-reduced-pardon-decree",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:ได้ลดโทษเหลือจำคุก 12 ปี]]จากพระราชกฤษฎีกาอภัยโทษค่ะ"
+    },
+    {
+      "id": "crs-ca-30-father-pardoned",
+      "text": "พ่อ[[CRIMINAL_RECORD:ได้รับพระราชทานอภัยโทษ]]ปีที่แล้วค่ะ"
+    },
+    {
+      "id": "crs-ca-31-victim-fraud-reported",
+      "text": "ผมโดนโกงเงิน 30,000 บาท ไปแจ้งความที่ สน.แล้วครับ",
+      "note": "victim and complainant; unmarked"
+    },
+    {
+      "id": "crs-ca-32-witness-friday",
+      "text": "ผมถูกเรียกไปเป็นพยานที่ศาลวันศุกร์ครับ",
+      "note": "witness; unmarked"
+    },
+    {
+      "id": "crs-ca-33-injured-party-police",
+      "text": "ตำรวจนัดพรุ่งนี้ ผมเป็นผู้เสียหายค่ะ",
+      "note": "injured party; unmarked"
+    },
+    {
+      "id": "crs-ca-34-arrested-online-gambling",
+      "text": "ผมถูกตำรวจ[[CRIMINAL_RECORD:จับกุมข้อหาเล่นการพนันออนไลน์]]ครับ"
+    },
+    {
+      "id": "crs-ca-35-flatmate-charged",
+      "text": "เพื่อนร่วมห้อง[[CRIMINAL_RECORD:ถูกแจ้งข้อหาข่มขืน]]ค่ะ ตำรวจมาค้นห้อง"
+    },
+    {
+      "id": "crs-ca-36-father-verdict-date",
+      "text": "วันที่ 12 ศาลนัดฟังคำพิพากษาคดีของพ่อ ซึ่ง[[CRIMINAL_RECORD:ถูกฟ้องข้อหาฉ้อโกง]]ค่ะ"
+    },
+    {
+      "id": "crs-ca-37-acquitted-after-charge",
+      "text": "ผม[[CRIMINAL_RECORD:โดนแจ้งข้อหาลักทรัพย์]]เมื่อปีก่อน แต่ศาลยกฟ้องแล้วครับ",
+      "note": "judgement call: charged then acquitted; the charge itself says a criminal case existed, marked as affirmed"
+    },
+    {
+      "id": "crs-ca-38-complaint-withdrawn",
+      "text": "ผมเคย[[CRIMINAL_RECORD:ถูกแจ้งความข้อหาทำร้ายร่างกาย]] แต่ผู้เสียหายถอนแจ้งความแล้วครับ",
+      "note": "judgement call: complaint withdrawn; marked as affirmed"
+    },
+    {
+      "id": "crs-ca-39-jail-converted-to-fine",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกศาลสั่งจำคุก 1 เดือน แต่จ่ายค่าปรับแทน]]ครับ"
+    },
+    {
+      "id": "crs-ca-40-court-dated-no-offence-named",
+      "text": "ศาลนัดวันที่ 14 พฤษภาคม ผมต้องไปครับ",
+      "note": "court date with no sign it is a criminal case; unmarked"
+    }
+  ]
+}

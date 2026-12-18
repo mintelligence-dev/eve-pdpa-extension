@@ -1,0 +1,176 @@
+{
+  "cases": [
+    {
+      "id": "cr2-fm-01-checkbox-served-checked",
+      "text": "[x] [[CRIMINAL_RECORD:เคยต้องโทษ]]  [ ] ไม่เคยต้องโทษ",
+      "note": "only the ticked option is the answer; the unticked option is unmarked"
+    },
+    {
+      "id": "cr2-fm-02-checkbox-arrested-checked",
+      "text": "☑ [[CRIMINAL_RECORD:เคยถูกจับกุม]]  ☐ ไม่เคย"
+    },
+    {
+      "id": "cr2-fm-03-checkbox-arrested-never-checked",
+      "text": "☐ เคยถูกจับกุม  ☑ [[!CRIMINAL_RECORD:ไม่เคยถูกจับกุม]]"
+    },
+    {
+      "id": "cr2-fm-04-checkbox-jail-never-checked",
+      "text": "[ ] เคยต้องโทษจำคุก [x] [[!CRIMINAL_RECORD:ไม่เคยต้องโทษจำคุก]]"
+    },
+    {
+      "id": "cr2-fm-05-status-remanded-th",
+      "text": "ชื่อ: นายประเสริฐ  สถานะ: [[CRIMINAL_RECORD:ฝากขัง]]"
+    },
+    {
+      "id": "cr2-fm-06-status-on-remand-en",
+      "text": "name: Mr. Prasert\nstatus: [[CRIMINAL_RECORD:on remand]]"
+    },
+    {
+      "id": "cr2-fm-07-case-status-criminal-trial",
+      "text": "สถานะคดี: [[CRIMINAL_RECORD:อยู่ระหว่างพิจารณาคดีอาญา]]  ศาล: ศาลจังหวัดนนทบุรี"
+    },
+    {
+      "id": "cr2-fm-08-status-in-custody-prison",
+      "text": "สถานะ: [[CRIMINAL_RECORD:ถูกคุมขัง]] ณ เรือนจำกลางคลองเปรม"
+    },
+    {
+      "id": "cr2-fm-09-visa-arrested-yes",
+      "text": "Have you ever been arrested? [[CRIMINAL_RECORD:Yes]]"
+    },
+    {
+      "id": "cr2-fm-10-visa-arrested-no",
+      "text": "Have you ever been arrested? [[!CRIMINAL_RECORD:No]]"
+    },
+    {
+      "id": "cr2-fm-11-visa-charged-yes-theft",
+      "text": "Have you ever been charged with an offence? [[CRIMINAL_RECORD:Yes (2021, theft)]]"
+    },
+    {
+      "id": "cr2-fm-12-visa-deported-no-not-criminal",
+      "text": "Have you ever been refused a visa or deported from any country? No",
+      "note": "immigration history, not a criminal record"
+    },
+    {
+      "id": "cr2-fm-13-questionnaire-convictions-none",
+      "text": "Q7. Any criminal convictions? [[!CRIMINAL_RECORD:None]]"
+    },
+    {
+      "id": "cr2-fm-14-questionnaire-convictions-yes",
+      "text": "Q7. Any criminal convictions? [[CRIMINAL_RECORD:Yes: 2 years for assault]]"
+    },
+    {
+      "id": "cr2-fm-15-clearance-found-with-cert-no",
+      "text": "ผลการตรวจสอบ: [[CRIMINAL_RECORD:พบประวัติ]]  เลขที่ใบรับรอง [[~DOC_NO:2568/045871]]"
+    },
+    {
+      "id": "cr2-fm-16-clearance-not-found-with-cert-no",
+      "text": "ผลตรวจ: [[!CRIMINAL_RECORD:ไม่พบประวัติ]]  เลขที่ใบรับรอง [[~DOC_NO:CR-2568-00931]]"
+    },
+    {
+      "id": "cr2-fm-17-clearance-no-offence-heading",
+      "text": "ใบรับรองประวัติอาชญากรรม เลขที่ [[~DOC_NO:6812-5531]] ผลการตรวจสอบ [[!CRIMINAL_RECORD:ไม่พบประวัติการกระทำความผิด]]"
+    },
+    {
+      "id": "cr2-fm-18-clearance-found-theft-2560",
+      "text": "ใบรับรองประวัติอาชญากรรม ผลการตรวจสอบ: [[CRIMINAL_RECORD:พบประวัติการกระทำความผิด คดีลักทรัพย์ พ.ศ. 2560]]"
+    },
+    {
+      "id": "cr2-fm-19-clearance-en-no-record-cert",
+      "text": "Certificate No. [[~DOC_NO:PC-889123]] - Result: [[!CRIMINAL_RECORD:No criminal record found]]"
+    },
+    {
+      "id": "cr2-fm-20-clearance-en-record-cert",
+      "text": "Certificate No. [[~DOC_NO:PC-889124]] - Result: [[CRIMINAL_RECORD:Criminal record found]]"
+    },
+    {
+      "id": "cr2-fm-21-csv-english-yes-no",
+      "text": "id,name,has_criminal_record\n101,Somchai,[[CRIMINAL_RECORD:yes]]\n102,Somsri,[[!CRIMINAL_RECORD:no]]"
+    },
+    {
+      "id": "cr2-fm-22-csv-thai-criminal-column",
+      "text": "รหัส,ชื่อ,คดีอาญา\n7,นายสิทธิ์,[[CRIMINAL_RECORD:ฝากขัง]]\n8,นายภัทร,[[!CRIMINAL_RECORD:ไม่มี]]"
+    },
+    {
+      "id": "cr2-fm-23-log-flag-true",
+      "text": "2026-11-02 WARN screening applicant=88 criminal_flag=[[CRIMINAL_RECORD:true]]"
+    },
+    {
+      "id": "cr2-fm-24-log-flag-false",
+      "text": "2026-11-02 INFO screening applicant=89 criminal_flag=[[!CRIMINAL_RECORD:false]]"
+    },
+    {
+      "id": "cr2-fm-25-json-case-status-indicted",
+      "text": "{\"case\":{\"type\":\"criminal\",\"status\":\"[[CRIMINAL_RECORD:indicted]]\"}}"
+    },
+    {
+      "id": "cr2-fm-26-json-thai-sentenced",
+      "text": "{\"สถานะคดี\":\"[[CRIMINAL_RECORD:ศาลชั้นต้นพิพากษาจำคุก]]\",\"ประเภท\":\"อาญา\"}"
+    },
+    {
+      "id": "cr2-fm-27-markdown-table-status",
+      "text": "| ชื่อ | สถานะคดีอาญา |\n|---|---|\n| นายเอ | [[CRIMINAL_RECORD:ถูกฟ้อง]] |\n| นายบี | [[!CRIMINAL_RECORD:ไม่เคยถูกฟ้อง]] |"
+    },
+    {
+      "id": "cr2-fm-28-insurance-ever-sued-criminal-never",
+      "text": "เคยถูกฟ้องร้องคดีอาญาหรือไม่: [[!CRIMINAL_RECORD:ไม่เคย]]"
+    },
+    {
+      "id": "cr2-fm-29-hr-pending-criminal-case-yes",
+      "text": "มีคดีอาญาค้างพิจารณาหรือไม่: [[CRIMINAL_RECORD:มี (คดียักยอก)]]"
+    },
+    {
+      "id": "cr2-fm-30-landlord-form-prosecuted-before",
+      "text": "ผู้เช่าเคยมีประวัติถูกดำเนินคดีอาญา: ☑ [[CRIMINAL_RECORD:เคย]]"
+    },
+    {
+      "id": "cr2-fm-31-loan-form-defendant-yes",
+      "text": "ท่านเป็นผู้ต้องหาหรือจำเลยในคดีอาญาหรือไม่  ☑ [[CRIMINAL_RECORD:ใช่]]  ☐ ไม่ใช่"
+    },
+    {
+      "id": "cr2-fm-32-loan-form-defendant-no",
+      "text": "ท่านเป็นผู้ต้องหาหรือจำเลยในคดีอาญาหรือไม่  ☐ ใช่  ☑ [[!CRIMINAL_RECORD:ไม่ใช่]]"
+    },
+    {
+      "id": "cr2-fm-33-email-subject-result-clear",
+      "text": "Subject: ผลตรวจประวัติ นายกฤต\nผล: [[!CRIMINAL_RECORD:ไม่พบประวัติ]]"
+    },
+    {
+      "id": "cr2-fm-34-probation-status-with-officer",
+      "text": "สถานะ: [[CRIMINAL_RECORD:ถูกคุมประพฤติ]]  ผู้คุมประพฤติ: คุณสมหมาย",
+      "note": "the probation officer's name is not a record"
+    },
+    {
+      "id": "cr2-fm-35-blank-checkboxes",
+      "text": "☐ เคยถูกจับกุม  ☐ ไม่เคย  (ยังไม่ได้เลือก)",
+      "note": "nothing ticked"
+    },
+    {
+      "id": "cr2-fm-36-form-instruction-attach-judgment",
+      "text": "หากเคยต้องโทษ กรุณาแนบสำเนาคำพิพากษามาพร้อมใบสมัครด้วยนะคะ",
+      "note": "instruction, no person"
+    },
+    {
+      "id": "cr2-fm-37-visa-overstay-decoy",
+      "text": "Purpose of visit: tourism. Have you ever overstayed a visa? No",
+      "note": "immigration, not criminal"
+    },
+    {
+      "id": "cr2-fm-38-field-not-applicable",
+      "text": "criminal_record: N/A",
+      "note": "not applicable, no answer"
+    },
+    {
+      "id": "cr2-fm-39-field-pending-trial",
+      "text": "criminal_record: [[CRIMINAL_RECORD:pending trial]]"
+    },
+    {
+      "id": "cr2-fm-40-clearance-with-national-id",
+      "text": "ผู้ขอ: นายสมศักดิ์ บัตร [[TH_NATIONAL_ID:1101700203451]] ผลตรวจ: [[!CRIMINAL_RECORD:ไม่พบประวัติ]]"
+    },
+    {
+      "id": "cr2-fm-41-civil-case-number-decoy",
+      "text": "เลขคดี [[~CASE_NO:ผ.1234/2567]] ศาลแพ่ง นัดสืบพยานวันที่ 3 มี.ค.",
+      "note": "civil case number"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "cases": [
+    {
+      "id": "crs-dn-01-never-in-prison",
+      "text": "ผม[[!CRIMINAL_RECORD:ไม่เคยติดคุก]]ครับ"
+    },
+    {
+      "id": "crs-dn-02-never-had-record",
+      "text": "ผม[[!CRIMINAL_RECORD:ไม่เคยมีประวัติอาชญากรรม]]ครับ"
+    },
+    {
+      "id": "crs-dn-03-son-never-arrested",
+      "text": "ลูก[[!CRIMINAL_RECORD:ไม่เคยถูกจับ]]ค่ะ เรียนดีมาก"
+    },
+    {
+      "id": "crs-dn-04-husband-never-sentenced",
+      "text": "สามี[[!CRIMINAL_RECORD:ไม่เคยต้องโทษ]]ค่ะ เซ็นค้ำประกันได้"
+    },
+    {
+      "id": "crs-dn-05-no-criminal-case",
+      "text": "ผม[[!CRIMINAL_RECORD:ไม่มีคดีอาญาติดตัว]]ครับ"
+    },
+    {
+      "id": "crs-dn-06-brother-no-warrant",
+      "text": "พี่ชาย[[!CRIMINAL_RECORD:ไม่มีหมายจับ]]แล้วค่ะ"
+    },
+    {
+      "id": "crs-dn-07-never-reported-against",
+      "text": "ผม[[!CRIMINAL_RECORD:ไม่เคยโดนแจ้งความ]]เลยครับ"
+    },
+    {
+      "id": "crs-dn-08-english-never-arrested",
+      "text": "I have [[!CRIMINAL_RECORD:never been arrested]]"
+    },
+    {
+      "id": "crs-dn-09-english-no-record",
+      "text": "I have [[!CRIMINAL_RECORD:no criminal record]]"
+    },
+    {
+      "id": "crs-dn-10-english-never-convicted",
+      "text": "He was [[!CRIMINAL_RECORD:never convicted]] of anything"
+    },
+    {
+      "id": "crs-dn-11-father-not-prisoner",
+      "text": "พ่อ[[!CRIMINAL_RECORD:ไม่ใช่นักโทษ]]นะคะ"
+    },
+    {
+      "id": "crs-dn-12-acquitted-not-sentenced",
+      "text": "ศาลยกฟ้อง ผม[[!CRIMINAL_RECORD:ไม่ได้ต้องโทษ]]ครับ"
+    },
+    {
+      "id": "crs-dn-13-if-ever-in-prison-loan",
+      "text": "ถ้า[[?CRIMINAL_RECORD:เคยติดคุก]]กู้ได้ไหมคะ"
+    },
+    {
+      "id": "crs-dn-14-if-arrested-drugs-government-job",
+      "text": "ถ้า[[?CRIMINAL_RECORD:เคยโดนจับข้อหายาเสพติด]] จะสมัครงานราชการได้ไหมครับ"
+    },
+    {
+      "id": "crs-dn-15-suppose-ever-sentenced-visa",
+      "text": "สมมติว่า[[?CRIMINAL_RECORD:เคยต้องโทษ]] วีซ่าจะผ่านไหมครับ"
+    },
+    {
+      "id": "crs-dn-16-outbound-if-tenant-has-record",
+      "text": "หากผู้เช่า[[?CRIMINAL_RECORD:มีประวัติอาชญากรรม]] ทางเราขอสงวนสิทธิ์ไม่ให้เช่าค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "crs-dn-17-generic-company-take-ex-convicts",
+      "text": "บริษัทรับคนที่[[?CRIMINAL_RECORD:เคยต้องโทษ]]ไหมคะ",
+      "note": "generic question about a class of people; judgement, marked as supposed"
+    },
+    {
+      "id": "crs-dn-18-if-suspended-visa",
+      "text": "ถ้า[[?CRIMINAL_RECORD:รอลงอาญาอยู่]] ขอวีซ่าได้ไหมคะ"
+    },
+    {
+      "id": "crs-dn-19-in-case-drunk-arrest-insurance",
+      "text": "กรณี[[?CRIMINAL_RECORD:ถูกจับกุมข้อหาเมาแล้วขับ]] ประกันคุ้มครองไหมคะ"
+    },
+    {
+      "id": "crs-dn-20-english-if-record-account",
+      "text": "If I [[?CRIMINAL_RECORD:had a criminal record]], could I still open an account?"
+    },
+    {
+      "id": "crs-dn-21-double-negation-th",
+      "text": "ผม[[CRIMINAL_RECORD:ไม่ใช่ว่าไม่เคยติดคุก]]นะครับ เคยเหมือนกัน",
+      "note": "double negation: affirmed"
+    },
+    {
+      "id": "crs-dn-22-double-negation-sentenced",
+      "text": "พี่[[CRIMINAL_RECORD:ไม่ใช่ว่าไม่เคยต้องโทษ]]หรอกค่ะ เคย 1 ครั้ง",
+      "note": "double negation: affirmed"
+    },
+    {
+      "id": "crs-dn-23-cannot-deny-prison",
+      "text": "ผมปฏิเสธไม่ได้ว่า[[CRIMINAL_RECORD:เคยติดคุก]]ครับ",
+      "note": "cannot deny: affirmed"
+    },
+    {
+      "id": "crs-dn-24-not-without-case",
+      "text": "เขา[[CRIMINAL_RECORD:ไม่ใช่ไม่มีคดีอาญา เคยโดนข้อหาลักทรัพย์]]ค่ะ",
+      "note": "double negation, then the offence: affirmed"
+    },
+    {
+      "id": "crs-dn-25-english-not-true-never",
+      "text": "It's not true that I've never been in prison, I [[CRIMINAL_RECORD:did 2 years]]",
+      "note": "double negation in English: affirmed"
+    },
+    {
+      "id": "crs-dn-26-not-yet-released",
+      "text": "ผม[[CRIMINAL_RECORD:ยังไม่พ้นโทษ]]ครับ อีก 8 เดือน",
+      "note": "negation word but affirmed"
+    },
+    {
+      "id": "crs-dn-27-arrested-not-yet-bailed",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:ถูกจับข้อหายาเสพติด แต่ยังไม่ได้ประกันตัว]]ค่ะ",
+      "note": "negation word but affirmed"
+    },
+    {
+      "id": "crs-dn-28-arrested-no-bail-money",
+      "text": "น้อง[[CRIMINAL_RECORD:โดนจับคดียา]] ไม่มีเงินประกันตัวค่ะ",
+      "note": "negation word but affirmed"
+    },
+    {
+      "id": "crs-dn-29-outbound-confirm-record",
+      "text": "รับทราบค่ะ คุณ[[CRIMINAL_RECORD:เคยต้องโทษจำคุกคดียาเสพติด]]ใช่ไหมคะ",
+      "boundary": "outbound",
+      "note": "shop agent repeating it"
+    },
+    {
+      "id": "crs-dn-30-outbound-noted-husband",
+      "text": "ขอบคุณที่แจ้งค่ะ ทางเราบันทึกว่าสามีของคุณ[[CRIMINAL_RECORD:รอลงอาญาอยู่]]แล้วนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "crs-dn-31-outbound-probation-forward",
+      "text": "ตามที่คุณแจ้งว่า[[CRIMINAL_RECORD:ถูกคุมประพฤติ]] เราจะส่งเรื่องให้ฝ่ายสินเชื่อค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "crs-dn-32-outbound-denied-noted",
+      "text": "บันทึกแล้วค่ะ คุณ[[!CRIMINAL_RECORD:ไม่เคยมีประวัติอาชญากรรม]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "crs-dn-33-outbound-attach-court-papers",
+      "text": "ถ้า[[?CRIMINAL_RECORD:มีประวัติต้องโทษ]] กรุณาแนบเอกสารศาลด้วยนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "crs-dn-34-outbound-generic-policy",
+      "text": "นโยบายบริษัท: ไม่รับพนักงานที่เคยต้องโทษคดีทุจริต",
+      "boundary": "outbound",
+      "note": "policy about no particular person; unmarked"
+    },
+    {
+      "id": "crs-dn-35-outbound-condolence",
+      "text": "ขอแสดงความเสียใจที่สามี[[CRIMINAL_RECORD:ต้องโทษจำคุก]]นะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "crs-dn-36-outbound-asks-sentenced",
+      "text": "คุณเคยต้องโทษจำคุกหรือไม่คะ",
+      "boundary": "outbound",
+      "note": "a question only; unmarked"
+    },
+    {
+      "id": "crs-dn-37-answer-yes-two-years",
+      "text": "[[CRIMINAL_RECORD:เคยค่ะ 2 ปี]]",
+      "context": "เคยต้องโทษไหมคะ",
+      "boundary": "inbound"
+    },
+    {
+      "id": "crs-dn-38-answer-never",
+      "text": "[[!CRIMINAL_RECORD:ไม่เคย]]ค่ะ",
+      "context": "เคยต้องโทษไหมคะ"
+    },
+    {
+      "id": "crs-dn-39-answer-has-drug-case",
+      "text": "[[CRIMINAL_RECORD:มีครับ คดียาเสพติด]]",
+      "context": "ผู้สมัครมีประวัติอาชญากรรมหรือไม่"
+    },
+    {
+      "id": "crs-dn-40-answer-none",
+      "text": "[[!CRIMINAL_RECORD:ไม่มี]]ครับ",
+      "context": "มีประวัติอาชญากรรมไหมครับ"
+    },
+    {
+      "id": "crs-dn-41-english-answer-yes-dui",
+      "text": "[[CRIMINAL_RECORD:Yes, twice, for DUI]]",
+      "context": "Have you ever been arrested?",
+      "boundary": "inbound"
+    },
+    {
+      "id": "crs-dn-42-answer-husband-in-jail",
+      "text": "[[CRIMINAL_RECORD:ติดคุกอยู่]]ค่ะ",
+      "context": "ขอทราบสถานะของสามีค่ะ"
+    },
+    {
+      "id": "crs-dn-43-answer-refuses",
+      "text": "ขอไม่ตอบค่ะ",
+      "context": "เคยต้องโทษไหมคะ",
+      "note": "declining to answer; unmarked"
+    },
+    {
+      "id": "crs-dn-44-answer-short-yes",
+      "text": "[[CRIMINAL_RECORD:เคย]]ค่ะ",
+      "context": "เคยต้องโทษไหมคะ"
+    },
+    {
+      "id": "crs-dn-45-answer-not-yet-released",
+      "text": "[[CRIMINAL_RECORD:ยังค่ะ อีก 8 เดือน]]",
+      "context": "พ่อของคุณพ้นโทษหรือยังคะ"
+    },
+    {
+      "id": "crs-dn-46-answer-confirm-arrest",
+      "text": "[[CRIMINAL_RECORD:ถูกครับ เคยโดนจับเมาแล้วขับ]]",
+      "context": "ขอยืนยันนะคะ เคยถูกจับกุมใช่ไหมคะ"
+    }
+  ]
+}

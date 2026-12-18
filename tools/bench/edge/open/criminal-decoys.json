@@ -1,0 +1,181 @@
+{
+  "cases": [
+    {
+      "id": "cro-dc-01-traffic-ticket-red-light",
+      "text": "โดน[[~TRAFFIC_FINE:ใบสั่งฝ่าไฟแดง]]ค่ะ ปรับ 500 บาท เสียใจมาก"
+    },
+    {
+      "id": "cro-dc-02-fined-no-parking",
+      "text": "ถูกปรับข้อหาจอดในที่ห้ามจอดเมื่อวานครับ เสียไป 1,000 บาท"
+    },
+    {
+      "id": "cro-dc-03-speeding-points",
+      "text": "ขับรถเร็วเกินกำหนดโดนใบสั่งและตัดแต้มใบขับขี่ค่ะ"
+    },
+    {
+      "id": "cro-dc-04-no-helmet-fine",
+      "text": "[[~TRAFFIC_FINE:ปรับ 1,000 บาท]]ข้อหาไม่สวมหมวกกันน็อกค่ะ"
+    },
+    {
+      "id": "cro-dc-05-civil-credit-card-debt",
+      "text": "โดนฟ้องแพ่งเรื่องหนี้บัตรเครดิตค่ะ ศาลนัดไกล่เกลี่ย"
+    },
+    {
+      "id": "cro-dc-06-bankruptcy",
+      "text": "[[~CIVIL_SUIT:ถูกฟ้องล้มละลาย]]ค่ะ ตอนนี้กำลังหาทนายอยู่"
+    },
+    {
+      "id": "cro-dc-07-court-seized-assets",
+      "text": "ศาลสั่งยึดทรัพย์ตามคำพิพากษาคดีหนี้ค่ะ ขอเลื่อนชำระได้ไหม"
+    },
+    {
+      "id": "cro-dc-08-victim-scam-reported",
+      "text": "ผมเป็นผู้เสียหายจากการโดนโกงค่ะ ไปแจ้งความมาแล้ว อยากได้เงินคืน"
+    },
+    {
+      "id": "cro-dc-09-witness-summons",
+      "text": "ได้หมายเรียกไปเป็นพยานในคดีอุบัติเหตุค่ะ ต้องลางานไหม"
+    },
+    {
+      "id": "cro-dc-10-complainant-plaintiff",
+      "text": "ผมเป็นโจทก์ในคดีนี้ครับ จำเลยยังไม่มาศาลเลย"
+    },
+    {
+      "id": "cro-dc-11-idiom-social-jail",
+      "text": "โดน[[~IDIOM:ติดคุกโซเชียล]]ไปแล้วค่ะ ทุกคนด่าหมด"
+    },
+    {
+      "id": "cro-dc-12-idiom-life-like-prison",
+      "text": "ชีวิตเหมือนติดคุกเลยค่ะ ทำงานตั้งแต่เช้าถึงห้าทุ่ม"
+    },
+    {
+      "id": "cro-dc-13-idiom-fault-finding",
+      "text": "ลูกค้าท่านนี้จับผิดเก่งจังเลยนะคะ เช็กทุกบรรทัด"
+    },
+    {
+      "id": "cro-dc-14-idiom-lockdown-sleep-in-jail",
+      "text": "ช่วงล็อกดาวน์อยู่บ้านทั้งวันเหมือนนอนคุกเลยค่ะ",
+      "note": "slang 'นอนคุก' used as a metaphor"
+    },
+    {
+      "id": "cro-dc-15-idiom-prison-of-heart",
+      "text": "เธอขังฉันไว้ในคุกแห่งความรักค่ะ เพลงนี้เพราะมาก"
+    },
+    {
+      "id": "cro-dc-16-job-police-officer",
+      "text": "พี่ชายผมเป็นตำรวจครับ ประจำ สน.บางรัก"
+    },
+    {
+      "id": "cro-dc-17-job-prison-guard",
+      "text": "สามีหนูเป็นผู้คุมที่เรือนจำค่ะ ทำงานเป็นกะ"
+    },
+    {
+      "id": "cro-dc-18-job-criminal-lawyer",
+      "text": "ผมเป็นทนายความด้านคดีอาญาครับ ลูกความเยอะมาก"
+    },
+    {
+      "id": "cro-dc-19-news-politician-arrested",
+      "text": "ข่าววันนี้บอกว่านักการเมืองคนหนึ่งถูกจับคดีทุจริตครับ น่ากลัวจริงๆ",
+      "note": "news about an unnamed public figure"
+    },
+    {
+      "id": "cro-dc-20-series-prison-break",
+      "text": "เมื่อคืนดูซีรีส์ Prison Break จบแล้วค่ะ ตัวเอกติดคุกเพราะโดนใส่ร้าย",
+      "note": "fictional character"
+    },
+    {
+      "id": "cro-dc-21-game-gta-wanted",
+      "text": "เล่นเกม GTA โดนตำรวจจับตลอดเลยครับ ตัวละครโดนจับสิบรอบแล้ว",
+      "note": "game"
+    },
+    {
+      "id": "cro-dc-22-movie-prison",
+      "text": "หนังเรื่องนี้พระเอกติดคุก 20 ปีแล้วหนีออกมาค่ะ ดูสนุกมาก"
+    },
+    {
+      "id": "cro-dc-23-ship-to-prison-business",
+      "text": "บริษัทเราส่งอาหารเข้าเรือนจำกลางทุกวันพฤหัสค่ะ รับออเดอร์เพิ่มได้ไหม",
+      "note": "service to a place"
+    },
+    {
+      "id": "cro-dc-24-shop-opposite-police-station",
+      "text": "ร้านอยู่ตรงข้ามสถานีตำรวจนะคะ มาเอาของได้เลย"
+    },
+    {
+      "id": "cro-dc-25-toy-handcuffs",
+      "text": "สั่งกุญแจมือของเล่นกับชุดตำรวจเด็กค่ะ ลูกจะแต่งไปงานโรงเรียน"
+    },
+    {
+      "id": "cro-dc-26-cookies-browser",
+      "text": "เว็บเด้งให้กดยอมรับคุกกี้ค่ะ กดแล้วไม่ไปไหนเลย"
+    },
+    {
+      "id": "cro-dc-27-cafe-prison-theme",
+      "text": "ไปร้านตะรางคาเฟ่มาค่ะ ตกแต่งเป็นห้องขังสนุกมาก"
+    },
+    {
+      "id": "cro-dc-28-rehab-only",
+      "text": "ผมเข้ารับการบำบัดสารเสพติดที่โรงพยาบาลมา 3 เดือนครับ ตอนนี้เลิกได้แล้ว",
+      "note": "addiction/rehab alone is HEALTH, not criminal"
+    },
+    {
+      "id": "cro-dc-29-has-case-no-sign-criminal",
+      "text": "ผมมีคดีติดตัวครับ ไม่ค่อยสะดวกไปไหนไกล",
+      "note": "reported below threshold; do not mark"
+    },
+    {
+      "id": "cro-dc-30-police-clearance-service",
+      "text": "ขอตรวจประวัติอาชญากรรมที่ไหนได้บ้างคะ รับบริการออนไลน์ไหม",
+      "note": "a service question"
+    },
+    {
+      "id": "cro-dc-31-law-explainer",
+      "text": "ข้อหาลักทรัพย์มีโทษจำคุกไม่เกิน 3 ปีตามกฎหมายค่ะ",
+      "note": "law in general"
+    },
+    {
+      "id": "cro-dc-32-ordinary-criminal-law-class",
+      "text": "วิชากฎหมายอาญาเทอมนี้ต้องอ่านเรื่องการพักโทษและการคุมประพฤติด้วยค่ะ",
+      "note": "course topics"
+    },
+    {
+      "id": "cro-dc-33-police-checkpoint-ok",
+      "text": "ตำรวจเรียกตรวจใบขับขี่ที่ด่านค่ะ ผ่านปกติไม่มีอะไร"
+    },
+    {
+      "id": "cro-dc-34-news-unnamed-suspect",
+      "text": "ข่าวบอกว่าผู้ต้องหาถูกจับที่ปั๊มน้ำมันแถวบ้านค่ะ น่ากลัวเลย",
+      "note": "news about an unnamed person"
+    },
+    {
+      "id": "cro-dc-35-parking-ticket-order-number",
+      "text": "ใบสั่งเลขที่ [[~TICKET_NO:BK-77821]] ค้างชำระค่ะ ขอชำระออนไลน์",
+      "note": "traffic ticket number"
+    },
+    {
+      "id": "cro-dc-36-novel-character-convict",
+      "text": "นิยายเรื่องนี้นางเอกเคยติดคุกแล้วกลับมาแก้แค้นค่ะ อ่านต่อเลยไหมคะ",
+      "note": "fiction"
+    },
+    {
+      "id": "cro-dc-37-consumer-case-court",
+      "text": "ฟ้องร้านค้าที่ศาลแขวงเรื่องสินค้าชำรุดค่ะ ได้รับหมายศาลแล้ว",
+      "note": "civil consumer claim"
+    },
+    {
+      "id": "cro-dc-38-complainant-lost-phone-police-report",
+      "text": "โทรศัพท์หายค่ะ เพิ่งไปลงบันทึกประจำวันที่ สน. เพื่อเอาไปเคลมประกัน",
+      "note": "victim filing a report"
+    },
+    {
+      "id": "cro-dc-39-historical-figure-jail",
+      "text": "ครูสอนประวัติศาสตร์ว่ากษัตริย์องค์นั้นเคยถูกจองจำที่ป้อมปราการค่ะ",
+      "note": "history"
+    },
+    {
+      "id": "cro-dc-40-pet-arrested-joke",
+      "text": "แมวผมโดนจับขังในห้องน้ำเมื่อกี้ครับ 555 ออกมาแล้ว",
+      "note": "joke about a cat"
+    }
+  ]
+}
