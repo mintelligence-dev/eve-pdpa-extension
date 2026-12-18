@@ -5,8 +5,8 @@ Renamed from `@eve-pdpa-extension/eve`: M Intelligence publishes its open-source
 ## Unreleased
 
 - Health data (`HEALTH`, PDPA section 26) is read: `createPdpa` passes core's health word list, so a policy rule for `HEALTH`, or `onUnmapped`, applies to it. Audit events are `schemaVersion: "2.1"` (core).
-- Religion, ethnicity and disability (`RELIGION`, `ETHNICITY`, `DISABILITY`, PDPA section 26) are read the same way: `createPdpa` passes core's word lists for them too.
-- A blocked message names health data as `ข้อมูลสุขภาพ` / `health information`, religion as `ข้อมูลศาสนา` / `religious belief`, ethnicity as `ข้อมูลเชื้อชาติ` / `race or ethnic origin`, and disability as `ข้อมูลความพิการ` / `a disability`.
+- Religion, ethnicity, disability and criminal records (`RELIGION`, `ETHNICITY`, `DISABILITY`, `CRIMINAL_RECORD`, PDPA section 26) are read the same way: `createPdpa` passes core's word lists for them too.
+- A blocked message names health data as `ข้อมูลสุขภาพ` / `health information`, religion as `ข้อมูลศาสนา` / `religious belief`, ethnicity as `ข้อมูลเชื้อชาติ` / `race or ethnic origin`, disability as `ข้อมูลความพิการ` / `a disability`, and a criminal record as `ข้อมูลประวัติอาชญากรรม` / `a criminal record`.
 
 ## 0.4.0
 
