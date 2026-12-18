@@ -243,6 +243,7 @@ guard.processSync('ลูกสาวตาบอดค่ะ', { boundary: 'inb
 ```
 
 - **What counts:** the seven kinds of disability in Thai law, said of a particular person: seeing ("ลูกสาวตาบอด", "my dad is blind"), hearing or speaking ("พี่สาวหูหนวก", "แม่หูตึง"), moving ("พ่อเป็นอัมพาตครึ่งล่าง", "พิการ"), mind, intellect ("ดาวน์ซินโดรม"), learning ("ดิสเล็กเซีย") and autism ("ลูกเป็นออทิสติก", "my son is autistic") · a disability card or benefit ("ผมมีบัตรคนพิการ"), a prosthesis, a white cane or sign language · the value of a disability field (`ความพิการ: ทางการเคลื่อนไหว`, `"disability": "hearing"`)
+- **Said as what a person cannot do:** "แม่เดินไม่ได้", "พ่อมองไม่เห็นแล้ว", "ลูกพูดไม่ได้", "my dad can't hear" · the "ไม่" is part of the disability, not a denial · read when it is tied to a person and nothing says it is for now: "วันนี้เดินไม่ได้ไกลเพราะฝนตก" and "I can't hear you" are not
 - **The line with health data:** a condition that causes a disability is `HEALTH` (a stroke, glaucoma, depression, ADHD); the disability itself is `DISABILITY`. Before this list, disability words were read as `HEALTH`: **a policy that sets an action for `HEALTH` no longer covers them**, so name `DISABILITY` too
 - **Under the default 0.95, reported but not hidden:** using a wheelchair, a cane, crutches or a hearing aid ("แม่นั่งวีลแชร์", 0.85), which may be for a while · a denied or supposed one ("ผมไม่ได้พิการ", "ถ้าเป็นคนพิการ…", 0.6) · "ไม่มี" in a disability field (0.6)
 - **Not:** ramps, toilets, parking, schools and charities for disabled people ("ทางลาดสำหรับคนพิการ") · idioms ("ใบ้หวย", "ตาบอดคลำช้าง", "อึ้งเป็นใบ้", "turn a blind eye", "blind spot") · colour blindness · news and statistics · animals · slurs
@@ -274,7 +275,7 @@ HEALTH: { action: 'redact', negated: 'flag', hypothetical: 'ignore' }
 - Not `tokenise`, `hash`, `mask` or `block`: a token for "เบาหวาน" in a denial hands nothing useful back, and stopping a message because the customer said they are not ill goes too far · `definePolicy` refuses them, and refuses `negated` / `hypothetical` on any other type
 - A form value that says none (`โรคประจำตัว: ไม่มี`) is a denial too
 
-Measured on sets written by a tester who never saw the source: in 126 sealed cases, 3 affirmed mentions were read as denied or supposed and so not hidden (9 before this reading was fixed) · of 102 sealed denials and suppositions, `HEALTH` read 90.3%, `RELIGION`, `ETHNICITY` and `DISABILITY` 100%.
+Measured on sets written by a tester who never saw the source: in 126 sealed cases, 1 affirmed mention was read as denied or supposed and so not hidden (9 before this reading was fixed) · of 102 sealed denials and suppositions, `HEALTH` read 90.3%, `RELIGION`, `ETHNICITY` and `DISABILITY` 100%.
 
 ## Audit
 

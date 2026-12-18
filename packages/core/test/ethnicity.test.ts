@@ -52,6 +52,14 @@ describe('someone belongs to a people: hidden at the default 0.95', () => {
   ])
 })
 
+describe('a doubled denial affirms (benchmark, 18 Dec)', () => {
+  table([
+    ["I won't pretend I'm not Karen", ['Karen:1']],
+    ["I wouldn't say my wife isn't Hmong", ['Hmong:1']],
+    ["I wouldn't say I'm Hmong, my wife's family is", ['Hmong:0.6/n']],
+  ])
+})
+
 describe('descent said outright', () => {
   table([
     ['ผมเป็นคนไทยเชื้อสายจีน', ['เชื้อสายจีน:1']],

@@ -117,6 +117,91 @@ describe('denials and suppositions, read to the end of their clause (benchmark, 
   ])
 })
 
+describe('an inability is the condition, not a denial (benchmark, 18 Dec)', () => {
+  table([
+    // The "ไม่" inside is part of what is said: someone, or a lasting cue, ties it.
+    ['ป้าเดินไม่ได้ค่ะ', ['เดินไม่ได้:1']],
+    ['น้าชายมองไม่เห็นตั้งแต่เกิดค่ะ', ['มองไม่เห็นตั้งแต่เกิด:1']],
+    ['หลานฟังไม่ได้ยินมาห้าปีแล้ว', ['ฟังไม่ได้ยิน:1']],
+    ['ผมยกแขนซ้ายไม่ได้ครับ', ['ยกแขนซ้ายไม่ได้:1']],
+    ['คุณปู่ลุกนั่งเองไม่ได้ค่ะ', ['ลุกนั่งเองไม่ได้:1']],
+    ['ลูกพูดไม่ชัดตั้งแต่เด็กค่ะ', ['พูดไม่ชัด:1']],
+    // Tone marks typed loosely.
+    ['พี่ชายมองไม้เห้นแล้วค่ะ', ['มองไม้เห้น:1']],
+    ['ตาข้างขวาไม่เห็นค่ะ', ['ตาข้างขวาไม่เห็น:1']],
+    // Not "disagree", and not "did not hear": the act or the organ comes first.
+    ['ผมไม่เห็นด้วยครับ', []],
+    ['แม่ไม่ได้ยินเสียงเรียกค่ะ', []],
+  ])
+
+  it('the words before a polite ending belong to another condition', () => {
+    expect(read("แม่หูหนวกตั้งแต่เกิดค่ะ can't hear anything")).toEqual(['หูหนวกตั้งแต่เกิด:1'])
+  })
+})
+
+describe("an inability with an object, a measure or a passing cause is no one's condition", () => {
+  table([
+    ['ป้าเดินไม่ได้ไกลค่ะ', ['เดินไม่ได้:0.5']],
+    ['ผมมองไม่เห็นป้ายเลยครับ', ['มองไม่เห็น:0.5']],
+    ['ผมพูดไม่ได้ว่าชอบหรือไม่ชอบ', ['พูดไม่ได้:0.5']],
+    ['ตอนนี้ผมพูดไม่ได้ครับ ขอเข้าประชุมก่อน', ['พูดไม่ได้:0.5']],
+    ['ผมฟังไม่ได้ยินเลยครับ สัญญาณขาด', ['ฟังไม่ได้ยิน:0.5']],
+    ['พ่อเดินไม่ได้ชั่วคราว ขาแพลง', ['เดินไม่ได้:0.5']],
+    // Without a person, a body part or a lasting cue, it is no one\'s.
+    ['เดินไม่ได้ค่ะ', ['เดินไม่ได้:0.5']],
+    // A lasting cue outweighs "now".
+    ['ตอนนี้แม่เดินไม่ได้แล้ว ต้องใช้วีลแชร์', ['เดินไม่ได้:1', 'ใช้วีลแชร์:0.85']],
+  ])
+})
+
+describe('an inability in English (benchmark, 18 Dec)', () => {
+  table([
+    ["My aunt can't walk without help", ["can't walk:1"]],
+    ['My nephew cannot hear since birth', ['cannot hear:1']],
+    ['She is unable to stand up on her own', ['unable to stand up:1']],
+    // The writer\'s own "can\'t" is the call or the screen until something says it lasts.
+    ["I can't hear you, the line is bad", ["can't hear:0.5"]],
+    ["I can't see anything on this page", ["can't see:0.5"]],
+    ["I can't walk anymore, not since the accident", ["can't walk:1"]],
+    ["He can't stand it when people talk loudly", ["can't stand:0.5"]],
+    ["My boss can't talk right now", ["can't talk:0.5"]],
+  ])
+})
+
+describe('an inability and its denial, supposition and company', () => {
+  table([
+    ['ป้าไม่ได้เดินไม่ได้นะคะ แค่เจ็บเข่า', ['เดินไม่ได้:0.6/n']],
+    ['ถ้าน้าเดินไม่ได้ต้องซื้อรถเข็นแบบไหน', ['เดินไม่ได้:0.6/h']],
+    // The denial is of the clause before "but"; the inability is still said.
+    ['ผมไม่ได้เป็นเบาหวาน แต่ป้าพูดไม่ได้', ['พูดไม่ได้:1']],
+    ['พ่อไม่ได้เป็นไตวายค่ะ แต่ยืนเองไม่ได้', ['ยืนเองไม่ได้:1']],
+    // The person is the clause\'s before it, or a relative named after.
+    ['เดินไม่ได้ค่ะ คุณยาย', ['เดินไม่ได้:1']],
+    // A named condition beside it is the one reported.
+    ['คุณลุงพิการเดินไม่ได้ค่ะ', ['พิการ:1']],
+    ['ลูกไม่ได้หูหนวกนะคะ แต่พ่อได้ยินไม่ชัด', ['หูหนวก:0.6/n', 'ได้ยินไม่ชัด:1']],
+  ])
+
+  it('is hidden in a guard', () => {
+    const guard = createGuard({
+      policy: definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' }),
+      onAudit: () => {},
+    })
+    expect(guard.processSync('ป้าเดินไม่ได้ค่ะ', { boundary: 'inbound' }).text).toBe('ป้า[ความพิการ]ค่ะ')
+  })
+
+  it('a reply to "any care to take?" is read as an answer', () => {
+    expect(read('หูไม่ได้ยินค่ะ', 'มีข้อจำกัดอะไรที่เราต้องดูแลไหมคะ')).toEqual(['หูไม่ได้ยิน:1'])
+  })
+})
+
+describe('"paralysed" with a person is a disability; with fear it is not', () => {
+  table([
+    ['My uncle is paralyzed', ['paralyzed:1']],
+    ['I was paralysed with fear on stage', []],
+  ])
+})
+
 describe('in a guard', () => {
   const policy = definePolicy({ entitySet: '0.1', entities: {}, onUnmapped: 'redact' })
 
