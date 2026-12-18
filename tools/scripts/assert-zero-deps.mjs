@@ -143,7 +143,11 @@ try {
   //
   // Raised to 2400 KB on 2026-12-04: 2,248,706 bytes with DISABILITY, the
   // fourth, and the form-label and list rules it needed.
-  const MAX_UNPACKED = 2400 * 1024
+  //
+  // Raised to 2700 KB on 2026-12-18: 2,652,607 bytes with CRIMINAL_RECORD, the
+  // fifth word list read by default, its generated typo and agency forms, and
+  // the form-checkbox and clearance-result reading.
+  const MAX_UNPACKED = 2700 * 1024
   if (meta.unpackedSize > MAX_UNPACKED) {
     note(`tarball: unpacked ${meta.unpackedSize} bytes exceeds the ${MAX_UNPACKED} byte tripwire`)
   }
