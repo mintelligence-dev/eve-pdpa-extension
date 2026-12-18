@@ -208,6 +208,7 @@ pdpa-policy.json  valid  fnv1a64:ee142dc8b1111706
   RELIGION        not in the policy → redact (onUnmapped)
   ETHNICITY       not in the policy → redact (onUnmapped)
   DISABILITY      not in the policy → redact (onUnmapped)
+  CRIMINAL_RECORD not in the policy → redact (onUnmapped)
 
 allowlist   2 exact · 1 pattern (values not shown)
 placeholders [เบอร์โทร]

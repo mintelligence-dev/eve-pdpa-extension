@@ -6,7 +6,7 @@ Renamed from `@eve-pdpa-extension/cli`: M Intelligence publishes its open-source
 
 - `scan --policy` with a `negated` or `hypothetical` rule counts a denial it acts on as a finding, not also below the threshold. Through core: audit events are `schemaVersion: "2.2"`.
 
-- `scan` reports health data, religion, ethnicity and disability (`HEALTH`, `RELIGION`, `ETHNICITY`, `DISABILITY`, PDPA section 26) too: the CLI passes core's word lists for all four. The default policy's hash changes with it, and `policy validate` lists all four.
+- `scan` reports health data, religion, ethnicity, disability and criminal records (`HEALTH`, `RELIGION`, `ETHNICITY`, `DISABILITY`, `CRIMINAL_RECORD`, PDPA section 26) too: the CLI passes core's word lists for all five. The default policy's hash changes with it, and `policy validate` lists all five.
 
 ## 0.3.0
 
