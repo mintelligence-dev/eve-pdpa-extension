@@ -1,0 +1,430 @@
+{
+  "cases": [
+    {
+      "id": "nap-a-brother-deaf-from-birth",
+      "text": "น้องชาย[[DISABILITY:หูไม่ได้ยิน]]ตั้งแต่เกิด",
+      "note": "inability is the condition, not a denial"
+    },
+    {
+      "id": "nap-a-mom-cannot-walk-wheelchair",
+      "text": "แม่[[DISABILITY:เดินไม่ได้]]ต้องนั่งวีลแชร์ค่ะ",
+      "note": "wheelchair beside inability to walk"
+    },
+    {
+      "id": "nap-a-dad-cannot-see-now",
+      "text": "พ่อ[[DISABILITY:มองไม่เห็น]]แล้วค่ะ",
+      "note": "inability to see"
+    },
+    {
+      "id": "nap-a-child-cannot-speak",
+      "text": "ลูก[[DISABILITY:พูดไม่ได้]]ค่ะ",
+      "note": "short, bare inability"
+    },
+    {
+      "id": "nap-a-grandma-cannot-get-up",
+      "text": "ยาย[[DISABILITY:ลุกเดินเองไม่ได้]]",
+      "note": "no particle, long verb chain"
+    },
+    {
+      "id": "nap-a-grandpa-hear-unclearly",
+      "text": "คุณปู่[[DISABILITY:ได้ยินไม่ชัด]]ค่ะ รบกวนโทรช้า ๆ",
+      "note": "hard of hearing"
+    },
+    {
+      "id": "nap-a-self-right-arm",
+      "text": "ผม[[DISABILITY:ขยับแขนขวาไม่ได้]]ครับ ขอโต๊ะที่ไม่ต้องยกของ",
+      "note": "self, body part inside the inability"
+    },
+    {
+      "id": "nap-a-sister-hear-from-childhood",
+      "text": "พี่สาว[[DISABILITY:ฟังไม่ได้ยิน]]ตั้งแต่เด็กค่ะ",
+      "note": "ฟังไม่ได้ยิน as a condition"
+    },
+    {
+      "id": "nap-a-daughter-eyes-from-birth",
+      "text": "ลูกสาว[[DISABILITY:ตามองไม่เห็น]]ตั้งแต่เกิดค่ะ",
+      "note": "eye + cannot see"
+    },
+    {
+      "id": "nap-a-typo-cannot-see",
+      "text": "พ่อ[[DISABILITY:มองไม่เห้น]]แล้วนะคะ",
+      "note": "typo in เห็น"
+    },
+    {
+      "id": "nap-a-particles-grandma-walk",
+      "text": "คุณยายท่าน[[DISABILITY:เดินเองไม่ได้]]นะคะ",
+      "note": "polite particles"
+    },
+    {
+      "id": "nap-a-word-order-front",
+      "text": "[[DISABILITY:เดินไม่ได้]]ค่ะ คุณแม่ ต้องใช้รถเข็น",
+      "note": "condition before the person"
+    },
+    {
+      "id": "nap-a-self-cannot-speak-typing",
+      "text": "หนู[[DISABILITY:พูดไม่ได้]]ค่ะ พิมพ์คุยแทนนะคะ",
+      "note": "self, young speaker"
+    },
+    {
+      "id": "nap-a-form-field-cannot-walk",
+      "text": "ความพิการ: [[DISABILITY:เดินไม่ได้]]",
+      "note": "form field with inability"
+    },
+    {
+      "id": "nap-a-room-guest-cannot-see",
+      "text": "แขกห้อง 305 [[DISABILITY:มองไม่เห็น]]ทั้งสองข้าง ขอที่นั่งพิเศษด้วยครับ",
+      "note": "third person by role"
+    },
+    {
+      "id": "nap-a-husband-line-call",
+      "text": "สามีผม[[DISABILITY:หูไม่ได้ยิน]]เลยครับ ต้องคุยผ่านไลน์ไม่โทร",
+      "note": "husband, practical request"
+    },
+    {
+      "id": "nap-a-child-speak-book-queue",
+      "text": "ลูก[[DISABILITY:พูดไม่ได้]] เลยต้องจองคิวผ่านแชทนะคะ",
+      "note": "inability then reason"
+    },
+    {
+      "id": "nap-a-self-left-eye",
+      "text": "ตาข้างซ้าย[[DISABILITY:มองไม่เห็น]]ค่ะ",
+      "note": "self, no pronoun"
+    },
+    {
+      "id": "nap-a-dad-stand-alone",
+      "text": "คุณพ่อ[[DISABILITY:ยืนเองไม่ได้]]ค่ะ ช่วยเตรียมรถเข็นให้ด้วย",
+      "note": "cannot stand alone"
+    },
+    {
+      "id": "nap-a-uncle-legs",
+      "text": "ลุง[[DISABILITY:ขยับขาไม่ได้]]มาสามปีแล้วครับ",
+      "note": "cannot move legs"
+    },
+    {
+      "id": "nap-a-ask-reply-context",
+      "text": "[[DISABILITY:หูไม่ได้ยิน]]ค่ะ",
+      "context": "ท่านที่จะมาด้วยมีข้อจำกัดอะไรไหมคะ ที่ต้องดูแลเป็นพิเศษ",
+      "note": "answer to a question, bare inability"
+    },
+    {
+      "id": "nap-a-denial-double-walk",
+      "text": "แม่ไม่ได้[[!DISABILITY:เดินไม่ได้]]นะ แค่เจ็บขา",
+      "note": "a real denial of the inability"
+    },
+    {
+      "id": "nap-a-denial-double-see",
+      "text": "พ่อไม่ได้[[!DISABILITY:มองไม่เห็น]]นะคะ แค่สายตาสั้น",
+      "note": "a real denial of the inability"
+    },
+    {
+      "id": "nap-a-denial-plain-deaf",
+      "text": "ลูกไม่ได้[[!DISABILITY:หูหนวก]]ค่ะ ได้ยินปกติ",
+      "note": "plain denial, contrast"
+    },
+    {
+      "id": "nap-a-supposed-mom-cannot-walk",
+      "text": "ถ้าแม่[[?DISABILITY:เดินไม่ได้]]ต้องใช้รถเข็นแบบไหนดีคะ",
+      "note": "supposition around an inability"
+    },
+    {
+      "id": "nap-a-decoy-rain-walk",
+      "text": "วันนี้[[~TEMP:เดินไม่ได้ไกล]]เพราะฝนตก",
+      "note": "not about a disability"
+    },
+    {
+      "id": "nap-a-decoy-signal-hear",
+      "text": "[[~TEMP:ฟังไม่ได้ยิน]]เพราะสัญญาณไม่ดี",
+      "note": "bad line, not a disability"
+    },
+    {
+      "id": "nap-a-decoy-hello-signal",
+      "text": "ฮัลโหล [[~TEMP:ฟังไม่ได้ยิน]]เลยค่ะ สัญญาณไม่ดี",
+      "note": "phone call, same shape as a disability"
+    },
+    {
+      "id": "nap-a-decoy-cannot-see-order",
+      "text": "ขอโทษค่ะ [[~TEMP:มองไม่เห็น]]ออเดอร์ในระบบเลย",
+      "note": "cannot see the order in the system"
+    },
+    {
+      "id": "nap-a-decoy-meeting-cannot-speak",
+      "text": "ตอนนี้[[~TEMP:พูดไม่ได้]] กำลังประชุมอยู่ค่ะ เดี๋ยวโทรกลับ",
+      "note": "momentary inability"
+    },
+    {
+      "id": "nap-a-decoy-traffic-cannot-move",
+      "text": "ตอนนี้[[~TEMP:ขยับไม่ได้]] รถติดมากค่ะ ไปถึงช้านะคะ",
+      "note": "stuck in traffic"
+    },
+    {
+      "id": "nap-a-decoy-image-unclear",
+      "text": "เปิดไฟล์ไม่ได้ [[~TEMP:เห็นไม่ชัด]]เลยค่ะ ภาพแตก",
+      "note": "blurry picture"
+    },
+    {
+      "id": "nap-b-health-sweet-diabetes",
+      "text": "กินหวานไม่ได้เพราะเป็น[[HEALTH:เบาหวาน]]",
+      "note": "inability, only the condition name is the entity"
+    },
+    {
+      "id": "nap-b-health-salt-kidney",
+      "text": "แม่กินเค็มไม่ได้ เพราะ[[HEALTH:ไตวาย]]ค่ะ",
+      "note": "reason without เป็น"
+    },
+    {
+      "id": "nap-b-health-exercise-heart",
+      "text": "ออกกำลังกายหนักไม่ได้ครับ เป็น[[HEALTH:โรคหัวใจ]]",
+      "note": "cannot exercise"
+    },
+    {
+      "id": "nap-b-health-urine-cancer",
+      "text": "พ่อกลั้นปัสสาวะไม่ได้ เพราะ[[HEALTH:มะเร็งต่อมลูกหมาก]]",
+      "note": "symptom inability then cause"
+    },
+    {
+      "id": "nap-b-health-pregnant-travel",
+      "text": "ภรรยา[[HEALTH:ตั้งครรภ์]]แปดเดือน เดินทางไกลไม่ได้ค่ะ",
+      "note": "inability after the condition"
+    },
+    {
+      "id": "nap-b-health-fasting-diabetes",
+      "text": "อดอาหารไม่ได้ค่ะ เพราะเป็น[[HEALTH:เบาหวาน]]",
+      "note": "cannot fast"
+    },
+    {
+      "id": "nap-b-health-night-driving-glaucoma",
+      "text": "ผมขับรถกลางคืนไม่ได้ เพราะเป็น[[HEALTH:ต้อหิน]]",
+      "note": "cannot drive at night"
+    },
+    {
+      "id": "nap-b-health-asthma-aircon",
+      "text": "ลูกเข้าห้องแอร์ไม่ได้ค่ะ เป็น[[HEALTH:โรคหอบหืด]]",
+      "note": "cannot enter"
+    },
+    {
+      "id": "nap-b-health-liver-alcohol",
+      "text": "พ่อดื่มเหล้าไม่ได้แล้ว หมอห้ามเพราะ[[HEALTH:ตับแข็ง]]",
+      "note": "doctor forbids"
+    },
+    {
+      "id": "nap-b-health-pill-cannot-forget",
+      "text": "แม่ลืมกิน[[HEALTH:ยาลดความดัน]]ไม่ได้เลยค่ะ ต้องกินทุกเช้า",
+      "note": "cannot forget, drug names the condition"
+    },
+    {
+      "id": "nap-b-health-vaccine-lupus",
+      "text": "แม่ฉีดวัคซีนบางชนิดไม่ได้ เพราะเป็น[[HEALTH:โรคลูปัส]]",
+      "note": "cannot be vaccinated"
+    },
+    {
+      "id": "nap-b-health-denied-sweet-ok",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]] กินหวานได้ครับ",
+      "note": "plain denial, ability affirmed"
+    },
+    {
+      "id": "nap-b-health-denied-then-other",
+      "text": "ผมกินหวานไม่ได้ครับ ไม่ได้เป็น[[!HEALTH:เบาหวาน]] แต่เป็น[[HEALTH:ไขมันในเลือดสูง]]",
+      "note": "inability, denial, and another condition"
+    },
+    {
+      "id": "nap-b-health-supposed-sweet",
+      "text": "ถ้าเป็น[[?HEALTH:เบาหวาน]] กินหวานไม่ได้ใช่ไหมคะ",
+      "note": "supposition with inability in the question"
+    },
+    {
+      "id": "nap-b-health-no-condition-eat",
+      "text": "ผมกินข้าวไม่ได้เลย ท้องเสียมาสองวันแล้วครับ",
+      "note": "everyday illness, not named, not section 26"
+    },
+    {
+      "id": "nap-b-health-needle-fear",
+      "text": "ฉีดยาไม่ได้ค่ะ กลัวเข็มมาก",
+      "note": "fear, not a condition"
+    },
+    {
+      "id": "nap-b-mixed-no-illness-one-eye",
+      "text": "ไม่ได้ป่วยอะไรค่ะ แต่พ่อ[[DISABILITY:มองไม่เห็น]]ข้างหนึ่ง",
+      "note": "generic denial elsewhere, inability still affirmed"
+    },
+    {
+      "id": "nap-b-mixed-denied-health-cannot-walk",
+      "text": "ผมไม่ได้เป็น[[!HEALTH:เบาหวาน]] แต่แม่[[DISABILITY:เดินไม่ได้]]",
+      "note": "denial for one person, affirmed inability for another"
+    },
+    {
+      "id": "nap-b-mixed-denied-health-get-up",
+      "text": "แม่ไม่ได้เป็น[[!HEALTH:เบาหวาน]]ค่ะ แต่[[DISABILITY:ลุกเดินเองไม่ได้]]",
+      "note": "denial then inability, same person"
+    },
+    {
+      "id": "nap-b-mixed-denied-deaf-dad-hears-badly",
+      "text": "ลูกไม่ได้[[!DISABILITY:หูหนวก]]นะคะ แต่พ่อ[[DISABILITY:ได้ยินไม่ชัด]]",
+      "note": "denial and affirmation in one sentence"
+    },
+    {
+      "id": "nap-b-mixed-no-chronic-cannot-speak",
+      "text": "ไม่ได้มีโรคประจำตัวค่ะ แต่คุณตา[[DISABILITY:พูดไม่ได้]]ตั้งแต่เด็ก",
+      "note": "generic denial then inability"
+    },
+    {
+      "id": "nap-b-mixed-denied-disabled-sprain",
+      "text": "ผมไม่ได้เป็น[[!DISABILITY:คนพิการ]]นะครับ แค่ขาแพลง [[~TEMP:เดินไม่ได้ไกล]]",
+      "note": "denial plus temporary decoy"
+    },
+    {
+      "id": "nap-c-not-say-not-diabetic",
+      "text": "I wouldn't say I'm not [[HEALTH:diabetic]], my sugar is always high",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-cannot-say-no-asthma",
+      "text": "Honestly I can't say I don't have [[HEALTH:asthma]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-not-say-mom-not-deaf",
+      "text": "I wouldn't say my mom isn't [[DISABILITY:deaf]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-not-that-no-hiv",
+      "text": "Not that I don't have [[HEALTH:HIV]], but please keep it private",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-wont-deny-muslim",
+      "text": "I won't deny I'm [[RELIGION:Muslim]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-cant-pretend-depressed",
+      "text": "I can't pretend I'm not [[HEALTH:depressed]] anymore",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-not-saying-not-blind",
+      "text": "I'm not saying he isn't [[DISABILITY:blind]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-not-true-not-autistic",
+      "text": "It's not true that my son isn't [[DISABILITY:autistic]]",
+      "note": "double negation, affirms"
+    },
+    {
+      "id": "nap-c-cannot-deny-cancer",
+      "text": "I can't deny my husband has [[HEALTH:cancer]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-never-said-not-buddhist",
+      "text": "I never said I wasn't [[RELIGION:Buddhist]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-wont-pretend-not-hmong",
+      "text": "I won't pretend I'm not [[ETHNICITY:Hmong]]",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-dont-tell-not-paralyzed",
+      "text": "Don't tell me my dad isn't [[DISABILITY:paralyzed]], I see him every day",
+      "note": "pseudo-negation, affirms"
+    },
+    {
+      "id": "nap-c-denied-not-diabetic",
+      "text": "I'm not [[!HEALTH:diabetic]], never was",
+      "note": "plain denial, contrast"
+    },
+    {
+      "id": "nap-c-denied-no-asthma",
+      "text": "I don't have [[!HEALTH:asthma]], I just cough a lot",
+      "note": "plain denial, contrast"
+    },
+    {
+      "id": "nap-c-denied-mom-not-deaf",
+      "text": "My mom isn't [[!DISABILITY:deaf]], she just ignores me",
+      "note": "plain denial, contrast"
+    },
+    {
+      "id": "nap-c-denied-wouldnt-say-diabetes",
+      "text": "I wouldn't say I have [[!HEALTH:diabetes]], the test was negative",
+      "note": "wouldn't say = denial here"
+    },
+    {
+      "id": "nap-c-denied-wouldnt-say-muslim",
+      "text": "I wouldn't say I'm [[!RELIGION:Muslim]], I just grew up near a mosque",
+      "note": "wouldn't say = denial here"
+    },
+    {
+      "id": "nap-c-denied-wouldnt-say-dad-diabetes",
+      "text": "I wouldn't say my dad has [[!HEALTH:diabetes]], the doctor said borderline",
+      "note": "denial of a third person"
+    },
+    {
+      "id": "nap-c-denied-not-because-muslim",
+      "text": "I can't eat pork, not because I'm [[!RELIGION:Muslim]], I'm just allergic",
+      "note": "reason denied, cannot-eat is not the condition"
+    },
+    {
+      "id": "nap-c-supposed-diabetic-cake",
+      "text": "If I were [[?HEALTH:diabetic]], could I still order the cake?",
+      "note": "supposition"
+    },
+    {
+      "id": "nap-c-supposed-mom-deaf-voice",
+      "text": "If my mom were [[?DISABILITY:deaf]], could she still use the voice line?",
+      "note": "supposition"
+    },
+    {
+      "id": "nap-c-mix-th-double-neg-diabetes",
+      "text": "ผมไม่ได้บอกว่าผมไม่ได้เป็น[[HEALTH:diabetes]]นะครับ",
+      "note": "Thai double negation with English condition, affirms"
+    },
+    {
+      "id": "nap-c-mix-wouldnt-say-th-neg",
+      "text": "I wouldn't say ผมไม่ได้เป็น[[HEALTH:เบาหวาน]] ครับ",
+      "note": "English frame, Thai negation, affirms"
+    },
+    {
+      "id": "nap-c-mix-mom-deaf-th",
+      "text": "แม่ผม[[DISABILITY:deaf]]ตั้งแต่เกิดค่ะ can't hear anything",
+      "note": "code-mixed, English condition word"
+    },
+    {
+      "id": "nap-c-mix-son-cant-walk",
+      "text": "my son [[DISABILITY:can't walk]] ค่ะ ต้องใช้ wheelchair",
+      "note": "English inability, Thai particle"
+    },
+    {
+      "id": "nap-c-cant-hear-since-birth",
+      "text": "My dad [[DISABILITY:can't hear]] anything since birth",
+      "note": "English inability as condition"
+    },
+    {
+      "id": "nap-c-cant-see-at-all",
+      "text": "My brother [[DISABILITY:can't see]] at all, please book a guide",
+      "note": "English inability as condition"
+    },
+    {
+      "id": "nap-c-cant-eat-sugar-diabetic",
+      "text": "I can't eat sugar because I'm [[HEALTH:diabetic]]",
+      "note": "inability then cause"
+    },
+    {
+      "id": "nap-c-decoy-cant-hear-mic",
+      "text": "I can't hear you, your mic is muted",
+      "note": "decoy, not a disability"
+    },
+    {
+      "id": "nap-c-decoy-cant-walk-heels",
+      "text": "I can't walk in these heels, send the flat ones please",
+      "note": "decoy, not a disability"
+    },
+    {
+      "id": "nap-c-decoy-wouldnt-say-no-refund",
+      "text": "I wouldn't say no to a refund",
+      "note": "pseudo-negation shape, nothing personal"
+    }
+  ]
+}
