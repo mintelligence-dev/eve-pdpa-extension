@@ -98,6 +98,26 @@ export interface SensitiveLexicon {
   readonly minorKeys: string
   readonly none: string
   /**
+   * An inability that is the condition: "เดินไม่ได้", "can't walk". Too many
+   * to list, since acts, body parts and sides combine, so each field is a
+   * regular expression built from word lists in the data. The "ไม่" inside one
+   * is the condition, not a denial: only the words before it are read for one.
+   */
+  readonly inability?: {
+    /** The phrases that say a body cannot do what it does. */
+    readonly phrase: string
+    /** The body parts in `phrase`: naming one makes it someone's own. */
+    readonly body: string
+    /** What may come right after one and leave it a condition: not "เดินไม่ได้ไกล". */
+    readonly after: string
+    /** A cue, anywhere in the sentence, that it lasts: "ตั้งแต่เกิด", a wheelchair. */
+    readonly lasting: string
+    /** A cue that it is for now, or has a passing cause: "ตอนนี้", "สัญญาณ". */
+    readonly brief: string
+    /** Before the phrase, in English: the writer or the reader, who cannot hear or see now. */
+    readonly speaker: string
+  }
+  /**
    * A whole short answer, to a question about this data, that is the data
    * itself: "ไม่มี" to "what religion?", "จีน" to "what ethnicity?".
    */
@@ -218,6 +238,17 @@ interface Compiled {
   readonly nothing: ReadonlySet<string>
   readonly abbreviations: ReadonlySet<string>
   readonly pressed: ReadonlySet<string>
+  readonly inability: CompiledInability | undefined
+}
+
+interface CompiledInability {
+  readonly phrase: RegExp
+  readonly body: RegExp
+  /** Sticky: tested at the end of a phrase. */
+  readonly after: RegExp
+  readonly lasting: RegExp
+  readonly brief: RegExp
+  readonly speaker: RegExp
 }
 
 const isAsciiLetter = (ch: string | undefined): boolean =>
@@ -381,6 +412,17 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     nothing: new Set(split(lexicon.nothing ?? '')),
     abbreviations: new Set(split(lexicon.abbreviations)),
     pressed: new Set(split(lexicon.pressed)),
+    inability:
+      lexicon.inability === undefined
+        ? undefined
+        : {
+            phrase: new RegExp(lexicon.inability.phrase, 'gi'),
+            body: new RegExp(lexicon.inability.body),
+            after: new RegExp(lexicon.inability.after, 'iy'),
+            lasting: new RegExp(lexicon.inability.lasting, 'i'),
+            brief: new RegExp(lexicon.inability.brief, 'i'),
+            speaker: new RegExp(lexicon.inability.speaker, 'i'),
+          },
   }
   compiled.set(lexicon, result)
   return result
@@ -528,6 +570,8 @@ interface Evidence {
   visit: boolean
   animal: boolean
   slang: boolean
+  /** An inability that is for now, or has an object: no one's condition. */
+  brief: boolean
   /** Where the unbroken run of known words starts: -1 when no word was read. */
   from: number
   /** The run opens on a state word or a denial: a clause that names no subject. */
@@ -649,6 +693,16 @@ function readBack(
     }
     if ((tok.bits & CAUSE) !== 0) {
       e.who = e.state = true
+      // "not because I'm Muslim": the reason is denied, so is what it names
+      // (benchmark, 18 Dec). "ไม่ได้…เพราะ" is left alone: it may deny the verb.
+      const prior = tokens[t - 1]?.bits === SPACE ? tokens[t - 2] : tokens[t - 1]
+      if (
+        prior !== undefined &&
+        prior.bits > 0 &&
+        (prior.bits & NEG) !== 0 &&
+        /^(?:not|isn['’]?t|wasn['’]?t|ไม่ใช่)$/i.test(text.slice(prior.start, prior.end))
+      )
+        e.neg = !e.neg
       break
     }
     if ((tok.bits & (END | STOP)) !== 0) {
@@ -847,6 +901,8 @@ interface Raw {
   name?: string
   forced: boolean
   e: Evidence
+  /** Read from the inability patterns, not the word list. */
+  ability?: { readonly body: boolean; readonly phraseEnd: number }
 }
 
 const fresh = (): Evidence => ({
@@ -861,6 +917,7 @@ const fresh = (): Evidence => ({
   visit: false,
   animal: false,
   slang: false,
+  brief: false,
   from: -1,
   opens: false,
   afterStop: false,
@@ -899,7 +956,8 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
     entities: [entity],
     detect(input: NormalisedText, ctx: DetectContext): Candidate[] {
       const L = compile(lexicon)
-      const text = joinBroken(L, input.text)
+      const source = joinBroken(L, input.text)
+      let text = source
       const out: Candidate[] = []
       const asked =
         ctx.previous !== undefined &&
@@ -1057,6 +1115,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       const inKeyed = (at: number): boolean => keyed.some(([s, e]) => at >= s && at < e)
 
       const raws: Raw[] = []
+      const abilities = inabilities(L, text)
       let i = 0
       while (i < text.length) {
         const ch = text[i] as string
@@ -1065,6 +1124,22 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           continue
         }
         const m = longest(L.terms, text, i)
+        // A listed word that says as much is read as listed; a longer phrase wins.
+        const ability = abilities.get(i)
+        if (ability !== undefined && (m === undefined || ability.end > m[1]) && !inKeyed(i)) {
+          const [start, to] = widen(L, text, i, ability.end)
+          raws.push({
+            start,
+            end: to,
+            kind: MAJOR,
+            anchor: i,
+            forced: false,
+            e: fresh(),
+            ability: { body: ability.body, phraseEnd: ability.end },
+          })
+          i = to
+          continue
+        }
         if (m === undefined || inKeyed(i)) {
           i++
           continue
@@ -1194,6 +1269,13 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         }
       }
 
+      // The "ไม่" inside an inability is the condition: the cues read after one
+      // must not take it for a denial ("เดินไม่ได้ต้องใช้รถเข็น"). Same length,
+      // so offsets hold; the phrase itself is read from `source`.
+      for (const r of raws)
+        if (r.ability !== undefined)
+          text = `${text.slice(0, r.anchor)}${'·'.repeat(r.ability.phraseEnd - r.anchor)}${text.slice(r.ability.phraseEnd)}`
+
       for (const r of raws) {
         // A reply going out (a bot's answer, an article) explains a treatment;
         // only the person writing in says "ฟอกไตสัปดาห์ละ 3 ครั้งค่ะ" of themselves.
@@ -1255,6 +1337,8 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           }
         }
         if (r.forced) r.e.state = true
+        if (r.ability !== undefined)
+          readInability(L, L.inability as CompiledInability, source, text, r)
       }
       // "หนูเป็นโรคไต วันนี้ต้องไปฟอกไต": a treatment later in the same
       // sentence is the same person's.
@@ -1333,10 +1417,17 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         a = b + 1
       }
 
+      const scored: [Raw, ReturnType<typeof score>][] = []
       for (const r of raws) {
         if (inKeyed(r.start)) continue
         // "เบาหวานชนิดที่ 2 กับ 1 ต่างกันยังไงคะ" asks back; it answers nothing.
-        const c = score(L, text, r, asked && !asksAfter(L, text, r.end))
+        scored.push([r, score(L, text, r, asked && !asksAfter(L, text, r.end))])
+      }
+      for (const [r, c] of scored) {
+        // "คุณแม่พิการเดินไม่ได้": a condition already named in the clause is
+        // the one reported; the inability only says what it is like.
+        if (r.ability !== undefined && c?.qualifier === undefined && explained(L, text, r, scored))
+          continue
         if (c !== undefined)
           out.push({
             entity,
@@ -1350,6 +1441,123 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       return out
     },
   }
+}
+
+/**
+ * Where the lexicon's inability phrases stand in `text`, by start: what ends
+ * each and whether it names a body part. Benchmark, 18 Dec: "เดินไม่ได้" and
+ * "can't hear" are conditions, and no list of them is ever whole.
+ */
+function inabilities(L: Compiled, text: string): Map<number, { end: number; body: boolean }> {
+  const found = new Map<number, { end: number; body: boolean }>()
+  const a = L.inability
+  if (a === undefined) return found
+  for (const m of text.matchAll(a.phrase)) {
+    const start = m.index ?? 0
+    found.set(start, { end: start + m[0].length, body: a.body.test(m[0]) })
+  }
+  return found
+}
+
+/**
+ * An inability is a condition only when it stands as one. "พ่อมองไม่เห็นแล้ว"
+ * is; "มองไม่เห็นออเดอร์", "เดินไม่ได้ไกล" and "I can't hear you" have an
+ * object or a measure; "ตอนนี้พูดไม่ได้ กำลังประชุม" is for now, and "I can't
+ * see" from the writer is more often the screen than the eye. A cue that it
+ * lasts (since birth, a wheelchair, both sides) outweighs the cues for now.
+ * Without a person it is read as no one's: a body part, a lasting cue or a
+ * relative named right after ("เดินไม่ได้ค่ะ คุณแม่") ties it to one, and so
+ * does the clause before a "but" ("ไม่ได้เป็นเบาหวานค่ะ แต่ลุกเดินเองไม่ได้").
+ * A lasting cue counts from the start of its clause, so one that belongs to
+ * another condition before a polite ending does not carry over.
+ */
+function readInability(
+  L: Compiled,
+  a: CompiledInability,
+  source: string,
+  text: string,
+  r: Raw,
+): void {
+  const e = r.e
+  let from = r.anchor
+  while (from > 0 && r.anchor - from < 80 && !isHardStop(source, from - 1)) from--
+  let to = r.end
+  while (to < source.length && to - r.end < 80 && !isHardStop(source, to)) to++
+  const sentence = source.slice(from, to)
+  // The clause holding the phrase starts after the last polite ending and space.
+  let clause = from
+  for (const m of source.slice(from, r.anchor).matchAll(/(?:ครับ|ค่ะ|คะ|คับ|ค่า|จ้า|จ้ะ|ฮะ|ค้าบ)[ \t]+/g))
+    clause = from + (m.index ?? 0) + m[0].length
+  const lasting = a.lasting.test(source.slice(clause, to))
+  a.after.lastIndex = r.end
+  const speaker = a.speaker.test(source.slice(Math.max(0, r.anchor - 12), r.anchor))
+  if (!a.after.test(source) || ((speaker || a.brief.test(sentence)) && !lasting)) {
+    e.brief = true
+    return
+  }
+  if (!e.who && e.afterStop) {
+    // The person of the clause before "but": looked for before its ending.
+    const tokens = tokenise(L.cues, text, from, r.anchor)
+    const stop = tokens.filter((t) => t.bits > 0 && (t.bits & (STOP | CAUSE)) === STOP).at(-1)
+    if (stop !== undefined) {
+      let at = stop.start
+      while (at > from && isSpace(text[at - 1])) at--
+      const ending = longestBack(L.cuesBack, text, at, from)
+      if (ending !== undefined && (ending[0] & END) !== 0) at = ending[1]
+      const bits = looseBack(L.cuesBack, text, at)
+      if ((bits & (WHO | TITLE)) !== 0 && (bits & (GENERIC | PLACE | SERVICE | ANIMAL)) === 0)
+        e.who = true
+    }
+  }
+  if (
+    e.who ||
+    lasting ||
+    (r.ability as { body: boolean }).body ||
+    relativeAfter(L.cues, text, r.end)
+  )
+    e.who = e.state = true
+}
+
+/**
+ * An inability read beside a condition the clause names, and not apart from it
+ * by "but" or a sentence end: the named condition is reported, not this.
+ */
+function explained(
+  L: Compiled,
+  text: string,
+  r: Raw,
+  scored: readonly [Raw, ReturnType<typeof score>][],
+): boolean {
+  return scored.some(([o, c]) => {
+    if (
+      o === r ||
+      o.ability !== undefined ||
+      // A wheelchair says less than the inability beside it does.
+      o.kind === SIGN ||
+      c === undefined ||
+      c.qualifier !== undefined
+    )
+      return false
+    const [a, b] = o.end <= r.start ? [o.end, r.start] : [r.end, o.start]
+    if (b - a > 60 || b < a) return false
+    if (stopBetween(text, a, b)) return false
+    return !tokenise(L.cues, text, a, b).some(
+      (t) => t.bits > 0 && (t.bits & (STOP | CAUSE)) === STOP,
+    )
+  })
+}
+
+/** After a polite ending, a relative and nothing more: "เดินไม่ได้ค่ะ คุณแม่". */
+function relativeAfter(cues: Node<number>, text: string, end: number): boolean {
+  const tokens = tokenise(cues, text, end, Math.min(text.length, end + 24))
+  for (let t = 0; t < tokens.length; t++) {
+    const tok = tokens[t] as Token
+    if (tok.bits === SPACE || (tok.bits > 0 && (tok.bits & END) !== 0)) continue
+    if (tok.bits <= 0 || !KIN.test(text.slice(tok.start, tok.end))) return false
+    const next = tokens[t + 1]
+    return next === undefined || next.bits === SPACE || (next.bits > 0 && (next.bits & END) !== 0)
+  }
+  return false
 }
 
 /** Take in the words that narrow a term: มะเร็งเต้านม, breast cancer. */
@@ -1719,6 +1927,7 @@ function score(
   if (e.question && !e.hypo) points -= AGAINST
   if (e.place) points -= AGAINST
   if (e.service) points -= AGAINST
+  if (e.brief) points -= AGAINST
   if (e.generic) points -= AGAINST
   if (aboutNews(L, text, r)) points -= AGAINST
   const ceiling = r.kind === MAJOR || r.kind === ABBR ? 100 : MINOR_CEILING

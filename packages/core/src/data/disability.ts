@@ -2,6 +2,43 @@ import type { SensitiveLexicon } from '../detectors/sensitive.js'
 import { PERSON_CUES } from './person-cues.js'
 
 /**
+ * Tone marks are the commonest typo: ไม้ for ไม่, ได for ได้, เห้น for เห็น.
+ * Each mark in a word becomes the class that takes its look-alikes.
+ */
+const lax = (words: string): string =>
+  words.replace(/[่้็]/g, (m) => (m === '่' ? '[่้]' : m === '้' ? '[่้]?' : '[็้]'))
+
+// What a body does, a limb that does it, the parts, and which side. "ลุกเดิน",
+// "ขยับแขนขวา": the pieces combine, so they are listed and not their products.
+const ACTS = 'เดิน|ยืน|ลุก|(?<!ที่)นั่ง|พูด|ขยับ|เคลื่อนไหว|ทรงตัว|พลิกตัว'
+const LIMB_ACTS = 'ขยับ|ยก|กำ|งอ|เหยียด|หมุน'
+const PARTS = 'ขา|แขน|มือ|เท้า|นิ้ว|คอ|เข่า|สะโพก|ลิ้น'
+const SIDES = 'ข้างซ้าย|ข้างขวา|ทั้งสองข้าง|ข้างเดียว|ข้างหนึ่ง|ซ้าย|ขวา|ทั้งสอง'
+const SEEING = 'มองเห็น|มอง|เห็น'
+const side = `(?:${SIDES})`
+
+// "ไม่เห็น" alone is "disagree" and "ไม่ได้ยิน" "did not hear": each needs the
+// act or the organ before it.
+const THAI_INABILITY = lax(
+  [
+    `(?:(?:${PARTS})${side}?)?(?:${ACTS}){1,2}(?:เอง)?ไม่ได้`,
+    `(?:${LIMB_ACTS})(?:${PARTS})${side}?(?:เอง)?ไม่ได้`,
+    `ตา${side}?(?:${SEEING})?(?:ไม่เห็น|ไม่ชัด)`,
+    `(?:${SEEING})(?:ไม่เห็น|ไม่ชัด)`,
+    `(?:หู${side}?(?:ได้ยิน|ฟัง)?|ได้ยิน|ฟัง)(?:ไม่ได้ยิน|ไม่ชัด)`,
+    'พูดไม่ชัด',
+  ].join('|'),
+)
+
+const ENGLISH_INABILITY = String.raw`(?<![a-z'’])(?:can(?:['’]?t|not| not)|unable to|not able to)\s+(?:walk|hear|see|speak|talk|stand up|sit up|get up|stand|sit|move (?:his|her|their|my) (?:legs?|arms?|hands?|fingers?)|use (?:his|her|their|my) (?:legs?|arms?|hands?|eyes?)|move)(?![a-z])`
+
+/** A polite ending, "but", "because", a lasting word or a space: the act ends there. */
+const THAI_AFTER =
+  'ค่ะ|คะ|ค่า|ครับ|คับ|จ้า|จ้ะ|ฮะ|นะ|น่ะ|เลย|แล้ว|อยู่|มา|เอง|ตั้งแต่|แต่|และ|ก็|ต้อง|จึง|ทั้ง|ข้าง|ถาวร|ตลอด|สนิท|เหมือนกัน|เพราะ|เนื่องจาก|ช่วย|รบกวน|ขอ|หรือ|ซึ่ง|จน|ทำให้|อีก|ด้วย|เช่น|กรุณา|โปรด|ส่วน|จาก|จะ'
+const ENGLISH_AFTER =
+  'anything|at all|anymore|any more|since|from|ever|without|on (?:his|her|my|their) own|by (?:him|her|my|them)self|unaided|properly|well|and|but|so|because|which|too'
+
+/**
  * Words that say a person has a disability, for the DISABILITY entity (PDPA
  * section 26 names "ความพิการ" beside health data).
  *
@@ -27,7 +64,7 @@ export const DISABILITY_LEXICON: SensitiveLexicon = {
     'หูหนวก|หูตึง|หูไม่ได้ยิน|สูญเสียการได้ยิน|เสียการได้ยิน|ใบ้|profoundly deaf|deafness|พูดไม่ได้ตั้งแต่เกิด|hearing loss|deaf-blind|บกพร่องทางการได้ยิน|พิการทางการได้ยิน|เป็นใบ้|หูหนวกเป็นใบ้|พิการทางการสื่อความหมาย' +
       '|deaf|hard of hearing|hearing impaired',
     'พิการ|คนพิการ|ผู้พิการ|ขาพิการ|แขนพิการ|พิการแขนขา|พิการทางการเคลื่อนไหว|พิการทางร่างกาย|ทุพพลภาพ' +
-      '|ขาขาด|แขนขาด|ขาด้วน|แขนด้วน|ขาเทียม|แขนเทียม|มือเทียม|อัมพาต|อัมพฤกษ์|double amputee|paralysed from the waist down|paralyzed from the waist down|paralysed on the|paralyzed on the|paralysed down|paralyzed down|paraplegic|quadriplegic|tetraplegic|amputee' +
+      '|ขาขาด|แขนขาด|ขาด้วน|แขนด้วน|ขาเทียม|แขนเทียม|มือเทียม|อัมพาต|อัมพฤกษ์|double amputee|paralysed from the waist down|paralyzed from the waist down|paralysed on the|paralyzed on the|paralysed down|paralyzed down|paraplegic|quadriplegic|tetraplegic|amputee|paralysed|paralyzed' +
       '|has a disability|have a disability|with a disability|with disabilities' +
       '|disabled person|physically disabled|mentally disabled',
     'พิการทางจิต|พิการทางจิตใจ|ความพิการทางจิต|psychosocial disability',
@@ -63,7 +100,8 @@ export const DISABILITY_LEXICON: SensitiveLexicon = {
     '|ทางลาดคนพิการ|ห้องน้ำคนพิการ|ที่จอดรถคนพิการ|ลิฟต์คนพิการ|มูลนิธิคนพิการ|ศูนย์บริการคนพิการ|กีฬาคนพิการ|สมาคมคนพิการ' +
     '|สมาคมคนตาบอด|โรงเรียนสอนคนตาบอด|โรงเรียนคนตาบอด|โรงเรียนโสตศึกษา|พิการทางสมอง' +
     '|color blind|colour blind|colorblind|blind spot|blind date|double-blind|double blind|blindfold|deaf ears' +
-    '|turn a blind eye|turned a blind eye|fell on deaf ears|falls on deaf ears',
+    '|turn a blind eye|turned a blind eye|fell on deaf ears|falls on deaf ears' +
+    '|paralysed by|paralyzed by|paralysed with|paralyzed with|paralysed in|paralyzed in',
 
   // Narrow a disability and are hidden with it: ตาบอด|ทั้งสองข้าง, อัมพาต|ครึ่งล่าง.
   parts: {
@@ -130,7 +168,9 @@ export const DISABILITY_LEXICON: SensitiveLexicon = {
 
   // The other side's last message asked about it.
   asked:
-    'พิการ|ความพิการ|ทุพพลภาพ|disab|ความต้องการพิเศษ|โรคประจำตัว|ความช่วยเหลือ|assistance|should know|ประวัติ|ภาษาอะไร|สื่อสาร',
+    'พิการ|ความพิการ|ทุพพลภาพ|disab|ความต้องการพิเศษ|โรคประจำตัว|ความช่วยเหลือ|assistance|should know|ประวัติ|ภาษาอะไร|สื่อสาร' +
+    // A booking asking what care a guest needs (benchmark, 18 Dec).
+    '|ข้อจำกัด|ดูแลเป็นพิเศษ|ดูแลพิเศษ|ต้องการพิเศษ|special needs|special requirement|special assistance|limitation',
 
   // A field whose value is a disability.
   keys: 'disabilit|ความพิการ|ประเภทความพิการ|=พิการ|บัตรคนพิการ|บัตรผู้พิการ|specialneeds|=accessibilityneeds|ความต้องการพิเศษ|impairment',
@@ -141,6 +181,21 @@ export const DISABILITY_LEXICON: SensitiveLexicon = {
 
   // "ยายเป็นชาวมอญ หูตึง": traits listed with a space.
   spaceLists: true,
+
+  // The "ไม่" in these is the condition. The writer's own "can't see" is the
+  // screen more often than the eye, so it needs a cue that it lasts.
+  inability: {
+    phrase: `${THAI_INABILITY}|${ENGLISH_INABILITY}`,
+    body: String.raw`ขา|แขน|มือ|เท้า|นิ้ว|คอ|เข่า|สะโพก|ลิ้น|ตา|หู|(?<![a-z])(?:legs?|arms?|hands?|eyes?|ears?|fingers?)(?![a-z])`,
+    after: String.raw`(?:$|[ \t]*[,.;!?)\n…]|(?<=[ก-๎])(?:[ \t\n]|${THAI_AFTER})|[ \t]+(?:(?:${ENGLISH_AFTER})(?![a-z])|[ก-๎]))`,
+    lasting:
+      String.raw`ตั้งแต่(?:เกิด|เด็ก|เล็ก|กำเนิด)|แต่กำเนิด|มาแต่|ทั้งสองข้าง|ข้างเดียว|ข้างหนึ่ง|ถาวร|ตลอดชีวิต|ตลอดไป|(?:มา|นาน|เป็นเวลา)\s?(?:[0-9๐-๙]+|[ก-๎]{2,6})\s?ปี|หลายปี|ติดเตียง|วีลแชร์|รถเข็น|ไม้เท้า|ไม้ค้ำ|เครื่องช่วยฟัง|ภาษามือ|บัตรคนพิการ` +
+      String.raw`|since birth|from birth|born (?:blind|deaf|mute)|congenital|for (?:\d+|many|several|a few) years|\d+ years|anymore|any more|permanent|wheelchair|crutches|a cane|hearing aids?|sign language|all (?:his|her|their|my) life`,
+    brief:
+      'ตอนนี้|ขณะนี้|เดี๋ยวนี้|วันนี้|เมื่อกี้|ชั่วคราว|ช่วงนี้|เดี๋ยว|ฮัลโหล|สัญญาณ|ไมค์|ไมโครโฟน|ประชุม|รถติด|ฝนตก|ไฟดับ|เน็ต|หน้าจอ|ในระบบ|ภาพแตก|เสียงดัง|เสียงขาด|ส้นสูง|ขับรถ|ความลับ|ไม่งั้น|ขาหัก|แขนหัก|กระดูกหัก|แพลง|เคล็ด|เข้าเฝือก' +
+      '|right now|at the moment|for now|today|temporarily|signal|connection|mic\\b|muted|heels|noisy|too loud|traffic|meeting|driving|secret|broke|broken|sprain|injur|cast\\b',
+    speaker: String.raw`(?:^|[^a-z'’])(?:i|you|we)(?:['’](?:m|re)|\s+(?:am|are))?\s*$`,
+  },
 
   // A value that says nothing, "ไม่มี" included: having none tells nothing sensitive.
   none: '-|n/a|na|null|nil|none|no|ไม่มี|ไม่ระบุ|ไม่ต้องการระบุ|prefer not to say',

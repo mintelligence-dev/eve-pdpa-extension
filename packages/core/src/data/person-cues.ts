@@ -78,6 +78,9 @@ export const PERSON_CUES: PersonCues = {
     // "can't say that I don't have…": a denial's frame (benchmark, 17 Dec).
     // "can't deny", "ปฏิเสธไม่ได้ว่า": a denial of a denial, so no denial at all.
     "|แค่|เพียง|just|only|say|saying|that|can't deny|cannot deny|can’t deny|ปฏิเสธไม่ได้ว่า|ไม่ปฏิเสธว่า|ไม่ได้ปฏิเสธว่า" +
+    // The frame of a doubled denial: "I won't pretend I'm not…", "it's not
+    // true that…", "I never said I wasn't…", "don't tell me he isn't…".
+    '|pretend|pretending|true|said|tell me|claim|claiming' +
     // Words that start like a title and are not one: คุณภาพ is no person.
     '|คุณภาพ|คุณสมบัติ|คุณค่า|คุณธรรม|คุณประโยชน์|คุณลักษณะ|คุณูปการ|นายหน้า|นายทุน' +
     // A room, bed or seat, before its number: "แขกห้อง 1204".
@@ -97,7 +100,11 @@ export const PERSON_CUES: PersonCues = {
     // "ม่าย" is left out: it is also "widowed", and "แม่ม่ายเป็น…" is a mother.
     "|can't|cannot|won't|haven't|hasn't|hadn't|weren't|can’t|won’t|haven’t|hasn’t|hadn’t|weren’t" +
     '|dont|doesnt|didnt|isnt|wasnt|arent|cant|havent|hasnt|hadnt|denies|denying|deny' +
-    '|ไม่เปน|ไม่ได้เปน|ไม่ได|ไม่ไช่',
+    '|ไม่เปน|ไม่ได้เปน|ไม่ได|ไม่ไช่' +
+    // "I wouldn't say I have it" denies; "I wouldn't say I'm not" toggles it
+    // back, as every denial in a run does (benchmark, 18 Dec).
+    "|wouldn't|couldn't|shouldn't|wouldn’t|couldn’t|shouldn’t|wouldnt|couldnt|shouldnt|would not|could not|should not",
+
   // Denies it, read after the term.
   negAfter: 'ไม่มี|ไม่ใช่',
   // Supposes it.

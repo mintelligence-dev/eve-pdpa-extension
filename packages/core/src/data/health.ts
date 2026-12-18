@@ -30,7 +30,7 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'โรคตับ|ตับแข็ง|ตับอักเสบ|ตับอักเสบเอ|ตับอักเสบบี|ตับอักเสบซี|ไวรัสตับอักเสบ|ไวรัสตับอักเสบบี|ไวรัสตับอักเสบซี|ไขมันพอกตับ|hepatitis|hepatitis b|hepatitis c',
     'มะเร็ง|เนื้อร้าย|เนื้องอก|cancer|tumour|tumor|leukemia|lymphoma|ca breast|ca lung|ca colon|ca liver|ca cervix|ca prostate|ca stomach',
     'เอชไอวี|hiv|hiv-positive|hiv positive|เอดส์|aids|เพร็พ|prep',
-    'ซึมเศร้า|โรคซึมเศร้า|ยาต้านเศร้า|ยาต้านซึมเศร้า|depression|anxiety|โรควิตกกังวล',
+    'ซึมเศร้า|โรคซึมเศร้า|ยาต้านเศร้า|ยาต้านซึมเศร้า|depression|depressed|anxiety|โรควิตกกังวล',
     'ไบโพลาร์|bipolar|จิตเภท|schizophrenia|แพนิค|แพนิก|โรคแพนิค|ย้ำคิดย้ำทำ|สมาธิสั้น|โรคจิตเวช|ยาจิตเวช|จิตแพทย์',
     'วัณโรค|tuberculosis',
     'ซิฟิลิส|syphilis|หนองใน|gonorrhea|เริม|herpes|กามโรค|โรคติดต่อทางเพศสัมพันธ์|hpv',
@@ -95,7 +95,7 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     'ฉีดอินซูลิน|อินซูลิน|insulin',
   ],
 
-  pressed: 'ท้อง',
+  pressed: 'ท้อง|depressed',
 
   // Everyday illness: told often, and on its own says less.
   minor: [
@@ -165,7 +165,11 @@ export const HEALTH_LEXICON: SensitiveLexicon = {
     bridge:
       PERSON_CUES.bridge +
       // "ผู้ป่วย" is no one in particular, and its ป่วย is not "is sick".
-      '|ผู้ป่วย|เพื่อ|กิน|ทาน|after|after a|following|โรค|ประจำ|ชนิด|ระยะ|อาการ|เรื้อรัง|ไม่หาย|ไม่ดีขึ้น|ไม่ลด|ไม่ยอม|ทำ|กำลังทำ|อยู่ระหว่าง|breast|lung|liver|colon|skin|prostate|cervical|stomach|bone|brain|kidney|ovarian|pancreatic|type',
+      // "แม่ลืมกินยาลดความดัน": a person glued to a word the list lacks is no
+      // person, and ยาลด is the `lead` that widen puts before a name, read back
+      // as the bridge it is. Not ลด alone: "ยาหยอดตาลดความดันตา" has ตา. Not
+      // ยาละลาย: "เพราะยาละลายลิ่มเลือดมี…" is a cause, not a person's.
+      '|ผู้ป่วย|เพื่อ|กิน|ทาน|ลืม|ห้ามลืม|ขาด|หยุด|ยาลด|after|after a|following|โรค|ประจำ|ชนิด|ระยะ|อาการ|เรื้อรัง|ไม่หาย|ไม่ดีขึ้น|ไม่ลด|ไม่ยอม|ทำ|กำลังทำ|อยู่ระหว่าง|breast|lung|liver|colon|skin|prostate|cervical|stomach|bone|brain|kidney|ovarian|pancreatic|type',
     connector: PERSON_CUES.connector,
     end: PERSON_CUES.end,
     terminator: PERSON_CUES.terminator,

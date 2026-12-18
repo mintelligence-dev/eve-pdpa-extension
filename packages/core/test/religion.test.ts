@@ -123,6 +123,17 @@ describe('fields and forms', () => {
   ])
 })
 
+describe('a doubled or reported denial (benchmark, 18 Dec)', () => {
+  table([
+    ["I wouldn't say I'm not Sikh", ['Sikh:1']],
+    ["I never said I wasn't Hindu", ['Hindu:1']],
+    ["Don't tell me my mom isn't Catholic", ['Catholic:1']],
+    ["I wouldn't say I'm Jewish, I just like the food", ['Jewish:0.6/n']],
+    ["I can't eat pork, not because I'm Muslim, I'm vegetarian", ['Muslim:0.6/n']],
+    ["I can't eat pork because I'm Muslim", ['Muslim:1']],
+  ])
+})
+
 describe('not about someone: not hidden', () => {
   table([
     ['ร้านอาหารมุสลิมแถวพุทธมณฑลสาย 4', []],

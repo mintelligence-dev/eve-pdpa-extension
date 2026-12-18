@@ -362,6 +362,38 @@ describe('denial and supposition words (benchmark, 17 Dec)', () => {
   ])
 })
 
+describe('a doubled or reported denial (benchmark, 18 Dec)', () => {
+  table([
+    // "wouldn't say" is a denial; a second denial inside it takes it back.
+    ["I wouldn't say I have gout, the labs were fine", ['gout:0.6/n']],
+    ["I wouldn't say my sister isn't diabetic", ['diabetic:1']],
+    ["I couldn't say I don't have lupus", ['lupus:1']],
+    ['It is not true that my wife has lupus', ['lupus:0.6/n']],
+    ['It is not true that my wife does not have lupus', ['lupus:1']],
+    ["I never said I wasn't bipolar", ['bipolar:1']],
+    ["I won't pretend I'm not anxious", []],
+    ["Don't tell me my brother isn't diabetic", ['diabetic:1']],
+    ['I wouldn’t say ผมไม่ได้เป็นไตวาย ครับ', ['ไตวาย:1']],
+    // "not because": the reason is denied, and so is the condition it names.
+    ["I skip lunch, not because I'm diabetic, I'm just busy", ['diabetic:0.6/n']],
+    ["I skip lunch because I'm diabetic", ['diabetic:1']],
+  ])
+})
+
+describe('"depressed" and the medicines that name a condition (benchmark, 18 Dec)', () => {
+  table([
+    ["I can't pretend I'm not depressed anymore", ['depressed:1']],
+    ['My dad is depressed since he retired', ['depressed:1']],
+    // Only a person or a state word beside it: a market is depressed.
+    ['The housing market is depressed this quarter', ['depressed:0.5']],
+    ["I'm so depressed about the final", []],
+    ['พี่ลืมกินยาลดความดันไม่ได้เลยค่ะ', ['ยาลดความดัน:1']],
+    ['ผมหยุดกินยาลดความดันไม่ได้ครับ', ['ยาลดความดัน:1']],
+    // ตา after ยาหยอด is the eye, not a grandfather.
+    ['ยาหยอดตาลดความดันตา ใช้ก่อนนอน', ['ความดัน:0.5']],
+  ])
+})
+
 describe('linear time', () => {
   it('100,000 characters full of terms', () => {
     const text = 'ผมเป็นเบาหวานและความดันสูง '.repeat(4000).slice(0, 100_000)
