@@ -39,6 +39,11 @@ export interface SensitiveLexicon {
   /** Pressed against a state word only: "คุณคริส" is a name, "เป็นคริส" a faith. */
   readonly pressedByState?: boolean
   readonly signs: string
+  /**
+   * A result read only after a report word ("ผลตรวจ: พบประวัติ"): bare, it
+   * is any finding ("พบประวัติแพ้ยา"), so it counts where the line says it is a result.
+   */
+  readonly results?: string
   readonly abbreviations: string
   readonly decoys: string
   readonly intros: string
@@ -58,13 +63,15 @@ export interface SensitiveLexicon {
    * `after` is read right after the term (มะเร็ง|เต้านม, ไตวาย|เรื้อรัง),
    * `before` right before it with a space (breast cancer), `lead` right
    * before it with none (ยา|ไทรอยด์, ศาสนา|บาไฮ), and `counted` with a
-   * number on either side (เบาหวาน|ชนิดที่ 1, type 1 diabetes).
+   * number on either side (เบาหวาน|ชนิดที่ 1, type 1 diabetes), and `span`
+   * is a pattern for a length of time that ends it (จำคุก|2 ปี 6 เดือน).
    */
   readonly parts?: {
     readonly after: string
     readonly before: string
     readonly lead?: string
     readonly counted?: string
+    readonly span?: string
   }
   readonly cues: {
     readonly who: string
@@ -97,6 +104,11 @@ export interface SensitiveLexicon {
   readonly keys: string
   readonly minorKeys: string
   readonly none: string
+  /**
+   * Values a field named for this data holds as its answer although they are
+   * also the values of a setting: "yes", "false". Others are skipped as one.
+   */
+  readonly answers?: string
   /**
    * An inability that is the condition: "เดินไม่ได้", "can't walk". Too many
    * to list, since acts, body parts and sides combine, so each field is a
@@ -173,6 +185,7 @@ const DECOY = 4
 const INTRO = 5
 const BLOOD = 6
 const CARRIER = 7
+const RESULT = 8
 
 /** Evidence, in points out of 100, kept as integers like the passport's. */
 const BASE_MAJOR = 50
@@ -226,6 +239,7 @@ interface Compiled {
   readonly lead: Node<number>
   readonly countedAfter: RegExp | undefined
   readonly countedBefore: RegExp | undefined
+  readonly span: RegExp | undefined
   /** Any news word, as one pattern: read once for every term. */
   readonly news: RegExp
   readonly asking: readonly string[]
@@ -235,6 +249,7 @@ interface Compiled {
   readonly keys: readonly string[]
   readonly minorKeys: readonly string[]
   readonly none: ReadonlySet<string>
+  readonly answers: ReadonlySet<string>
   readonly nothing: ReadonlySet<string>
   readonly abbreviations: ReadonlySet<string>
   readonly pressed: ReadonlySet<string>
@@ -340,6 +355,7 @@ function compile(lexicon: SensitiveLexicon): Compiled {
   for (const group of lexicon.minor) add(group, MINOR, true)
   for (const group of lexicon.carriers) add(group, CARRIER, true)
   add(lexicon.signs, SIGN)
+  add(lexicon.results ?? '', RESULT)
   add(lexicon.abbreviations, ABBR)
   add(lexicon.intros, INTRO)
   add(lexicon.blood, BLOOD)
@@ -402,6 +418,7 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     lead,
     countedAfter: counted ? new RegExp(`^ ?(?:${counted}) ?${number}`, 'i') : undefined,
     countedBefore: counted ? new RegExp(`(?:${counted}) ?${number} $`, 'i') : undefined,
+    span: lexicon.parts?.span ? new RegExp(`^(?:${lexicon.parts.span})`, 'i') : undefined,
     news: anyOf(split(lexicon.news)),
     asking: split(lexicon.asking),
     asks: anyOf([...split(lexicon.asking), ...split(lexicon.defines ?? '')]),
@@ -409,6 +426,7 @@ function compile(lexicon: SensitiveLexicon): Compiled {
     keys: split(lexicon.keys),
     minorKeys: split(lexicon.minorKeys),
     none: new Set(split(lexicon.none)),
+    answers: new Set(split(lexicon.answers ?? '')),
     nothing: new Set(split(lexicon.nothing ?? '')),
     abbreviations: new Set(split(lexicon.abbreviations)),
     pressed: new Set(split(lexicon.pressed)),
@@ -574,6 +592,8 @@ interface Evidence {
   brief: boolean
   /** Where the unbroken run of known words starts: -1 when no word was read. */
   from: number
+  /** A report word ("ผลตรวจ") stands in the run before the term. */
+  report: boolean
   /** The run opens on a state word or a denial: a clause that names no subject. */
   opens: boolean
   /** The run was cut at "but": what is said next may be of the same person. */
@@ -642,6 +662,8 @@ function readBack(
     if (tok.bits === 0) {
       // A list number, or a small number inside a phrase: "1. เบาหวาน", "type 2".
       if (/^\d{1,2}[.)]?$/.test(text.slice(tok.start, tok.end))) continue
+      // A year: "เมื่อปี 2560 โดนจับ".
+      if (/^(?:19|20|25)\d\d$/.test(text.slice(tok.start, tok.end))) continue
       // A room, bed, seat or house number after a person or a place word
       // names one person: "แขกห้อง 1204 เป็น…", "Passenger 22B is…".
       const prior = tokens[t - 1]?.bits === SPACE ? tokens[t - 2] : tokens[t - 1]
@@ -718,7 +740,7 @@ function readBack(
     if ((b & ~CONN) !== 0) e.from = tok.start
     if ((b & (WHO | TITLE)) !== 0) e.who = true
     if ((b & STATE) !== 0) e.state = true
-    if ((b & REPORT) !== 0) e.who = e.state = true
+    if ((b & REPORT) !== 0) e.who = e.state = e.report = true
     // "ไม่ใช่ว่าไม่เป็นเบาหวาน": a denial of a denial affirms (benchmark, 17 Dec).
     if ((b & NEG) !== 0) e.neg = !e.neg
     if ((b & HYPO) !== 0) e.hypo = true
@@ -900,6 +922,8 @@ interface Raw {
   anchor: number
   name?: string
   forced: boolean
+  /** Counts only after a report word: see `SensitiveLexicon.results`. */
+  result?: boolean
   e: Evidence
   /** Read from the inability patterns, not the word list. */
   ability?: { readonly body: boolean; readonly phraseEnd: number }
@@ -918,6 +942,7 @@ const fresh = (): Evidence => ({
   animal: false,
   slang: false,
   brief: false,
+  report: false,
   from: -1,
   opens: false,
   afterStop: false,
@@ -930,6 +955,8 @@ const BLOOD_GROUP =
 /** Field shapes, each with how many characters follow the value in a match. */
 const FIELDS: readonly [RegExp, (key: string) => number][] = [
   [/"([^"\n]{1,40})"\s*:\s*"([^"\n]{1,64})"/g, () => 1],
+  // {"criminalRecord":false}: a yes or no with no quotes.
+  [/"([^"\n]{1,40})"\s*:\s*(true|false)\b/g, () => 0],
   [
     /(?:^|[\n;&|,{?])[ \t]*([A-Za-zก-๙][A-Za-zก-๙0-9_ .\-]{0,29}?)(?:[ \t]*(?:\([^)\n]{1,20}\)[ \t]*)?(?:[=:：]|\.{3,})|[ \t]+[-–](?=[ \t]))[ \t]*([^\s;&|,<>"'.][^\n;&|,<>"']{0,63})/g,
     () => 0,
@@ -959,15 +986,21 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       const source = joinBroken(L, input.text)
       let text = source
       const out: Candidate[] = []
+      // A form line holds both: "Have you ever been convicted? No",
+      // "เคยต้องโทษจำคุกหรือไม่: เคย" (benchmark, 18 Dec). Read only for the
+      // lists that have whole answers to read.
+      const inline = L.nothing.size > 0 && ctx.previous === undefined ? INLINE_QA.exec(text) : null
+      const prior = ctx.previous ?? inline?.[1]
+      const answerAt = inline === null ? 0 : inline[0].length - (inline[2] as string).length
       const asked =
-        ctx.previous !== undefined &&
+        prior !== undefined &&
         // "นับถือศาสนาอะไร", or "เป็นมุสลิมหรือเปล่า": a question naming one.
-        (L.asked.some((w) => ctx.previous?.includes(w)) || names(L, ctx.previous)) &&
+        (L.asked.some((w) => prior.includes(w)) || names(L, prior)) &&
         // An article that names a condition did not ask about the reader's.
-        (L.asking.some((w) => ctx.previous?.includes(w)) ||
-          /คะ\s*$/.test(ctx.previous) ||
-          /^\s*(?:ขอ|รบกวน|กรุณา|โปรด)/.test(ctx.previous)) &&
-        isAnswer(text, ctx.previous)
+        (L.asking.some((w) => prior.includes(w)) ||
+          /คะ\s*$/.test(prior) ||
+          /^\s*(?:ขอ|รบกวน|กรุณา|โปรด)/.test(prior)) &&
+        isAnswer(text.slice(answerAt), prior)
       // Asked why, or for a history: "เหตุผลที่ขอที่นั่งคะ" — "ข้อสะโพกเสื่อมค่ะ".
       const answering =
         ctx.previous !== undefined &&
@@ -1018,7 +1051,15 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       }
       if (text.includes('<') || text.includes('[') || /:[ \t]*\n[ \t]+-/.test(text))
         fields.push(...shapes(text))
-      for (const [name, start, raw] of fields) {
+      for (const [name, at, entire] of fields) {
+        // "ผู้เช่าเคยถูกดำเนินคดีอาญา: ☑ เคย ☐ ไม่เคย": the ticked option is the
+        // value; an empty one is not a value at all.
+        const box = BOX_LEAD.exec(entire)
+        if (box !== null && box[1] === undefined) continue
+        const start = at + (box?.[0].length ?? 0)
+        let raw = entire.slice(box?.[0].length ?? 0)
+        const nextBox = raw.search(OTHER_BOX)
+        if (nextBox > 0) raw = raw.slice(0, nextBox).trimEnd()
         // "เชื้อชาติ: ไทย สัญชาติ: ไทย": the next field on the line ends this
         // one, and is read in its turn.
         const next = /[ \t]+([A-Za-zก-๙][^\s:：=]{0,29})[ \t]*[:：][ \t]*(\S.*)$/.exec(raw)
@@ -1032,9 +1073,10 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         const whole = (k: string): boolean => k[0] === '=' || (k.length < 4 && /^[a-z]+$/.test(k))
         // "religion_options: Buddhism | Islam" lists choices, not an answer.
         // "health_insurance", "แพ็กเกจตรวจสุขภาพ": a product, not a person's health.
+        // Not "ประกันตัว": that is bail (benchmark, 18 Dec).
         if (
           CHOICES.test(key) ||
-          /insur|plan|package|price|fee|cost|url|mode|check|config|ประกัน|แพ็ก|แพค|ราคา|ค่า|โปรแกรม/.test(
+          /insur|plan|package|price|fee|cost|url|mode|check|config|ประกัน(?!ตัว)|แพ็ก|แพค|ราคา|ค่า|โปรแกรม/.test(
             key,
           )
         )
@@ -1051,10 +1093,12 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         const end = start + value.length
         // "โรคประจำตัว: ________": a blank form, not an answer.
         // A blank, or a setting: "DIAGNOSTIC_MODE=off", "HEALTHCHECK_URL=https://…".
+        // Unless the list says a bare yes or no is the answer to a field like this.
         if (
-          /^[\s_.]*$|^_{2,}|^(?:https?:|on|off|true|false|yes|no|enabled|disabled|\d+(?:[a-z]{1,3})?)$/i.test(
-            value,
-          ) ||
+          (!L.answers.has(value.trim().toLowerCase()) &&
+            /^[\s_.]*$|^_{2,}|^(?:https?:|on|off|true|false|yes|no|enabled|disabled|\d+(?:[a-z]{1,3})?)$/i.test(
+              value,
+            )) ||
           /^https?:/i.test(value) ||
           keyed.some(([s]) => s === start)
         )
@@ -1062,7 +1106,9 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         const minorKey = L.minorKeys.some((k) => key.includes(k))
         // A symptom field is reported; a condition named in it is read as usual.
         if (!minorKey) keyed.push([start, end])
-        const none = L.none.has(value.trim().toLowerCase()) || /^(?:ไม่ใช่|not\s)/i.test(value.trim())
+        const none =
+          L.none.has(value.trim().toLowerCase()) ||
+          /^(?:ไม่ใช่|ไม่เคย|ไม่พบ|ไม่ปรากฏ|not\s|never\s)/i.test(value.trim())
         out.push(
           none
             ? {
@@ -1094,7 +1140,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
             if (
               value === '' ||
               m === undefined ||
-              m[1] !== value.length ||
+              widen(L, value, 0, m[1])[1] !== value.length ||
               m[0].kind === DECOY ||
               m[0].kind === INTRO ||
               m[0].kind === BLOOD
@@ -1149,8 +1195,15 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
           i = end
           continue
         }
-        if (/^[ \t]*[:：=]/.test(text.slice(end, end + 4)) && isKey(L, text.slice(i, end))) {
-          i = end
+        // The label may start with a word the term takes in ("เคย|ถูกจับกุม:"),
+        // end with words it takes in ("ถูกดำเนินคดี|อาญา:"), and have words
+        // before it ("สถานะ|ผู้ต้องขัง:"): the whole field name is read.
+        const [labelFrom, labelTo] = widen(L, text, i, end)
+        if (
+          /^[ \t]*[:：=]/.test(text.slice(labelTo, labelTo + 4)) &&
+          isKey(L, fieldName(text, labelFrom, labelTo))
+        ) {
+          i = labelTo
           continue
         }
         if (term.kind === INTRO) {
@@ -1210,9 +1263,10 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         raws.push({
           start,
           end: to,
-          kind: carries && term.kind === CARRIER ? MAJOR : term.kind,
+          kind: term.kind === CARRIER || term.kind === RESULT ? MAJOR : term.kind,
           anchor: i,
           forced: carries,
+          ...(term.kind === RESULT ? { result: true } : {}),
           e: fresh(),
           ...(term.name === undefined ? {} : { name: term.name }),
         })
@@ -1220,28 +1274,47 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       }
 
       // "นับถือศาสนาอะไรคะ" — "ไม่มีค่ะ": none is the answer, and the data.
-      if (asked && raws.length === 0 && L.nothing.size > 0) {
-        const ending = longestBack(L.cuesBack, text, text.trimEnd().length, 0)
+      if (asked && raws.every((r) => r.end <= answerAt) && L.nothing.size > 0) {
+        const ending = longestBack(L.cuesBack, text, text.trimEnd().length, answerAt)
         const to =
           ending !== undefined && (ending[0] & END) !== 0 ? ending[1] : text.trimEnd().length
-        const from = text.length - text.trimStart().length
-        // The whole answer, or its first word: "ไทย พุทธค่ะ" to two questions.
+        const from = text.length - text.slice(answerAt).trimStart().length
+        // The whole answer, or its first word: "ไทย พุทธค่ะ" to two questions,
+        // "เคยครับ ตอนปี 2560" to a record. The word's own polite ending is not part of it.
         const whole = text.slice(from, to).trim()
-        const first = /^\S+(?=\s)/.exec(whole)?.[0]
-        const said = L.nothing.has(whole.toLowerCase())
-          ? whole
-          : first !== undefined && L.nothing.has(first.toLowerCase())
-            ? first
-            : undefined
-        if (said !== undefined)
+        let first = /^\S+(?=\s)/.exec(whole)?.[0]?.replace(/[,;.!:：]+$/, '')
+        const tail =
+          first === undefined ? undefined : longestBack(L.cuesBack, first, first.length, 1)
+        if (first !== undefined && tail !== undefined && (tail[0] & END) !== 0)
+          first = first.slice(0, tail[1])
+        // "☑ ใช่  ☐ ไม่ใช่": the ticked option is the answer.
+        const option = TICKED_OPTION.exec(whole)
+        const chosen = option?.[1]
+        const said =
+          chosen !== undefined && L.nothing.has(chosen.toLowerCase())
+            ? chosen
+            : L.nothing.has(whole.toLowerCase())
+              ? whole
+              : first !== undefined && L.nothing.has(first.toLowerCase())
+                ? first
+                : undefined
+        const saidAt =
+          said !== undefined && said === chosen && option !== null
+            ? from + option.index + option[0].length - said.length
+            : from
+        // "ไม่เคยค่ะ" to "เคยต้องโทษไหมคะ" is the answer "no": read, but denied.
+        if (said !== undefined) {
+          const e = fresh()
+          if (L.none.has(said.toLowerCase())) e.neg = true
           raws.push({
-            start: from,
-            end: from + said.length,
+            start: saidAt,
+            end: saidAt + said.length,
             kind: MAJOR,
-            anchor: from,
+            anchor: saidAt,
             forced: true,
-            e: fresh(),
+            e,
           })
+        }
       }
 
       // The answer to "what blood group?" may be the group alone.
@@ -1288,6 +1361,8 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         if (!r.e.who && (r.forced || r.e.state) && opensWithSomeone(L.cues, text, r.anchor))
           r.e.who = true
         readAhead(L.cues, text, r.end, r.e)
+        // "☑ เคยต้องโทษ": a ticked box says it of whoever filled the form in.
+        if (TICKED.test(text.slice(Math.max(0, r.start - 12), r.start))) r.e.who = r.e.state = true
         // "ถ้าวันหนึ่งหมอวินิจฉัยว่าเป็นโรคหัวใจ…": "if" opening the sentence
         // holds for all of it.
         // Until a new clause opens: "ถ้าเป็นมะเร็งก็รักษาได้ ผมเป็นเบาหวานครับ".
@@ -1420,8 +1495,13 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
       const scored: [Raw, ReturnType<typeof score>][] = []
       for (const r of raws) {
         if (inKeyed(r.start)) continue
+        // "☐ เคยถูกจับกุม": an option left empty is not what the form says.
+        if (UNTICKED.test(text.slice(Math.max(0, r.start - 12), r.start))) continue
         // "เบาหวานชนิดที่ 2 กับ 1 ต่างกันยังไงคะ" asks back; it answers nothing.
-        scored.push([r, score(L, text, r, asked && !asksAfter(L, text, r.end))])
+        scored.push([
+          r,
+          score(L, text, r, asked && r.start >= answerAt && !asksAfter(L, text, r.end)),
+        ])
       }
       for (const [r, c] of scored) {
         // "คุณแม่พิการเดินไม่ได้": a condition already named in the clause is
@@ -1580,6 +1660,9 @@ function widen(L: Compiled, text: string, start: number, end: number): [number, 
     // "เบาหวานชนิดที่ 1", "มะเร็งปอดระยะ 4".
     const n = L.countedAfter?.exec(text.slice(end, end + 24))
     if (n) end += n[0].length
+    // "จำคุก 2 ปี 6 เดือน": how long belongs to the sentence.
+    const d = L.span?.exec(text.slice(end, end + 40))
+    if (d) end += d[0].length
   }
   // "เป็นโรคลมชัก": the word โรค is hidden with the name it opens.
   if (text.startsWith('โรค', start - 3) && !text.startsWith('โรค', start)) start -= 3
@@ -1600,6 +1683,14 @@ const JOINED = /(?:และ|กับ|แล้วก็|รวมถึง|,)\
 /** A relative, who is always a particular person. */
 const KIN =
   /^(?:คุณ)?(?:พ่อ|แม่|ลูก|ลูกสาว|ลูกชาย|สามี|ภรรยา|แฟน|พี่|พี่สาว|พี่ชาย|น้อง|น้องสาว|น้องชาย|ปู่|ย่า|ตา|ยาย|หลาน|บิดา|มารดา)$/
+
+/** The field name a label ends: from the last break on its line, or 40 characters back. */
+function fieldName(text: string, from: number, to: number): string {
+  const line = text.slice(Math.max(0, from - 40), to)
+  return line.slice(
+    Math.max(line.lastIndexOf('\n'), line.lastIndexOf(','), line.lastIndexOf('|')) + 1,
+  )
+}
 
 /** `word` names one of the list's fields: "ความพิการ" before its colon. */
 function isKey(L: Compiled, word: string): boolean {
@@ -1764,6 +1855,24 @@ function joinBroken(L: Compiled, text: string): string {
   return out
 }
 
+/**
+ * A box on a form: ticked is the answer, left empty is an option not taken
+ * (benchmark, 18 Dec). A denial may sit between the box and the term: "☑ ไม่เคย…".
+ */
+const TICK = String.raw`(?:[☑☒✅✔✓]|\[\s*[xX✓✔]\s*\]|\(\s*[xX✓✔]\s*\))`
+const EMPTY_BOX = String.raw`(?:[☐□⬜]|\[\s*\]|\(\s*\))`
+const DENIAL_BEFORE = String.raw`\s*(?:ไม่เคย|ไม่ได้|ไม่|never|not|no)?\s*$`
+const TICKED = new RegExp(TICK + DENIAL_BEFORE, 'i')
+const UNTICKED = new RegExp(EMPTY_BOX + DENIAL_BEFORE, 'i')
+const BOX_LEAD = new RegExp(`^(?:(${TICK})|${EMPTY_BOX})\\s*`, 'i')
+const OTHER_BOX = new RegExp(`${TICK}|${EMPTY_BOX}`, 'i')
+/** The first ticked option's word in a line of options. */
+const TICKED_OPTION = new RegExp(`${TICK}\\s*([^\\s☐□☑☒✅✔✓\\[(]+)`, 'i')
+
+/** A question, then its answer in the same text: "…? No", "…หรือไม่: เคย". */
+const INLINE_QA =
+  /^([^\n?？:：]{6,120}(?:[?？]|(?:หรือไม่|หรือเปล่า|ไหม|มั้ย)(?=[ \t:：])))[ \t]*[:：]?[ \t]*([^\n]{1,40})$/
+
 const IF_OPENS = /^\s*(?:ถ้า|หาก|สมมติ|สมมุติ|เผื่อ|if\b|in case\b|suppose\b|assume\b)/i
 
 /**
@@ -1867,7 +1976,7 @@ function readIntro(L: Compiled, text: string, at: number, end: number, raws: Raw
         start,
         end: to,
         // "มีเชื้อสายอินเดีย": a carrier read inside an intro names it, as anywhere.
-        kind: m[0].kind === CARRIER ? MAJOR : m[0].kind,
+        kind: m[0].kind === CARRIER || m[0].kind === RESULT ? MAJOR : m[0].kind,
         anchor: end,
         forced: true,
         e: fresh(),
@@ -1910,6 +2019,7 @@ function score(
   const e = r.e
   if (e.animal) return undefined
   if (r.kind === ABBR && !e.state) return undefined
+  if (r.result === true && !e.report) return undefined
   if (e.generic) e.who = false
   const major = r.kind === MAJOR || r.kind === ABBR || r.kind === -1
   // "แม่มะเร็ง": a person pressed against a named condition says they have it.
@@ -1970,5 +2080,6 @@ function aboutNews(L: Compiled, text: string, r: Raw): boolean {
   let to = r.end
   while (to < text.length && to - r.end < 60 && !isHardStop(text, to)) to++
   const sentence = text.slice(from, to)
-  return L.news.test(sentence) || /\d\s*ราย(?![ก-๎])/.test(sentence)
+  // Folded: "Feels like I'm in jail" opens with a capital (benchmark, 18 Dec).
+  return L.news.test(sentence.toLowerCase()) || /\d\s*ราย(?![ก-๎])/.test(sentence)
 }

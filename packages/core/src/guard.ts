@@ -11,6 +11,7 @@ import {
 import { allowlistDigestForm, compileAllowlist } from './allowlist.js'
 import type { Hmac } from './crypto/hmac.js'
 import { sha256 } from './crypto/sha256.js'
+import { CRIMINAL_RECORD_LEXICON } from './data/criminal-record.js'
 import { DISABILITY_LEXICON } from './data/disability.js'
 import { ETHNICITY_LEXICON } from './data/ethnicity.js'
 import { HEALTH_LEXICON } from './data/health.js'
@@ -67,6 +68,7 @@ const PLACEHOLDER_TH: Readonly<Record<EntityType, string>> = {
   RELIGION: '[ศาสนา]',
   ETHNICITY: '[เชื้อชาติ]',
   DISABILITY: '[ความพิการ]',
+  CRIMINAL_RECORD: '[ประวัติอาชญากรรม]',
 }
 
 const PLACEHOLDER_EN: Readonly<Record<EntityType, string>> = {
@@ -86,6 +88,7 @@ const PLACEHOLDER_EN: Readonly<Record<EntityType, string>> = {
   RELIGION: '[religion]',
   ETHNICITY: '[ethnicity]',
   DISABILITY: '[disability]',
+  CRIMINAL_RECORD: '[criminal-record]',
 }
 
 /** For a token the guard cannot vouch for: not issued here, or not to this session. */
@@ -290,7 +293,13 @@ export function createGuard(options: GuardOptions): Guard {
   const dictionaries =
     options.dictionaries ??
     (options.detectors === undefined
-      ? [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON, DISABILITY_LEXICON]
+      ? [
+          HEALTH_LEXICON,
+          RELIGION_LEXICON,
+          ETHNICITY_LEXICON,
+          DISABILITY_LEXICON,
+          CRIMINAL_RECORD_LEXICON,
+        ]
       : [])
   const engine = createEngine([
     ...(options.detectors ?? BUILTIN_DETECTORS),
