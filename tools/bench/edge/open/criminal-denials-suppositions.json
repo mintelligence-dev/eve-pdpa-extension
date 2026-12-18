@@ -1,0 +1,179 @@
+{
+  "cases": [
+    {
+      "id": "cro-dn-01-never-jailed",
+      "text": "ผมไม่เคย[[!CRIMINAL_RECORD:ติดคุก]]นะครับ"
+    },
+    {
+      "id": "cro-dn-02-no-criminal-record",
+      "text": "ไม่มี[[!CRIMINAL_RECORD:ประวัติอาชญากรรม]]ค่ะ"
+    },
+    {
+      "id": "cro-dn-03-never-arrested",
+      "text": "ผมไม่เคย[[!CRIMINAL_RECORD:โดนจับ]]ครับ"
+    },
+    {
+      "id": "cro-dn-04-child-never-served",
+      "text": "ลูกไม่เคย[[!CRIMINAL_RECORD:ต้องโทษ]]ค่ะ"
+    },
+    {
+      "id": "cro-dn-05-not-yet-sentenced",
+      "text": "ยังไม่เคย[[!CRIMINAL_RECORD:ถูกศาลพิพากษาจำคุก]]ค่ะ"
+    },
+    {
+      "id": "cro-dn-06-not-jailed-misunderstanding",
+      "text": "ไม่ได้[[!CRIMINAL_RECORD:ติดคุก]]นะคะ อย่าเข้าใจผิด"
+    },
+    {
+      "id": "cro-dn-07-not-a-suspect",
+      "text": "ผมไม่ใช่[[!CRIMINAL_RECORD:ผู้ต้องหา]]ครับ"
+    },
+    {
+      "id": "cro-dn-08-no-criminal-case",
+      "text": "ประวัติสะอาดครับ ไม่เคย[[!CRIMINAL_RECORD:มีคดีอาญา]]"
+    },
+    {
+      "id": "cro-dn-09-no-warrant",
+      "text": "ไม่มี[[!CRIMINAL_RECORD:หมายจับ]]ค่ะ"
+    },
+    {
+      "id": "cro-dn-10-never-charged",
+      "text": "ผมไม่เคย[[!CRIMINAL_RECORD:ถูกแจ้งข้อหา]]ใดๆ ครับ"
+    },
+    {
+      "id": "cro-dn-11-never-dui-arrest",
+      "text": "ไม่เคย[[!CRIMINAL_RECORD:เมาแล้วขับโดนจับ]]เลยครับ"
+    },
+    {
+      "id": "cro-dn-12-double-negation-served",
+      "text": "จะบอกว่าผมไม่เคย[[CRIMINAL_RECORD:ติดคุก]]ก็ไม่ได้ครับ เคยเข้าไปปีนึง",
+      "note": "double negation: not-never means did; span guess"
+    },
+    {
+      "id": "cro-dn-13-double-negation-arrest",
+      "text": "ไม่ใช่ว่าผมไม่เคย[[CRIMINAL_RECORD:โดนจับ]]หรอกนะคะ เคยค่ะ ตอนอายุ 20",
+      "note": "double negation, affirmed"
+    },
+    {
+      "id": "cro-dn-14-double-negation-english",
+      "text": "It's not that I've never [[CRIMINAL_RECORD:been in prison]] — I have, for two years.",
+      "note": "double negation, affirmed"
+    },
+    {
+      "id": "cro-dn-15-never-english",
+      "text": "I have never [[!CRIMINAL_RECORD:been arrested]].",
+      "note": "span guess"
+    },
+    {
+      "id": "cro-dn-16-no-record-english",
+      "text": "I have no [[!CRIMINAL_RECORD:criminal record]], if that matters."
+    },
+    {
+      "id": "cro-dn-17-brother-denied-other-affirmed",
+      "text": "ผมไม่เคย[[!CRIMINAL_RECORD:ติดคุก]] แต่น้องชาย[[CRIMINAL_RECORD:ติดคุกอยู่]]ครับ",
+      "note": "denial then affirmation about someone else"
+    },
+    {
+      "id": "cro-dn-18-wife-denied-husband-affirmed",
+      "text": "ภรรยาไม่เคย[[!CRIMINAL_RECORD:ถูกจับ]] แต่ผม[[CRIMINAL_RECORD:เคยโดนจับข้อหาเมาแล้วขับ]]ค่ะ"
+    },
+    {
+      "id": "cro-dn-19-if-ever-jailed",
+      "text": "ถ้า[[?CRIMINAL_RECORD:เคยติดคุก]] จะสมัครงานที่นี่ได้ไหมคะ"
+    },
+    {
+      "id": "cro-dn-20-suppose-arrested-drugs",
+      "text": "สมมติว่า[[?CRIMINAL_RECORD:ถูกจับข้อหายาเสพติด]] ประกันยังคุ้มครองไหมครับ"
+    },
+    {
+      "id": "cro-dn-21-if-child-suspended",
+      "text": "ถ้าลูก[[?CRIMINAL_RECORD:ต้องโทษรอลงอาญา]] ยังเรียนต่อได้ไหมคะ"
+    },
+    {
+      "id": "cro-dn-22-if-i-were-charged",
+      "text": "หากผม[[?CRIMINAL_RECORD:ถูกแจ้งข้อหา]] ต้องแจ้งบริษัทภายในกี่วันครับ"
+    },
+    {
+      "id": "cro-dn-23-just-in-case-warrant",
+      "text": "เผื่อ[[?CRIMINAL_RECORD:มีหมายจับ]] ต้องไปตรวจที่ไหนคะ"
+    },
+    {
+      "id": "cro-dn-24-in-case-jailed-documents",
+      "text": "กรณี[[?CRIMINAL_RECORD:เคยจำคุก]] ต้องแนบเอกสารอะไรบ้างครับ"
+    },
+    {
+      "id": "cro-dn-25-if-ever-jailed-visa",
+      "text": "ถ้า[[?CRIMINAL_RECORD:เคยติดคุกมาก่อน]] ขอวีซ่าได้ไหมคะ"
+    },
+    {
+      "id": "cro-dn-26-if-dui-arrest",
+      "text": "ถ้าโดน[[?CRIMINAL_RECORD:จับเพราะเมาแล้วขับ]] ต้องทำยังไงคะ"
+    },
+    {
+      "id": "cro-dn-27-english-if-arrested",
+      "text": "If I had been [[?CRIMINAL_RECORD:arrested]] could I still apply?"
+    },
+    {
+      "id": "cro-dn-28-english-what-if-convicted",
+      "text": "What if my husband gets [[?CRIMINAL_RECORD:convicted]], does the loan still stand?"
+    },
+    {
+      "id": "cro-dn-29-english-suppose-parole",
+      "text": "Suppose someone is [[?CRIMINAL_RECORD:on parole]] — can they rent here?"
+    },
+    {
+      "id": "cro-dn-30-if-has-record-generic",
+      "text": "ถ้ามี[[?CRIMINAL_RECORD:ประวัติอาชญากรรม]] ต้องบอกก่อนไหมคะ"
+    },
+    {
+      "id": "cro-dn-31-question-ever-jailed-outbound",
+      "text": "คุณเคยติดคุกหรือเปล่าคะ",
+      "boundary": "outbound",
+      "note": "a question asks; it states nothing about anyone"
+    },
+    {
+      "id": "cro-dn-32-question-ever-arrested-outbound",
+      "text": "ขอทราบว่าเคยถูกจับกุมหรือไม่คะ",
+      "boundary": "outbound",
+      "note": "a question only"
+    },
+    {
+      "id": "cro-dn-33-question-inbound-what-counts",
+      "text": "ถ้า[[?CRIMINAL_RECORD:เคยโดนจับ]]แล้วไม่ได้[[!CRIMINAL_RECORD:ติดคุก]] ต้องแจ้งไหมคะ",
+      "note": "mixed: supposes arrest, denies jail"
+    },
+    {
+      "id": "cro-dn-34-outbound-record-says-none",
+      "text": "ทางเราบันทึกว่าคุณไม่เคย[[!CRIMINAL_RECORD:ต้องโทษ]]แล้วนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-dn-35-outbound-condition-supposed",
+      "text": "หาก[[?CRIMINAL_RECORD:เคยต้องโทษจำคุก]] กรุณาแนบคำพิพากษาด้วยนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-dn-36-negated-verb-unrelated",
+      "text": "ไม่ได้จับผิดนะคะ แค่ตรวจที่อยู่ให้ถูกต้องค่ะ",
+      "note": "จับผิด idiom"
+    },
+    {
+      "id": "cro-dn-37-not-yet-charged-police-said",
+      "text": "ตำรวจบอกว่ายัง[[!CRIMINAL_RECORD:ไม่ตั้งข้อหา]]ผมครับ แค่เรียกไปให้ปากคำ",
+      "note": "denied charge; span guess"
+    },
+    {
+      "id": "cro-dn-38-case-dismissed-claim",
+      "text": "คดีผมศาลยกฟ้องแล้วค่ะ ไม่มี[[!CRIMINAL_RECORD:ประวัติต้องโทษ]]",
+      "note": "span guess"
+    },
+    {
+      "id": "cro-dn-39-supposed-child-mistake",
+      "text": "สมมติลูก[[?CRIMINAL_RECORD:โดนจับ]]ตอนอายุไม่ถึง 18 จะกระทบสมัครเรียนไหมครับ"
+    },
+    {
+      "id": "cro-dn-40-supposed-then-denied-now",
+      "text": "ถ้า[[?CRIMINAL_RECORD:เคยต้องโทษ]]ก็คงสมัครไม่ได้ แต่ผมไม่เคย[[!CRIMINAL_RECORD:ต้องโทษ]]ครับ"
+    }
+  ]
+}

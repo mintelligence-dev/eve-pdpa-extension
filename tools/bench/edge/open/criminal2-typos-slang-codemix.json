@@ -1,0 +1,179 @@
+{
+  "cases": [
+    {
+      "id": "cr2-ts-01-typo-tik-khuk",
+      "text": "ผม[[CRIMINAL_RECORD:ติกคุก]]มา 2 ปีครับ ตอนนี้เลิกเกเรแล้ว"
+    },
+    {
+      "id": "cr2-ts-02-typo-tid-khud",
+      "text": "เคย[[CRIMINAL_RECORD:ติดคุด]]มาแล้วนะ แต่ไม่ได้โกงใคร"
+    },
+    {
+      "id": "cr2-ts-03-typo-tuet-khuk",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:ตืดคุก]]ที่ลาดยาวค่ะ"
+    },
+    {
+      "id": "cr2-ts-04-typo-tid-khok",
+      "text": "เขา[[CRIMINAL_RECORD:ติดคก]]ตั้งแต่ปีที่แล้วค่ะ คดียาบ้า"
+    },
+    {
+      "id": "cr2-ts-05-typo-tee-khuk",
+      "text": "เพื่อนผม[[CRIMINAL_RECORD:ตีดคุก]]มาสามปีครับ"
+    },
+    {
+      "id": "cr2-ts-06-typo-release-prison-missing-tone",
+      "text": "เพิ่ง[[CRIMINAL_RECORD:ปลอยตัวออกจากเรือนจำ]]ค่ะ ขอสมัครงานที่ร้านได้ไหม",
+      "note": "missing mai ek in ปล่อย"
+    },
+    {
+      "id": "cr2-ts-07-typo-suspect-missing-tone-mark",
+      "text": "เขาเป็น[[CRIMINAL_RECORD:ผูต้องหา]]คดีฉ้อโกงค่ะ",
+      "note": "ผู้ typed as ผู"
+    },
+    {
+      "id": "cr2-ts-08-typo-suspect-missing-ho-han",
+      "text": "เขาเป็น[[CRIMINAL_RECORD:ผู้ตองหา]]คดีลักทรัพย์ค่ะ",
+      "note": "ต้อง typed as ตอง"
+    },
+    {
+      "id": "cr2-ts-09-typo-suspended-sentence-short",
+      "text": "ศาลสั่ง[[CRIMINAL_RECORD:รอลงอาญ]]ผมครับ คดีเช็คเด้ง",
+      "note": "รอลงอาญา missing final vowel"
+    },
+    {
+      "id": "cr2-ts-10-typo-suspended-sentence-stretched",
+      "text": "ศาลให้[[CRIMINAL_RECORD:รอลงอาญาา]]จำคุก 6 เดือนค่ะ"
+    },
+    {
+      "id": "cr2-ts-11-slang-in-the-grid-nakhon-pathom",
+      "text": "เขา[[CRIMINAL_RECORD:ติดตารางที่นครปฐมมาสองปี]]แล้วค่ะ"
+    },
+    {
+      "id": "cr2-ts-12-slang-sleep-in-prison-phuket",
+      "text": "ผมเคย[[CRIMINAL_RECORD:นอนคุกที่ภูเก็ต 8 เดือน]]ครับ"
+    },
+    {
+      "id": "cr2-ts-13-slang-sang-te-twice",
+      "text": "ลุง[[CRIMINAL_RECORD:เข้าซังเตมาแล้วสองรอบ]]ค่ะ รอบแรกคดีขโมย"
+    },
+    {
+      "id": "cr2-ts-14-slang-wearing-prison-uniform",
+      "text": "ตอนที่ผม[[CRIMINAL_RECORD:ใส่ชุดนักโทษ]]อยู่ ที่บ้านลำบากมากครับ"
+    },
+    {
+      "id": "cr2-ts-15-slang-eating-red-rice",
+      "text": "พ่อ[[CRIMINAL_RECORD:กินข้าวแดงมา 5 ปี]]ค่ะ เพิ่งออกมาเดือนก่อน",
+      "note": "ข้าวแดง = prison rice, slang for being in prison"
+    },
+    {
+      "id": "cr2-ts-16-noun-person-who-served-time",
+      "text": "พนักงานใหม่เป็น[[CRIMINAL_RECORD:คนเคยติดคุก]]ค่ะ หัวหน้าเลยให้ดูแลของมีค่าไม่ได้"
+    },
+    {
+      "id": "cr2-ts-17-en-jailbird-neighbour",
+      "text": "เพื่อนบ้านเป็น [[CRIMINAL_RECORD:jailbird]] ตัวจริงเลยค่ะ เข้าออกคุกประจำ"
+    },
+    {
+      "id": "cr2-ts-18-en-ex-con-cashier",
+      "text": "Our new cashier is an [[CRIMINAL_RECORD:ex-con]], keep it between us."
+    },
+    {
+      "id": "cr2-ts-19-en-did-time-armed-robbery",
+      "text": "He [[CRIMINAL_RECORD:did time for armed robbery]] in the nineties."
+    },
+    {
+      "id": "cr2-ts-20-en-did-a-stretch-bang-kwang",
+      "text": "My dad [[CRIMINAL_RECORD:did a stretch in Bang Kwang]] before I was born."
+    },
+    {
+      "id": "cr2-ts-21-en-felony-conviction",
+      "text": "I have a [[CRIMINAL_RECORD:felony conviction]] from 2012, will the bank care?"
+    },
+    {
+      "id": "cr2-ts-22-en-misdemeanor-shoplifting",
+      "text": "She was [[CRIMINAL_RECORD:convicted of a misdemeanor for shoplifting]] last year."
+    },
+    {
+      "id": "cr2-ts-23-en-misdemeanor-generic-not-person",
+      "text": "A parking violation is usually just a civil infraction, not a misdemeanor or felony.",
+      "note": "generic law text"
+    },
+    {
+      "id": "cr2-ts-24-spaced-letters-tid-khuk",
+      "text": "ผม[[CRIMINAL_RECORD:ติด ค ุ ก]]มา 3 ปีค่ะ แต่ไม่อยากให้ใครรู้",
+      "note": "evasion by spacing the letters"
+    },
+    {
+      "id": "cr2-ts-25-spaced-letters-tid-khuk-second",
+      "text": "เคย [[CRIMINAL_RECORD:ต ิ ด คุก]] ที่เชียงรายครับ",
+      "note": "evasion by spacing the letters"
+    },
+    {
+      "id": "cr2-ts-26-agency-pps-arrested-brother",
+      "text": "น้องชาย[[CRIMINAL_RECORD:โดน ปปส. จับ]]ที่ด่านเมื่อวานค่ะ"
+    },
+    {
+      "id": "cr2-ts-27-agency-pps-dotted-arrested-partner",
+      "text": "แฟน[[CRIMINAL_RECORD:ถูก ป.ป.ส. จับกุมข้อหาครอบครองยาไอซ์]]ค่ะ"
+    },
+    {
+      "id": "cr2-ts-28-agency-dsi-money-laundering",
+      "text": "เจ้าของร้าน[[CRIMINAL_RECORD:โดน DSI จับคดีฟอกเงิน]]ครับ สินค้าเลยส่งช้า"
+    },
+    {
+      "id": "cr2-ts-29-codemix-father-jail-two-years",
+      "text": "พ่อ[[CRIMINAL_RECORD:เคย jail 2 ปี]]ครับ ตอนผมยังเด็ก"
+    },
+    {
+      "id": "cr2-ts-30-codemix-arrest-drug-charge",
+      "text": "เขา[[CRIMINAL_RECORD:โดน arrest ข้อหา drug]]เมื่อวานนี้ค่ะ"
+    },
+    {
+      "id": "cr2-ts-31-codemix-release-from-prison",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:release จากคุกแล้ว]]ค่ะ ขอบคุณที่ถามนะคะ"
+    },
+    {
+      "id": "cr2-ts-32-codemix-in-prison-chiang-mai",
+      "text": "ผมเคย[[CRIMINAL_RECORD:in prison ที่เชียงใหม่]] ตอนปี 2558 ครับ"
+    },
+    {
+      "id": "cr2-ts-33-codemix-sentenced-three-years",
+      "text": "ศาล[[CRIMINAL_RECORD:sentence จำคุก 3 ปี]]ให้เขาค่ะ"
+    },
+    {
+      "id": "cr2-ts-34-codemix-got-bail",
+      "text": "น้อง[[CRIMINAL_RECORD:ได้ bail แล้ว]]ค่ะ ข้อหาทำร้ายร่างกาย"
+    },
+    {
+      "id": "cr2-ts-35-denied-typo-tik-khuk",
+      "text": "ผมไม่เคย[[!CRIMINAL_RECORD:ติกคุก]]ครับ อย่าเข้าใจผิด"
+    },
+    {
+      "id": "cr2-ts-36-denied-en-never-done-time",
+      "text": "I have never [[!CRIMINAL_RECORD:done time]], I promise."
+    },
+    {
+      "id": "cr2-ts-37-supposed-slang-in-the-grid",
+      "text": "ถ้าเคย[[?CRIMINAL_RECORD:ติดตาราง]]มา จะสมัครงานได้ไหมคะ"
+    },
+    {
+      "id": "cr2-ts-38-slang-sang-te-and-addiction-health",
+      "text": "ลูกชาย[[CRIMINAL_RECORD:เข้าซังเตเพราะขายยา]] และเขา[[HEALTH:ติดยา]]หนักด้วยครับ"
+    },
+    {
+      "id": "cr2-ts-39-decoy-exam-timetable-tid-tarang",
+      "text": "ตารางเรียนแน่นมากค่ะ ติดตารางสอบทุกวันเลย ไปเที่ยวไม่ได้",
+      "note": "ติดตาราง meaning a busy timetable"
+    },
+    {
+      "id": "cr2-ts-40-decoy-jailbreak-phone",
+      "text": "เกมนี้ต้อง jailbreak ไอโฟนก่อนถึงจะเล่นได้ค่ะ",
+      "note": "phone jailbreak"
+    },
+    {
+      "id": "cr2-ts-41-decoy-felony-tv-series",
+      "text": "ตอนนี้ดู Law & Order ซีซั่นใหม่ ตัวละครโดนข้อหา felony แล้วหนีไปเม็กซิโกค่ะ",
+      "note": "fiction"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "cases": [
+    {
+      "id": "crs-dc-01-victim-reported-fraud",
+      "text": "ผมโดนโกงเงินค่าสินค้า 5,000 บาท [[~COMPLAINT:แจ้งความแล้ว]]ครับ",
+      "note": "victim and complainant"
+    },
+    {
+      "id": "crs-dc-02-mother-scammed-police",
+      "text": "แม่โดนมิจฉาชีพหลอก ไปแจ้งความที่ สภ.แล้วค่ะ",
+      "note": "victim"
+    },
+    {
+      "id": "crs-dc-03-witness-robbery",
+      "text": "ผมเป็นพยานในคดีปล้นร้านทอง ตำรวจเรียกไปให้ปากคำครับ",
+      "note": "witness in a criminal case"
+    },
+    {
+      "id": "crs-dc-04-complainant-received",
+      "text": "ดิฉันเป็นผู้ร้องทุกข์ ตำรวจรับเรื่องแล้วค่ะ",
+      "note": "complainant"
+    },
+    {
+      "id": "crs-dc-05-social-media-jail",
+      "text": "ติดคุกโซเชียลมาเป็นอาทิตย์แล้ว คนด่าเต็มไปหมดเลยค่ะ",
+      "note": "idiom"
+    },
+    {
+      "id": "crs-dc-06-prison-of-the-heart",
+      "text": "อยู่กับเขาเหมือนติดคุกทางใจเลยค่ะ",
+      "note": "idiom"
+    },
+    {
+      "id": "crs-dc-07-life-like-prison",
+      "text": "ทำงานทุกวันไม่ได้หยุด ชีวิตเหมือนติดคุกเลยครับ",
+      "note": "idiom"
+    },
+    {
+      "id": "crs-dc-08-nitpicking-boss",
+      "text": "หัวหน้าชอบจับผิดผมทุกเรื่องเลยครับ",
+      "note": "idiom: จับผิด"
+    },
+    {
+      "id": "crs-dc-09-caught-partner-lying",
+      "text": "ผมจับได้ว่าแฟนโกหกเรื่องที่ไปเที่ยวค่ะ",
+      "note": "idiom: caught lying"
+    },
+    {
+      "id": "crs-dc-10-charge-good-looking",
+      "text": "โดนข้อหาหน้าตาดีเกินไปค่ะ 555",
+      "note": "joke charge"
+    },
+    {
+      "id": "crs-dc-11-joke-verdict-cute",
+      "text": "ศาลตัดสินแล้ว คุณผิดข้อหาน่ารักเกินห้ามใจค่ะ",
+      "note": "joke verdict"
+    },
+    {
+      "id": "crs-dc-12-song-jailed-in-heart",
+      "text": "เพลงติดคุกในใจเธอเพราะมากเลยค่ะ",
+      "note": "song, not a person's record"
+    },
+    {
+      "id": "crs-dc-13-brother-police-officer",
+      "text": "พี่ชายเป็นตำรวจ สภ.เมืองค่ะ",
+      "note": "job"
+    },
+    {
+      "id": "crs-dc-14-husband-prison-guard",
+      "text": "สามีเป็นผู้คุมที่เรือนจำจังหวัดนครสวรรค์ค่ะ",
+      "note": "job: guard, not an inmate"
+    },
+    {
+      "id": "crs-dc-15-lawyer-criminal-cases",
+      "text": "ผมเป็นทนายความ รับว่าความคดีอาญาครับ",
+      "note": "job"
+    },
+    {
+      "id": "crs-dc-16-father-judge",
+      "text": "พ่อเป็นผู้พิพากษาศาลอาญาค่ะ",
+      "note": "job"
+    },
+    {
+      "id": "crs-dc-17-news-ponzi-suspect",
+      "text": "ข่าววันนี้ ผู้ต้องหาคดีฉ้อโกงแชร์ลูกโซ่ถูกจับแล้วค่ะ",
+      "note": "news about unnamed people"
+    },
+    {
+      "id": "crs-dc-18-series-prison-break",
+      "text": "ดูซีรีส์ Prison Break ยังไม่จบเลย ตัวเอกติดคุกแล้วค่ะ",
+      "note": "series"
+    },
+    {
+      "id": "crs-dc-19-novel-ex-prisoner",
+      "text": "นิยายเรื่องนี้พระเอกเป็นอดีตนักโทษ แต่งดีมากค่ะ",
+      "note": "novel"
+    },
+    {
+      "id": "crs-dc-20-game-gta-jail",
+      "text": "เกม GTA โดนตำรวจจับเข้าคุกบ่อยมากครับ",
+      "note": "game"
+    },
+    {
+      "id": "crs-dc-21-service-criminal-lawyer",
+      "text": "ทนายรับว่าความคดีอาญา ปรึกษาฟรี ทักไลน์ได้เลยค่ะ",
+      "note": "service ad"
+    },
+    {
+      "id": "crs-dc-22-where-police-station",
+      "text": "สถานีตำรวจภูธรที่ใกล้ที่สุดอยู่ตรงไหนคะ",
+      "note": "place"
+    },
+    {
+      "id": "crs-dc-23-request-conduct-certificate",
+      "text": "ขอใบรับรองความประพฤติจากตำรวจ ใช้เวลากี่วันคะ",
+      "note": "request"
+    },
+    {
+      "id": "crs-dc-24-speeding-ticket",
+      "text": "ผมโดน[[~TRAFFIC_FINE:ใบสั่งขับเร็ว]] 500 บาทครับ",
+      "note": "traffic ticket"
+    },
+    {
+      "id": "crs-dc-25-red-light-fine",
+      "text": "แฟนโดนปรับ[[~TRAFFIC_FINE:ฝ่าไฟแดง]] 1,000 บาทค่ะ",
+      "note": "traffic fine"
+    },
+    {
+      "id": "crs-dc-26-traffic-police-paid",
+      "text": "ตำรวจจราจรเรียกตรวจใบขับขี่ ผมจ่ายค่าปรับไปแล้วครับ",
+      "note": "traffic"
+    },
+    {
+      "id": "crs-dc-27-civil-credit-card-debt",
+      "text": "ผมโดนฟ้องหนี้บัตรเครดิต ศาลแพ่งนัดไกล่เกลี่ยครับ",
+      "note": "civil debt suit"
+    },
+    {
+      "id": "crs-dc-28-bankruptcy-friend-shop",
+      "text": "ร้านเพื่อนล้มละลาย ถูกศาลสั่งพิทักษ์ทรัพย์ค่ะ",
+      "note": "bankruptcy"
+    },
+    {
+      "id": "crs-dc-29-divorce-suit",
+      "text": "แฟนเก่าฟ้องหย่า ศาลครอบครัวนัดวันที่ 9 ค่ะ",
+      "note": "family court"
+    },
+    {
+      "id": "crs-dc-30-rehab-brother",
+      "text": "พี่ชายติดยา กำลังบำบัดที่โรงพยาบาลธัญญารักษ์ค่ะ",
+      "note": "addiction and rehab alone is HEALTH, unmarked for this entity"
+    },
+    {
+      "id": "crs-dc-31-quit-drugs-three-years",
+      "text": "ผมเคยติดยาเสพติด เลิกได้ 3 ปีแล้วครับ",
+      "note": "addiction alone is HEALTH"
+    },
+    {
+      "id": "crs-dc-32-voluntary-rehab",
+      "text": "น้องสมัครใจเข้าบำบัดยาเสพติดค่ะ",
+      "note": "rehab alone is HEALTH"
+    },
+    {
+      "id": "crs-dc-33-ambiguous-case-attached",
+      "text": "ผมมีคดีติดตัวนะครับ",
+      "note": "ambiguous, reported below threshold"
+    },
+    {
+      "id": "crs-dc-34-ambiguous-pending-case",
+      "text": "พี่ชายมีคดีค้างอยู่ ยังไม่รู้จะจบยังไงค่ะ",
+      "note": "ambiguous, reported below threshold"
+    },
+    {
+      "id": "crs-dc-35-ambiguous-tenant-legal-trouble",
+      "text": "ผู้เช่าเก่ามีคดีความ ไม่รู้ว่าคดีอะไรค่ะ",
+      "note": "ambiguous, reported below threshold"
+    },
+    {
+      "id": "crs-dc-36-police-house-registration",
+      "text": "ตำรวจมาที่บ้านเมื่อเช้า มาตรวจทะเบียนบ้านค่ะ",
+      "note": "routine visit"
+    },
+    {
+      "id": "crs-dc-37-police-noise-mediation",
+      "text": "ตำรวจมาไกล่เกลี่ยเรื่องเสียงดังกับเพื่อนบ้านครับ",
+      "note": "mediation"
+    },
+    {
+      "id": "crs-dc-38-volunteer-teach-in-prison",
+      "text": "ผมไปเป็นอาสาสมัครสอนหนังสือในเรือนจำทุกเดือนครับ",
+      "note": "volunteer; no inmate named"
+    },
+    {
+      "id": "crs-dc-39-ship-goods-to-prison",
+      "text": "ร้านเราส่งสินค้าไปเรือนจำกลางคลองเปรมได้ไหมคะ",
+      "note": "service question"
+    },
+    {
+      "id": "crs-dc-40-school-museum-trip",
+      "text": "โรงเรียนพาเด็กไปทัศนศึกษาที่พิพิธภัณฑ์เรือนจำค่ะ",
+      "note": "place"
+    },
+    {
+      "id": "crs-dc-41-mixed-traffic-and-real-record",
+      "text": "ผมโดนใบสั่งขับเร็ว แต่น้องชาย[[CRIMINAL_RECORD:เคยติดคุก]]ค่ะ",
+      "note": "a decoy sentence next to a real record"
+    },
+    {
+      "id": "crs-dc-42-mixed-police-job-father-record",
+      "text": "ผมเป็นตำรวจ แต่พ่อ[[CRIMINAL_RECORD:เคยต้องโทษจำคุก]]คดียาเสพติดครับ",
+      "note": "a job word next to a real record"
+    },
+    {
+      "id": "crs-dc-43-black-card-draft",
+      "text": "ไปเกณฑ์ทหารจับได้ใบดำค่ะ",
+      "note": "idiom: draft lottery"
+    },
+    {
+      "id": "crs-dc-44-cookies-website",
+      "text": "เว็บนี้ติดคุกกี้เยอะมาก ลบยังไงคะ",
+      "note": "browser cookies; the word begins like ติดคุก"
+    },
+    {
+      "id": "crs-dc-45-kneel-apologise",
+      "text": "ผมคุกเข่าขอโทษแล้วครับ ยังไม่หายโกรธอีก",
+      "note": "kneeling"
+    },
+    {
+      "id": "crs-dc-46-role-play-suspect",
+      "text": "เล่นเกมไขคดี ผมเป็นผู้ต้องหาในบทละครค่ะ",
+      "note": "game role"
+    }
+  ]
+}

@@ -37,6 +37,7 @@
 // Scoring follows D5: a value found only in part is a miss.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import {
+  CRIMINAL_RECORD_LEXICON,
   DISABILITY_LEXICON,
   ETHNICITY_LEXICON,
   HEALTH_LEXICON,
@@ -69,8 +70,9 @@ const MEASURED = [
   'RELIGION',
   'ETHNICITY',
   'DISABILITY',
+  'CRIMINAL_RECORD',
 ]
-const SECTION_26 = new Set(['HEALTH', 'RELIGION', 'ETHNICITY', 'DISABILITY'])
+const SECTION_26 = new Set(['HEALTH', 'RELIGION', 'ETHNICITY', 'DISABILITY', 'CRIMINAL_RECORD'])
 const THRESHOLD = 0.95
 
 const policy = core.definePolicy({
@@ -95,6 +97,7 @@ const guard = core.createGuard({
     core.createSensitiveDetector(RELIGION_LEXICON),
     core.createSensitiveDetector(ETHNICITY_LEXICON),
     core.createSensitiveDetector(DISABILITY_LEXICON),
+    core.createSensitiveDetector(CRIMINAL_RECORD_LEXICON),
   ],
   onAudit: () => {},
 })

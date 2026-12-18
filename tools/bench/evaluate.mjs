@@ -10,6 +10,7 @@
 // Overreach (found more than the value) is a TP, reported on its own.
 import { readFileSync, writeFileSync } from 'node:fs'
 import {
+  CRIMINAL_RECORD_LEXICON,
   DISABILITY_LEXICON,
   ETHNICITY_LEXICON,
   HEALTH_LEXICON,
@@ -34,9 +35,10 @@ const MEASURED = [
   'RELIGION',
   'ETHNICITY',
   'DISABILITY',
+  'CRIMINAL_RECORD',
 ]
 /** Read from word lists, scored by row, and measured for false flags per 1,000 messages. */
-const SECTION_26 = ['HEALTH', 'RELIGION', 'ETHNICITY', 'DISABILITY']
+const SECTION_26 = ['HEALTH', 'RELIGION', 'ETHNICITY', 'DISABILITY', 'CRIMINAL_RECORD']
 const THRESHOLD = 0.95
 
 const policy = core.definePolicy({
@@ -48,7 +50,13 @@ const policy = core.definePolicy({
 })
 const guard = core.createGuard({
   policy,
-  dictionaries: [HEALTH_LEXICON, RELIGION_LEXICON, ETHNICITY_LEXICON, DISABILITY_LEXICON],
+  dictionaries: [
+    HEALTH_LEXICON,
+    RELIGION_LEXICON,
+    ETHNICITY_LEXICON,
+    DISABILITY_LEXICON,
+    CRIMINAL_RECORD_LEXICON,
+  ],
   onAudit: () => {},
 })
 

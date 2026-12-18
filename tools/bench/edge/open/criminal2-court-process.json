@@ -1,0 +1,171 @@
+{
+  "cases": [
+    {
+      "id": "cr2-cp-01-sued-criminal-fraud",
+      "text": "น้องชายผม[[CRIMINAL_RECORD:ถูกฟ้องคดีอาญาข้อหาฉ้อโกง]]ครับ ไม่รู้จะทำยังไงดี"
+    },
+    {
+      "id": "cr2-cp-02-dohn-fong-defamation",
+      "text": "พี่สาวเพิ่ง[[CRIMINAL_RECORD:โดนฟ้องคดีอาญาเรื่องหมิ่นประมาท]]ค่ะ ศาลนัดสืบพยานเดือนหน้า"
+    },
+    {
+      "id": "cr2-cp-03-prosecutor-indicts-husband",
+      "text": "[[CRIMINAL_RECORD:อัยการสั่งฟ้อง]]สามีดิฉันแล้วค่ะ ข้อหาลักทรัพย์"
+    },
+    {
+      "id": "cr2-cp-04-referred-for-prosecution",
+      "text": "คุณลุง[[CRIMINAL_RECORD:ถูกส่งฟ้องศาลคดียักยอกทรัพย์]]ครับ ญาติๆ เครียดกันหมด"
+    },
+    {
+      "id": "cr2-cp-05-first-instance-two-years-suspended",
+      "text": "[[CRIMINAL_RECORD:ศาลชั้นต้นพิพากษาจำคุกผม 2 ปี รอลงอาญา]] ครับ ขอถามเรื่องสมัครงาน"
+    },
+    {
+      "id": "cr2-cp-06-lost-first-instance",
+      "text": "เขา[[CRIMINAL_RECORD:แพ้คดีชั้นต้นเรื่องโกงเงินลูกค้า]]ค่ะ ศาลสั่งจำคุก 1 ปี"
+    },
+    {
+      "id": "cr2-cp-07-appeal-pending",
+      "text": "ตอนนี้ผม[[CRIMINAL_RECORD:ยื่นอุทธรณ์คดีที่ศาลลงโทษจำคุก]]อยู่ค่ะ ยังไม่ได้เข้าไปอยู่ข้างใน"
+    },
+    {
+      "id": "cr2-cp-08-appeal-court-upheld",
+      "text": "[[CRIMINAL_RECORD:ศาลอุทธรณ์ยืนตามศาลชั้นต้นให้จำคุกเขา 3 ปี]]ค่ะ ครอบครัวเลยไม่มีใครดูแลลูก"
+    },
+    {
+      "id": "cr2-cp-09-supreme-court-appeal-manslaughter",
+      "text": "คดีของพ่ออยู่ระหว่าง[[CRIMINAL_RECORD:ฎีกาข้อหาฆ่าคนตายโดยประมาท]]ค่ะ"
+    },
+    {
+      "id": "cr2-cp-10-son-remanded-since-yesterday",
+      "text": "ลูกชาย[[CRIMINAL_RECORD:ถูกฝากขัง]]ที่เรือนจำตั้งแต่เมื่อวานค่ะ"
+    },
+    {
+      "id": "cr2-cp-11-court-allows-remand-first-period",
+      "text": "[[CRIMINAL_RECORD:ศาลอนุญาตฝากขังเพื่อนผมผลัดแรก]]ครับ ต้องไปยื่นประกันพรุ่งนี้"
+    },
+    {
+      "id": "cr2-cp-12-temporary-release-for-arrested-brother",
+      "text": "กำลังยื่นขอปล่อยตัวชั่วคราวให้พี่ชายที่[[CRIMINAL_RECORD:ถูกจับข้อหาพนัน]]ค่ะ"
+    },
+    {
+      "id": "cr2-cp-13-suspect-summons-received",
+      "text": "เมื่อวาน[[CRIMINAL_RECORD:ได้รับหมายเรียกผู้ต้องหา]]ครับ ต้องไปพบพนักงานสอบสวนวันศุกร์"
+    },
+    {
+      "id": "cr2-cp-14-hear-verdict-for-boyfriend",
+      "text": "พรุ่งนี้ไปฟังคำพิพากษาคดีของแฟนค่ะ เขา[[CRIMINAL_RECORD:ถูกฟ้องข้อหาทำร้ายร่างกาย]]"
+    },
+    {
+      "id": "cr2-cp-15-computer-crime-act-case",
+      "text": "ผมโดน[[CRIMINAL_RECORD:คดีตาม พ.ร.บ.คอมพิวเตอร์ ข้อหาโพสต์หมิ่นประมาท]]ครับ"
+    },
+    {
+      "id": "cr2-cp-16-narcotics-act-case-friend",
+      "text": "เพื่อนโดน[[CRIMINAL_RECORD:คดีตาม พ.ร.บ.ยาเสพติด ครอบครองยาบ้า 50 เม็ด]]"
+    },
+    {
+      "id": "cr2-cp-17-land-deed-as-bail-security",
+      "text": "ใช้โฉนดวางเป็นหลักทรัพย์ประกันตัวให้น้องที่[[CRIMINAL_RECORD:ถูกจับคดีค้ายา]]ค่ะ"
+    },
+    {
+      "id": "cr2-cp-18-bail-deposit-father-fraud",
+      "text": "วางเงินประกัน 200,000 บาทให้พ่อที่[[CRIMINAL_RECORD:ถูกฟ้องคดีฉ้อโกง]]ค่ะ"
+    },
+    {
+      "id": "cr2-cp-19-husband-held-at-station",
+      "text": "สามี[[CRIMINAL_RECORD:ถูกคุมตัวที่ สน. ข้อหาพนันออนไลน์]]ตั้งแต่เมื่อคืนค่ะ"
+    },
+    {
+      "id": "cr2-cp-20-son-detained-drug-trafficking",
+      "text": "ลูกชาย[[CRIMINAL_RECORD:ถูกควบคุมตัวคดีค้ายา]]ครับ ตอนนี้ยังติดต่อไม่ได้"
+    },
+    {
+      "id": "cr2-cp-21-confined-in-lieu-of-fine",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกกักขังแทนค่าปรับ 30 วัน]]ค่ะ คดีเช็คเด้ง"
+    },
+    {
+      "id": "cr2-cp-22-court-punished-assault",
+      "text": "[[CRIMINAL_RECORD:ศาลลงโทษเขาจำคุก 4 เดือนฐานทำร้ายร่างกาย]]ค่ะ"
+    },
+    {
+      "id": "cr2-cp-23-royal-decree-sentence-reduced",
+      "text": "น้าชาย[[CRIMINAL_RECORD:ได้ลดโทษตามพระราชกฤษฎีกาอภัยโทษ จากจำคุก 6 ปีเหลือ 4 ปี]]ค่ะ"
+    },
+    {
+      "id": "cr2-cp-24-brother-left-prison-last-year",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:ออกจากคุกปีที่แล้ว]]ค่ะ ตอนนี้ช่วยงานที่ร้านอยู่"
+    },
+    {
+      "id": "cr2-cp-25-completed-sentence-job-hunting",
+      "text": "[[CRIMINAL_RECORD:พ้นโทษมาเมื่อปีที่แล้ว]]ครับ ตอนนี้หางานอยู่"
+    },
+    {
+      "id": "cr2-cp-26-en-indicted-embezzlement",
+      "text": "My uncle was [[CRIMINAL_RECORD:indicted for embezzlement]] last month."
+    },
+    {
+      "id": "cr2-cp-27-en-prosecuted-reckless-driving",
+      "text": "Our driver was [[CRIMINAL_RECORD:prosecuted for reckless driving causing death]]."
+    },
+    {
+      "id": "cr2-cp-28-en-remanded-since-monday",
+      "text": "He has been [[CRIMINAL_RECORD:remanded in custody]] since Monday."
+    },
+    {
+      "id": "cr2-cp-29-en-on-remand-prison",
+      "text": "My brother is [[CRIMINAL_RECORD:on remand]] at the Bangkok Remand Prison."
+    },
+    {
+      "id": "cr2-cp-30-en-awaiting-trial-fraud",
+      "text": "She is [[CRIMINAL_RECORD:awaiting trial on fraud charges]], so please be discreet."
+    },
+    {
+      "id": "cr2-cp-31-en-pleaded-guilty-bribery",
+      "text": "Dad [[CRIMINAL_RECORD:pleaded guilty to bribery charges]] in the spring."
+    },
+    {
+      "id": "cr2-cp-32-en-lost-appeal-start-sentence",
+      "text": "We [[CRIMINAL_RECORD:lost the appeal]], so he starts his 18-month sentence next week."
+    },
+    {
+      "id": "cr2-cp-33-denied-never-sued-criminal",
+      "text": "ผมไม่เคย[[!CRIMINAL_RECORD:ถูกฟ้องคดีอาญา]]เลยครับ เคยแต่เรื่องแพ่ง"
+    },
+    {
+      "id": "cr2-cp-34-denied-prosecutor-did-not-indict",
+      "text": "อัยการ[[!CRIMINAL_RECORD:ไม่ได้สั่งฟ้อง]]ผมครับ เรื่องจบตั้งแต่ชั้นสอบสวนแล้ว"
+    },
+    {
+      "id": "cr2-cp-35-supposed-first-instance-jail",
+      "text": "ถ้าศาลชั้นต้น[[?CRIMINAL_RECORD:ตัดสินจำคุก]]ผม ต้องรีบยื่นอุทธรณ์ไหมครับ"
+    },
+    {
+      "id": "cr2-cp-36-supposed-remanded-contact-family",
+      "text": "ถ้าผม[[?CRIMINAL_RECORD:โดนฝากขัง]] ญาติจะติดต่อได้ไหมคะ"
+    },
+    {
+      "id": "cr2-cp-37-en-supposed-indicted-cancel",
+      "text": "If he is [[?CRIMINAL_RECORD:indicted]] next week, we will cancel the contract."
+    },
+    {
+      "id": "cr2-cp-38-sentence-and-addiction-health",
+      "text": "[[CRIMINAL_RECORD:ศาลสั่งจำคุกน้องชายผม 2 ปีคดียาเสพติด]] และเขา[[HEALTH:ติดยาเสพติด]]อยู่ด้วยค่ะ"
+    },
+    {
+      "id": "cr2-cp-39-sentenced-and-rehab-inside",
+      "text": "[[CRIMINAL_RECORD:ศาลพิพากษาจำคุกลูกชายผมคดีเสพยา]] ตอนนี้เขากำลัง[[HEALTH:บำบัดยาเสพติด]]อยู่ในเรือนจำค่ะ"
+    },
+    {
+      "id": "cr2-cp-40-answer-in-context-case-progress",
+      "text": "[[CRIMINAL_RECORD:ศาลชั้นต้นตัดสินแล้วค่ะ จำคุก 1 ปี 6 เดือน]]",
+      "context": "คดีของคุณสมบัติไปถึงไหนแล้วคะ",
+      "note": "the cue is only in the context; the person is named there"
+    },
+    {
+      "id": "cr2-cp-41-outbound-summons-and-bail",
+      "text": "ทราบแล้วค่ะ คุณ[[CRIMINAL_RECORD:ได้รับหมายเรียกผู้ต้องหาและประกันตัวไปแล้ว]] เดี๋ยวทางเราแจ้งเงื่อนไขสินเชื่อให้นะคะ",
+      "boundary": "outbound"
+    }
+  ]
+}

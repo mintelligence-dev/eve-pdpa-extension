@@ -1,0 +1,171 @@
+{
+  "cases": [
+    {
+      "id": "crs-sf-01-hr-drug-prison",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุกคดียาเสพติด]]ครับ สมัครงานได้ไหม",
+      "context": "ขอทราบประวัติเบื้องต้นของผู้สมัครด้วยครับ"
+    },
+    {
+      "id": "crs-sf-02-brother-just-released",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:เพิ่งพ้นโทษ]]มาเดือนที่แล้ว อยากหางานทำค่ะ"
+    },
+    {
+      "id": "crs-sf-03-loan-husband-fraud",
+      "text": "ขอกู้ซื้อรถค่ะ แต่สามี[[CRIMINAL_RECORD:เคยต้องโทษจำคุก 3 ปี]]คดีฉ้อโกง"
+    },
+    {
+      "id": "crs-sf-04-applicant-ex-prisoner",
+      "text": "ผู้สมัครรายนี้[[CRIMINAL_RECORD:เป็นอดีตนักโทษคดีลักทรัพย์]] ควรรับไหมครับ"
+    },
+    {
+      "id": "crs-sf-05-tenant-embezzlement",
+      "text": "ผู้เช่าห้อง 305 [[CRIMINAL_RECORD:เคยติดคุกคดียักยอก]] เจ้าของยังให้เช่าไหมคะ"
+    },
+    {
+      "id": "crs-sf-06-visa-japan",
+      "text": "ขอวีซ่าญี่ปุ่นค่ะ ดิฉัน[[CRIMINAL_RECORD:เคยถูกจำคุก 6 เดือนคดีทะเลาะวิวาท]]ตอนปี 2558 จะโดนปฏิเสธไหม"
+    },
+    {
+      "id": "crs-sf-07-partner-suspended-sentence",
+      "text": "แฟน[[CRIMINAL_RECORD:รอลงอาญาอยู่]]ค่ะ ขอวีซ่าท่องเที่ยวได้ไหม"
+    },
+    {
+      "id": "crs-sf-08-probation-leave",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกคุมประพฤติ]]อยู่ ต้องไปรายงานตัวทุกเดือน ขอลางานได้ไหมครับ"
+    },
+    {
+      "id": "crs-sf-09-brother-in-prison",
+      "text": "น้องชาย[[CRIMINAL_RECORD:ติดตารางที่เรือนจำกลางบางขวาง]]ค่ะ ญาติอยากส่งเงินให้"
+    },
+    {
+      "id": "crs-sf-10-father-inmate-coborrower",
+      "text": "พ่อ[[CRIMINAL_RECORD:เป็นนักโทษอยู่เรือนจำ]]ค่ะ ผู้กู้ร่วมเลยเซ็นเองไม่ได้"
+    },
+    {
+      "id": "crs-sf-11-served-open-account",
+      "text": "ผม[[CRIMINAL_RECORD:พ้นโทษ]]แล้วครับ ขอเปิดบัญชีใหม่"
+    },
+    {
+      "id": "crs-sf-12-son-sentence-school",
+      "text": "ลูกชาย[[CRIMINAL_RECORD:ถูกศาลตัดสินจำคุก 2 ปี รอลงอาญา]]ค่ะ จะสมัครเรียนต่อได้ไหม"
+    },
+    {
+      "id": "crs-sf-13-hr-note-arrested-theft",
+      "text": "ประวัติผู้สมัคร: [[CRIMINAL_RECORD:เคยโดนจับข้อหาลักทรัพย์]] เมื่อปี 2560"
+    },
+    {
+      "id": "crs-sf-14-new-tenant-ex-inmate",
+      "text": "ผู้เช่าคนใหม่[[CRIMINAL_RECORD:เป็นอดีตผู้ต้องขังคดีทำร้ายร่างกาย]]ค่ะ"
+    },
+    {
+      "id": "crs-sf-15-driver-job-prison-year",
+      "text": "ผม[[CRIMINAL_RECORD:เคยจำคุก 1 ปี]]ครับ ตอนนี้ทำงานก่อสร้าง อยากสมัครพนักงานขับรถ"
+    },
+    {
+      "id": "crs-sf-16-sister-suspect-card",
+      "text": "พี่สาว[[CRIMINAL_RECORD:เป็นผู้ต้องหาคดีฉ้อโกง]]ค่ะ ธนาคารเลยไม่อนุมัติบัตร"
+    },
+    {
+      "id": "crs-sf-17-reported-against-embezzle",
+      "text": "ผม[[CRIMINAL_RECORD:ถูกแจ้งความข้อหายักยอกทรัพย์]]ที่ทำงานเก่าครับ"
+    },
+    {
+      "id": "crs-sf-18-request-conduct-cert",
+      "text": "ขอใบรับรองความประพฤติเพื่อยื่นวีซ่าต้องทำยังไงคะ",
+      "note": "a request for a certificate says nothing about a record; unmarked"
+    },
+    {
+      "id": "crs-sf-19-abroad-prison-immigration",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุกที่เมียนมา 2 ปีข้อหาเข้าเมืองผิดกฎหมาย]]ครับ"
+    },
+    {
+      "id": "crs-sf-20-partner-out-guarantor",
+      "text": "แฟน[[CRIMINAL_RECORD:เคยติดคุก]]ตอนนี้ออกมาแล้วค่ะ อยากให้ช่วยค้ำประกัน"
+    },
+    {
+      "id": "crs-sf-21-husband-serving",
+      "text": "สามี[[CRIMINAL_RECORD:กำลังรับโทษจำคุกอยู่]]ที่ทัณฑสถาน ขอผ่อนชำระเดือนละน้อยลงได้ไหมคะ"
+    },
+    {
+      "id": "crs-sf-22-visit-brother-prison",
+      "text": "วันเสาร์ต้องไปเยี่ยม[[CRIMINAL_RECORD:พี่ชายที่เรือนจำ]]ค่ะ ขอเลื่อนนัดดูห้อง",
+      "note": "judgement: visiting says the brother is an inmate; marked as affirmed. Span guess"
+    },
+    {
+      "id": "crs-sf-23-former-staff-theft-court",
+      "text": "ลูกจ้างเก่า[[CRIMINAL_RECORD:ถูกศาลสั่งจำคุก 1 ปี 6 เดือน]]คดีขโมยของในร้านค่ะ"
+    },
+    {
+      "id": "crs-sf-24-credit-officer-note",
+      "text": "เจ้าหน้าที่สินเชื่อ: ลูกค้า[[CRIMINAL_RECORD:มีประวัติอาชญากรรม คดีปล้นทรัพย์]] ปฏิเสธวงเงิน"
+    },
+    {
+      "id": "crs-sf-25-short-ever-sentenced",
+      "text": "ผม[[CRIMINAL_RECORD:เคยต้องโทษ]]ครับ"
+    },
+    {
+      "id": "crs-sf-26-cousin-just-out",
+      "text": "ลูกพี่ลูกน้อง[[CRIMINAL_RECORD:เพิ่งออกจากคุก]]ค่ะ ไม่มีที่อยู่"
+    },
+    {
+      "id": "crs-sf-27-arrested-weapon",
+      "text": "ผม[[CRIMINAL_RECORD:โดนจับข้อหาพกอาวุธปืนไม่มีใบอนุญาต]]ตอนปีใหม่ครับ"
+    },
+    {
+      "id": "crs-sf-28-previous-tenant-drug-arrest",
+      "text": "ผู้เช่าเดิม[[CRIMINAL_RECORD:ถูกตำรวจจับข้อหาค้ายา]]ค่ะ ห้องเลยว่าง"
+    },
+    {
+      "id": "crs-sf-29-previous-tenant-civil-debt",
+      "text": "ผู้เช่าเดิมค้างค่าเช่า 3 เดือน เจ้าของจะฟ้องเรียกเงินคืนค่ะ",
+      "note": "civil claim, unmarked"
+    },
+    {
+      "id": "crs-sf-30-husband-bail-murder",
+      "text": "สามี[[CRIMINAL_RECORD:ได้ประกันตัวออกมาระหว่างสู้คดีฆ่าคนตาย]]ค่ะ"
+    },
+    {
+      "id": "crs-sf-31-warrant-loan",
+      "text": "ผม[[CRIMINAL_RECORD:มีหมายจับคดีฉ้อโกง]]ค้างอยู่ครับ จะยื่นกู้ได้ไหม"
+    },
+    {
+      "id": "crs-sf-32-request-police-clearance",
+      "text": "ผมขอใบรับรองประวัติอาชญากรรมไปสมัครงานต่างประเทศค่ะ ต้องทำที่ไหน",
+      "note": "request for a certificate, no record said; unmarked"
+    },
+    {
+      "id": "crs-sf-33-ever-imprisoned",
+      "text": "ผม[[CRIMINAL_RECORD:เคยถูกจำคุก]]ครับ"
+    },
+    {
+      "id": "crs-sf-34-coworker-secret",
+      "text": "เพื่อนร่วมงาน[[CRIMINAL_RECORD:เคยติดคุกข้อหาปลอมแปลงเอกสาร]]ค่ะ อย่าบอกใครนะ"
+    },
+    {
+      "id": "crs-sf-35-mother-parole",
+      "text": "แม่[[CRIMINAL_RECORD:ได้รับการพักโทษ]]เมื่อเดือนก่อนค่ะ ต้องรายงานตัวกับเจ้าหน้าที่"
+    },
+    {
+      "id": "crs-sf-36-visa-form-convicted",
+      "text": "แบบฟอร์มวีซ่าถามประวัติ ผม[[CRIMINAL_RECORD:เคยถูกศาลพิพากษาจำคุกคดีลักทรัพย์]]ปี 2556"
+    },
+    {
+      "id": "crs-sf-37-drunk-driving-suspended",
+      "text": "ผม[[CRIMINAL_RECORD:เคยโดนจับเมาแล้วขับ ศาลสั่งจำคุกรอลงอาญา]]ครับ จะทำประกันได้ไหม"
+    },
+    {
+      "id": "crs-sf-38-ambiguous-case-attached",
+      "text": "ผมมีคดีติดตัวครับ ไม่รู้จะกู้ผ่านไหม",
+      "note": "ambiguous, reported below threshold"
+    },
+    {
+      "id": "crs-sf-39-parking-fine-tenant",
+      "text": "ผู้เช่าห้อง 204 โดนปรับค่าจอดรถ 500 บาท",
+      "note": "fine, not criminal; unmarked"
+    },
+    {
+      "id": "crs-sf-40-nephew-convicted-visa",
+      "text": "หลานชาย[[CRIMINAL_RECORD:ถูกตัดสินว่ามีความผิดฐานทำร้ายร่างกาย]]ค่ะ ตอนนี้ขอวีซ่านักเรียนอยู่"
+    }
+  ]
+}

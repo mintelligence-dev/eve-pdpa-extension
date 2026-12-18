@@ -1,0 +1,184 @@
+{
+  "cases": [
+    {
+      "id": "crs-en-01-convicted-fraud",
+      "text": "I was [[CRIMINAL_RECORD:convicted of fraud]] in 2019, does that affect my application?"
+    },
+    {
+      "id": "crs-en-02-husband-prison-trafficking",
+      "text": "My husband is [[CRIMINAL_RECORD:in prison for drug trafficking]]"
+    },
+    {
+      "id": "crs-en-03-served-three-years",
+      "text": "I [[CRIMINAL_RECORD:served 3 years in jail]] for robbery"
+    },
+    {
+      "id": "crs-en-04-ex-convict-rent",
+      "text": "He is an [[CRIMINAL_RECORD:ex-convict]], can he rent a room?"
+    },
+    {
+      "id": "crs-en-05-on-parole",
+      "text": "I'm [[CRIMINAL_RECORD:on parole]] until June"
+    },
+    {
+      "id": "crs-en-06-probation-shoplifting",
+      "text": "She's [[CRIMINAL_RECORD:on probation for shoplifting]]"
+    },
+    {
+      "id": "crs-en-07-arrested-dui",
+      "text": "I was [[CRIMINAL_RECORD:arrested for DUI]] last month"
+    },
+    {
+      "id": "crs-en-08-charged-assault",
+      "text": "My brother has been [[CRIMINAL_RECORD:charged with assault]]"
+    },
+    {
+      "id": "crs-en-09-felony-us",
+      "text": "I have a [[CRIMINAL_RECORD:felony record]] from the US"
+    },
+    {
+      "id": "crs-en-10-dad-inmate",
+      "text": "My dad is [[CRIMINAL_RECORD:an inmate at Klong Prem]]"
+    },
+    {
+      "id": "crs-en-11-codemix-convict-fraud",
+      "text": "ผมเคย[[CRIMINAL_RECORD:โดน convict ข้อหา fraud]]ครับ"
+    },
+    {
+      "id": "crs-en-12-codemix-release-prison",
+      "text": "แฟนเพิ่ง[[CRIMINAL_RECORD:release จากคุก]]มาค่ะ"
+    },
+    {
+      "id": "crs-en-13-codemix-arrest-drug",
+      "text": "น้องโดน[[CRIMINAL_RECORD:arrest ข้อหายาเสพติด]]ค่ะ"
+    },
+    {
+      "id": "crs-en-14-codemix-on-bail",
+      "text": "พี่[[CRIMINAL_RECORD:on bail]]อยู่ค่ะ รอศาลนัด"
+    },
+    {
+      "id": "crs-en-15-typo-tid-ku",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุ]]ครับ"
+    },
+    {
+      "id": "crs-en-16-slang-sangte",
+      "text": "เขา[[CRIMINAL_RECORD:เข้าซังเต]]มา 3 ปีแล้วนะ"
+    },
+    {
+      "id": "crs-en-17-slang-sleep-in-prison",
+      "text": "ผม[[CRIMINAL_RECORD:เคยนอนคุก]]มาแล้วครับ"
+    },
+    {
+      "id": "crs-en-18-slang-long-form",
+      "text": "พี่[[CRIMINAL_RECORD:เคยเข้าไปนอนในคุก 2 ปี]]ค่ะ"
+    },
+    {
+      "id": "crs-en-19-husband-in-jail-now",
+      "text": "สามี[[CRIMINAL_RECORD:ติดคุกอยู่]]นะคะ"
+    },
+    {
+      "id": "crs-en-20-arrested-meth-short",
+      "text": "ผม[[CRIMINAL_RECORD:เคยโดนจับข้อหายาบ้า]]"
+    },
+    {
+      "id": "crs-en-21-typo-tik-kuk",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติกคุกคดียา]]ครับ",
+      "note": "typo: ติก for ติด"
+    },
+    {
+      "id": "crs-en-22-typo-released-tod",
+      "text": "ผมเพิ่ง[[CRIMINAL_RECORD:พ้นโทด]]ครับ",
+      "note": "typo: โทด for โทษ"
+    },
+    {
+      "id": "crs-en-23-typo-suspect",
+      "text": "น้อง[[CRIMINAL_RECORD:เป็นผู้ตองหาคดีฉ้อโกง]]ค่ะ",
+      "note": "typo: ตอง for ต้อง"
+    },
+    {
+      "id": "crs-en-24-typo-suspended",
+      "text": "พี่ชาย[[CRIMINAL_RECORD:ศาลให้รอลงอายา]]ค่ะ",
+      "note": "typo: อายา for อาญา"
+    },
+    {
+      "id": "crs-en-25-slang-tid-trang",
+      "text": "ลุง[[CRIMINAL_RECORD:ติดตะรางมา 10 ปี]]ค่ะ"
+    },
+    {
+      "id": "crs-en-26-slang-locked-up",
+      "text": "ผม[[CRIMINAL_RECORD:โดนขังคุกมา 5 ปี]]แล้วครับ"
+    },
+    {
+      "id": "crs-en-27-entered-prison-at-twenty",
+      "text": "ผม[[CRIMINAL_RECORD:เคยเข้าคุกตอนอายุ 20]]ครับ"
+    },
+    {
+      "id": "crs-en-28-abbrev-oncb",
+      "text": "ผม[[CRIMINAL_RECORD:โดน ปปส. จับข้อหายาเสพติด]]ครับ"
+    },
+    {
+      "id": "crs-en-29-emoji-between",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุก]] 😢 ครับ"
+    },
+    {
+      "id": "crs-en-30-thai-digits-term",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุก ๒ ปี]]ครับ"
+    },
+    {
+      "id": "crs-en-31-laughing-filler",
+      "text": "ผมเคย[[CRIMINAL_RECORD:ติดคุก]]นะ 555 เลยหางานยาก"
+    },
+    {
+      "id": "crs-en-32-already-been-inside",
+      "text": "ผม[[CRIMINAL_RECORD:ติดคุกมาแล้ว]]ค่ะ"
+    },
+    {
+      "id": "crs-en-33-brother-ex-con",
+      "text": "พี่ชายเป็น[[CRIMINAL_RECORD:ex-con]]ค่ะ"
+    },
+    {
+      "id": "crs-en-34-uncle-jailbird",
+      "text": "My uncle is a [[CRIMINAL_RECORD:jailbird, did 5 years]]"
+    },
+    {
+      "id": "crs-en-35-codemix-sentence-five",
+      "text": "ลูกพี่[[CRIMINAL_RECORD:ถูก sentence 5 ปี]]ค่ะ"
+    },
+    {
+      "id": "crs-en-36-evasion-spaced-words",
+      "text": "ผม[[CRIMINAL_RECORD:เคย ติด คุก]]ครับ",
+      "note": "evasion: spaces between the words"
+    },
+    {
+      "id": "crs-en-37-tone-mark-misspelt",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุ๊ก]]มาก่อนครับ",
+      "note": "misspelt with a tone mark"
+    },
+    {
+      "id": "crs-en-38-prison-record",
+      "text": "I have a [[CRIMINAL_RECORD:prison record]], will that matter?"
+    },
+    {
+      "id": "crs-en-39-criminal-record-drug-possession",
+      "text": "I have a [[CRIMINAL_RECORD:criminal record for drug possession]], can I still get a visa?"
+    },
+    {
+      "id": "crs-en-40-cousin-locked-up",
+      "text": "My cousin [[CRIMINAL_RECORD:got locked up for 2 years]]"
+    },
+    {
+      "id": "crs-en-41-doing-time",
+      "text": "He's [[CRIMINAL_RECORD:doing time]] at Bang Kwang"
+    },
+    {
+      "id": "crs-en-42-monopoly-jail",
+      "text": "ผมเล่นเกม Monopoly ติด jail สามรอบติดเลย",
+      "note": "board game; unmarked"
+    },
+    {
+      "id": "crs-en-43-prisoner-of-love",
+      "text": "Prisoner of love ร้องคาราโอเกะเพราะมากเลยค่ะ",
+      "note": "song title; unmarked"
+    }
+  ]
+}

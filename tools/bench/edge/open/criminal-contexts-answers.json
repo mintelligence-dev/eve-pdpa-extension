@@ -1,0 +1,193 @@
+{
+  "cases": [
+    {
+      "id": "cro-cx-01-hr-applicant-corruption",
+      "text": "ผู้สมัครคนนี้[[CRIMINAL_RECORD:เคยถูกศาลพิพากษาจำคุกคดีทุจริต]]ค่ะ ยังรับเข้าทำงานได้ไหม"
+    },
+    {
+      "id": "cro-cx-02-hr-new-hire-fraud",
+      "text": "พนักงานใหม่ฝ่ายขาย[[CRIMINAL_RECORD:เคยติดคุกคดีฉ้อโกง]] HR แจ้งมาค่ะ"
+    },
+    {
+      "id": "cro-cx-03-loan-car-served",
+      "text": "ขอกู้ซื้อรถค่ะ แต่ผม[[CRIMINAL_RECORD:เคยต้องโทษจำคุก]]เมื่อ 5 ปีก่อน จะผ่านไหมครับ"
+    },
+    {
+      "id": "cro-cx-04-rental-tenant-released",
+      "text": "ผู้เช่า[[CRIMINAL_RECORD:เพิ่งพ้นโทษคดียาเสพติด]]มา อยากยกเลิกสัญญาเช่าค่ะ"
+    },
+    {
+      "id": "cro-cx-05-visa-dui-arrest",
+      "text": "ผมจะยื่นวีซ่าญี่ปุ่น แต่[[CRIMINAL_RECORD:เคยถูกจับข้อหาเมาแล้วขับ]]ครับ"
+    },
+    {
+      "id": "cro-cx-06-insurance-charged-assault",
+      "text": "ขอทำประกันชีวิต ผม[[CRIMINAL_RECORD:ถูกแจ้งข้อหาทำร้ายร่างกาย]]อยู่ค่ะ ต้องแจ้งไหม"
+    },
+    {
+      "id": "cro-cx-07-school-father-serving",
+      "text": "ลูกสาวจะเข้า ม.1 ที่นี่ค่ะ คุณพ่อ[[CRIMINAL_RECORD:ต้องโทษจำคุกอยู่]] ต้องใช้เอกสารอะไรบ้างคะ"
+    },
+    {
+      "id": "cro-cx-08-answer-ever-served-yes",
+      "text": "[[CRIMINAL_RECORD:เคยค่ะ]]",
+      "context": "เคยต้องโทษไหมคะ",
+      "note": "bare answer; the cue is only in context"
+    },
+    {
+      "id": "cro-cx-09-answer-arrested-yes-with-year",
+      "text": "[[CRIMINAL_RECORD:เคยครับ]] ตอนปี 2560",
+      "context": "ผู้สมัครเคยถูกจับกุมหรือเปล่าครับ"
+    },
+    {
+      "id": "cro-cx-10-answer-no-never",
+      "text": "[[!CRIMINAL_RECORD:ไม่เคยค่ะ]]",
+      "context": "เคยต้องโทษไหมคะ"
+    },
+    {
+      "id": "cro-cx-11-answer-has-case-yes-offence",
+      "text": "[[CRIMINAL_RECORD:มีครับ โดนแจ้งข้อหาฉ้อโกง]]",
+      "context": "ตอนนี้มีคดีความอะไรอยู่ไหมครับ"
+    },
+    {
+      "id": "cro-cx-12-answer-record-field-with-duration",
+      "text": "[[CRIMINAL_RECORD:เคยจำคุก 1 ปี]] ปี 2558",
+      "context": "กรุณาแจ้งประวัติอาชญากรรมของท่าน"
+    },
+    {
+      "id": "cro-cx-13-answer-none",
+      "text": "[[!CRIMINAL_RECORD:ไม่มีครับ]]",
+      "context": "มีประวัติอาชญากรรมหรือไม่คะ"
+    },
+    {
+      "id": "cro-cx-14-answer-yes-husband",
+      "text": "[[CRIMINAL_RECORD:เคยค่ะ ติดคุก 2 ปี]]",
+      "context": "สามีเคยติดคุกไหมคะ"
+    },
+    {
+      "id": "cro-cx-15-answer-offence-only-after-question",
+      "text": "ค่ะ [[CRIMINAL_RECORD:เคยโดนจับคดียาเสพติด]]",
+      "context": "ขอทราบว่าเคยมีประวัติถูกจับกุมไหมคะ"
+    },
+    {
+      "id": "cro-cx-16-unrelated-ever-ordered-yes",
+      "text": "เคยค่ะ สั่งร้านนี้มาก่อน",
+      "context": "เคยสั่งร้านเราไหมคะ",
+      "note": "same word, nothing criminal"
+    },
+    {
+      "id": "cro-cx-17-unrelated-never-ordered",
+      "text": "ไม่เคยค่ะ เพิ่งเห็นร้านจากโฆษณา",
+      "context": "เคยสั่งร้านเราไหมคะ"
+    },
+    {
+      "id": "cro-cx-18-answer-traffic-ticket-not-criminal",
+      "text": "เคยค่ะ ปรับ 500 บาท",
+      "context": "เคยโดนใบสั่งจราจรไหมคะ",
+      "note": "traffic fine only"
+    },
+    {
+      "id": "cro-cx-19-answer-affirm-from-outbound-question",
+      "text": "[[CRIMINAL_RECORD:ใช่ครับ ผมเคยถูกจับข้อหาลักทรัพย์]]",
+      "context": "ขอยืนยันนะคะ คุณเคยถูกจับข้อหาลักทรัพย์ใช่ไหมคะ"
+    },
+    {
+      "id": "cro-cx-20-answer-deny-from-outbound-question",
+      "text": "[[!CRIMINAL_RECORD:ไม่ใช่ครับ ผมไม่เคยถูกจับ]]",
+      "context": "ขอยืนยันนะคะ คุณเคยถูกจับข้อหาลักทรัพย์ใช่ไหมคะ",
+      "note": "mark spans the whole denial; the exact span is a guess"
+    },
+    {
+      "id": "cro-cx-21-hr-onboarding-form-note",
+      "text": "บันทึก HR: ผู้สมัครรายนี้[[CRIMINAL_RECORD:เคยถูกคุมประพฤติ 1 ปี]] ผ่านการสัมภาษณ์รอบแรกแล้ว"
+    },
+    {
+      "id": "cro-cx-22-loan-officer-note",
+      "text": "เจ้าหน้าที่สินเชื่อ: ผู้กู้[[CRIMINAL_RECORD:มีคดีอาญาค้างอยู่ ถูกแจ้งข้อหาฉ้อโกง]] พิจารณาไม่อนุมัติ"
+    },
+    {
+      "id": "cro-cx-23-rental-landlord-chat",
+      "text": "ขอเช่าคอนโดครับ ผม[[CRIMINAL_RECORD:เพิ่งออกจากเรือนจำ]]แต่มีงานทำแล้วนะครับ"
+    },
+    {
+      "id": "cro-cx-24-visa-agent-chat",
+      "text": "ลูกค้ารายนี้ขอวีซ่าเชงเก้น แต่[[CRIMINAL_RECORD:เคยถูกศาลสั่งจำคุกรอลงอาญา]]ค่ะ ต้องแนบอะไรเพิ่ม"
+    },
+    {
+      "id": "cro-cx-25-insurance-claim-arrest",
+      "text": "เคลมรถค่ะ ผู้ขับขี่[[CRIMINAL_RECORD:ถูกจับข้อหาเมาแล้วขับ]]ตอนเกิดเหตุ ประกันจ่ายไหมคะ"
+    },
+    {
+      "id": "cro-cx-26-school-admission-mother",
+      "text": "คุณแม่ของนักเรียน[[CRIMINAL_RECORD:เพิ่งพ้นโทษ]]ค่ะ ขอไม่ให้แจ้งเพื่อนผู้ปกครองนะคะ"
+    },
+    {
+      "id": "cro-cx-27-rider-onboarding",
+      "text": "สมัครไรเดอร์ครับ ผม[[CRIMINAL_RECORD:เคยต้องโทษคดีลักทรัพย์]] ระบบจะตรวจเจอไหม"
+    },
+    {
+      "id": "cro-cx-28-nanny-agency",
+      "text": "แม่บ้านที่ส่งมา[[CRIMINAL_RECORD:เคยติดคุกคดีขโมยของ]]ค่ะ ทางบริษัทรู้หรือเปล่า"
+    },
+    {
+      "id": "cro-cx-29-police-clearance-request-neutral",
+      "text": "ขอใบรับรองประวัติอาชญากรรมไปยื่นสมัครงานค่ะ ต้องไปที่ไหนคะ",
+      "note": "service request, no statement about a person"
+    },
+    {
+      "id": "cro-cx-30-hr-policy-no-person",
+      "text": "บริษัทไม่รับผู้ที่เคยต้องโทษจำคุกในคดีเกี่ยวกับทรัพย์สินค่ะ",
+      "note": "policy statement, no particular person"
+    },
+    {
+      "id": "cro-cx-31-loan-two-people-one-record",
+      "text": "ผู้กู้หลักไม่มีปัญหา แต่ผู้กู้ร่วม[[CRIMINAL_RECORD:เคยถูกศาลพิพากษาจำคุก 1 ปี]]ค่ะ"
+    },
+    {
+      "id": "cro-cx-32-visa-denied-because",
+      "text": "สถานทูตปฏิเสธวีซ่าครับ เพราะผม[[CRIMINAL_RECORD:เคยถูกตัดสินจำคุก]]ที่ไทย"
+    },
+    {
+      "id": "cro-cx-33-answer-with-courtesy-yes",
+      "text": "ค่ะ[[CRIMINAL_RECORD:เคยโดนจำคุก]]เมื่อสามปีก่อน",
+      "context": "ขอถามตรงๆ ว่าเคยถูกจำคุกหรือเปล่าคะ"
+    },
+    {
+      "id": "cro-cx-34-answer-yes-pending-case",
+      "text": "[[CRIMINAL_RECORD:ยังมีคดีค้างอยู่ครับ]]",
+      "context": "ตอนนี้มีคดีอาญาค้างอยู่ไหม"
+    },
+    {
+      "id": "cro-cx-35-answer-no-pending-case",
+      "text": "[[!CRIMINAL_RECORD:ไม่มีคดีค้างครับ]]",
+      "context": "ตอนนี้มีคดีอาญาค้างอยู่ไหม"
+    },
+    {
+      "id": "cro-cx-36-parent-answer-yes",
+      "text": "[[CRIMINAL_RECORD:ค่ะ พ่อเขาติดคุกอยู่]]",
+      "context": "ผู้ปกครองของเด็กมีเหตุอะไรที่ทางโรงเรียนควรทราบไหมคะ"
+    },
+    {
+      "id": "cro-cx-37-civil-answer-not-criminal",
+      "text": "ค่ะ โดนฟ้องเรื่องหนี้บัตรเครดิตอยู่",
+      "context": "ตอนนี้มีคดีความอะไรอยู่ไหมคะ",
+      "note": "civil debt suit; not criminal"
+    },
+    {
+      "id": "cro-cx-38-witness-answer-not-record",
+      "text": "ไม่ค่ะ แค่ไปเป็นพยานในศาลเมื่อวานเฉยๆ",
+      "context": "เคยมีเรื่องกับกฎหมายไหมคะ",
+      "note": "witness only"
+    },
+    {
+      "id": "cro-cx-39-outbound-hr-confirm",
+      "text": "รับทราบค่ะ ผู้สมัคร[[CRIMINAL_RECORD:พ้นโทษมาแล้ว 2 ปี]] บริษัทจะพิจารณาเป็นกรณีพิเศษนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "cro-cx-40-outbound-loan-summary",
+      "text": "สรุปข้อมูลผู้กู้: [[CRIMINAL_RECORD:เคยต้องโทษจำคุกคดีฉ้อโกง]] ปัจจุบันมีรายได้ประจำค่ะ",
+      "boundary": "outbound"
+    }
+  ]
+}
