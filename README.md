@@ -168,7 +168,7 @@ Planned, not in 0.3:
 ## Repository layout
 
 ```
-packages/core/            @mintelligence/eve-pdpa-core   zero deps · every runtime · 233 KB size budget
+packages/core/            @mintelligence/eve-pdpa-core   zero deps · every runtime · 245 KB size budget
 packages/cli/             @mintelligence/eve-pdpa-cli    Node only
 packages/eve/             @mintelligence/eve-pdpa    eve adapter: channel · tool · model · outbound · hook
 packages/http/            @mintelligence/eve-pdpa-http   gateway · not on npm · deployed with a Deploy to Vercel button
