@@ -291,6 +291,22 @@ const ASKED_NAME = ['ชื่อ', 'นามสกุล', 'name', 'ผู้�
 /** A message that is only a name, or a title and a name. */
 const ONLY_A_NAME = new RegExp(`^(?:${TITLES})?[${THAI}]{2,}(?: [${THAI}]{2,}){0,2}$`, 'u')
 
+/** Polite endings after an answer, left out of the name: "สมชาย ใจดีค่ะ". */
+const ANSWER_ENDING = /(?:\s*(?:นะ)?(?:ค่ะ|คะ|ครับผม|ครับ|ค่า|คับ|จ้า|จ้ะ|ฮะ))+\s*$/u
+
+/**
+ * An answer that opens with one of these is a reply, not a name: "ได้ค่ะ",
+ * "ส่งให้แม่ค่ะ", "ราคาเท่าไหร่คะ", "เดี๋ยวส่งให้นะคะ". Before, any Thai answer
+ * to "ขอชื่อผู้รับค่ะ" was hidden whole, so the AI never saw the question
+ * (demo test report, 22 Dec, issue 13).
+ */
+const NOT_A_NAME_OPENING =
+  /^(?:ได้|โอเค|ok|okay|ส่ง|ยัง|เดี๋ยว|ขอบคุณ|ราคา|รอ|ไม่|ขอ|เอา|สั่ง|ซื้อ|แล้ว|ใช่|อ๋อ|อ่อ|รับ|จ่าย|โอน|ทำ|มี|เป็น|อยู่|ไป|มา|จะ|อยาก|ช่วย|สอบถาม|ตอนนี้|พรุ่งนี้|วันนี้|ที่|ของ|ให้|ก็|คือ|เหมือน|ตาม|แม่|พ่อ|ลูก|ตัวเอง|ใคร|แบบ|ทาง|ตรง|อันนี้|นี่)/iu
+
+/** An answer that ends by asking: "…เท่าไหร่", "…ไหม". */
+const ASKS_AT_END =
+  /(?:ไหม|มั้ย|ไหน|อะไร|ยังไง|อย่างไร|เท่าไหร่|เท่าไร|กี่\S*|หรือเปล่า|รึเปล่า|ป่าว|เมื่อไหร่|เมื่อไร|\?)$/u
+
 const personNameDetectorImpl: Detector = {
   id: 'person-name',
   entities: ['PERSON_NAME'],
@@ -373,15 +389,18 @@ const personNameDetectorImpl: Detector = {
 
     // The other side asked for a name and this message is the answer to it.
     const trimmed = text.trim()
+    const answer = trimmed.replace(ANSWER_ENDING, '')
     if (
       found.length === 0 &&
-      trimmed !== '' &&
+      answer !== '' &&
       isAnswer(text, ctx?.previous) &&
       previousHasCue(text, ctx?.previous, ASKED_NAME) &&
-      ONLY_A_NAME.test(trimmed)
+      ONLY_A_NAME.test(answer) &&
+      !NOT_A_NAME_OPENING.test(answer) &&
+      !ASKS_AT_END.test(answer)
     ) {
       const start = text.indexOf(trimmed)
-      add(start, start + trimmed.length, CONFIDENCE_ANSWER)
+      add(start, start + answer.length, CONFIDENCE_ANSWER)
     }
 
     return found

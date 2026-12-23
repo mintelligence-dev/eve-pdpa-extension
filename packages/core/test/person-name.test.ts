@@ -139,6 +139,25 @@ describe('the answer to a question that asked for a name', () => {
     expect(hidden('สมชาย ใจดี', 'รบกวนขอชื่อ-นามสกุลด้วยค่ะ')).toEqual(['สมชาย ใจดี'])
   })
 
+  it('the name without the polite ending after it', () => {
+    expect(hidden('สมชาย ใจดีค่ะ', 'ขอชื่อผู้รับค่ะ')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('สมหญิงครับ', 'ขอชื่อผู้รับค่ะ')).toEqual(['สมหญิง'])
+  })
+
+  // Demo test report, 22 Dec, issue 13: every reply was hidden whole.
+  it('not a reply that is no name: a yes, a question, an errand', () => {
+    for (const reply of [
+      'ส่งให้แม่ค่ะ',
+      'ราคาเท่าไหร่คะ',
+      'ได้ค่ะ',
+      'โอเค',
+      'ยังไม่แน่ใจค่ะ',
+      'เดี๋ยวส่งให้นะคะ',
+      'ใครรับดีคะ',
+    ])
+      expect(hidden(reply, 'รบกวนขอชื่อผู้รับค่ะ'), reply).toEqual([])
+  })
+
   it('not once the customer has moved on to something longer', () => {
     const long = 'สมชาย ใจดี และอยากสอบถามเรื่องสินค้าที่สั่งไปเมื่อวานว่าส่งแล้วหรือยังคะ ช่วยเช็คให้หน่อยค่ะ'
     expect(hidden(long, 'ขอชื่อด้วยค่ะ')).toEqual([])
