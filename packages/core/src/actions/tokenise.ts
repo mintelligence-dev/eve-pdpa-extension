@@ -97,6 +97,21 @@ export type StoreStep =
   | { readonly op: 'get'; readonly id: string }
   | { readonly op: 'set'; readonly id: string; readonly rec: TokenRecord }
 
+/**
+ * Types whose canonical form is only for matching repeats: resolve hands back
+ * what the customer typed. An address without its spaces cannot be printed on
+ * a parcel label (demo test report, 22 Dec, issue 2).
+ */
+const KEEPS_TYPED: ReadonlySet<EntityType> = new Set<EntityType>([
+  'ADDRESS',
+  'PERSON_NAME',
+  'HEALTH',
+  'RELIGION',
+  'ETHNICITY',
+  'DISABILITY',
+  'CRIMINAL_RECORD',
+])
+
 export interface Tokeniser {
   /** Yields the store calls it needs; returns the token id, reusing one already issued in the session. */
   issue(
@@ -105,6 +120,7 @@ export interface Tokeniser {
     canonical: string,
     rule: EntityRule,
     display: string | undefined,
+    typed: string,
   ): Generator<StoreStep, string, unknown>
   forgetSession(sessionId: string): void
 }
@@ -164,7 +180,7 @@ export function createTokeniser(random: RandomSource): Tokeniser {
     // so the same value arriving twice at once may get two tokens. Both are
     // valid and both resolve; reuse is a convenience for the model, not a
     // guarantee the store depends on.
-    *issue(sessionId, entity, canonical, rule, display) {
+    *issue(sessionId, entity, canonical, rule, display, typed) {
       const key = encodeLetters(sha256(encoder.encode(`${entity}\u0000${canonical}`)))
       let session = reuse.get(sessionId)
 
@@ -186,7 +202,8 @@ export function createTokeniser(random: RandomSource): Tokeniser {
       // Throws when the store cannot take it. The guard turns that into a
       // blocked message (D4 level 2); nothing is indexed for a token never stored.
       const rec: TokenRecord = {
-        value: canonical,
+        value: KEEPS_TYPED.has(entity) ? typed : canonical,
+        typed,
         entity,
         sessionId,
         purposes: rule.allowedPurposes ?? [],

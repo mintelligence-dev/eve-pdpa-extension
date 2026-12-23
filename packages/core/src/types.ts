@@ -383,7 +383,18 @@ export type AuditRecord = AuditEvent | TokenResolveEvent | PolicyLoadedEvent
 export type AuditSink = (event: AuditRecord) => void
 
 export interface TokenRecord {
+  /**
+   * What resolve returns as `value`: the canonical form for a number, an email,
+   * a plate or a date (`0918887777`, what a tool wants); the text as typed for
+   * an address, a name and the section 26 types, whose canonical form only
+   * matches repeats (it drops an address's spaces).
+   */
   readonly value: string
+  /**
+   * The value as the customer typed it. Absent from a record written before
+   * 0.4; resolve then returns `value` as `typed`.
+   */
+  readonly typed?: string
   readonly entity: EntityType
   readonly sessionId: string
   readonly purposes: readonly string[]
@@ -519,7 +530,13 @@ export interface ResolveOptions {
 }
 
 export type ResolveResult =
-  | { readonly ok: true; readonly value: string }
+  | {
+      readonly ok: true
+      /** The canonical form for a number, an email, a plate or a date; as typed for the rest. */
+      readonly value: string
+      /** The value as the customer typed it: spaces, Thai digits and all. */
+      readonly typed: string
+    }
   | { readonly ok: false; readonly reason: ResolveReason }
 
 export interface ProcessOptions {

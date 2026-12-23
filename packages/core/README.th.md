@@ -75,6 +75,7 @@ inbound.text   // 'เบอร์ [tok:rfdbkfrtnsmbvpsh] ค่ะ'   ← AI �
 const token = `[tok:${inbound.findings[0]?.tokenId}]`
 const r = await guard.resolve(token, { purpose: 'otp_send', sessionId: 'conv_8f2a' })
 r.ok && r.value   // '0918887777'
+r.ok && r.typed   // '๐๙๑-๘๘๘-๗๗๗๗'   ← ตามที่ลูกค้าพิมพ์
 
 // 3. คำตอบของ AI → ก่อนส่งถึงลูกค้า
 const out = await guard.process(`ส่ง OTP ไปที่ ${token} แล้วค่ะ`, {
@@ -85,6 +86,7 @@ out.text   // 'ส่ง OTP ไปที่ xxx-xxx-๗๗๗๗ แล้ว�
 ```
 
 - `process` คืน Promise · ถ้าที่เก็บ token เป็นแบบ sync (ค่าเริ่มต้น) ใช้ `processSync` ได้
+- `resolve` คืน `value` และ `typed` · `value` ของเบอร์ อีเมล ทะเบียน วันเกิด เป็นรูปที่ tool ใช้ได้ทันที (`0918887777` `somchai@gmail.com` `1992-03-14`) ส่วนที่อยู่ ชื่อ และข้อมูลมาตรา 26 เป็นข้อความตามที่พิมพ์ · `typed` เป็นข้อความตามที่ลูกค้าพิมพ์เสมอ · พิมพ์ใบปะหน้าจากค่าไหนก็ได้ ที่อยู่มีช่องว่างครบทั้งคู่
 - ข้อความที่ส่งกลับมา**คงรูปเดิมของลูกค้า** เลขไทยยังเป็นเลขไทย ตัวอักษรที่ไม่ใช่ข้อมูลส่วนบุคคลไม่ถูกแตะ
 - token อยู่ได้ `ttlSec` (ค่าเริ่มต้น 300 วินาที สูงสุด 3600) · เกินแล้ว `resolve` ได้ `{ ok: false, reason: 'expired' }` และคำตอบขาออกแสดง `[ข้อมูลที่ปิดไว้]` · ให้ tool บอก AI ให้ขอค่าจากลูกค้าใหม่ และตั้ง `ttlSec` ให้พอกับ flow ของร้าน
 - **บอก AI ให้ส่ง token ต่อตามที่เห็น** · ใน system prompt เช่น "ข้อมูลลูกค้าแสดงเป็น `[tok:…]` · ส่งให้ tool ตรงตัวตามที่เห็น ห้ามเดาค่าจริง" และในคำอธิบายพารามิเตอร์ของ tool · AI ไม่ต้องรู้ค่าจริงและไม่ได้รู้: tool เป็นคนแลก แล้วตอบ AI ว่า "ส่งแล้ว" ไม่ใช่ตัวเบอร์
@@ -374,6 +376,7 @@ await guard.process(text, { sessionId })   // ที่เก็บแบบ asy
 
 - ต้องใช้ Redis 7 ขึ้นไป (`PEXPIREAT … GT`)
 - Redis เก็บ**ค่าจริง**ไว้จนหมดอายุ · ต้องปิดการเข้าถึงจากภายนอก และไม่เปิด persistence ถ้าไม่จำเป็น
+- เก็บ record ทั้งก้อนตามที่ได้รับ (`JSON.stringify(rec)` ข้างบน) · ตั้งแต่ 0.4 มี field `typed` คือค่าตามที่ลูกค้าพิมพ์ · store ที่ไม่เก็บ field นี้ยังใช้ได้ `resolve` จะคืน `value` เป็น `typed` แทน
 - เรียก `guard.endSession(sessionId)` เมื่อจบบทสนทนา เพื่อลบ token ของห้องนั้นทันที
 - **ถ้าที่เก็บ token ใช้ไม่ได้** (Redis ล่ม · ที่เก็บในหน่วยความจำเต็ม 10,000 token) guard ไม่ปล่อยค่าจริงผ่าน และไม่ throw:
   - ข้อความที่ต้อง tokenise ถูก **block** · finding ใน audit มี `failed: 'token_store'` แยกออกจาก block ที่ policy สั่ง

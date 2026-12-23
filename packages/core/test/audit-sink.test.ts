@@ -42,7 +42,7 @@ describe('a sink that throws', () => {
   it('does not fail a resolve', () => {
     const guard = build({ onAudit: throwingSink })
     const token = /\[tok:[a-z]{16}\]/.exec(guard.processSync('เลขบัตร 3-1005-00123-45-8').text)?.[0]
-    expect(guard.resolveSync(token ?? '', { purpose: 'kyc' })).toEqual({
+    expect(guard.resolveSync(token ?? '', { purpose: 'kyc' })).toMatchObject({
       ok: true,
       value: '3100500123458',
     })

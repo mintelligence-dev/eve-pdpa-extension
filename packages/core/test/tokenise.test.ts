@@ -79,7 +79,7 @@ describe('round trip', () => {
   it('gives the real value back for an allowed purpose', () => {
     const { guard } = guardWith()
     const token = tokenIn(guard.processSync('เบอร์ 0918887777').text)
-    expect(guard.resolveSync(token, { purpose: 'otp_send' })).toEqual({
+    expect(guard.resolveSync(token, { purpose: 'otp_send' })).toMatchObject({
       ok: true,
       value: '0918887777',
     })
@@ -88,7 +88,7 @@ describe('round trip', () => {
   it('works through the async resolve too', async () => {
     const { guard } = guardWith()
     const token = tokenIn(guard.processSync('เบอร์ 0918887777').text)
-    await expect(guard.resolve(token, { purpose: 'otp_send' })).resolves.toEqual({
+    await expect(guard.resolve(token, { purpose: 'otp_send' })).resolves.toMatchObject({
       ok: true,
       value: '0918887777',
     })
@@ -97,7 +97,7 @@ describe('round trip', () => {
   it('returns the canonical value — what a tool can dial, not how it was typed', () => {
     const { guard } = guardWith()
     const token = tokenIn(guard.processSync('เบอร์ ๐๙๑-๘๘๘-๗๗๗๗').text)
-    expect(guard.resolveSync(token, { purpose: 'otp_send' })).toEqual({
+    expect(guard.resolveSync(token, { purpose: 'otp_send' })).toMatchObject({
       ok: true,
       value: '0918887777',
     })
@@ -123,7 +123,7 @@ describe('resolve reads a token the way an outbound reply does', () => {
   it('takes the brackets dropped, half dropped, or with spaces inside', () => {
     const { guard, id } = issued()
     for (const t of [`tok:${id}`, `[tok:${id}`, `tok:${id}]`, `[ tok:${id} ]`]) {
-      expect(guard.resolveSync(t, { purpose: 'otp_send' }), t).toEqual({
+      expect(guard.resolveSync(t, { purpose: 'otp_send' }), t).toMatchObject({
         ok: true,
         value: '0918887777',
       })
@@ -588,5 +588,61 @@ describe('a policy that tokenises needs a sessionId', () => {
     })
     expect(guard.processSync('เบอร์ 0918887777').text).toBe('เบอร์ [เบอร์โทร]')
     expect(events.at(-1)).toMatchObject({ type: 'scan', sessionId: 'anonymous' })
+  })
+})
+
+// Demo test report, 22 Dec, issue 2: an address came back without its spaces.
+describe('resolve gives back what the customer typed', () => {
+  const rule: EntityRule = { action: 'tokenise', allowedPurposes: ['ship'] }
+  const guard = inSession(
+    createGuard({
+      policy: definePolicy({
+        entitySet: '0.3',
+        entities: { PHONE: rule, ADDRESS: rule, RELIGION: rule },
+      }),
+      onAudit: () => {},
+    }),
+  )
+  const resolved = (text: string) => {
+    const r = guard.processSync(text)
+    return r.findings.map((f) => guard.resolveSync(`[tok:${f.tokenId}]`, { purpose: 'ship' }))
+  }
+
+  it('an address, as its value and as typed', () => {
+    const address = 'บ้านเลขที่ 99/1 หมู่ 3 ซอยสุขุมวิท 21 แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110'
+    expect(resolved(`ส่งของที่ ${address}`)).toEqual([{ ok: true, value: address, typed: address }])
+  })
+
+  it('a phone: canonical as its value, a tool can dial it; as typed beside it', () => {
+    expect(resolved('เบอร์ ๐๙๑-๘๘๘-๗๗๗๗ ค่ะ')).toEqual([
+      { ok: true, value: '0918887777', typed: '๐๙๑-๘๘๘-๗๗๗๗' },
+    ])
+  })
+
+  it('a section 26 value, as typed', () => {
+    expect(resolved('แม่เป็นมุสลิม')).toEqual([{ ok: true, value: 'มุสลิม', typed: 'มุสลิม' }])
+  })
+
+  it('a record written before 0.4, with no typed field, gives its value for both', () => {
+    const store = createMemoryTokenStore()
+    const g = inSession(
+      createGuard({
+        policy: definePolicy({ entitySet: '0.1', entities: { PHONE: PHONE_RULE } }),
+        onAudit: () => {},
+        tokenStore: store,
+      }),
+    )
+    store.set('bcdfghjkmnpqrstv', {
+      value: '0918887777',
+      entity: 'PHONE',
+      sessionId: 'conv_test',
+      purposes: ['otp_send'],
+      expiresAt: Date.now() + 60_000,
+    })
+    expect(g.resolveSync('[tok:bcdfghjkmnpqrstv]', { purpose: 'otp_send' })).toEqual({
+      ok: true,
+      value: '0918887777',
+      typed: '0918887777',
+    })
   })
 })

@@ -75,6 +75,7 @@ inbound.text   // 'เบอร์ [tok:rfdbkfrtnsmbvpsh] ค่ะ'   ← all t
 const token = `[tok:${inbound.findings[0]?.tokenId}]`
 const r = await guard.resolve(token, { purpose: 'otp_send', sessionId: 'conv_8f2a' })
 r.ok && r.value   // '0918887777'
+r.ok && r.typed   // '๐๙๑-๘๘๘-๗๗๗๗'   ← as the customer typed it
 
 // 3. The AI's reply → before it reaches the customer
 const out = await guard.process(`ส่ง OTP ไปที่ ${token} แล้วค่ะ`, {
@@ -85,6 +86,7 @@ out.text   // 'ส่ง OTP ไปที่ xxx-xxx-๗๗๗๗ แล้ว�
 ```
 
 - `process` returns a Promise · with a sync token store (the default) you can use `processSync`
+- `resolve` gives `value` and `typed` · `value` is the form a tool uses for a number, an email, a plate or a date (`0918887777`, `somchai@gmail.com`, `1992-03-14`), and the text as typed for an address, a name and the section 26 types · `typed` is always the text as the customer typed it · print a parcel label from either: an address keeps its spaces in both
 - Returned text **keeps the customer's own formatting**: Thai digits stay Thai digits, and characters that are not personal data are left untouched
 - A token lasts `ttlSec` (300 s by default, at most 3600) · after that `resolve` returns `{ ok: false, reason: 'expired' }` and an outbound reply shows `[ข้อมูลที่ปิดไว้]` · have the tool tell the AI to ask the customer for the value again, and set `ttlSec` to fit how long your flow takes
 - **Tell the AI to pass the token on as it sees it** · in the system prompt, e.g. "customer details appear as `[tok:…]` · pass them to tools exactly as written, never guess the real value", and in the tool's parameter description · the AI never needs the real value, and never gets it: the tool resolves, then answers "sent", not the number
@@ -374,6 +376,7 @@ await guard.process(text, { sessionId })   // an async store needs process, not 
 
 - Requires Redis 7 or later (`PEXPIREAT … GT`)
 - Redis holds the **real values** until they expire · keep it closed to outside access, and leave persistence off unless you need it
+- Store the whole record as given (`JSON.stringify(rec)` above) · from 0.4 it carries `typed`, the value as the customer typed it · a store that drops the field still works: `resolve` then returns `value` as `typed`
 - Call `guard.endSession(sessionId)` when a conversation ends, to delete that chat's tokens at once
 - **If the token store is unavailable** (Redis down · the in-memory store full at 10,000 tokens), the guard never lets the real value through, and does not throw:
   - A message that needs tokenising is **blocked** · its audit finding carries `failed: 'token_store'`, which tells it apart from a block the policy asked for

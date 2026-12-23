@@ -90,7 +90,7 @@ describe('D10.1 — tokens in an outbound reply', () => {
     const { guard, tokenFor } = setup()
     const tok = tokenFor('เบอร์ ๐๙๑-๘๘๘-๗๗๗๗')
     guard.processSync(`ส่งไปที่ ${tok}`, { sessionId: 'conv_a', boundary: 'outbound' })
-    expect(guard.resolveSync(tok, { purpose: 'otp_send', sessionId: 'conv_a' })).toEqual({
+    expect(guard.resolveSync(tok, { purpose: 'otp_send', sessionId: 'conv_a' })).toMatchObject({
       ok: true,
       value: '0918887777',
     })

@@ -439,7 +439,11 @@ export function createGuard(options: GuardOptions): Guard {
     }
 
     if (reason !== null) return { result: { ok: false, reason }, expired: reason === 'expired' }
-    return { result: { ok: true, value: (rec as TokenRecord).value }, expired: false }
+    const held = rec as TokenRecord
+    return {
+      result: { ok: true, value: held.value, typed: held.typed ?? held.value },
+      expired: false,
+    }
   }
 
   /**
@@ -582,6 +586,7 @@ export function createGuard(options: GuardOptions): Guard {
             c.canonical ?? canonicalValue(c.entity, c.folded),
             rule,
             display,
+            original.slice(c.start, c.end),
           )
           replacement = `[tok:${id}]`
           finding = {

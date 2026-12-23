@@ -95,7 +95,7 @@ describe('process() — the same rules as processSync', () => {
     const { guard } = build()
     const inbound = await guard.process('เบอร์ 091-888-7777', { sessionId: 'conv_a' })
     const tok = TOKEN.exec(inbound.text)?.[0] ?? ''
-    expect(await guard.resolve(tok, { purpose: 'otp_send', sessionId: 'conv_a' })).toEqual({
+    expect(await guard.resolve(tok, { purpose: 'otp_send', sessionId: 'conv_a' })).toMatchObject({
       ok: true,
       value: '0918887777',
     })
@@ -115,7 +115,7 @@ describe('process() — an async token store (D10.2)', () => {
     expect(tok).not.toBe('')
     expect(TOKEN.exec(again.text)?.[0]).toBe(tok)
 
-    expect(await guard.resolve(tok, { purpose: 'otp_send', sessionId: 'conv_a' })).toEqual({
+    expect(await guard.resolve(tok, { purpose: 'otp_send', sessionId: 'conv_a' })).toMatchObject({
       ok: true,
       value: '0918887777',
     })
