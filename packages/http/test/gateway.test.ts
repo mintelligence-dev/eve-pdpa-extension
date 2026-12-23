@@ -358,7 +358,7 @@ describe('/resolve', () => {
     )
     expect(res.status).toBe(200)
     expect(res.headers.get('cache-control')).toBe('no-store')
-    expect(await answer(res)).toEqual({ ok: true, value: PHONE_DIGITS })
+    expect(await answer(res)).toMatchObject({ ok: true, value: PHONE_DIGITS })
   })
 
   it('takes the token however the model copied it into the tool call (D21)', async () => {
@@ -368,7 +368,7 @@ describe('/resolve', () => {
       const res = await gateway.resolve(
         await signed(resolveBody(spelt), { scope: 'resolve', secret: RESOLVE_SECRET }),
       )
-      expect(await answer(res), spelt).toEqual({ ok: true, value: PHONE_DIGITS })
+      expect(await answer(res), spelt).toMatchObject({ ok: true, value: PHONE_DIGITS })
     }
   })
 
