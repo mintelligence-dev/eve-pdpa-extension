@@ -317,3 +317,30 @@ describe('a JSON key that names a person', () => {
     expect(hidden('{"name":"เสื้อยืด"}')).toEqual([])
   })
 })
+
+// Demo test report, 22 Dec, issue 10.
+describe('where a name starts and ends', () => {
+  it('คุณ right after ขอบคุณ is a title', () => {
+    expect(hidden('ขอบคุณคุณสมชาย ใจดีที่สั่งซื้อค่ะ')).toEqual(['คุณสมชาย ใจดี'])
+    expect(hidden('ขอบคุณคุณสมชายค่ะ')).toEqual(['คุณสมชาย'])
+    expect(hidden('ขอบคุณคุณภาพดีมาก')).toEqual([])
+    expect(hidden('ขอบคุณคุณลูกค้าค่ะ')).toEqual([])
+  })
+
+  it('a surname stops before what the customer says next', () => {
+    expect(hidden('คุณสมชาย ใจดีที่สั่งซื้อ')).toEqual(['คุณสมชาย ใจดี'])
+    expect(hidden('นายสมชาย ใจดีได้รับของแล้ว')).toEqual(['นายสมชาย ใจดี'])
+    expect(hidden('คุณอุมา ชุติมามาแล้ว')).toEqual(['คุณอุมา ชุติมา'])
+  })
+
+  it('ชื่อจริง … นามสกุล …: both are hidden', () => {
+    expect(hidden('ชื่อจริง สมชาย นามสกุล ใจดี')).toEqual(['สมชาย', 'ใจดี'])
+    expect(hidden('ชื่อ สมชาย นามสกุล ใจดี')).toEqual(['สมชาย', 'ใจดี'])
+  })
+
+  it('ชื่อเล่น: one short word is the nickname', () => {
+    expect(hidden('ชื่อเล่น ต้น ค่ะ')).toEqual(['ต้น'])
+    expect(hidden('ชื่อเล่น: แบงค์')).toEqual(['แบงค์'])
+    expect(hidden('ชื่อเล่นอะไรคะ')).toEqual([])
+  })
+})

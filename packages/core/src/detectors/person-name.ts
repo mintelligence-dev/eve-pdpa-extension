@@ -57,6 +57,7 @@ const GLUED_STOPS: readonly string[] = [
   'เลขบัตร',
   'เลขที่',
   'ที่อยู่',
+  'นามสกุล',
   'อยากจะ',
   'ขอให้',
   'ขอเปลี่ยน',
@@ -141,6 +142,15 @@ const TOKEN_STOPS: readonly string[] = [
   'ผู้',
 ]
 
+/**
+ * Words that end a surname written right against it: "คุณสมชาย ใจดีที่สั่งซื้อ"
+ * is สมชาย ใจดี, then "who ordered". Only for the surname: ที่ and ได้ are
+ * rare inside a surname, but a first name read after a title has no space to
+ * end it and is left as it was. มา on its own is the end of อุมา and ชุติมา, so
+ * only the phrases it starts are listed.
+ */
+const SURNAME_STOPS: readonly string[] = [...GLUED_STOPS, 'ที่', 'สั่ง', 'ได้', 'มาแล้ว', 'มารับ', 'มาส่ง']
+
 function startsWithAny(text: string, at: number, words: readonly string[]): boolean {
   return words.some((w) => text.startsWith(w, at))
 }
@@ -182,8 +192,9 @@ function readName(
     if (tokens > 0 && startsWithAny(text, at, TOKEN_STOPS)) break
     let j = at
     let cut = false
+    const stops = tokens === 0 ? GLUED_STOPS : SURNAME_STOPS
     while (j < text.length && j - at < MAX_TOKEN && isThai(text[j])) {
-      if (j > at && startsWithAny(text, j, GLUED_STOPS)) {
+      if (j > at && startsWithAny(text, j, stops)) {
         cut = true
         break
       }
@@ -263,6 +274,9 @@ const INTRO = /(?:(?:ผม|ดิฉัน|ฉัน|หนู|เรา)\s?ช
 const LABEL =
   /"(?:name|full_?name|customer_?name|recipient_?name|receiver_?name|ชื่อ|ชื่อ-นามสกุล|ชื่อผู้รับ|ชื่อลูกค้า)"\s*:\s*"|(?:ชื่อ(?:\s?[-–]?\s?(?:นามสกุล|สกุล)(?:จริง)?|ผู้รับ|ผู้สั่ง|ผู้ซื้อ|ผู้ส่ง|ลูกค้า|ผู้โอน|ผู้ติดต่อ|บัญชี|จริง|เล่น)?|นามสกุล|name|full name|ผู้รับ)(?:\s?[:：]\s?|\s)/giu
 
+/** What follows ชื่อเล่น when it is a question or a word, not the nickname. */
+const NOT_A_NICKNAME = /^(?:อะไร|ว่า|คือ|ของ|ไม่|ก็|เดิม|เก่า|ใหม่)/u
+
 /** What follows plain ชื่อ when it names something else. */
 const NOT_A_PERSON_LABEL =
   /^(?:สินค้า|ร้าน|ไฟล์|เรื่อง|โปร|เสียง|เรียก|แบรนด์|รุ่น|บริษัท|หน่วยงาน|เว็บ|ผลิตภัณฑ์|ผู้ใช้|แอป|โรงเรียน|ธนาคาร|ถนน|ซอย|จังหวัด)/
@@ -279,9 +293,11 @@ const CONFIDENCE_KHUN = 0.96
 const CONFIDENCE_KHUN_GLUED = 0.9
 /**
  * A greeting right before คุณ: "สวัสดีค่ะคุณสมชาย" is a name, where "you" does not
- * follow a greeting and go straight on to a verb.
+ * follow a greeting and go straight on to a verb. ขอบคุณ counts only right
+ * against คุณ ("ขอบคุณคุณสมชาย"): "ขอบคุณค่ะคุณส่งสติกเกอร์" is thanks, then "you
+ * sent a sticker".
  */
-const GREETING_BEFORE = /(?:สวัสดี|เรียน|ถึง)(?:ค่ะ|ครับ|คะ|ครับผม)?\s?$/u
+const GREETING_BEFORE = /(?:(?:สวัสดี|เรียน|ถึง)(?:ค่ะ|ครับ|คะ|ครับผม)?\s?|ขอบคุณ)$/u
 const CONFIDENCE_INTRO = 0.96
 const CONFIDENCE_LABEL_TWO = 0.96
 const CONFIDENCE_LABEL_ONE = 0.85
@@ -342,7 +358,7 @@ const personNameDetectorImpl: Detector = {
 
     // คุณ, then a name. After a space it is a name nearly always; glued it can be
     // the front of คุณภาพ, คุณสมบัติ, คุณครู.
-    for (const m of text.matchAll(/(?:(?<![ก-๛])|(?<=สวัสดี|ค่ะ|ครับ|คะ|นะ|เรียน|ถึง))คุณ( ?)/gu)) {
+    for (const m of text.matchAll(/(?:(?<![ก-๛])|(?<=สวัสดี|ขอบคุณ|ค่ะ|ครับ|คะ|นะ|เรียน|ถึง))คุณ( ?)/gu)) {
       const from = m.index + m[0].length
       if (isNotAKhunName(text, from)) continue
       const name = readName(text, from, 2, REACH_KHUN)
@@ -384,9 +400,24 @@ const personNameDetectorImpl: Detector = {
         continue
       }
       const name = readName(text, from, 2)
-      if (name !== null) {
-        add(from, name.end, name.tokens === 2 ? CONFIDENCE_LABEL_TWO : CONFIDENCE_LABEL_ONE)
+      if (name === null) continue
+      let confidence = name.tokens === 2 ? CONFIDENCE_LABEL_TWO : CONFIDENCE_LABEL_ONE
+      // ชื่อเล่น ต้น: a nickname is one short word, so one word is the whole of it.
+      if (/เล่น/u.test(m[0]) && name.end - from <= 10 && !NOT_A_NICKNAME.test(text.slice(from))) {
+        confidence = CONFIDENCE_LABEL_TWO
       }
+      // ชื่อจริง สมชาย นามสกุล ใจดี: each label heads one word, and the two
+      // together are a first name and a surname.
+      if (name.tokens === 1 && /^นามสกุล/u.test(m[0])) {
+        const before = found.findIndex(
+          (f) => f.confidence === CONFIDENCE_LABEL_ONE && /^\s*$/u.test(text.slice(f.end, m.index)),
+        )
+        if (before !== -1) {
+          found[before] = { ...(found[before] as Candidate), confidence: CONFIDENCE_LABEL_TWO }
+          confidence = CONFIDENCE_LABEL_TWO
+        }
+      }
+      add(from, name.end, confidence)
     }
 
     // The other side asked for a name and this message is the answer to it.

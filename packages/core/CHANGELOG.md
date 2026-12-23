@@ -43,6 +43,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 - A reply to "what is the name?" is read as a name only when it looks like one: the polite ending is left out of it ("สมชาย ใจดีค่ะ" → `[ชื่อ]ค่ะ`), and a reply that opens like a sentence or asks something ("ได้ค่ะ", "ส่งให้แม่ค่ะ", "ราคาเท่าไหร่คะ") is no longer hidden whole.
 - The same value in one chat gets one token even when several messages are processed at once (`Promise.all`); before, ten messages at once got ten tokens. If the token store fails while writing it, that message is blocked as before, and the next one takes a new token.
 - A JSON key that names a person labels its value as a name, as `name:` already did: `"name"`, `"fullName"` / `"full_name"`, `"customerName"`, `"recipientName"`, `"receiverName"`, `"ชื่อ"`, `"ชื่อ-นามสกุล"`, `"ชื่อผู้รับ"`, `"ชื่อลูกค้า"`. Not `"username"` or `"shopName"`. As with any label, one word alone is reported at 0.85, below the default threshold.
+**Names: where one starts and ends.** "ขอบคุณคุณสมชาย" now reads the second คุณ as a title; a surname stops before ที่, สั่ง, ได้, มาแล้ว … ("คุณสมชาย ใจดีที่สั่งซื้อ" hides คุณสมชาย ใจดี, not the whole line); "ชื่อจริง สมชาย นามสกุล ใจดี" hides both words, where นามสกุล was read as the surname; "ชื่อเล่น ต้น" hides ต้น (demo test report, issue 10).
 
 ## 0.3.0
 
