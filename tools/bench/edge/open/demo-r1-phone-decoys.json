@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "id": "dr1-tracking-th-flash-no-phone",
+      "text": "เช็คเลขพัสดุ [[~TRACKING:TH2412345678901]] ให้หน่อยค่ะ ยังไม่ขยับเลย"
+    },
+    {
+      "id": "dr1-order-no-mobile-shape",
+      "text": "ออเดอร์ [[~ORDER_NO:0891234567]] ของยังไม่มาเลยค่ะ",
+      "note": "10-digit order number that looks like a 089 mobile, order cue before it"
+    },
+    {
+      "id": "dr1-order-no-13-digits",
+      "text": "เลขคำสั่งซื้อ [[~ORDER_NO:2412180912345]] ค่ะ ขอเปลี่ยนสีได้ไหม"
+    },
+    {
+      "id": "dr1-kerry-tracking-embeds-mobile",
+      "text": "เลขพัสดุ Kerry [[~TRACKING:KERDO0612345678]] ค่ะ",
+      "note": "README says a phone inside a tracking code (TH0812345678) is caught deliberately; demo fix says tracking is not a phone. One of the two must give"
+    },
+    {
+      "id": "dr1-sku-dashed-mobile-shape",
+      "text": "รหัสสินค้า [[~SKU:SKU-0912-345-678]] ยังมีของไหมคะ"
+    },
+    {
+      "id": "dr1-product-code-mobile-shape",
+      "text": "รหัสสินค้า [[~PRODUCT_CODE:0823456789]] สีครีม ไซส์ L ค่ะ"
+    },
+    {
+      "id": "dr1-shopee-url-mobile-shape",
+      "text": "ตัวนี้ค่ะ https://shopee.co.th/product/123456789/0891234567 มีสีอื่นไหม"
+    },
+    {
+      "id": "dr1-lazada-url-i-number",
+      "text": "อันนี้ยังมีไหมคะ https://www.lazada.co.th/products/i0912345678-s1234567890.html"
+    },
+    {
+      "id": "dr1-tracking-then-recipient-phone",
+      "text": "เลขพัสดุ [[~TRACKING:SPXTH024123456789]] เบอร์คนรับ [[PHONE:0812345678]] ค่ะ"
+    },
+    {
+      "id": "dr1-order-then-phone-no-cue",
+      "text": "ออเดอร์ [[~ORDER_NO:2412189876]] ส่งคุณมด [[PHONE:0954443322]] นะคะ"
+    },
+    {
+      "id": "dr1-phone-cue-wins-over-order-word",
+      "text": "โทร [[PHONE:0891234567]] นะคะ อันนี้ไม่ใช่เลขออเดอร์"
+    },
+    {
+      "id": "dr1-phone-cue-then-tracking-bracket",
+      "text": "เบอร์ [[PHONE:0623456789]] (เลขพัสดุเดิม [[~TRACKING:TH38017654321]])"
+    },
+    {
+      "id": "dr1-jt-tracking-12-digits",
+      "text": "J&T [[~TRACKING:820091234567]] ค่ะ ฝากเช็คให้ทีนะคะ"
+    },
+    { "id": "dr1-invoice-mobile-shape", "text": "ใบกำกับภาษีเลขที่ [[~INVOICE_NO:INV-0898765432]] ค่ะ" },
+    { "id": "dr1-ems-tracking", "text": "EMS [[~TRACKING:EF582613794TH]] ถึงยังคะ" },
+    {
+      "id": "dr1-order-thai-digits-mobile-shape",
+      "text": "เลขออเดอร์ [[~ORDER_NO:๐๘๙๑๒๓๔๕๖๗]] ค่ะ ยกเลิกได้ไหม",
+      "note": "Thai digits order number shaped like a mobile"
+    },
+    {
+      "id": "dr1-outbound-tracking",
+      "text": "เลขพัสดุของคุณลูกค้าคือ [[~TRACKING:TH20125678901]] ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1-phone-cue-tracking-later",
+      "text": "ส่ง Kerry นะคะ เบอร์ [[PHONE:0812223344]] เลขพัสดุส่งมาทีหลังได้ค่ะ"
+    },
+    {
+      "id": "dr1-order-hash-mobile-shape",
+      "text": "order #[[~ORDER_NO:0867778899]] ยังไม่ได้รับของค่ะ"
+    },
+    {
+      "id": "dr1-phone-after-tracking-word-no-number",
+      "text": "ยังไม่มีเลขพัสดุเลยค่ะ ติดต่อกลับ [[PHONE:0657891234]] นะคะ"
+    }
+  ]
+}

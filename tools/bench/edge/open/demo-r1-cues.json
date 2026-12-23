@@ -1,0 +1,32 @@
+{
+  "cases": [
+    { "id": "dr1-cue-misspelt-banchee-thai", "text": "เลขบันชี [[BANK_ACCOUNT:123-4-56789-0]] ค่ะ" },
+    { "id": "dr1-cue-banchee-romanised", "text": "banchee [[BANK_ACCOUNT:4561237890]] krub" },
+    { "id": "dr1-cue-bunchee-kbank", "text": "bunchee kbank [[BANK_ACCOUNT:0281234567]] na" },
+    { "id": "dr1-cue-misspelt-wan-kerd", "text": "วันเกิก [[DATE_OF_BIRTH:12/05/2530]] ค่ะ" },
+    { "id": "dr1-cue-misspelt-plate", "text": "ทะเบีญ [[LICENSE_PLATE:1กข 1234 กรุงเทพมหานคร]] ค่ะ" },
+    { "id": "dr1-cue-bank-baac", "text": "ธ.ก.ส. [[BANK_ACCOUNT:020123456789]] ค่ะ" },
+    { "id": "dr1-cue-bank-ghb", "text": "ธอส. [[BANK_ACCOUNT:002210123456]] นะคะ" },
+    { "id": "dr1-cue-bank-uob", "text": "UOB [[BANK_ACCOUNT:7891234560]] ค่ะ" },
+    { "id": "dr1-cue-bank-cimb", "text": "CIMB [[BANK_ACCOUNT:7012345678]] ครับ" },
+    { "id": "dr1-cue-bank-kkp", "text": "KKP [[BANK_ACCOUNT:2001234567]] ค่ะ" },
+    { "id": "dr1-cue-bank-tisco", "text": "TISCO [[BANK_ACCOUNT:1101234567]] ค่ะ" },
+    { "id": "dr1-cue-bank-gsb", "text": "ออมสิน [[BANK_ACCOUNT:020081234567]] ค่ะ" },
+    {
+      "id": "dr1-cue-bank-krungsri-dashed",
+      "text": "กรุงศรี [[BANK_ACCOUNT:123-1-23456-7]] ชื่อบัญชีร้านค่ะ"
+    },
+    { "id": "dr1-cue-bank-scb", "text": "SCB [[BANK_ACCOUNT:4071234567]] ค่ะ" },
+    { "id": "dr1-cue-bank-branch-short-code-decoy", "text": "UOB สาขาสยามเปิดกี่โมงคะ" },
+    {
+      "id": "dr1-cue-bank-paid-then-order-decoy",
+      "text": "จ่ายผ่าน SCB แล้วค่ะ ยอด [[~AMOUNT:1250]] ออเดอร์ [[~ORDER_NO:2412181234]]",
+      "note": "bank name as a payment channel, followed by an order number"
+    },
+    {
+      "id": "dr1-cue-transfer-krungsri-glued",
+      "text": "โอนเข้ากรุงศรีเลข [[BANK_ACCOUNT:7771234567]] นะคะ"
+    },
+    { "id": "dr1-cue-bank-gsb-lottery-decoy", "text": "ซื้อสลากออมสินไว้ใบนึงค่ะ งวดหน้าค่อยสั่งเพิ่ม" }
+  ]
+}

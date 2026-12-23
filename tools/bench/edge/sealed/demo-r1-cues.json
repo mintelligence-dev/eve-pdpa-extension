@@ -1,0 +1,13 @@
+{
+  "cases": [
+    { "id": "dr1s-cue-banchee-kasikorn", "text": "เลขบันชีกสิกร [[BANK_ACCOUNT:0591234567]] ค่ะ" },
+    { "id": "dr1s-cue-bunchee-scb", "text": "bunchee scb [[BANK_ACCOUNT:4123456789]] na ka" },
+    { "id": "dr1s-cue-wan-kerd-thai-month", "text": "วันเกิก [[DATE_OF_BIRTH:4 ก.ค. 2535]] ค่ะ" },
+    { "id": "dr1s-cue-baac-after", "text": "ธ.ก.ส. ค่ะ [[BANK_ACCOUNT:015234567890]]" },
+    {
+      "id": "dr1s-cue-paid-cimb-tracking-decoy",
+      "text": "โอนผ่าน CIMB แล้วนะคะ เลขพัสดุ [[~TRACKING:TH20129876543]]"
+    },
+    { "id": "dr1s-cue-plate-misspelt-dash", "text": "ทะเบีญรถ [[LICENSE_PLATE:ฒห-4521]] ครับ" }
+  ]
+}

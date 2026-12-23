@@ -1,0 +1,10 @@
+{
+  "cases": [
+    { "id": "dr1s-ev-email-paren", "text": "[[EMAIL:mali.s(at)gmail(dot)com]] ค่ะ" },
+    { "id": "dr1s-ev-email-words", "text": "เมล [[EMAIL:jeab at hotmail dot com]] นะคะ" },
+    { "id": "dr1s-ev-phone-dash-newline", "text": "เบอร์ [[PHONE:095-321-\n6547]] ค่ะ" },
+    { "id": "dr1s-ev-phone-telephone-emoji", "text": "[[PHONE:089☎️765☎️4321]] ติดต่อได้ค่ะ" },
+    { "id": "dr1s-ev-look-at-shopee-decoy", "text": "please look at shopee.co.th/myshop for more" },
+    { "id": "dr1s-ev-phone-tabs", "text": "โทร [[PHONE:098\t765\t4321]] ค่ะ" }
+  ]
+}

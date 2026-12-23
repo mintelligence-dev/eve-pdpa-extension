@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "id": "dr1s-s26-orderer-kidney-disease",
+      "text": "ผู้สั่งเป็น[[HEALTH:โรคไต]]ค่ะ ขออาหารคลีนแบบไม่เค็ม"
+    },
+    {
+      "id": "dr1s-s26-recipient-buddhist",
+      "text": "คนรับนับถือ[[RELIGION:ศาสนาพุทธ]]ค่ะ ขอพวงหรีดแบบไทยนะคะ"
+    },
+    { "id": "dr1s-s26-bare-name-hmong", "text": "จอยเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ อยากได้ชุดไปใส่งานปีใหม่" },
+    {
+      "id": "dr1s-s26-outbound-question-muslim",
+      "text": "คุณลูกค้าเป็นมุสลิมใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1s-s26-outbound-confirm-blind",
+      "text": "ขอยืนยันข้อมูลค่ะ ผู้รับ[[DISABILITY:ตาบอด]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1s-s26-customer-suspended-sentence",
+      "text": "ลูกค้า[[CRIMINAL_RECORD:รอลงอาญา]]อยู่ค่ะ ออกต่างจังหวัดไม่ได้ ขอส่งของไปแทน"
+    },
+    { "id": "dr1s-s26-recipient-hiv", "text": "ผู้รับเป็น[[HEALTH:HIV]]ค่ะ ขอแพ็คแบบไม่ระบุสินค้า" }
+  ]
+}

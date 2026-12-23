@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "id": "dr1s-card-ref-jcb-shape",
+      "text": "เลขที่อ้างอิง [[~REF_NO:3530111333300000]] ค่ะ ตรวจสอบให้หน่อย"
+    },
+    {
+      "id": "dr1s-card-invoice-english",
+      "text": "invoice no [[~INVOICE_NO:5105105105105100]] please check"
+    },
+    { "id": "dr1s-card-cue-cut", "text": "ตัดบัตรเลข [[CREDIT_CARD:4242 4242 4242 4242]] นะคะ" },
+    {
+      "id": "dr1s-card-po-then-card",
+      "text": "ใบสั่งซื้อเลขที่ [[~ORDER_NO:6011111111111117]] ชำระด้วยบัตร [[CREDIT_CARD:4012 8888 8888 1881]] ค่ะ"
+    }
+  ]
+}

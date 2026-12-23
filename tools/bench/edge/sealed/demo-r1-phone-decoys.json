@@ -1,0 +1,27 @@
+{
+  "cases": [
+    { "id": "dr1s-order-no-086-shape", "text": "เลขออเดอร์ [[~ORDER_NO:0865432109]] ยังไม่ได้ของค่ะ" },
+    {
+      "id": "dr1s-facebook-post-url",
+      "text": "โพสต์นี้ค่ะ https://www.facebook.com/myshop/posts/0812345678901 ยังมีไหม"
+    },
+    {
+      "id": "dr1s-spx-then-phone",
+      "text": "เลข tracking [[~TRACKING:SPXTH039876543210]] ค่ะ ติดต่อคนรับ [[PHONE:0987654321]]"
+    },
+    { "id": "dr1s-sku-4-3-3", "text": "SKU: [[~SKU:0957-112-233]] สีดำไซส์ M ค่ะ" },
+    {
+      "id": "dr1s-phone-cue-then-tracking",
+      "text": "โทร [[PHONE:0634567890]] ถ้าพัสดุ [[~TRACKING:TH47021234567]] ไม่ถึงนะคะ"
+    },
+    {
+      "id": "dr1s-outbound-order-no",
+      "text": "หมายเลขคำสั่งซื้อ [[~ORDER_NO:0812200987]] จัดส่งแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1s-product-model-code",
+      "text": "รุ่น [[~PRODUCT_CODE:0918877665]] กับรุ่น [[~PRODUCT_CODE:0918877666]] ต่างกันยังไงคะ"
+    }
+  ]
+}

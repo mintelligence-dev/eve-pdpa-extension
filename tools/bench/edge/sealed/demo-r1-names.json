@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "id": "dr1s-name-json-recipient-tel",
+      "text": "{\"recipient_name\": \"อัญชลี ดวงดี\", \"tel\": \"[[PHONE:0898887766]]\"}"
+    },
+    {
+      "id": "dr1s-name-json-shop-order-decoy",
+      "text": "{\"shopName\":\"บ้านขนมป้าศรี\",\"username\":\"pasri99\",\"orderNo\":\"[[~ORDER_NO:0861112233]]\"}"
+    },
+    {
+      "id": "dr1s-name-context-reply-name-phone",
+      "text": "กมลวรรณ สายบุญ [[PHONE:095-111-2233]] ค่ะ",
+      "context": "ชื่อผู้รับคะ?"
+    }
+  ]
+}

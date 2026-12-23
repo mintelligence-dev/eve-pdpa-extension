@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "id": "dr1-card-invoice-luhn-decoy",
+      "text": "เลขที่ใบแจ้งหนี้ [[~INVOICE_NO:4539148803436467]] ค่ะ ชำระแล้วนะคะ"
+    },
+    {
+      "id": "dr1-card-ref-no-luhn-decoy",
+      "text": "Ref no. [[~REF_NO:5200828282828210]] โอนแล้วนะคะ"
+    },
+    {
+      "id": "dr1-card-slip-ref-luhn-decoy",
+      "text": "เลขอ้างอิง [[~REF_NO:4000123456789017]] จากสลิปค่ะ"
+    },
+    {
+      "id": "dr1-card-order-no-luhn-decoy",
+      "text": "หมายเลขคำสั่งซื้อ [[~ORDER_NO:4012888888881881]] ค่ะ ของยังไม่มา"
+    },
+    {
+      "id": "dr1-card-receipt-spaced-luhn-decoy",
+      "text": "เลขที่ใบเสร็จ [[~RECEIPT_NO:2223 0000 4841 0010]] ขอสำเนาด้วยค่ะ"
+    },
+    {
+      "id": "dr1-card-plain-cue",
+      "text": "บัตรเครดิต [[CREDIT_CARD:4111 1111 1111 1111]] ตัดได้เลยค่ะ"
+    },
+    {
+      "id": "dr1-card-after-ref",
+      "text": "เลขอ้างอิง [[~REF_NO:20241218001]] จ่ายด้วยบัตร [[CREDIT_CARD:5425-2334-3010-9903]] ค่ะ"
+    },
+    {
+      "id": "dr1-card-no-cue-exp-cvv",
+      "text": "[[CREDIT_CARD:5555555555554444]] exp [[~EXPIRY:12/27]] ค่ะ"
+    },
+    {
+      "id": "dr1-card-then-ref-after",
+      "text": "บัตร [[CREDIT_CARD:4000 1234 5678 9017]] ค่ะ ref [[~REF_NO:TX88231]]"
+    },
+    {
+      "id": "dr1-card-ref-english-colon",
+      "text": "Reference: [[~REF_NO:5425233430109903]] paid via bank app"
+    }
+  ]
+}
