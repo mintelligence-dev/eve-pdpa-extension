@@ -319,3 +319,9 @@ describe('a receipt number, then a card', () => {
     ])
   })
 })
+
+describe('round 3: a SKU that passes Luhn', () => {
+  it('is a reference', () => {
+    expect(detect('SKU 4242424242424242 สีดำหมดหรือยังคะ')[0]?.confidence).toBe(0.2)
+  })
+})

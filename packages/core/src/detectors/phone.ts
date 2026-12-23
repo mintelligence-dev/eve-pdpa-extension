@@ -1,3 +1,4 @@
+import { toOriginalSpan } from '../normalise.js'
 import type { Candidate, DetectContext, Detector, NormalisedText } from '../types.js'
 import {
   ACCOUNT_NAME_WORDS,
@@ -108,7 +109,7 @@ const REFERENCE_CUES = ['ออเดอร์', 'order', 'คำสั่งซ
  * names the number whatever its shape (demo test report, 22 Dec, issue 1).
  */
 const NAMED_AS_REFERENCE =
-  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง|เคส|พัสดุ|tracking|ref|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|sku|รหัสสินค้า|product|item|เลขที่รายการ|p\.?o\.?(?=\s*(?:no\.?|number|#)))(?:[\s_\-]*(?:(?:no\.?|number|id|code)\b|เลขที่))?[\s#:.\-"']*$/i
+  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง|เคส|พัสดุ|tracking|ref|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|sku|รหัสสินค้า|product|item|สัญญา|contract|กรมธรรม์|เลขที่รายการ|p\.?o\.?(?=\s*(?:no\.?|number|#)))(?:[\s_\-]*(?:(?:no\.?|number|id|code)\b|เลขที่))?[\s#:.\-"']*$/i
 
 /** Letters typed glued to a number that are a phone word: "tel0918887777", "Tel-0918…". */
 const PHONE_WORD_BEFORE = /(?:tel|phone|mobile|mob|call|ph|line)\.?$/i
@@ -396,6 +397,19 @@ interface Reading {
 }
 
 /** A number found, and whether a cue made it one: the next line of a list may borrow it. */
+const SPACED_PICTOGRAPH = /\s\p{Extended_Pictographic}|\p{Extended_Pictographic}\uFE0F?\s/u
+
+/**
+ * True when the original text of `c` holds an emoji with a space beside it, read
+ * as a space by `normalise`. Glued, "086😊123😊4567", it joins one number; with
+ * spaces it may join three prices.
+ */
+function emojiInside(input: NormalisedText, c: Candidate): boolean {
+  if (input.shifts === null) return false
+  const [s, e] = toOriginalSpan(input, c.start, c.end)
+  return SPACED_PICTOGRAPH.test(input.original.slice(s, e))
+}
+
 const WRAPPED = new RegExp(`^${WRAPPED_DASH}$`)
 
 /** True when a reading crosses a dash and a line break: read only with a phone word. */
@@ -435,7 +449,10 @@ function score(
   const national = toNationalForm(plus ? `+${digits}` : digits)
   const base = baseConfidence(national)
   if (base === null) return null
-  if (NAMED_AS_REFERENCE.test(text.slice(Math.max(0, start - 30), start))) return null
+  // "โทรเบอร์ในใบสั่งซื้อ 0861239876": a word to call before the reference
+  // word says the number is one to call (blind test, 23 Dec).
+  const before = text.slice(Math.max(0, start - 30), start)
+  if (NAMED_AS_REFERENCE.test(before) && !/โทร|call/i.test(before)) return null
 
   const { cued, asAccount, nearAccount, asReference, inLink } = reading(start, end)
   // A number in a link's path is an id ("…/p/0918887777"); one under a
@@ -528,6 +545,9 @@ export const phoneDetector: Detector = {
           if (!dated.subarray(from, to).includes(1)) {
             taken = score(text, groups, from, to, reading)
             if (taken !== null && !taken.cued && wrapped(groups, from, to)) taken = null
+            // An emoji with spaces between the groups needs a phone word: "โปรวันนี้ 099 🔥
+            // 199 🔥 2990 บาท" is three prices (blind test, 23 Dec).
+            if (taken !== null && !taken.cued && emojiInside(input, taken.candidate)) taken = null
             if (taken !== null) break
           }
           to--

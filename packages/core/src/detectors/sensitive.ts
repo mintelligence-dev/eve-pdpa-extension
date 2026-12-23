@@ -2121,8 +2121,9 @@ function score(
 const CONFIRM_TAG =
   /^\s?(?:อยู่|แล้ว|มาก่อน)?\s?(?:นะ(?:คะ|ครับ)?\s?)?(?:ใช่ไหม|ใช่มั้ย|ใช่มั๊ย|ใช่หรือไม่|ใช่หรือเปล่า|ใช่รึเปล่า|ใช่ป่าว|ใช่มะ)/u
 
-/** A reply that says it is repeating what it was told. */
-const CONFIRMING = /ยืนยัน|ทวน|confirm/iu
+/** A reply that says it is repeating what it was told, not confirming an order or a payment (blind test, 23 Dec). */
+const CONFIRMING =
+  /(?:ยืนยัน|ทวน|confirm)(?!\s?(?:ออเดอร์|order|คำสั่งซื้อ|การสั่ง|การชำระ|การโอน|ยอด|การจอง|นัด|การจัดส่ง|payment))/iu
 
 function asksAfter(L: Compiled, text: string, end: number): boolean {
   let to = end

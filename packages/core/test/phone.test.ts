@@ -441,3 +441,17 @@ describe('a PO number, เลขที่ after a reference word, and a WhatsApp
     expect(spans('ทักวอทส์แอปได้ที่ https://wa.me/66812345678 ค่ะ')).toEqual(['66812345678'])
   })
 })
+
+// Blind test, 23 Dec, round 3.
+describe('round 3: emoji with spaces, a call word, a contract', () => {
+  it('an emoji with spaces needs a phone word; glued it does not', () => {
+    expect(spans('โปรวันนี้ 099 🔥 199 🔥 2990 บาท')).toEqual([])
+    expect(spans('โทร 064 🙏 555 🙏 1234 ค่ะ')).toEqual(['064 555 1234'])
+    expect(spans('ส่งคุณบี 086😊123😊4567 ค่ะ')).toEqual(['086 123 4567'])
+  })
+
+  it('a call word before the reference word; a contract number', () => {
+    expect(spans('โทรเบอร์ในใบสั่งซื้อ 0861239876 ไม่ติดเลยค่ะ')).toEqual(['0861239876'])
+    expect(spans('สัญญาเลขที่ 0812345679 ผ่อนงวดที่ 3 ค่ะ')).toEqual([])
+  })
+})

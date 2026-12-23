@@ -31,3 +31,9 @@ describe('misspelt cues', () => {
     expect(hidden(licensePlateDetector, 'ทะเบีญ กข 1234')).toEqual(['กข 1234'])
   })
 })
+
+describe('round 3: วันเกิก of a shop', () => {
+  it('is not a birth date', () => {
+    expect(hidden(dateOfBirthDetector, 'วันเกิกร้านปีนี้ 25/12/2568 มีโปรไหมคะ')).toEqual([])
+  })
+})

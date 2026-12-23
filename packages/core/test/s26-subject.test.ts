@@ -81,3 +81,19 @@ describe('a two-letter nickname, a name that holds จน, and a name after ค�
     expect(out('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')).toBe('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')
   })
 })
+
+describe('round 3: what "confirm" covers going out', () => {
+  const out = (t: string) => guard.processSync(t, { sessionId: 's', boundary: 'outbound' }).text
+  it('confirming the data, before or after the question, repeats it', () => {
+    expect(out('คุณลูกค้าเป็นเบาหวานใช่ไหมคะ ขอยืนยันข้อมูลก่อนจัดส่งนะคะ')).toBe(
+      'คุณลูกค้าเป็น[ข้อมูลสุขภาพ]ใช่ไหมคะ ขอยืนยันข้อมูลก่อนจัดส่งนะคะ',
+    )
+    expect(out('confirm นะคะ คุณลูกค้าเป็นโรคหัวใจใช่ไหมคะ')).toBe(
+      'confirm นะคะ คุณลูกค้าเป็น[ข้อมูลสุขภาพ]ใช่ไหมคะ',
+    )
+  })
+  it('confirming an order is something else: the question still asks', () => {
+    const t = 'ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็นเบาหวานใช่ไหมคะ'
+    expect(out(t)).toBe(t)
+  })
+})

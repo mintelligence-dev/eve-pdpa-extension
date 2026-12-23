@@ -257,3 +257,9 @@ describe('Thai spellings and (@)', () => {
     expect(detect('ร้านอยู่แอทเซ็นทรัล')).toEqual([])
   })
 })
+
+describe('round 3: an English sentence with at and dot', () => {
+  it('names a site, not a mailbox', () => {
+    expect(detect('Find us at lazada dot co dot th ค่ะ')).toEqual([])
+  })
+})

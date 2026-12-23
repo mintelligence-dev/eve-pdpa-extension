@@ -144,7 +144,7 @@ const IN_LINK = 20
  */
 const NAMED_REFERENCE = 20
 const NAMED_AS_REFERENCE =
-  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง(?:จากแอป|จากธนาคาร)?|ref|reference|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|เลขที่รายการ|รายการ|tracking|พัสดุ)(?:[\s_\-]*(?:(?:no\.?|number|id|code)\b|เลขที่))?[\s#:.\-"']*$/i
+  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง(?:จากแอป|จากธนาคาร)?|ref|reference|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|sku|รหัสสินค้า|product|item|สัญญา|contract|กรมธรรม์|p\.?o\.?(?=\s*(?:no\.?|number|#))|เลขที่รายการ|รายการ|tracking|พัสดุ)(?:[\s_\-]*(?:(?:no\.?|number|id|code)\b|เลขที่))?[\s#:.\-"']*$/i
 
 function belongsToRun(ch: string): boolean {
   return isAsciiDigit(ch)

@@ -173,6 +173,8 @@ const SPELT_DOMAIN = new RegExp(
   `${LABEL}(?:${SPELT_DOT}${LABEL}){0,3}${SPELT_DOT}(?:com|net|org|info|biz|io|me|co|th|edu|gov|ac|go|in|or|uk|jp|sg|us)(?![A-Za-z0-9-])`,
   'iy',
 )
+const NOT_A_MAILBOX =
+  /^(?:us|me|him|her|them|you|it|we|i|shop|store|home|here|there|look|find|meet|see|stay|buy|sale|available|online|now|live|open|order)$/i
 const PLAIN_DOT = /^\s{0,2}\.\s{0,2}$/
 
 function spelt(text: string, found: readonly Candidate[]): Candidate[] {
@@ -196,6 +198,9 @@ function spelt(text: string, found: readonly Candidate[]): Candidate[] {
     // plain pass's to find.
     if (plainAt && !spacedAfter && !dots.some((d) => !/^\.$/u.test(d))) continue
     if (/^(?:at|แอท)$/iu.test(m[0]) && !spelledDot) continue
+    // An English word before a plain " at " is a sentence: "Find us at lazada
+    // dot co dot th" names a site (blind test, 23 Dec).
+    if (/^at$/iu.test(m[0]) && NOT_A_MAILBOX.test(text.slice(start, at).trim())) continue
     const end = SPELT_DOMAIN.lastIndex
     if (found.some((f) => start < f.end && end > f.start)) continue
     out.push({ entity: 'EMAIL', start, end, confidence: 0.96, detector: 'email' })
