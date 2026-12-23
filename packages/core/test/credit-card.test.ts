@@ -133,7 +133,7 @@ describe('choosing among the readings of one run', () => {
   })
 
   it('still reports a reading with no issuer when nothing stronger overlaps it', () => {
-    expect(detect(`ref ${NO_ISSUER.match(/.{4}/g)?.join(' ')}`)[0]?.confidence).toBe(0.6)
+    expect(detect(`ค่ะ ${NO_ISSUER.match(/.{4}/g)?.join(' ')}`)[0]?.confidence).toBe(0.6)
   })
 
   it('reads a card with a real issuer in any spacing, as before 13 Oct', () => {
@@ -213,9 +213,22 @@ describe('against the national id detector', () => {
 // User benchmark, 14 Oct (D20): a bank slip's reference number.
 describe('a transfer reference', () => {
   it('scores an issuer reading as Luhn alone beside a reference cue', () => {
-    expect(detect(`เลขอ้างอิงรายการ ${VISA}`)[0]?.confidence).toBe(0.6)
-    expect(detect(`Ref: ${MASTERCARD}`)[0]?.confidence).toBe(0.6)
     expect(detect(`${VISA} ref ค่ะ`)[0]?.confidence).toBe(0.6)
+    expect(detect(`อ้างอิง: ลูกค้าแจ้ง ${VISA}`)[0]?.confidence).toBe(0.6)
+  })
+
+  // Demo test report, 22 Dec, issue 3: a reference or order word touching the
+  // number names it, below even a 0.6 threshold.
+  it('scores a number right after a reference or order word below 0.6', () => {
+    expect(detect(`เลขอ้างอิงรายการ ${VISA}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`Ref: ${MASTERCARD}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`เลขที่ใบสั่งซื้อ ${VISA}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`order #${VISA}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`ref ${NO_ISSUER}`)[0]?.confidence).toBe(0.2)
+  })
+
+  it('keeps the card when the order word names another number', () => {
+    expect(detect(`order 1234 จ่ายด้วย ${VISA}`)[0]?.confidence).toBe(0.98)
   })
 
   it('does not read ref inside another word', () => {
