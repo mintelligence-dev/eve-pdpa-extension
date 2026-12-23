@@ -839,13 +839,18 @@ function looseBack(back: Node<number>, text: string, anchor: number): number {
     tokens.length === 2 &&
     second !== undefined &&
     second.bits > 0 &&
-    ((second.bits & STATE) !== 0 ||
-      /^(?:เคย|ยัง|เพิ่ง|ก็)$/.test(text.slice(second.start, second.end))) &&
+    // Only "is", "has", "holds" or "once": "ในหลักการรักษาความดันสูง" treats it.
+    /^(?:เป็น|เปน|เป็นคน|เป็นโรค|มี|นับถือ|เคยเป็น|ยังเป็น|เพิ่งเป็น|เคย|ยัง|เพิ่ง|ก็)$/.test(
+      text.slice(second.start, second.end),
+    ) &&
     (first as Token).end - (first as Token).start >= 3 &&
     // A first name is short: "ปัญหาคอร์รัปชันเป็นมะเร็งของสังคม" is no one.
     (first as Token).end - (first as Token).start <= 10 &&
     // "เรานับถือศาสนาพุทธ" may be the shop speaking: only a name counts.
-    !/^(?:เรา|พวก|ทาง|ร้าน|บริษัท|ใคร|คน|เด็ก)/.test(text.slice((first as Token).start)) &&
+    // Nor a phrase that opens with a preposition or a noun-maker: "ในหลักการ…".
+    !/^(?:เรา|พวก|ทาง|ร้าน|บริษัท|ใคร|คน|เด็ก|ใน|การ|ความ|สำหรับ|เพื่อ|โดย|หลัก|วิธี|ยา|โรค)/.test(
+      text.slice((first as Token).start),
+    ) &&
     isName(text, first)
   )
     bits |= NAMED
