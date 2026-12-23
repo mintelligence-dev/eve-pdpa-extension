@@ -1,0 +1,9 @@
+{
+  "cases": [
+    { "id": "dr2s-ph-broken-tho-line-above", "text": "โทรมาที่\n[[PHONE:092-345-\n6789]]\nได้ตลอดค่ะ" },
+    { "id": "dr2s-ph-broken-tel-english", "text": "Tel. [[PHONE:061-222-\n3344]] ka" },
+    { "id": "dr2s-ph-two-four-four-no-cue", "text": "[[PHONE:08 1234 5678]] คนรับค่ะ" },
+    { "id": "dr2s-ph-flower-emoji-glued", "text": "เบอร์ [[PHONE:063🌸444🌸5566]] ค่ะ" },
+    { "id": "dr2s-ph-plus66-dashes", "text": "ติดต่อ [[PHONE:+66-89-123-4567]] ค่ะ" }
+  ]
+}

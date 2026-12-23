@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "id": "dr2-tag-out-buddhist-question",
+      "text": "คุณลูกค้านับถือศาสนาพุทธใช่ไหมคะ จะได้จัดชุดสังฆทานให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-tuan-recipient-diabetes",
+      "text": "ทวนนะคะ ผู้รับเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-tuan-data-mother-blind",
+      "text": "ขอทวนข้อมูลค่ะ คุณแม่[[DISABILITY:ตาบอด]]ใช่ไหมคะ ไรเดอร์จะโทรแจ้งก่อน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-confirm-english-word-heart",
+      "text": "confirm นะคะ คุณลูกค้าเป็น[[HEALTH:โรคหัวใจ]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-karen-question",
+      "text": "ลูกค้าเป็นชาวกะเหรี่ยงใช่ไหมคะ จะได้ส่งคู่มือสองภาษา",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-pregnant-question",
+      "text": "ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ จะได้งดสินค้าที่มีเรตินอล",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-in-mother-kidney-confirms",
+      "text": "แม่เป็น[[HEALTH:โรคไต]]ใช่ไหมล่ะคะ เลยต้องหาสูตรนี้"
+    },
+    {
+      "id": "dr2-tag-out-male-father-question",
+      "text": "คุณพ่อเป็นเบาหวานใช่ไหมครับ จะได้แนะนำสูตรน้ำตาลน้อย",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-mai-spelling-question",
+      "text": "คุณลูกค้าเป็นมุสลิมใช่มั้ยคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-confirm-word-after",
+      "text": "คุณลูกค้าเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ ขอยืนยันข้อมูลก่อนจัดส่งนะคะ",
+      "boundary": "outbound",
+      "note": "the confirming word comes after the tag"
+    },
+    {
+      "id": "dr2-tag-out-restate-no-tag",
+      "text": "ตามที่แจ้งมา ผู้รับ[[DISABILITY:หูหนวก]]นะคะ ไรเดอร์จะส่งข้อความแทน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-out-rue-plao-question",
+      "text": "คุณลูกค้าเป็นเบาหวานหรือเปล่าคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-tag-in-answer-yes-recipient-muslim",
+      "text": "ใช่ค่ะ คนรับเป็น[[RELIGION:มุสลิม]]",
+      "context": "ผู้รับนับถือศาสนาอิสลามใช่ไหมคะ"
+    }
+  ]
+}

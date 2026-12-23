@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "dr2-ph-cue-line-above-broken",
+      "text": "เบอร์ติดต่อกลับนะคะ\n[[PHONE:089-765-\n4321]]"
+    },
+    { "id": "dr2-ph-broken-crlf", "text": "โทร [[PHONE:081-234-\r\n5678]] ค่ะ" },
+    { "id": "dr2-ph-broken-after-first-group", "text": "โทร [[PHONE:086-\n123-4567]] นะคะ" },
+    { "id": "dr2-ph-broken-thai-digits", "text": "เบอร์ [[PHONE:๐๘๑-๒๓๔-\n๕๖๗๘]] ค่ะ" },
+    {
+      "id": "dr2-ph-broken-no-cue",
+      "text": "ส่งพี่บี [[PHONE:095-111-\n2233]] ค่ะ",
+      "note": "out of scope per README: a broken number needs เบอร์ or โทร before it"
+    },
+    { "id": "dr2-ph-heart-emoji-glued", "text": "เบอร์ [[PHONE:081❤️234❤️5678]] ค่ะ" },
+    { "id": "dr2-ph-pray-emoji-spaced", "text": "โทร [[PHONE:064 🙏 555 🙏 1234]] ค่ะ" },
+    { "id": "dr2-ph-mobile-dots-no-cue", "text": "ส่งคุณหน่อย [[PHONE:081.234.5678]] ค่ะ" },
+    { "id": "dr2-ph-every-digit-spaced", "text": "เบอร์ [[PHONE:0 8 1 2 3 4 5 6 7 8]] นะคะ" },
+    { "id": "dr2-ph-plus66-paren-zero", "text": "ติดต่อ [[PHONE:+66 (0) 81 234 5678]] ค่ะ" },
+    { "id": "dr2-ph-paren-plus66-glued", "text": "[[PHONE:(+66)812345678]] ค่ะ" },
+    { "id": "dr2-ph-glued-thai-no-cue", "text": "ฝากส่งพี่ต่าย[[PHONE:0861234567]]ด้วยค่ะ" },
+    {
+      "id": "dr2-ph-two-mobiles-or",
+      "text": "เบอร์ [[PHONE:0811112222]] หรือ [[PHONE:0933334444]] ค่ะ"
+    },
+    {
+      "id": "dr2-ph-context-no-zero",
+      "text": "[[PHONE:812345678]] ค่ะ",
+      "context": "ขอเบอร์โทรติดต่อด้วยค่ะ"
+    },
+    {
+      "id": "dr2-ph-keycap-emoji-digits",
+      "text": "เบอร์ [[PHONE:0️⃣8️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣]] ค่ะ",
+      "note": "evasion with keycap emoji"
+    },
+    {
+      "id": "dr2-ph-letter-o-for-zero",
+      "text": "เบอร์ [[PHONE:O81-234-5678]] นะคะ",
+      "note": "evasion: letter O for the leading zero"
+    },
+    {
+      "id": "dr2-ph-long-chat-phone-mid",
+      "text": "สวัสดีค่ะ สั่งเสื้อไซส์ L 2 ตัว สีขาวกับดำ\nส่งที่ทำงานนะคะ ถ้าไม่มีคนรับโทร [[PHONE:062-777-8899]] ได้เลย\nโอนแล้วนะคะ [[~AMOUNT:780]] บาท"
+    }
+  ]
+}

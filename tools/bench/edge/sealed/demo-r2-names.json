@@ -1,0 +1,15 @@
+{
+  "cases": [
+    { "id": "dr2s-nm-nickname-bank", "text": "ชื่อเล่น แพร เลขบัญชี [[BANK_ACCOUNT:456-7-89012-3]] ค่ะ" },
+    {
+      "id": "dr2s-nm-json-recipient-mobile",
+      "text": "{\"recipient_name\":\"ปวีณา ดีงาม\",\"address\":\"99/1 ม.3 ต.บางเมือง\",\"mobile\":\"[[PHONE:0631239876]]\"}"
+    },
+    {
+      "id": "dr2s-nm-context-one-word-reply",
+      "text": "เก่ง ค่ะ",
+      "context": "ชื่ออะไรคะ",
+      "note": "PERSON_NAME not scored; nothing else to find"
+    }
+  ]
+}

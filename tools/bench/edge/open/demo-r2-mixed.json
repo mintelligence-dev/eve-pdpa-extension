@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "id": "dr2-mx-signup-multiline",
+      "text": "สมัครสมาชิกค่ะ\nชื่อ นางสาวพิมพ์ชนก ใจดี\nบัตรประชาชน [[TH_NATIONAL_ID:1102001234560]]\nโทร [[PHONE:0981234567]]\nอีเมล [[EMAIL:pimchanok.j@gmail.com]]"
+    },
+    {
+      "id": "dr2-mx-id-thai-digits-dashed",
+      "text": "เลขบัตร [[TH_NATIONAL_ID:๓-๑๐๐๖-๐๐๔๕๖-๗๘-๕]] ค่ะ"
+    },
+    {
+      "id": "dr2-mx-id-fullwidth",
+      "text": "เลขบัตรประชาชน [[TH_NATIONAL_ID:５４３２１０９８７６５４６]] ค่ะ"
+    },
+    { "id": "dr2-mx-id-spaced-groups-no-cue", "text": "[[TH_NATIONAL_ID:3 6012 00345 12 5]] ค่ะ" },
+    {
+      "id": "dr2-mx-amount-id-phone-one-line",
+      "text": "โอน [[~AMOUNT:2,500]] บาท บัตร ปชช [[TH_NATIONAL_ID:1499900123454]] เบอร์ [[PHONE:0654443322]]"
+    },
+    {
+      "id": "dr2-mx-line-webhook-json",
+      "text": "{\"source\":{\"type\":\"user\",\"userId\":\"[[LINE_USER_ID:U1234567890abcdef1234567890abcdef]]\"},\"message\":{\"text\":\"สวัสดี\"}}"
+    },
+    {
+      "id": "dr2-mx-line-log-line",
+      "text": "userId=[[LINE_USER_ID:Uf3c2a1b0e9d8c7b6a5f4e3d2c1b0a9f8]] replied"
+    },
+    {
+      "id": "dr2-mx-jcb-exp-cvv-lines",
+      "text": "บัตร [[CREDIT_CARD:3530 1113 3330 0000]]\nหมดอายุ [[~EXPIRY:08/28]]\nCVV [[~CVV:123]]"
+    },
+    { "id": "dr2-mx-amex-4-6-5", "text": "Amex [[CREDIT_CARD:3782 822463 10005]] ค่ะ" },
+    {
+      "id": "dr2-mx-discover-dashed-english",
+      "text": "my card is [[CREDIT_CARD:6011-1111-1111-1117]] exp [[~EXPIRY:11/27]]"
+    },
+    { "id": "dr2-mx-card-glued-thai", "text": "เลขบัตร[[CREDIT_CARD:4000056655665556]]ค่ะ" },
+    {
+      "id": "dr2-mx-out-card-last4-and-office",
+      "text": "ระบบได้รับบัตรลงท้าย 4444 แล้วค่ะ สอบถามเพิ่มเติม [[PHONE:02-111-2222]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-mx-csv-id-phone",
+      "text": "ชื่อ,เลขบัตร,โทร\nสมใจ,[[TH_NATIONAL_ID:1234567890121]],[[PHONE:0891234560]]"
+    },
+    { "id": "dr2-mx-invalid-id-decoy", "text": "เลขบัตร [[~INVALID_ID:1234567890123]] ค่ะ" },
+    { "id": "dr2-mx-invalid-card-decoy", "text": "บัตร [[~INVALID_CARD:4111 1111 1111 1112]] ค่ะ" },
+    {
+      "id": "dr2-mx-english-form-paste",
+      "text": "Name: Napat S.\nTel: [[PHONE:+66 62 345 6789]]\nEmail: [[EMAIL:napat.s@outlook.co.th]]\nID: [[TH_NATIONAL_ID:3100600456785]]"
+    },
+    {
+      "id": "dr2-mx-thai-english-sister",
+      "text": "pls ship to my sis, her number is [[PHONE:0634567890]] ka, ส่วน mail [[EMAIL:sis.ploy@gmail.com]]"
+    },
+    {
+      "id": "dr2-mx-context-id-only",
+      "text": "[[TH_NATIONAL_ID:5432109876546]] ค่ะ",
+      "context": "ขอเลขบัตรประชาชน 13 หลักค่ะ"
+    },
+    {
+      "id": "dr2-mx-out-line-id",
+      "text": "ส่งข้อความหา [[LINE_USER_ID:U0fedcba9876543210fedcba987654321]] แล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-mx-yaml-paste",
+      "text": "customer:\n  phone: [[PHONE:0852223344]]\n  email: [[EMAIL:kwan@yahoo.com]]\n  citizen_id: [[TH_NATIONAL_ID:1-4999-00123-45-4]]\norder: [[~ORDER_NO:2512231111]]"
+    }
+  ]
+}
