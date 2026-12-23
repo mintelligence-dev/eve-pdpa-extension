@@ -254,12 +254,14 @@ function isNotAKhunName(text: string, at: number): boolean {
 }
 
 /**
- * ชื่อ, "my name is" and the like. `strong` is an intro that can only be followed
+ * ชื่อ, "my name is" and the like. A JSON key that names a person is a label
+ * too, `"name":"สมชาย ใจดี"` (demo test report, 22 Dec, issue 8); not
+ * `"username"` or `"shopName"`, which name an account or a shop. `strong` is an intro that can only be followed
  * by a name ("ผมชื่อ"); the plain label also heads a product, a shop or a file.
  */
 const INTRO = /(?:(?:ผม|ดิฉัน|ฉัน|หนู|เรา)\s?ชื่อ(?:เล่น)?|my name is|name is)[\s:：]*(?:คือ\s?)?/giu
 const LABEL =
-  /(?:ชื่อ(?:\s?[-–]?\s?(?:นามสกุล|สกุล)(?:จริง)?|ผู้รับ|ผู้สั่ง|ผู้ซื้อ|ผู้ส่ง|ลูกค้า|ผู้โอน|ผู้ติดต่อ|บัญชี|จริง|เล่น)?|นามสกุล|name|full name|ผู้รับ)(?:\s?[:：]\s?|\s)/giu
+  /"(?:name|full_?name|customer_?name|recipient_?name|receiver_?name|ชื่อ|ชื่อ-นามสกุล|ชื่อผู้รับ|ชื่อลูกค้า)"\s*:\s*"|(?:ชื่อ(?:\s?[-–]?\s?(?:นามสกุล|สกุล)(?:จริง)?|ผู้รับ|ผู้สั่ง|ผู้ซื้อ|ผู้ส่ง|ลูกค้า|ผู้โอน|ผู้ติดต่อ|บัญชี|จริง|เล่น)?|นามสกุล|name|full name|ผู้รับ)(?:\s?[:：]\s?|\s)/giu
 
 /** What follows plain ชื่อ when it names something else. */
 const NOT_A_PERSON_LABEL =

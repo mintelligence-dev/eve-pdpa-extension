@@ -301,3 +301,19 @@ describe('long input', () => {
     expect(Date.now() - started).toBeLessThan(3000)
   })
 })
+
+// Demo test report, 22 Dec, issue 8: an order sent as JSON let the name through.
+describe('a JSON key that names a person', () => {
+  it('labels the value', () => {
+    expect(hidden('{"name":"สมชาย ใจดี","phone":"0918887777"}')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('{"fullName":"สมชาย ใจดี"}')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('{"ชื่อ":"สมชาย ใจดี"}')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('{"customer_name": "John Smith"}')).toEqual(['John Smith'])
+  })
+
+  it('not a key for an account, a shop or a product', () => {
+    expect(hidden('{"username":"สมชาย ใจดี"}')).toEqual([])
+    expect(hidden('{"shopName":"ร้านดี ดี"}')).toEqual([])
+    expect(hidden('{"name":"เสื้อยืด"}')).toEqual([])
+  })
+})
