@@ -470,7 +470,13 @@ export function createGateway(options: GatewayOptions): Gateway {
     try {
       readable = decodeURIComponent(readable)
     } catch {}
-    return looksPersonal(readable)
+    if (looksPersonal(readable)) return true
+    // Core reads a number in a link's path as a product or post id, not a
+    // phone (0.4). A destination is stricter: its path segments are read as
+    // words, for a phone number only, so /reply/0918887777 is still refused.
+    const words = readable.replace(/[/?&=#;]+/g, ' ')
+    const found = engine.runSync(normalise(words), { sessionId: 'anonymous', boundary: 'inbound' })
+    return found.raw.some((c) => c.entity === 'PHONE' && c.confidence >= ID_CONFIDENCE)
   }
 
   function pick(name: string | undefined): { name: string; guard: Guard } | Response {
