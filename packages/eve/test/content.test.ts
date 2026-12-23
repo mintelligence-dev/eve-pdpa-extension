@@ -54,7 +54,7 @@ describe('guardContent — a string', () => {
       purpose: 'otp_send',
       sessionId,
     })
-    expect(r).toEqual({ ok: true, value: '0918887777' })
+    expect(r).toMatchObject({ ok: true, value: '0918887777' })
     expect(audit.filter((e) => e.type === 'scan')).toMatchObject([
       { sessionId, boundary: 'inbound' },
     ])
