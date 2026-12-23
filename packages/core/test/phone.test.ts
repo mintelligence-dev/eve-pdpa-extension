@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { phoneDetector } from '../src/detectors/phone.js'
+import { createGuard } from '../src/guard.js'
 import { normalise } from '../src/normalise.js'
+import { definePolicy } from '../src/policy.js'
 import type { Candidate, DetectContext } from '../src/types.js'
 
 const CTX: DetectContext = { sessionId: 'test', boundary: 'inbound' }
@@ -354,4 +356,20 @@ describe('the account abbreviation บช', () => {
   it('does not yield to บช inside a word', () => {
     expect(detect('ขออภัยตอบช้า 0897654321')[0]?.yieldsTo).toBeUndefined()
   })
+})
+
+describe('a phone number split by a tab or an emoji (demo test report, issue 16)', () => {
+  const guard = createGuard({
+    policy: definePolicy({ entitySet: '0.3', onUnmapped: 'redact', entities: {} }),
+    hmacKey: 'k'.repeat(48),
+    onAudit: () => {},
+  })
+  const text = (t: string): string => guard.processSync(t, { sessionId: 's' }).text
+  it.each([
+    ['เบอร์ 091\t888\t7777', 'เบอร์ [เบอร์โทร]'],
+    ['เบอร์ 091📞888📞7777', 'เบอร์ [เบอร์โทร]'],
+    ['โทร 091☎️888☎️7777 ด่วน', 'โทร [เบอร์โทร] ด่วน'],
+    ['ขอ 2📞3 ตัว', 'ขอ 2📞3 ตัว'],
+    ['ยอด 500\t600\t700', 'ยอด 500\t600\t700'],
+  ])('%s', (input, expected) => expect(text(input)).toBe(expected))
 })

@@ -34,6 +34,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 ### Fixed
 
 - `process` and `processSync` given text that is not a string (`null`, a number, an object) throw `ERR_PDPA_INVALID_INPUT`, not a `TypeError` from inside the scan.
+- A phone number split by tabs (copied from a spreadsheet, "091⇥888⇥7777") or by one emoji between digit groups ("091📞888📞7777", "091☎️888☎️7777") is read. A tab is a separator like a space for every digit detector; an emoji is read as a space only between two digits. A PromptPay number written with tabs is now `PHONE`, as it already was with spaces or dashes.
 
 ## 0.3.0
 

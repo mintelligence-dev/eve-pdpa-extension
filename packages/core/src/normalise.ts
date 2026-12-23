@@ -86,8 +86,28 @@ function needsWork(text: string): boolean {
     // message is made of once you exclude the Thai letters themselves.
     if (code >= 0x20 && code < 0x7f) continue
     if (isRemovable(code) || fold(code) !== -1) return true
+    if (code >= 0x2000 && emojiBetweenDigits(text, i) > 0) return true
   }
   return false
+}
+
+const PICTOGRAPH = /^\p{Extended_Pictographic}$/u
+
+/**
+ * How many code units an emoji at `i` takes (☎️ is one, 📞 two) when it stands alone between two
+ * digits ("091📞888📞7777"), with a variation selector after it; 0 otherwise.
+ * Such an emoji is read as a space: the digit detectors still decide whether
+ * the digits around it make a number (demo test report, 22 Dec, issue 16).
+ */
+function emojiBetweenDigits(text: string, i: number): number {
+  const before = text.charCodeAt(i - 1)
+  if (!(before >= 0x30 && before <= 0x39) && !(before >= 0x0e50 && before <= 0x0e59)) return 0
+  const point = text.codePointAt(i) as number
+  if (!PICTOGRAPH.test(String.fromCodePoint(point))) return 0
+  let end = i + (point > 0xffff ? 2 : 1)
+  if (text.charCodeAt(end) === 0xfe0f) end++
+  const after = text.charCodeAt(end)
+  return (after >= 0x30 && after <= 0x39) || (after >= 0x0e50 && after <= 0x0e59) ? end - i : 0
 }
 
 /**
@@ -113,6 +133,23 @@ export function normalise(text: string): NormalisedText {
 
   for (let i = 0; i < text.length; i++) {
     const code = text.charCodeAt(i)
+
+    // An emoji between two digits becomes one space; the rest of it is
+    // dropped, recorded like a removal.
+    const emoji = code >= 0x2000 ? emojiBetweenDigits(text, i) : 0
+    if (emoji > 0) {
+      out += ' '
+      dropped += emoji - 1
+      const at = out.length
+      const last = shifts[shifts.length - 1]
+      if (last !== undefined && last.at === at) {
+        shifts[shifts.length - 1] = { at, dropped }
+      } else {
+        shifts.push({ at, dropped })
+      }
+      i += emoji - 1
+      continue
+    }
 
     if (isRemovable(code)) {
       dropped++

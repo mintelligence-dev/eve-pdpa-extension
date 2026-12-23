@@ -235,3 +235,21 @@ describe('Thai national ID checksum', () => {
     expect(caught / tried).toBeGreaterThan(0.95)
   })
 })
+
+describe('an emoji between two digits', () => {
+  it('reads as one space, and offsets map back to the original', () => {
+    const text = 'เบอร์ 091📞888☎️7777 นะ'
+    const n = normalise(text)
+    expect(n.text).toBe('เบอร์ 091 888 7777 นะ')
+    const start = n.text.indexOf('091')
+    const end = n.text.indexOf(' นะ')
+    const [s, e] = toOriginalSpan(n, start, end)
+    expect(text.slice(s, e)).toBe('091📞888☎️7777')
+  })
+
+  it('is left alone beside a word or at the edge of a number', () => {
+    for (const text of ['ขอ 2 ตัว📞', '👍0918887777👍', 'ส่งแล้ว📦 ค่ะ']) {
+      expect(normalise(text).text).toBe(text)
+    }
+  })
+})
