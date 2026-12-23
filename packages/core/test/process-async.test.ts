@@ -197,3 +197,54 @@ describe('process() — async detectors', () => {
     expect(async.text).toBe('ref [อีเมล] ok')
   })
 })
+
+// Demo test report, 22 Dec, issue 14: ten messages at once got ten tokens.
+describe('the same value in one chat, in messages processed at once', () => {
+  const policy = definePolicy(POLICY)
+
+  it('shares one token, with the bundled store and with an async one', async () => {
+    for (const tokenStore of [createMemoryTokenStore(), asyncStore()]) {
+      const guard = createGuard({ policy, hmacKey: KEY, onAudit: () => {}, tokenStore })
+      const results = await Promise.all(
+        Array.from({ length: 10 }, () => guard.process('เบอร์ 0918887777', { sessionId: 'c1' })),
+      )
+      expect(new Set(results.map((r) => r.text)).size).toBe(1)
+      const token = TOKEN.exec(results[0]?.text ?? '')?.[0] ?? ''
+      await expect(
+        guard.resolve(token, { purpose: 'otp_send', sessionId: 'c1' }),
+      ).resolves.toMatchObject({ ok: true, value: '0918887777' })
+    }
+  })
+
+  it('takes a new token after a write that failed, and never shows the value', async () => {
+    const inner = createMemoryTokenStore()
+    let fail = true
+    const flaky: TokenStore = {
+      sync: false,
+      async set(id, rec) {
+        await Promise.resolve()
+        if (fail) throw new Error('down')
+        inner.set(id, rec)
+      },
+      async get(id) {
+        return inner.get(id) as TokenRecord | undefined
+      },
+      async delete(id) {
+        inner.delete(id)
+      },
+      async clearSession(s) {
+        inner.clearSession(s)
+      },
+    }
+    const guard = createGuard({ policy, hmacKey: KEY, onAudit: () => {}, tokenStore: flaky })
+    const first = await guard.process('เบอร์ 0918887777', { sessionId: 'c2' })
+    expect(first.outcome).toBe('blocked')
+    expect(first.text).not.toContain('0918887777')
+    fail = false
+    const again = await guard.process('เบอร์ 0918887777', { sessionId: 'c2' })
+    const token = TOKEN.exec(again.text)?.[0] ?? ''
+    await expect(
+      guard.resolve(token, { purpose: 'otp_send', sessionId: 'c2' }),
+    ).resolves.toMatchObject({ ok: true })
+  })
+})
