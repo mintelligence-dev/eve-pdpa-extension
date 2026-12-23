@@ -153,7 +153,7 @@ Signed with **`resolveSecret`**, not `secret` — an app that may send messages 
 { "policy": "otp", "token": "[tok:…]", "sessionId": "conv_8f2a", "purpose": "otp_send", "caller": "otp-service", "ref": "call_77" }
 ```
 
-→ `{ "ok": true, "value": "0918887777" }`, or `{ "ok": false, "reason": "purpose_not_allowed" }` (`not_found` · `session_mismatch` · `expired` · `purpose_not_allowed` · `store_unavailable`). Every attempt, allowed or not, is a `token.resolve` audit event.
+→ `{ "ok": true, "value": "0918887777", "typed": "091-888-7777" }`, or `{ "ok": false, "reason": "purpose_not_allowed" }` (`not_found` · `session_mismatch` · `expired` · `purpose_not_allowed` · `store_unavailable`). Every attempt, allowed or not, is a `token.resolve` audit event.
 
 **The tool's code calls `/resolve`, never the AI.** The AI sees `[tok:…]` in the text and puts it in a tool call; the tool exchanges it, uses the value, and tells the AI "sent" — not the number:
 
