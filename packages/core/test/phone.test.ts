@@ -175,8 +175,21 @@ describe('no leading 0, or 66 without the plus', () => {
     expect(phoneDetector.detect(normalise('918887777'), asked)).toEqual([])
   })
 
-  it('still takes a number with its 0 next to an order cue', () => {
-    expect(detect('เลขออเดอร์ 0918887777')).toHaveLength(1)
+  // Demo test report, 22 Dec, issue 1: a parcel or order word right before the
+  // number names it, with its 0 too. One further back does not.
+  it('stands down for a number with its 0 right after an order or parcel word', () => {
+    for (const t of [
+      'เลขออเดอร์ 0918887777',
+      'เลขพัสดุ 0956318274',
+      'order #0812345678',
+      'tracking no. 0812345678',
+    ])
+      expect(detect(t), t).toEqual([])
+  })
+
+  it('still takes a number with its 0 when the order word is further back', () => {
+    expect(detect('ส่ง order แล้ว ติดต่อ 0918887777 นะคะ')).toHaveLength(1)
+    expect(detect('เลขออเดอร์ 12345 เบอร์ 0918887777')).toHaveLength(1)
   })
 })
 
@@ -372,4 +385,23 @@ describe('a phone number split by a tab or an emoji (demo test report, issue 16)
     ['ขอ 2📞3 ตัว', 'ขอ 2📞3 ตัว'],
     ['ยอด 500\t600\t700', 'ยอด 500\t600\t700'],
   ])('%s', (input, expected) => expect(text(input)).toBe(expected))
+})
+
+describe('a code or a link is not a phone number (demo test report, issue 1)', () => {
+  it.each([
+    'เลขพัสดุ TH0956318274 ยังไม่ถึงเลยครับ',
+    'Kerry KEX0812345678',
+    'SKU: TS-0918887777-BLK',
+    'รหัส 0918887777TH',
+    'https://myshop.co.th/p/0918887777',
+    'www.shop.com/0918887777',
+  ])('%s', (t) => expect(detect(t)).toEqual([]))
+
+  it.each([
+    ['tel0918887777', '0918887777'],
+    ['Tel-0918887777', '0918887777'],
+    ['โทร PO918887777', '918887777'],
+    ['https://x.com/?phone=0918887777', '0918887777'],
+    ['https://x.com/?tel=0918887777&p=1', '0918887777'],
+  ])('still a phone: %s', (t, span) => expect(spans(t)).toEqual([span]))
 })

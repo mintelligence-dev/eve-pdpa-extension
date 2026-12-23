@@ -37,6 +37,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 - A phone number split by tabs (copied from a spreadsheet, "091⇥888⇥7777") or by one emoji between digit groups ("091📞888📞7777", "091☎️888☎️7777") is read. A tab is a separator like a space for every digit detector; an emoji is read as a space only between two digits. A PromptPay number written with tabs is now `PHONE`, as it already was with spaces or dashes.
 - An outbound reply reads a token a model wrote in capitals (`[TOK:…]`, `[tok:QJGQ…]`), and `resolve` reads it the same way. A bracketed token that does not match the format (`[tok:abc]`, a letter dropped or added) is shown as `[ข้อมูลที่ปิดไว้]`, not as written; it is not listed in `rendered`, since it holds no id this guard issued.
 - More bank names are read as an account cue: ธ.ก.ส. / ธกส / BAAC, ธ.อ.ส. / ธอส / GHB, UOB, CIMB, KKP, TISCO and their Thai names. กรุงเทพ, also the city, names an account only right before a number in Bangkok Bank's printed grouping (`กรุงเทพ 123-4-56789-0`).
+- A parcel, order or product code is no longer read as a phone number: digits with letters glued on or joined by a dash ("TH0956318274", "KEX0812345678", "TS-0918887777-BLK"), digits in a link's path ("…/p/0918887777"), and a number right after an order, parcel or reference word ("เลขพัสดุ 0956318274", "order #0812345678"), with its leading 0 too. A phone word keeps it a phone ("tel0918887777", "โทร PO918887777"), and so does a link key that names one (`?phone=`, `?tel=`, `?mobile=`).
 
 ## 0.3.0
 

@@ -14,6 +14,7 @@ import {
   continuesList,
   isAnswer,
   keyedAsTime,
+  linkReader,
   previousHasCue,
 } from './context.js'
 import { digitsIn, isBareDash, opensValue, readingEnd, SEPARATOR_SOURCE } from './digit-run.js'
@@ -91,6 +92,43 @@ const PASSBOOK_GROUPING = '3-1-5-1'
  * เบอร์ค่ะ แจ้งเลขออเดอร์ 918887777" has a phone cue and is not a phone.
  */
 const REFERENCE_CUES = ['ออเดอร์', 'order', 'คำสั่งซื้อ', 'อ้างอิง', 'เคส', 'พัสดุ', 'tracking']
+
+/**
+ * A parcel, order or reference word right before the number, with only a
+ * "no.", "#" or ":" between: "เลขพัสดุ 0956318274", "order #0812345678". It
+ * names the number whatever its shape (demo test report, 22 Dec, issue 1).
+ */
+const NAMED_AS_REFERENCE =
+  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง|เคส|พัสดุ|tracking|ref|invoice|sku|เลขที่รายการ)(?:\s*(?:no\.?|number|id|เลขที่|code)\b)?[\s#:.\-]*$/i
+
+/** Letters typed glued to a number that are a phone word: "tel0918887777", "Tel-0918…". */
+const PHONE_WORD_BEFORE = /(?:tel|phone|mobile|mob|call|ph|line)\.?$/i
+
+/**
+ * True when the number is part of a code: letters glued to it ("TH0956318274",
+ * "KEX0812345678", "0918887777TH"), or joined by a dash ("TS-0918887777-BLK").
+ * A tracking number, a SKU or a product code, not a number to call (demo test
+ * report, 22 Dec, issue 1). Not a phone word glued before it ("tel0918887777"),
+ * and not the letter O typed for a leading 0 (`widen`).
+ */
+function inCode(text: string, start: number, end: number, prefix: Prefix): boolean {
+  let after = end
+  if (text[after] === '-' || text[after] === '_') after++
+  if (isAsciiLetter(text[after] ?? '')) return true
+  let before = start
+  if (text[before - 1] === '-' || text[before - 1] === '_') before--
+  if (!isAsciiLetter(text[before - 1] ?? '')) return false
+  if (
+    before === start &&
+    prefix === 'none' &&
+    isLetterO(text[start - 1]) &&
+    !isAsciiLetter(text[start - 2] ?? '')
+  )
+    return false
+  let from = before
+  while (from > 0 && isAsciiLetter(text[from - 1] as string)) from--
+  return !PHONE_WORD_BEFORE.test(text.slice(from, before))
+}
 
 /** Mobile: 0 + 6/8/9 + 8 digits. */
 const CONFIDENCE_MOBILE = 0.97
@@ -344,6 +382,8 @@ interface Reading {
   /** Any account cue at all, read only for a run in the passbook's grouping. */
   readonly nearAccount: boolean
   readonly asReference: boolean
+  /** Inside a link, not under a personal key. */
+  readonly inLink: boolean
 }
 
 /** A number found, and whether a cue made it one: the next line of a list may borrow it. */
@@ -378,8 +418,15 @@ function score(
   const national = toNationalForm(plus ? `+${digits}` : digits)
   const base = baseConfidence(national)
   if (base === null) return null
+  if (NAMED_AS_REFERENCE.test(text.slice(Math.max(0, start - 30), start))) return null
 
-  const { cued, asAccount, nearAccount, asReference } = reading(start, end)
+  const { cued, asAccount, nearAccount, asReference, inLink } = reading(start, end)
+  // A number in a link's path is an id ("…/p/0918887777"); one under a
+  // personal key ("?phone=…") is still read as a phone (`linkReader`).
+  if (inLink) return null
+  // Letters glued on make it a code, unless a phone word says otherwise:
+  // "โทร PO918887777" is still a number to call.
+  if (!cued && inCode(text, start, end, prefix)) return null
   const bare = prefix === 'none' || prefix === 'bare66'
   if (bare && (!cued || asReference)) return null
 
@@ -433,6 +480,8 @@ export const phoneDetector: Detector = {
     // Where the last number found with a cue ends: the next line of a list
     // borrows the cue (`continuesList`).
     let listed = -1
+    // One reader per message: it remembers the link run it last measured.
+    const link = linkReader(text)
 
     const reading = (start: number, end: number): Reading => {
       const window = contextWindow(text, start, end)
@@ -443,6 +492,7 @@ export const phoneDetector: Detector = {
         // A key that names a time, "ts=1760259091": a value, never a number to call.
         asReference:
           askedReference || containsAny(window, REFERENCE_CUES) || keyedAsTime(text, start),
+        inLink: link(start, end),
       }
     }
 
