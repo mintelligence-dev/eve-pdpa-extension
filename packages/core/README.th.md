@@ -425,7 +425,7 @@ for await (const text of protectStream(modelStream, guard, { sessionId, boundary
 | `ERR_PDPA_INVALID_POLICY` | policy ผิด · บอกชื่อช่องที่ผิด |
 | `ERR_PDPA_HMAC_KEY` | policy ใช้ `hash` แต่ไม่มี `hmacKey` หรือสั้นกว่า 32 bytes · เกิดตอน `createGuard` |
 | `ERR_PDPA_NO_SESSION` | policy ใช้ `tokenise` แต่ไม่ได้ส่ง `sessionId` |
-| `ERR_PDPA_INVALID_INPUT` | `boundary` ไม่ใช่ 1 ใน 5 แบบ · `ref` ไม่ได้ยาว 1–256 ตัวอักษร · หรือ `context` ไม่ใช่ข้อความ |
+| `ERR_PDPA_INVALID_INPUT` | `boundary` ไม่ใช่ 1 ใน 5 แบบ · `ref` ไม่ได้ยาว 1–256 ตัวอักษร · `context` ไม่ใช่ข้อความ · หรือข้อความที่ส่งมาไม่ใช่ string |
 | `ERR_PDPA_ASYNC_STORE` | เรียก `processSync` / `resolveSync` กับที่เก็บ token แบบ async **ใน policy ที่ใช้ tokenise** · policy ที่ไม่มี tokenise ไม่ได้ใช้ที่เก็บ token เลย จึงไม่ error |
 | `ERR_PDPA_NO_CSPRNG` | runtime ไม่มีตัวสุ่มที่ปลอดภัย (Node 18) · ดูด้านล่าง |
 

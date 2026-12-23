@@ -169,9 +169,25 @@ describe('blockedBy and errorCode say why', () => {
 
   it('errorCode is unexpected for an error that is not a PdpaError', async () => {
     const { guard, lastScan } = build({ entitySet: '0.1', entities: {} })
-    // Not a string: the guard fails on it with a plain TypeError.
-    await expect(guard.process(42 as unknown as string)).rejects.toThrow(TypeError)
+    // An options object that throws while it is read: not the guard's own error.
+    const opts = {
+      get context(): string {
+        throw new Error('boom')
+      },
+    }
+    await expect(guard.process('hello', opts)).rejects.toThrow('boom')
     const e = lastScan()
     expect([e?.outcome, e?.errorCode]).toEqual(['error', 'unexpected'])
+  })
+
+  it('text that is not a string fails with ERR_PDPA_INVALID_INPUT', async () => {
+    const { guard, lastScan } = build({ entitySet: '0.1', entities: {} })
+    for (const text of [null, undefined, 12345, {}]) {
+      await expect(guard.process(text as unknown as string)).rejects.toMatchObject({
+        code: 'ERR_PDPA_INVALID_INPUT',
+      })
+      expect(() => guard.processSync(text as unknown as string)).toThrow(PdpaError)
+      expect(lastScan()?.errorCode).toBe('ERR_PDPA_INVALID_INPUT')
+    }
   })
 })

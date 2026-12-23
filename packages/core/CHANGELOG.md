@@ -31,6 +31,10 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 - Denials and suppositions are read with their scope (the four section 26 lists share the reading): a supposition stops at แต่, a sentence end, a double space or a new subject with its own verb ("ถ้าเป็นมะเร็งก็รักษาได้ ผมเป็นเบาหวานครับ" hides เบาหวาน); a denial on an earlier verb no longer reaches a later condition ("เดินไม่ได้ ท่านเป็นอัมพาต"); a double denial is none ("ไม่ใช่ว่าไม่เป็นเบาหวาน", "I can't say I don't have diabetes"); a clause that starts with its verb takes the person before it ("แม่ไม่ได้เป็นเบาหวาน เป็นมะเร็ง"). More denial and supposition words: English contractions without an apostrophe (dont, hasnt), common typos (ไม่เปน), เผื่อ, สงสัยว่า, ไม่แน่ใจว่า, assume, suppose, suspected. Measured on 401 new cases written by a tester who never saw the source: affirmed mentions read as denied, so not hidden, 14 → 0 on the open set and 9 → 3 on the sealed set; recall of affirmed section 26 values on all sealed sets rose for each type (HEALTH 85.4% → 89.8%), with no more false findings.
 - A disability said as what a person cannot do is read ("แม่เดินไม่ได้", "พ่อมองไม่เห็นแล้ว", "my dad can't hear"): the "ไม่" in it is the disability, not a denial. It needs a person, and is not read with a cue that it is for now or about something else ("เดินไม่ได้ไกลเพราะฝนตก", "I can't hear you"); a real denial ("แม่ไม่ได้เดินไม่ได้นะ") and a supposition stay qualified. English words that deny a denial affirm ("I wouldn't say I'm not diabetic", "I never said I wasn't Buddhist"), and "not because I'm Muslim" denies. `depressed` is `HEALTH` when said of a person. Affirmed mentions read as denied on the sealed negation sets: 3 → 1.
 
+### Fixed
+
+- `process` and `processSync` given text that is not a string (`null`, a number, an object) throw `ERR_PDPA_INVALID_INPUT`, not a `TypeError` from inside the scan.
+
 ## 0.3.0
 
 ### Detection

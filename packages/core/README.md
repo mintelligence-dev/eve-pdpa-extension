@@ -425,7 +425,7 @@ All are `PdpaError`; check `error.code` · error messages never contain real val
 | `ERR_PDPA_INVALID_POLICY` | The policy is wrong · names the bad field |
 | `ERR_PDPA_HMAC_KEY` | The policy uses `hash` but there is no `hmacKey`, or it is shorter than 32 bytes · raised by `createGuard` |
 | `ERR_PDPA_NO_SESSION` | The policy uses `tokenise` but no `sessionId` was passed |
-| `ERR_PDPA_INVALID_INPUT` | `boundary` is not one of the five, `ref` is not 1–256 characters, or `context` is not a string |
+| `ERR_PDPA_INVALID_INPUT` | `boundary` is not one of the five, `ref` is not 1–256 characters, `context` is not a string, or the text itself is not a string |
 | `ERR_PDPA_ASYNC_STORE` | `processSync` / `resolveSync` called with an async token store **under a policy that tokenises** · a policy without tokenise never uses the token store, so there is no error |
 | `ERR_PDPA_NO_CSPRNG` | The runtime has no secure random source (Node 18) · see below |
 

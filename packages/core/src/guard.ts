@@ -444,6 +444,11 @@ export function createGuard(options: GuardOptions): Guard {
     const boundary = checkBoundary(opts?.boundary)
     const ref = checkRef(opts?.ref)
     const previous = checkContext(opts?.context)
+    // A null or a number is a caller bug: fail with our code, not a TypeError
+    // from deep inside normalise (demo test report, 22 Dec, issue 15).
+    if (typeof text !== 'string') {
+      throw new PdpaError('ERR_PDPA_INVALID_INPUT', 'text must be a string')
+    }
 
     const norm = normalise(text)
 
