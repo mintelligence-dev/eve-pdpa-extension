@@ -432,3 +432,12 @@ describe('more references, and an emoji with spaces round it', () => {
     expect(spans('เบอร์ 089 📞 123 📞 4567 นะคะ')).toEqual(['089 123 4567'])
   })
 })
+
+// Blind test, 23 Dec, round 2.
+describe('a PO number, เลขที่ after a reference word, and a WhatsApp link', () => {
+  it('reads them', () => {
+    expect(spans('PO No. 0629991234 ส่งของแล้วนะคะ')).toEqual([])
+    expect(spans('ออเดอร์เลขที่ 0891234567 ค่ะ')).toEqual([])
+    expect(spans('ทักวอทส์แอปได้ที่ https://wa.me/66812345678 ค่ะ')).toEqual(['66812345678'])
+  })
+})

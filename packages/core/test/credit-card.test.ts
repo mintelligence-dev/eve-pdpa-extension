@@ -308,3 +308,14 @@ describe('more words that name a reference', () => {
     expect(confidence(`order_no: ${TS}`)).toBe(0.2)
   })
 })
+
+// Blind test, 23 Dec, round 2: a card word after the number belongs to the next one.
+describe('a receipt number, then a card', () => {
+  it('only the card is read as one', () => {
+    const t = 'ใบเสร็จเลขที่ 4242424242424242 ค่ะ ครั้งนี้ตัดบัตรใบใหม่นะคะ 5105 1051 0510 5100'
+    expect(detect(t).map((c) => [t.slice(c.start, c.end), c.confidence])).toEqual([
+      ['4242424242424242', 0.2],
+      ['5105 1051 0510 5100', 0.98],
+    ])
+  })
+})

@@ -65,3 +65,19 @@ describe('a clause before เป็น is no name', () => {
     expect(text(t)).toBe(t)
   })
 })
+
+// Blind test, 23 Dec, round 2.
+describe('a two-letter nickname, a name that holds จน, and a name after ค่ะ', () => {
+  it('reads them', () => {
+    expect(text('ฝนนับถือศาสนาอิสลามค่ะ ขอเค้กฮาลาลปอนด์นึง')).toBe('ฝนนับถือ[ศาสนา]ค่ะ ขอเค้กฮาลาลปอนด์นึง')
+    expect(text('สั่งของขวัญปีใหม่ค่ะ เจนเป็นโรคหอบหืด อย่าใส่ดอกไม้จริงนะคะ')).toBe(
+      'สั่งของขวัญปีใหม่ค่ะ เจนเป็น[ข้อมูลสุขภาพ] อย่าใส่ดอกไม้จริงนะคะ',
+    )
+    expect(text('นี่เป็นเบาหวาน')).toBe('นี่เป็นเบาหวาน')
+  })
+
+  it('"…อยู่ใช่ไหมคะ" going out asks', () => {
+    const out = (t: string) => guard.processSync(t, { sessionId: 's', boundary: 'outbound' }).text
+    expect(out('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')).toBe('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')
+  })
+})

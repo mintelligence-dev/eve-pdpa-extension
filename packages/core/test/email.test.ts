@@ -248,3 +248,12 @@ describe('long input, spelt pass', () => {
     expect(performance.now() - t0).toBeLessThan(1000)
   })
 })
+
+// Blind test, 23 Dec, round 2.
+describe('Thai spellings and (@)', () => {
+  it('แอท and ดอท, and (@)', () => {
+    expect(spans('อีเมล fon แอท gmail ดอท com นะคะ')).toEqual(['fon แอท gmail ดอท com'])
+    expect(spans('ติดต่อ joe(@)yahoo.com ครับ')).toEqual(['joe(@)yahoo.com'])
+    expect(detect('ร้านอยู่แอทเซ็นทรัล')).toEqual([])
+  })
+})

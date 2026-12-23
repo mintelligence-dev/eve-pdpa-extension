@@ -859,7 +859,7 @@ const NAMED_VERB = /^(?:เป็น|เปน|เป็นคน|เป็น�
 const NAMED_VERB_OPENS = /^(?:เป็น|เปน|นับถือ|เคย)/
 
 /**
- * One Thai word of 3 to 10 letters opening the sentence, read as a first name.
+ * One Thai word of 2 to 10 letters opening the sentence, read as a first name.
  * A first name is short: "ปัญหาคอร์รัปชันเป็นมะเร็งของสังคม" is no one. Not
  * "เรา" or a shop, which may be the shop speaking ("เรานับถือศาสนาพุทธ"), nor a
  * phrase that opens with a preposition or a noun-maker ("ในหลักการ…"), nor
@@ -867,12 +867,16 @@ const NAMED_VERB_OPENS = /^(?:เป็น|เปน|นับถือ|เค�
  */
 function namedSubject(name: string): boolean {
   return (
-    /^[ก-๎]{3,10}$/.test(name) &&
+    /^[ก-๎]{2,10}$/.test(name) &&
+    // A two-letter nickname (ฝน, นก, ปู), but not a word that size: "นี่เป็น…".
+    !/^(?:นี่|นั่น|โน่น|นี้|มัน|ใจ|ตัว|เอง|ไป|มา|อยู่|แต่|และ|ถ้า|ทั้ง|เขา|เธอ|ผม|ฉัน|หนู|กู|มึง|แก|เรา|ก็|ยัง|จึง|เลย|ซึ่ง)$/.test(
+      name,
+    ) &&
     !/^(?:เรา|พวก|ทาง|ร้าน|บริษัท|ใคร|คน|เด็ก|ใน|การ|ความ|สำหรับ|เพื่อ|โดย|หลัก|วิธี|ยา|โรค|ที่|ซึ่ง|ผู้|ทุก|ทั้ง|หลาย|บาง)/.test(
       name,
     ) &&
     // A clause, not a name: "หวานจนจะเป็นเบาหวาน" ("so sweet it will be…").
-    !/จะ|จน|ว่า|แล้ว|ได้|ให้|ไม่|กำลัง|อาจ|คง|น่า/.test(name)
+    !/จะ|ว่า|แล้ว|ได้|ให้|ไม่|กำลัง|อาจ|น่า/.test(name)
   )
 }
 
@@ -2115,7 +2119,7 @@ function score(
  */
 /** "…, right?" right after a term. */
 const CONFIRM_TAG =
-  /^\s?(?:นะ(?:คะ|ครับ)?\s?)?(?:ใช่ไหม|ใช่มั้ย|ใช่มั๊ย|ใช่หรือไม่|ใช่หรือเปล่า|ใช่รึเปล่า|ใช่ป่าว|ใช่มะ)/u
+  /^\s?(?:อยู่|แล้ว|มาก่อน)?\s?(?:นะ(?:คะ|ครับ)?\s?)?(?:ใช่ไหม|ใช่มั้ย|ใช่มั๊ย|ใช่หรือไม่|ใช่หรือเปล่า|ใช่รึเปล่า|ใช่ป่าว|ใช่มะ)/u
 
 /** A reply that says it is repeating what it was told. */
 const CONFIRMING = /ยืนยัน|ทวน|confirm/iu

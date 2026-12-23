@@ -49,6 +49,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 **Common misspelt cues.** เลขบันชี, banchee and bunchee name an account; วันเกิก a birth date; ทะเบีญ a plate (demo test report, issue 19). Only misspellings people type are listed; none is generated.
 **Section 26: "…ใช่ไหม" from the shop asks.** Going out (`boundary: "outbound"`), "คุณลูกค้าเป็นเบาหวานใช่ไหมคะ" is the shop checking, and now scores 0.5 like any other question, unless the reply says it is confirming ("ขอยืนยัน…"). From the customer the tag still confirms (demo test report, issue 21).
 Blind test, 23 Dec, round 1: an invoice, a receipt, a product code and a JSON key such as `order_id` or `sku` name a reference, so the number is not a phone or a card; a phone split by an emoji with spaces round it (`089 📞 123 📞 4567`) is read; a bare first name that holds a known word ("มาลีเป็นมะเร็ง…") or comes before "นับถือศาสนา…" is read as the subject.
+Blind test, 23 Dec, round 2: an email spelt with แอท and ดอท, or with "(@)", is read; "PO No." and a reference word before "เลขที่" (ใบเสร็จเลขที่, ออเดอร์เลขที่) name a reference; a card word after a reference number belongs to the next number; a `wa.me/…` link is a phone; a two-letter nickname (ฝน) or a name holding จน (เจน) opening a sentence is read as the subject; "…อยู่ใช่ไหมคะ" going out asks.
 
 ## 0.3.0
 

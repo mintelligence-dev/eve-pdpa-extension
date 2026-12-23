@@ -158,15 +158,16 @@ function mirroredWrapper(text: string, start: number, at: number, end: number): 
  * Dec, issue 9). Read only when it makes a whole address ending in a TLD
  * people use, and anchored on the "at" like the plain pass is anchored on the
  * @. A plain " at " also needs the dot written out, so "look at google.com" is
- * English and stays.
+ * English and stays. The Thai spellings แอท and ดอท, and "(@)", are read
+ * the same way (blind test, 23 Dec).
  *
  * The pattern matches the mark alone and the spaces round it are counted
  * after, at most two a side: a pattern that opened on spaces read the rest of
  * a run of them from every position, and 100,000 spaces took 16 s.
  */
-const SPELT_AT = /\[at\]|\(at\)|\{at\}|@|(?<=\s)at(?=\s)/giu
+const SPELT_AT = /\[at\]|\(at\)|\{at\}|\[@\]|\(@\)|\{@\}|@|(?<=\s)at(?=\s)|แอท/giu
 const SPELT_DOT =
-  '(?:\\s{0,2}(?:\\[dot\\]|\\(dot\\)|\\{dot\\})\\s{0,2}|\\s{1,2}dot\\s{1,2}|\\s{0,2}\\.\\s{0,2})'
+  '(?:\\s{0,2}(?:\\[dot\\]|\\(dot\\)|\\{dot\\}|ดอท)\\s{0,2}|\\s{1,2}dot\\s{1,2}|\\s{0,2}\\.\\s{0,2})'
 const SPACE = /\s/u
 const SPELT_DOMAIN = new RegExp(
   `${LABEL}(?:${SPELT_DOT}${LABEL}){0,3}${SPELT_DOT}(?:com|net|org|info|biz|io|me|co|th|edu|gov|ac|go|in|or|uk|jp|sg|us)(?![A-Za-z0-9-])`,
@@ -194,7 +195,7 @@ function spelt(text: string, found: readonly Candidate[]): Candidate[] {
     // @shop.com" is a handle, and an address with no spelling at all is the
     // plain pass's to find.
     if (plainAt && !spacedAfter && !dots.some((d) => !/^\.$/u.test(d))) continue
-    if (/^at$/iu.test(m[0]) && !spelledDot) continue
+    if (/^(?:at|แอท)$/iu.test(m[0]) && !spelledDot) continue
     const end = SPELT_DOMAIN.lastIndex
     if (found.some((f) => start < f.end && end > f.start)) continue
     out.push({ entity: 'EMAIL', start, end, confidence: 0.96, detector: 'email' })
@@ -258,7 +259,7 @@ export const emailDetector: Detector = {
       })
     }
 
-    if (/at|@/iu.test(text)) found.push(...spelt(text, found))
+    if (/at|@|แอท/iu.test(text)) found.push(...spelt(text, found))
     return found
   },
 }

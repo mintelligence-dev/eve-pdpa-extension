@@ -291,6 +291,8 @@ export function linkReader(text: string): (start: number, end: number) => boolea
       runIsLink = LINK.test(text.slice(runFrom, runTo))
     }
     if (!runIsLink) return false
+    // The path of a WhatsApp link is the number itself: "wa.me/66812345678".
+    if (/wa\.me\/\+?$/i.test(text.slice(Math.max(0, start - 7), start))) return false
 
     if (text[start - 1] !== '=') return true
     let keyFrom = start - 1
