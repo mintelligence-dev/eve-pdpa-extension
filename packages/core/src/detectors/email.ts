@@ -152,6 +152,56 @@ function mirroredWrapper(text: string, start: number, at: number, end: number): 
   return 0
 }
 
+/**
+ * An address typed so a filter would miss it: "somchai[at]gmail[dot]com",
+ * "somchai @ gmail . com", "somchai at gmail dot com" (demo test report, 22
+ * Dec, issue 9). Read only when it makes a whole address ending in a TLD
+ * people use, and anchored on the "at" like the plain pass is anchored on the
+ * @. A plain " at " also needs the dot written out, so "look at google.com" is
+ * English and stays.
+ *
+ * The pattern matches the mark alone and the spaces round it are counted
+ * after, at most two a side: a pattern that opened on spaces read the rest of
+ * a run of them from every position, and 100,000 spaces took 16 s.
+ */
+const SPELT_AT = /\[at\]|\(at\)|\{at\}|@|(?<=\s)at(?=\s)/giu
+const SPELT_DOT =
+  '(?:\\s{0,2}(?:\\[dot\\]|\\(dot\\)|\\{dot\\})\\s{0,2}|\\s{1,2}dot\\s{1,2}|\\s{0,2}\\.\\s{0,2})'
+const SPACE = /\s/u
+const SPELT_DOMAIN = new RegExp(
+  `${LABEL}(?:${SPELT_DOT}${LABEL}){0,3}${SPELT_DOT}(?:com|net|org|info|biz|io|me|co|th|edu|gov|ac|go|in|or|uk|jp|sg|us)(?![A-Za-z0-9-])`,
+  'iy',
+)
+const PLAIN_DOT = /^\s{0,2}\.\s{0,2}$/
+
+function spelt(text: string, found: readonly Candidate[]): Candidate[] {
+  const out: Candidate[] = []
+  for (const m of text.matchAll(SPELT_AT)) {
+    let at = m.index
+    while (at > m.index - 2 && SPACE.test(text[at - 1] ?? '')) at--
+    let after = m.index + m[0].length
+    while (after < m.index + m[0].length + 2 && SPACE.test(text[after] ?? '')) after++
+    const start = localStart(text, at, 0)
+    if (at - start < 2 || (start > 0 && belongsToAddress(text[start - 1] as string))) continue
+    SPELT_DOMAIN.lastIndex = after
+    const domain = SPELT_DOMAIN.exec(text)
+    if (domain === null) continue
+    const plainAt = m[0] === '@'
+    const spacedAfter = after > m.index + m[0].length
+    const dots = domain[0].match(new RegExp(SPELT_DOT, 'giu')) ?? []
+    const spelledDot = dots.some((d) => !PLAIN_DOT.test(d))
+    // An @ needs a space after it, or a dot written out or spaced: "follow
+    // @shop.com" is a handle, and an address with no spelling at all is the
+    // plain pass's to find.
+    if (plainAt && !spacedAfter && !dots.some((d) => !/^\.$/u.test(d))) continue
+    if (/^at$/iu.test(m[0]) && !spelledDot) continue
+    const end = SPELT_DOMAIN.lastIndex
+    if (found.some((f) => start < f.end && end > f.start)) continue
+    out.push({ entity: 'EMAIL', start, end, confidence: 0.96, detector: 'email' })
+  }
+  return out
+}
+
 export const emailDetector: Detector = {
   id: 'email',
   entities: ['EMAIL'],
@@ -208,6 +258,7 @@ export const emailDetector: Detector = {
       })
     }
 
+    if (/at|@/iu.test(text)) found.push(...spelt(text, found))
     return found
   },
 }

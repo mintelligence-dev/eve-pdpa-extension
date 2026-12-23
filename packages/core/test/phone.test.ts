@@ -405,3 +405,16 @@ describe('a code or a link is not a phone number (demo test report, issue 1)', (
     ['https://x.com/?tel=0918887777&p=1', '0918887777'],
   ])('still a phone: %s', (t, span) => expect(spans(t)).toEqual([span]))
 })
+
+// Demo test report, 22 Dec, issue 9.
+describe('a number broken after a dash onto the next line', () => {
+  it('is read with a phone word before it', () => {
+    expect(spans('เบอร์ 091-888-\n7777')).toEqual(['091-888-\n7777'])
+    expect(spans('โทร 091-\n888-7777')).toEqual(['091-\n888-7777'])
+  })
+
+  it('is left without one, and a blank line still ends a number', () => {
+    expect(spans('091-888-\n7777')).toEqual([])
+    expect(spans('เบอร์ 091-888-\n\n7777')).toEqual([])
+  })
+})

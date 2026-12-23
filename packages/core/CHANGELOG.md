@@ -44,6 +44,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 - The same value in one chat gets one token even when several messages are processed at once (`Promise.all`); before, ten messages at once got ten tokens. If the token store fails while writing it, that message is blocked as before, and the next one takes a new token.
 - A JSON key that names a person labels its value as a name, as `name:` already did: `"name"`, `"fullName"` / `"full_name"`, `"customerName"`, `"recipientName"`, `"receiverName"`, `"ชื่อ"`, `"ชื่อ-นามสกุล"`, `"ชื่อผู้รับ"`, `"ชื่อลูกค้า"`. Not `"username"` or `"shopName"`. As with any label, one word alone is reported at 0.85, below the default threshold.
 **Names: where one starts and ends.** "ขอบคุณคุณสมชาย" now reads the second คุณ as a title; a surname stops before ที่, สั่ง, ได้, มาแล้ว … ("คุณสมชาย ใจดีที่สั่งซื้อ" hides คุณสมชาย ใจดี, not the whole line); "ชื่อจริง สมชาย นามสกุล ใจดี" hides both words, where นามสกุล was read as the surname; "ชื่อเล่น ต้น" hides ต้น (demo test report, issue 10).
+**Email and phone typed to slip past a filter.** `somchai[at]gmail[dot]com`, `somchai @ gmail . com` and `somchai at gmail dot com` are read as an email when they make a whole address ending in a common TLD; `เบอร์ 091-888-` with `7777` on the next line is read as a phone when เบอร์ or โทร comes before it (demo test report, issue 9). A number spelt out in words is still not read.
 
 ## 0.3.0
 

@@ -31,10 +31,17 @@ import { digitsIn, isBareDash, opensValue, readingEnd, SEPARATOR_SOURCE } from '
  * author types them. No checksum exists, so the prefix, the length and the
  * sentence carry the whole decision.
  */
-const RUN = new RegExp(`[+(]?\\d+(?:(?:\\)[ -]?|${SEPARATOR_SOURCE})\\d+)*`, 'g')
+/**
+ * A dash and then a line break: "091-888-\n7777", a number the chat bubble
+ * wrapped after the dash, or one typed so to slip past a filter (demo test
+ * report, 22 Dec, issue 9). Read only with a phone word before it; see
+ * `wrapped` in detect.
+ */
+const WRAPPED_DASH = '[-‐-―−] ?\\r?\\n ?'
+const RUN = new RegExp(`[+(]?\\d+(?:(?:\\)[ -]?|${WRAPPED_DASH}|${SEPARATOR_SOURCE})\\d+)*`, 'g')
 
 /** What sits between two digit groups of a run. */
-const SEPARATOR = new RegExp(`\\)[ -]?|${SEPARATOR_SOURCE}`, 'g')
+const SEPARATOR = new RegExp(`\\)[ -]?|${WRAPPED_DASH}|${SEPARATOR_SOURCE}`, 'g')
 
 /** Words that make a run of digits a phone number rather than a reference. */
 const PHONE_CUES = [
@@ -387,6 +394,14 @@ interface Reading {
 }
 
 /** A number found, and whether a cue made it one: the next line of a list may borrow it. */
+const WRAPPED = new RegExp(`^${WRAPPED_DASH}$`)
+
+/** True when a reading crosses a dash and a line break: read only with a phone word. */
+function wrapped(groups: readonly Group[], from: number, to: number): boolean {
+  for (let i = from + 1; i < to; i++) if (WRAPPED.test((groups[i] as Group).before)) return true
+  return false
+}
+
 interface Scored {
   readonly candidate: Candidate
   readonly cued: boolean
@@ -510,6 +525,7 @@ export const phoneDetector: Detector = {
         while (to > from && digits >= MIN_DIGITS) {
           if (!dated.subarray(from, to).includes(1)) {
             taken = score(text, groups, from, to, reading)
+            if (taken !== null && !taken.cued && wrapped(groups, from, to)) taken = null
             if (taken !== null) break
           }
           to--
