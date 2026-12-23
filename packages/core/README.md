@@ -112,7 +112,7 @@ await guard.process('123-4-56789-0', { sessionId: 'conv_8f2a', context: 'รบ�
 | `inbound` (default) | Messages from the customer |
 | `prompt` | The assembled prompt before it goes to the model |
 | `tool_input` · `tool_output` | What goes into a tool and what comes back |
-| `outbound` | The reply on its way to the customer · **tokens are turned into their protected display** · a token from another chat, or one the guard does not hold (expired · deleted · invented in the same shape), becomes `[ข้อมูลที่ปิดไว้]` · text that only resembles a token but does not match its format, such as `[tok:abc]`, is sent as written · a real token is rewritten wherever it appears, with its brackets dropped or with spaces inside them |
+| `outbound` | The reply on its way to the customer · **tokens are turned into their protected display** · a token from another chat, or one the guard does not hold (expired · deleted · invented in the same shape), becomes `[ข้อมูลที่ปิดไว้]` · a bracketed token that does not match the format, such as `[tok:abc]` (a letter dropped or added), becomes `[ข้อมูลที่ปิดไว้]` too · a real token is rewritten wherever it appears, with its brackets dropped, with spaces inside them, or in capitals (`[TOK:…]`) · `resolve` reads capitals the same way |
 
 ---
 

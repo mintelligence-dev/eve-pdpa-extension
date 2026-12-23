@@ -14,7 +14,10 @@ export const MAX_TTL_SEC = 3600
  * as in a reply. Or the bare id. Never a token inside a sentence — with two
  * in one, there is no telling which was meant (D21).
  */
-const TOKEN = new RegExp(`^(?:\\[?\\s*tok:(${TOKEN_ID_PATTERN})\\s*\\]?|(${TOKEN_ID_PATTERN}))$`)
+const TOKEN = new RegExp(
+  `^(?:\\[?\\s*tok:(${TOKEN_ID_PATTERN})\\s*\\]?|(${TOKEN_ID_PATTERN}))$`,
+  'i',
+)
 
 /** Quotes a model may put round what it copies. Spaces are trimmed as well. */
 const QUOTES = new Set(['"', "'", '`', '“', '”', '‘', '’'])
@@ -57,7 +60,8 @@ const REUSE_INDEX_LIMIT = 20_000
 export function parseTokenId(token: string): string | null {
   if (token.length > MAX_TOKEN_INPUT) return null
   const m = TOKEN.exec(unwrap(token))
-  return m === null ? null : (m[1] ?? m[2] ?? null)
+  // A model may copy it in capitals: ids are lower case.
+  return m === null ? null : ((m[1] ?? m[2] ?? null)?.toLowerCase() ?? null)
 }
 
 /**

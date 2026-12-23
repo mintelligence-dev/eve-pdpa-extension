@@ -151,12 +151,33 @@ describe('resolve reads a token the way an outbound reply does', () => {
     await expect(guard.resolve(spelt, { purpose: 'otp_send' })).resolves.toMatchObject({ ok: true })
   })
 
+  it('reads a token in capitals, as an outbound reply does (demo test report, issue 18)', async () => {
+    const { guard, id } = issued()
+    for (const t of [`[TOK:${id}]`, `[tok:${id.toUpperCase()}]`, id.toUpperCase()]) {
+      await expect(guard.resolve(t, { purpose: 'otp_send' }), t).resolves.toMatchObject({
+        ok: true,
+      })
+      // A bare id is read by resolve only: in a reply it is just letters.
+      if (!t.includes(':')) continue
+      const reply = guard.processSync(`ส่งไปที่ ${t} แล้วค่ะ`, { boundary: 'outbound' })
+      expect(reply.text.toLowerCase(), t).not.toContain(id)
+    }
+  })
+
+  it('shows a broken token in a reply as a placeholder, never as written', () => {
+    const { guard, id } = issued()
+    for (const t of [`[tok:${id.slice(1)}]`, `[tok:${id}x]`, '[tok:]', '[ TOK:abc ]']) {
+      const reply = guard.processSync(`โทร ${t} ค่ะ`, { boundary: 'outbound' })
+      expect(reply.text, t).toBe('โทร [ข้อมูลที่ปิดไว้] ค่ะ')
+    }
+    expect(guard.processSync('stock: 3 ชิ้น', { boundary: 'outbound' }).text).toBe('stock: 3 ชิ้น')
+  })
+
   it('still refuses anything that is not one token on its own', () => {
     const { guard, resolves, id } = issued()
     for (const t of [
       `เบอร์ [tok:${id}] ค่ะ`,
       `[tok:${id}] [tok:${id}]`,
-      `[TOK:${id}]`,
       `tok: ${id}`,
       `[tok:${id.slice(1)}]`,
     ]) {

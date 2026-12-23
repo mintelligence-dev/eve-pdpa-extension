@@ -104,8 +104,21 @@ const TOKEN_IN_REPLY = new RegExp(`\\[?(?<![A-Za-z])tok:(${TOKEN_ID_PATTERN})(?!
 /** A hash placeholder, which is only ever written bracketed and with a known entity. */
 const HASH_IN_REPLY = new RegExp(`\\[(${ENTITY_TYPES.join('|')}):${HASH_ID_PATTERN}\\]`, 'g')
 
-/** Both of the above, in one pass: group 1 is a token id, group 2 a hashed entity. */
-const OUTBOUND_REWRITE = new RegExp(`${TOKEN_IN_REPLY.source}|${HASH_IN_REPLY.source}`, 'g')
+/**
+ * Something bracketed that starts like a token but is not one a guard issues
+ * ("[tok:abc]", a letter dropped or added): shown as a placeholder, never as is.
+ */
+const BROKEN_TOKEN_IN_REPLY = /\[\s*tok:[^\]\s]{0,40}\s*\]/
+
+/**
+ * All three, in one pass: group 1 is a token id, group 2 a hashed entity, and
+ * a match with neither is a broken token. Case is ignored: a model rewrites
+ * `[tok:…]` as `[TOK:…]` or in capitals (demo test report, 22 Dec, issue 18).
+ */
+const OUTBOUND_REWRITE = new RegExp(
+  `${TOKEN_IN_REPLY.source}|${HASH_IN_REPLY.source}|${BROKEN_TOKEN_IN_REPLY.source}`,
+  'gi',
+)
 
 const utf8 = new TextEncoder()
 
@@ -636,19 +649,26 @@ export function createGuard(options: GuardOptions): Guard {
       let rewritten = ''
       let at = 0
       for (const m of out.matchAll(OUTBOUND_REWRITE)) {
-        const [whole, id, hashed] = m as unknown as [
+        const [whole, id, hashedAs] = m as unknown as [
           string,
           string | undefined,
-          EntityType | undefined,
+          string | undefined,
         ]
+        const hashed = hashedAs?.toUpperCase() as EntityType | undefined
         rewritten += out.slice(at, m.index)
         at = (m.index ?? 0) + whole.length
+        if (id === undefined && hashed === undefined) {
+          // Not recorded in `rendered`: it holds no id this guard issued, and
+          // the event never carries text the model wrote.
+          rewritten += unknownText
+          continue
+        }
         if (hashed !== undefined) {
           rendered.push({ kind: 'hash', entity: hashed, as: 'placeholder' })
           rewritten += th ? PLACEHOLDER_TH[hashed] : PLACEHOLDER_EN[hashed]
           continue
         }
-        const tokenId = id as string
+        const tokenId = (id as string).toLowerCase()
         let rec: TokenRecord | undefined
         let unavailable = false
         if (store !== null) {
