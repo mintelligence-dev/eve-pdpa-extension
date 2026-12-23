@@ -778,6 +778,8 @@ function readBack(
 /** A Thai name, or a capitalised English one or an initial: "Paul", "K.". */
 /** A "ผู้…" or "นัก…" word, read by looseBack: a person only beside "is" or "has". */
 const DOER = 1 << 30
+/** A bare name opening the sentence, then "is" or "once", then the term: "สมหญิงเป็นคนตาบอด". */
+const NAMED = 1 << 29
 
 /** The sentence holding `at`, up to `at`. */
 function sentenceBefore(text: string, at: number): string {
@@ -829,6 +831,24 @@ function looseBack(back: Node<number>, text: string, anchor: number): number {
     )
       bits |= WHO
   }
+  // "สมหญิงเป็นคนตาบอด", "สมชายเคยติดคุก": a name, opening the sentence, with
+  // only "is" or "once" between it and the term. A name further back may be
+  // anything ("ผมเป็นครูสอนวิชาพุทธศาสนา"), so only this shape counts.
+  const [first, second] = tokens
+  if (
+    tokens.length === 2 &&
+    second !== undefined &&
+    second.bits > 0 &&
+    ((second.bits & STATE) !== 0 ||
+      /^(?:เคย|ยัง|เพิ่ง|ก็)$/.test(text.slice(second.start, second.end))) &&
+    (first as Token).end - (first as Token).start >= 3 &&
+    // A first name is short: "ปัญหาคอร์รัปชันเป็นมะเร็งของสังคม" is no one.
+    (first as Token).end - (first as Token).start <= 10 &&
+    // "เรานับถือศาสนาพุทธ" may be the shop speaking: only a name counts.
+    !/^(?:เรา|พวก|ทาง|ร้าน|บริษัท|ใคร|คน|เด็ก)/.test(text.slice((first as Token).start)) &&
+    isName(text, first)
+  )
+    bits |= NAMED
   return bits
 }
 
@@ -1401,7 +1421,7 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         ) {
           const bits = looseBack(L.cuesBack, text, r.anchor)
           if (
-            ((bits & (WHO | TITLE)) !== 0 || ((bits & DOER) !== 0 && r.e.state)) &&
+            ((bits & (WHO | TITLE | NAMED)) !== 0 || ((bits & DOER) !== 0 && r.e.state)) &&
             // "ผู้โดยสารที่ตั้งครรภ์…": those who, in a rule, are anyone.
             !text.startsWith('ที่', r.anchor - 3) &&
             (bits & LOOSE_AGAINST) === 0 &&
