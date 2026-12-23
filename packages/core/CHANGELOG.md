@@ -47,6 +47,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 **Email and phone typed to slip past a filter.** `somchai[at]gmail[dot]com`, `somchai @ gmail . com` and `somchai at gmail dot com` are read as an email when they make a whole address ending in a common TLD; `เบอร์ 091-888-` with `7777` on the next line is read as a phone when เบอร์ or โทร comes before it (demo test report, issue 9). A number spelt out in words is still not read.
 **Address: the number of a soi is not a house number.** "ซอย 21 ถนนสุขุมวิท" held a soi, a road and, from the 21, a house number: three kinds of part, so it was hidden though the README says two are not enough. The 21 is now part of the soi (demo test report, issue 5).
 **Common misspelt cues.** เลขบันชี, banchee and bunchee name an account; วันเกิก a birth date; ทะเบีญ a plate (demo test report, issue 19). Only misspellings people type are listed; none is generated.
+**Section 26: "…ใช่ไหม" from the shop asks.** Going out (`boundary: "outbound"`), "คุณลูกค้าเป็นเบาหวานใช่ไหมคะ" is the shop checking, and now scores 0.5 like any other question, unless the reply says it is confirming ("ขอยืนยัน…"). From the customer the tag still confirms (demo test report, issue 21).
 
 ## 0.3.0
 

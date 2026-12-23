@@ -486,3 +486,21 @@ describe('in a guard', () => {
     for (const word of ['มะเร็ง', 'asthma']) expect(log).not.toContain(word)
   })
 })
+
+// Demo test report, 22 Dec, issue 21.
+describe('"…ใช่ไหมคะ" asks when it goes out, and confirms when it comes in', () => {
+  const at = (text: string, boundary: 'inbound' | 'outbound') =>
+    (detector.detect(normalise(text), { sessionId: 'test', boundary }) as Candidate[]).map(
+      (c) => c.confidence,
+    )
+
+  it('a shop or bot checking what it heard', () => {
+    expect(at('คุณลูกค้าเป็นเบาหวานใช่ไหมคะ', 'outbound')).toEqual([0.5])
+    expect(at('คุณลูกค้าเป็นเบาหวาน ใช่มั้ยคะ', 'outbound')).toEqual([0.5])
+  })
+
+  it('the customer, and a reply that states it', () => {
+    expect(at('คุณลูกค้าเป็นเบาหวานใช่ไหมคะ', 'inbound')).toEqual([1])
+    expect(at('คุณลูกค้าเป็นเบาหวานนะคะ', 'outbound')).toEqual([1])
+  })
+})
