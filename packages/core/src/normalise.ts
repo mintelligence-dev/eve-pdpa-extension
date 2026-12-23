@@ -98,14 +98,19 @@ const PICTOGRAPH = /^\p{Extended_Pictographic}$/u
  * digits ("091📞888📞7777"), with a variation selector after it; 0 otherwise.
  * Such an emoji is read as a space: the digit detectors still decide whether
  * the digits around it make a number (demo test report, 22 Dec, issue 16).
+ * One space may stand either side, "089 📞 123 📞 4567": the count then takes
+ * in the space after it, and the caller writes no space of its own where one
+ * stands before, so the digits end up one space apart.
  */
 function emojiBetweenDigits(text: string, i: number): number {
-  const before = text.charCodeAt(i - 1)
+  const back = text.charCodeAt(i - 1) === 0x20 ? 2 : 1
+  const before = text.charCodeAt(i - back)
   if (!(before >= 0x30 && before <= 0x39) && !(before >= 0x0e50 && before <= 0x0e59)) return 0
   const point = text.codePointAt(i) as number
   if (!PICTOGRAPH.test(String.fromCodePoint(point))) return 0
   let end = i + (point > 0xffff ? 2 : 1)
   if (text.charCodeAt(end) === 0xfe0f) end++
+  if (text.charCodeAt(end) === 0x20) end++
   const after = text.charCodeAt(end)
   return (after >= 0x30 && after <= 0x39) || (after >= 0x0e50 && after <= 0x0e59) ? end - i : 0
 }
@@ -138,8 +143,9 @@ export function normalise(text: string): NormalisedText {
     // dropped, recorded like a removal.
     const emoji = code >= 0x2000 ? emojiBetweenDigits(text, i) : 0
     if (emoji > 0) {
-      out += ' '
-      dropped += emoji - 1
+      const spaced = text.charCodeAt(i - 1) === 0x20
+      if (!spaced) out += ' '
+      dropped += spaced ? emoji : emoji - 1
       const at = out.length
       const last = shifts[shifts.length - 1]
       if (last !== undefined && last.at === at) {

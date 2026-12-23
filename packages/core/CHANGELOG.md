@@ -48,6 +48,7 @@ Renamed from `@eve-pdpa-extension/core`: M Intelligence publishes its open-sourc
 **Address: the number of a soi is not a house number.** "ซอย 21 ถนนสุขุมวิท" held a soi, a road and, from the 21, a house number: three kinds of part, so it was hidden though the README says two are not enough. The 21 is now part of the soi (demo test report, issue 5).
 **Common misspelt cues.** เลขบันชี, banchee and bunchee name an account; วันเกิก a birth date; ทะเบีญ a plate (demo test report, issue 19). Only misspellings people type are listed; none is generated.
 **Section 26: "…ใช่ไหม" from the shop asks.** Going out (`boundary: "outbound"`), "คุณลูกค้าเป็นเบาหวานใช่ไหมคะ" is the shop checking, and now scores 0.5 like any other question, unless the reply says it is confirming ("ขอยืนยัน…"). From the customer the tag still confirms (demo test report, issue 21).
+Blind test, 23 Dec, round 1: an invoice, a receipt, a product code and a JSON key such as `order_id` or `sku` name a reference, so the number is not a phone or a card; a phone split by an emoji with spaces round it (`089 📞 123 📞 4567`) is read; a bare first name that holds a known word ("มาลีเป็นมะเร็ง…") or comes before "นับถือศาสนา…" is read as the subject.
 
 ## 0.3.0
 

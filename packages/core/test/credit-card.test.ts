@@ -293,7 +293,18 @@ describe('a key that names a time', () => {
   })
 
   it('still reads a Luhn-only run under any other key', () => {
-    expect(confidence(`order_no: ${TS}`)).toBe(0.6)
+    expect(confidence(`note: ${TS}`)).toBe(0.6)
     expect(confidence(`${TS}`)).toBe(0.6)
+  })
+})
+
+// Blind test, 23 Dec: an invoice, a receipt or an order key names a reference.
+describe('more words that name a reference', () => {
+  const TS = '1761500013.000100'
+  const confidence = (text: string) => detect(text)[0]?.confidence
+  it('ใบแจ้งหนี้, ใบเสร็จ and a key such as order_no', () => {
+    expect(confidence('เลขที่ใบแจ้งหนี้ 4539148803436467 ค่ะ')).toBe(0.2)
+    expect(confidence('เลขที่ใบเสร็จ 2223 0000 4841 0010 ขอสำเนาด้วยค่ะ')).toBe(0.2)
+    expect(confidence(`order_no: ${TS}`)).toBe(0.2)
   })
 })

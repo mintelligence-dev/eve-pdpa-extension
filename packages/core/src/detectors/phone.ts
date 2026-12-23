@@ -106,7 +106,7 @@ const REFERENCE_CUES = ['ออเดอร์', 'order', 'คำสั่งซ
  * names the number whatever its shape (demo test report, 22 Dec, issue 1).
  */
 const NAMED_AS_REFERENCE =
-  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง|เคส|พัสดุ|tracking|ref|invoice|sku|เลขที่รายการ)(?:\s*(?:no\.?|number|id|เลขที่|code)\b)?[\s#:.\-]*$/i
+  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง|เคส|พัสดุ|tracking|ref|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|sku|รหัสสินค้า|product|item|เลขที่รายการ)(?:[\s_\-]*(?:no\.?|number|id|เลขที่|code)\b)?[\s#:.\-"']*$/i
 
 /** Letters typed glued to a number that are a phone word: "tel0918887777", "Tel-0918…". */
 const PHONE_WORD_BEFORE = /(?:tel|phone|mobile|mob|call|ph|line)\.?$/i

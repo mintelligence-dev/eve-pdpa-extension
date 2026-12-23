@@ -834,27 +834,46 @@ function looseBack(back: Node<number>, text: string, anchor: number): number {
   // "สมหญิงเป็นคนตาบอด", "สมชายเคยติดคุก": a name, opening the sentence, with
   // only "is" or "once" between it and the term. A name further back may be
   // anything ("ผมเป็นครูสอนวิชาพุทธศาสนา"), so only this shape counts.
-  const [first, second] = tokens
+  // The name is read from the text, not the tokens: "มาลี" holds the word "มา"
+  // and "นิดนับถือศาสนาคริสต์" reads "นับถือ" with the term, so a count of
+  // tokens missed both (blind test, 23 Dec).
+  const last = tokens[tokens.length - 1]
+  const verbAtEnd =
+    last !== undefined && last.bits > 0 && NAMED_VERB.test(text.slice(last.start, last.end))
+  const nameEnd = verbAtEnd ? (last as Token).start : anchor
+  // After a polite ending and a space, the name opens a sentence of its own:
+  // "ขอบคุณค่ะ มาลีเป็นเบาหวานค่ะ".
+  const opening = text.slice(from, nameEnd).replace(/^.*(?:ค่ะ|ครับ|คะ|ค่า|จ้า|นะ)\s+/su, '')
   if (
-    tokens.length === 2 &&
-    second !== undefined &&
-    second.bits > 0 &&
-    // Only "is", "has", "holds" or "once": "ในหลักการรักษาความดันสูง" treats it.
-    /^(?:เป็น|เปน|เป็นคน|เป็นโรค|มี|นับถือ|เคยเป็น|ยังเป็น|เพิ่งเป็น|เคย|ยัง|เพิ่ง|ก็)$/.test(
-      text.slice(second.start, second.end),
-    ) &&
-    (first as Token).end - (first as Token).start >= 3 &&
-    // A first name is short: "ปัญหาคอร์รัปชันเป็นมะเร็งของสังคม" is no one.
-    (first as Token).end - (first as Token).start <= 10 &&
-    // "เรานับถือศาสนาพุทธ" may be the shop speaking: only a name counts.
-    // Nor a phrase that opens with a preposition or a noun-maker: "ในหลักการ…".
-    !/^(?:เรา|พวก|ทาง|ร้าน|บริษัท|ใคร|คน|เด็ก|ใน|การ|ความ|สำหรับ|เพื่อ|โดย|หลัก|วิธี|ยา|โรค)/.test(
-      text.slice((first as Token).start),
-    ) &&
-    isName(text, first)
+    tokens.length > 0 &&
+    (verbAtEnd || NAMED_VERB_OPENS.test(text.slice(anchor, anchor + 8))) &&
+    namedSubject(opening.trim())
   )
     bits |= NAMED
   return bits
+}
+
+/** Only "is", "has", "holds" or "once": "ในหลักการรักษาความดันสูง" treats it. */
+const NAMED_VERB = /^(?:เป็น|เปน|เป็นคน|เป็นโรค|มี|นับถือ|นับถือศาสนา|เคยเป็น|ยังเป็น|เพิ่งเป็น|เคย|ยัง|เพิ่ง|ก็)$/
+/** The same, read at the term when the word list took it in. */
+const NAMED_VERB_OPENS = /^(?:เป็น|เปน|นับถือ|เคย)/
+
+/**
+ * One Thai word of 3 to 10 letters opening the sentence, read as a first name.
+ * A first name is short: "ปัญหาคอร์รัปชันเป็นมะเร็งของสังคม" is no one. Not
+ * "เรา" or a shop, which may be the shop speaking ("เรานับถือศาสนาพุทธ"), nor a
+ * phrase that opens with a preposition or a noun-maker ("ในหลักการ…"), nor
+ * one that holds a word that joins a clause.
+ */
+function namedSubject(name: string): boolean {
+  return (
+    /^[ก-๎]{3,10}$/.test(name) &&
+    !/^(?:เรา|พวก|ทาง|ร้าน|บริษัท|ใคร|คน|เด็ก|ใน|การ|ความ|สำหรับ|เพื่อ|โดย|หลัก|วิธี|ยา|โรค|ที่|ซึ่ง|ผู้|ทุก|ทั้ง|หลาย|บาง)/.test(
+      name,
+    ) &&
+    // A clause, not a name: "หวานจนจะเป็นเบาหวาน" ("so sweet it will be…").
+    !/จะ|จน|ว่า|แล้ว|ได้|ให้|ไม่|กำลัง|อาจ|คง|น่า/.test(name)
+  )
 }
 
 function isName(text: string, tok: Token | undefined): boolean {

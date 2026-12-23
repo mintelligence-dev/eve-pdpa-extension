@@ -418,3 +418,17 @@ describe('a number broken after a dash onto the next line', () => {
     expect(spans('เบอร์ 091-888-\n\n7777')).toEqual([])
   })
 })
+
+// Blind test, 23 Dec.
+describe('more references, and an emoji with spaces round it', () => {
+  it('a product code, an order key and a sku key in JSON', () => {
+    expect(spans('รหัสสินค้า 0823456789 สีครีม ไซส์ L ค่ะ')).toEqual([])
+    expect(spans('{"customer_name": "วิภา แสงทอง", "order_id": "0891234567"}')).toEqual([])
+    expect(spans('{"product": {"sku": "0812345679"}}')).toEqual([])
+    expect(spans('{"phone": "0891234567"}')).toEqual(['0891234567'])
+  })
+
+  it('089 📞 123 📞 4567', () => {
+    expect(spans('เบอร์ 089 📞 123 📞 4567 นะคะ')).toEqual(['089 123 4567'])
+  })
+})

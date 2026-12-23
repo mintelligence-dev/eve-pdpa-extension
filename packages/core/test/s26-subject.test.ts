@@ -39,3 +39,29 @@ describe('not a person, or not a name: left alone', () => {
   ])
     it(input, () => expect(text(input)).toBe(input))
 })
+
+// Blind test, 23 Dec: a name that holds a known word, and "นับถือ" read with the term.
+describe('a bare first name, read from the text', () => {
+  it('มาลี, นิด, after a polite ending', () => {
+    expect(text('มาลีเป็นมะเร็งเต้านมค่ะ')).toBe('มาลีเป็น[ข้อมูลสุขภาพ]ค่ะ')
+    expect(text('นิดนับถือศาสนาคริสต์ค่ะ')).toBe('นิดนับถือ[ศาสนา]ค่ะ')
+    expect(text('ขอบคุณค่ะ มาลีเป็นเบาหวานค่ะ')).toBe('ขอบคุณค่ะ มาลีเป็น[ข้อมูลสุขภาพ]ค่ะ')
+  })
+
+  it('not the shop, everyone, or most people', () => {
+    for (const t of [
+      'เรานับถือศาสนาพุทธค่ะ',
+      'ทุกคนนับถือศาสนาพุทธ',
+      'ร้านนับถือศาสนาพุทธ',
+      'ส่วนใหญ่นับถือศาสนาพุทธ',
+    ])
+      expect(text(t)).toBe(t)
+  })
+})
+
+describe('a clause before เป็น is no name', () => {
+  it('หวานจนจะเป็นเบาหวาน', () => {
+    const t = 'หวานจนจะเป็นเบาหวานแล้วนะ ใครซื้อขนมมาฝากกันบ่อยๆ เนี่ย'
+    expect(text(t)).toBe(t)
+  })
+})
