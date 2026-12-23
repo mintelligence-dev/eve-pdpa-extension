@@ -286,6 +286,8 @@ const CUES_TH: readonly string[] = [
   'เกิดวัน',
   'เกิดปี',
   'เกิดเมื่อ',
+  // A slip of the key next to ด (demo test report, 22 Dec, issue 19).
+  'วันเกิก',
 ]
 const CUES_LATIN: readonly string[] = [
   'dob',

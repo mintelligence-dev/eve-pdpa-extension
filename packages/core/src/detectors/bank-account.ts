@@ -75,6 +75,12 @@ export const ACCOUNT_NAMES: readonly string[] = [
   // in Thai is spelled with a slash or a dot between these two letters.
   'บ/ช',
   'บ.ช',
+  // Common misspellings and the word typed in Latin letters: "เลขบันชี",
+  // "lek banchee" (demo test report, 22 Dec, issue 19). Only ones people
+  // type; no misspelling is generated.
+  'บันชี',
+  'banchee',
+  'bunchee',
   'account',
   'acct',
 ]
