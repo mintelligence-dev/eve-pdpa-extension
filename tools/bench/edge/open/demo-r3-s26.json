@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "id": "dr3-s26-bare-two-letter-pu-gout",
+      "text": "ปูเป็น[[HEALTH:โรคเกาต์]]ค่ะ ขอเมนูไม่มีเครื่องในนะคะ"
+    },
+    {
+      "id": "dr3-s26-after-kha-bam-buddhist",
+      "text": "ได้ค่ะ แบมนับถือ[[RELIGION:ศาสนาพุทธ]] ขอชุดสังฆทานแบบเล็ก"
+    },
+    {
+      "id": "dr3-s26-after-kha-keng-depression",
+      "text": "ขอบคุณค่ะ เก่งเป็น[[HEALTH:โรคซึมเศร้า]] ฝากเขียนการ์ดให้กำลังใจหน่อยนะคะ"
+    },
+    {
+      "id": "dr3-s26-bare-name-shan",
+      "text": "แพรเป็น[[ETHNICITY:ชาวไทใหญ่]]ค่ะ ขอเมนูภาษาไทใหญ่ได้ไหม"
+    },
+    {
+      "id": "dr3-s26-after-kha-beam-jail",
+      "text": "ค่ะ บีม[[CRIMINAL_RECORD:เคยติดคุก]]มาก่อน แต่ตอนนี้กลับตัวแล้ว สมัครงานได้ไหมคะ"
+    },
+    {
+      "id": "dr3-s26-bare-name-autistic",
+      "text": "ตั้มเป็น[[DISABILITY:ออทิสติก]]ค่ะ ขอของเล่นที่ไม่มีเสียงดัง"
+    },
+    { "id": "dr3-s26-crab-pu-gout-decoy", "text": "ปูเป็นอาหารที่คนเป็นเกาต์ควรเลี่ยงไหมคะ" },
+    {
+      "id": "dr3-s26-shrimp-cholesterol-decoy",
+      "text": "กุ้งมีคอเลสเตอรอลสูงไหมคะ คนเป็นไขมันในเลือดสูงทานได้หรือเปล่า"
+    },
+    {
+      "id": "dr3-s26-cat-diabetes-decoy",
+      "text": "แมวที่บ้านเป็นเบาหวานค่ะ มีอาหารเม็ดสูตรไหนบ้าง",
+      "note": "README: animals are not read"
+    },
+    { "id": "dr3-s26-pork-religion-decoy", "text": "หมูเป็นของต้องห้ามสำหรับคนนับถือศาสนาอิสลามใช่ไหมคะ" },
+    { "id": "dr3-s26-product-diabetic-formula-decoy", "text": "สินค้านี้เป็นสูตรสำหรับผู้ป่วยเบาหวานค่ะ" },
+    { "id": "dr3-s26-here-has-cancer-doctor-decoy", "text": "ที่นี่มีหมอเฉพาะทางมะเร็งไหมคะ" },
+    {
+      "id": "dr3-s26-this-one-disabled-model-decoy",
+      "text": "ตัวนี้เป็นรุ่นสำหรับคนพิการค่ะ มีเบรกมือสองข้าง"
+    },
+    { "id": "dr3-s26-after-kha-menu-sugar-decoy", "text": "ค่ะ เมนูนี้มีน้ำตาลน้อย เหมาะกับคนเป็นเบาหวาน" },
+    { "id": "dr3-s26-after-kha-today-wan-phra-decoy", "text": "ค่ะ วันนี้เป็นวันพระ ร้านเปิดตามปกติไหมคะ" },
+    { "id": "dr3-s26-after-kha-event-monks-decoy", "text": "ค่ะ งานนี้มีพระมาสวด 9 รูป ขอสั่งปิ่นโต 9 ชุด" },
+    { "id": "dr3-s26-cloth-hmong-decoy", "text": "ผ้านี้เป็นผ้าปักม้งแท้ไหมคะ" },
+    { "id": "dr3-s26-film-prison-decoy", "text": "หนังเรื่องนี้เป็นเรื่องคนเคยติดคุกกลับตัวค่ะ สนุกมาก" },
+    {
+      "id": "dr3-s26-rice-diabetes-decoy",
+      "text": "ข้าวมีน้ำตาลเยอะไหมคะ คนเป็นเบาหวานกินข้าวกล้องดีกว่าหรือเปล่า"
+    },
+    { "id": "dr3-s26-room-ramp-decoy", "text": "ห้องนี้มีทางลาดสำหรับคนพิการไหมคะ" },
+    { "id": "dr3-s26-pronoun-nii-keto-decoy", "text": "นี่เป็นสูตรคีโต คนเป็นเบาหวานทานได้ค่ะ" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "id": "dr3s-nm-form-real-name-then-id",
+      "text": "ชื่อจริง: อรวรรณ นามสกุล: ทองคำ บัตร ปชช. [[TH_NATIONAL_ID:2100400123458]]"
+    },
+    {
+      "id": "dr3s-nm-surname-question-decoy",
+      "text": "นามสกุลอะไรคะ ยอดรวม [[~AMOUNT:1,590]] บาทค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3s-addr-english-soi-then-mobile",
+      "text": "Soi Sukhumvit 39, Khlong Tan Nuea, Watthana, Bangkok 10110 [[PHONE:0861112233]]"
+    },
+    {
+      "id": "dr3s-addr-two-parts-time-decoy",
+      "text": "ไรเดอร์รอปากซอยวิภาวดี 60 ถนนวิภาวดี 17:30 นะคะ"
+    },
+    { "id": "dr3s-chat-price-free-ship", "text": "ราคา 1,290 ลดเหลือ 990 ส่งฟรีเมื่อซื้อครบ 2 ชิ้นค่ะ" },
+    { "id": "dr3s-chat-hours", "text": "เปิด 08:00-20:00 ทุกวัน ยกเว้นวันที่ 1 ม.ค. ค่ะ" }
+  ]
+}

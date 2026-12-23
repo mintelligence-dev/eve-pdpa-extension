@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "id": "dr3-nm-real-name-surname-then-phone",
+      "text": "ชื่อจริง ปวีณา นามสกุล แก้วใส โทร [[PHONE:0634445566]]",
+      "note": "PERSON_NAME is not scored by this bench; checks the phone"
+    },
+    {
+      "id": "dr3-nm-surname-stops-sang-order",
+      "text": "นางสาวกานดา ศรีงามสั่งไป 2 ชิ้น ออเดอร์ [[~ORDER_NO:2512230777]] ค่ะ"
+    },
+    {
+      "id": "dr3-nm-thanks-quality-amount-decoy",
+      "text": "ขอบคุณคุณภาพดีๆ ค่ะ ราคา [[~AMOUNT:1,290]] คุ้มมาก"
+    },
+    {
+      "id": "dr3-nm-nickname-question-decoy",
+      "text": "ชื่อเล่นอะไรคะ จะเขียนการ์ดให้ ส่งวันที่ [[~DATE:24/12/2568]] ค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3-nm-thanks-khun-then-id",
+      "text": "ขอบคุณคุณมานพค่ะ เลขบัตรที่ให้มา [[TH_NATIONAL_ID:3740100987654]] ถูกต้องแล้ว",
+      "boundary": "outbound"
+    },
+
+    {
+      "id": "dr3-addr-soi-number-then-phone",
+      "text": "ส่งที่ซอยรามอินทรา 40 [[PHONE:0827654321]] ค่ะ",
+      "note": "ADDRESS is not scored by this bench; checks the phone stays whole"
+    },
+    {
+      "id": "dr3-addr-postcode-then-landline-glued",
+      "text": "บ้านเลขที่ 12 หมู่ 7 ต.ท่าศาลา อ.เมือง จ.เชียงใหม่ 50000 โทร.[[PHONE:053-123-456]]"
+    },
+    {
+      "id": "dr3-addr-soi-road-amount-decoy",
+      "text": "ซอยอ่อนนุช 17 ถนนสุขุมวิท ค่าส่ง [[~AMOUNT:60]] บาทใช่ไหมคะ"
+    },
+    { "id": "dr3-addr-condo-room-decoy", "text": "คอนโดห้อง 1203 ชั้น 12 ตึก A ค่ะ ฝากนิติได้" },
+
+    { "id": "dr3-chat-sizes-prices", "text": "เสื้อไซส์ 38 40 42 ราคาตัวละ 290 ซื้อ 3 ตัว 790 ค่ะ" },
+    { "id": "dr3-chat-time-range-qty", "text": "ส่งรอบ 10:00-12:00 นะคะ 2 กล่อง 1,180 บาท" },
+    { "id": "dr3-chat-otp-decoy", "text": "รหัส OTP 482913 ใช้ได้ 5 นาทีค่ะ", "boundary": "outbound" },
+    { "id": "dr3-chat-lottery-number", "text": "ซื้อหวยเลข 089123 งวด 30 ธ.ค. ค่ะ" },
+    { "id": "dr3-chat-model-number", "text": "รุ่น SM-A5560 กับ iPhone 15 Pro Max 256GB ค่ะ" }
+  ]
+}

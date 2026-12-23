@@ -1,0 +1,23 @@
+{
+  "cases": [
+    { "id": "dr3s-s26-bare-name-ploy-heart", "text": "พลอยเป็น[[HEALTH:โรคหัวใจ]]ค่ะ ขอเก้าอี้ที่มีพนักพิง" },
+    {
+      "id": "dr3s-s26-after-kha-nun-christian",
+      "text": "ได้ค่ะ นุ่นเป็น[[RELIGION:คริสเตียน]] ขอการ์ดอวยพรคริสต์มาสนะคะ"
+    },
+    {
+      "id": "dr3s-s26-bare-name-oat-jail",
+      "text": "โอ๊ต[[CRIMINAL_RECORD:เคยติดคุก]]ค่ะ ร้านรับเข้าทำงานไหม"
+    },
+    {
+      "id": "dr3s-s26-dog-kidney-decoy",
+      "text": "น้องหมาที่บ้านเป็นโรคไตค่ะ มีอาหารสูตรไตไหม",
+      "note": "README: animals are not read"
+    },
+    { "id": "dr3s-s26-shop-has-halal-decoy", "text": "ร้านนี้มีอาหารฮาลาลไหมคะ" },
+    { "id": "dr3s-s26-cake-keto-decoy", "text": "เค้กเป็นสูตรคีโต คนเป็นเบาหวานทานได้ไหมคะ" },
+    { "id": "dr3s-s26-here-disabled-toilet-decoy", "text": "ที่นี่มีห้องน้ำคนพิการไหมคะ" },
+    { "id": "dr3s-s26-banana-kidney-decoy", "text": "กล้วยมีโพแทสเซียมสูง คนเป็นโรคไตกินได้ไหมคะ" },
+    { "id": "dr3s-s26-medicine-side-effect-decoy", "text": "ยามีผลข้างเคียงกับคนเป็นโรคไตไหมคะ" }
+  ]
+}

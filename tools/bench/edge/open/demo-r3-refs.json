@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "id": "dr3-ref-po-thai-lekthi-mobile-shape",
+      "text": "ใบสั่งซื้อเลขที่ [[~PO_NO:0812345670]] อนุมัติแล้วค่ะ"
+    },
+    {
+      "id": "dr3-ref-invoice-english-mobile-shape",
+      "text": "invoice [[~INVOICE_NO:0923456781]] due Friday ka"
+    },
+    {
+      "id": "dr3-ref-receipt-no-mobile-shape",
+      "text": "receipt no. [[~RECEIPT_NO:0634567812]] ขอใบกำกับด้วยค่ะ"
+    },
+    { "id": "dr3-ref-angarng-bare-mobile-shape", "text": "อ้างอิง [[~REF_NO:0987654321]] โอนแล้วค่ะ" },
+    { "id": "dr3-ref-item-mobile-shape", "text": "item [[~ITEM_NO:0851234567]] ยังมีของไหมคะ" },
+    {
+      "id": "dr3-ref-json-order-id-amount",
+      "text": "{\"order_id\":\"[[~ORDER_NO:0812223333]]\",\"amount\":590}"
+    },
+    {
+      "id": "dr3-ref-json-invoice-no-luhn",
+      "text": "{\"invoice_no\":\"[[~INVOICE_NO:4111111111111111]]\",\"status\":\"paid\"}",
+      "note": "invoice key holding a Luhn-valid Visa-shaped number, no card word"
+    },
+    { "id": "dr3-ref-sku-luhn", "text": "SKU [[~SKU:4242424242424242]] สีดำหมดหรือยังคะ" },
+    {
+      "id": "dr3-ref-invoice-lekthi-valid-id-shape",
+      "text": "เลขที่ใบแจ้งหนี้ [[~INVOICE_NO:1909800456121]] ค่ะ ชำระภายในสิ้นเดือน",
+      "note": "13 digits passing mod-11, named as an invoice"
+    },
+    {
+      "id": "dr3-ref-phone-cue-then-order-word",
+      "text": "เบอร์ของออเดอร์นี้คือ [[PHONE:0898887766]] ค่ะ"
+    },
+    { "id": "dr3-ref-call-number-on-po", "text": "โทรเบอร์ในใบสั่งซื้อ [[PHONE:0861239876]] ไม่ติดเลยค่ะ" },
+    {
+      "id": "dr3-ref-pay-invoice-credit-card",
+      "text": "จ่าย invoice นี้ด้วยบัตรเครดิต [[CREDIT_CARD:4012 8888 8888 1881]] ค่ะ"
+    },
+    {
+      "id": "dr3-ref-json-order-id-mobile-and-phone",
+      "text": "{\"order_id\":\"[[~ORDER_NO:0899990001]]\",\"customer_phone\":\"[[PHONE:0923456789]]\"}"
+    },
+    {
+      "id": "dr3-ref-order-slash-tel",
+      "text": "Order: [[~ORDER_NO:2512231234]] / Tel: [[PHONE:064-555-7788]]"
+    },
+    {
+      "id": "dr3-ref-receipt-sms-to-mobile",
+      "text": "ส่งใบเสร็จไปที่ [[PHONE:0812345678]] ทาง SMS ได้ไหมคะ",
+      "note": "a receipt word before a real mobile; the number is where to send it"
+    },
+    {
+      "id": "dr3-ref-lekthi-banchee-mobile-shape",
+      "text": "เลขที่บัญชี [[BANK_ACCOUNT:0861234567]] กสิกรค่ะ",
+      "note": "เลขที่ + บัญชี is an account cue; the value looks like a 086 mobile"
+    },
+    { "id": "dr3-ref-lekthi-bat-card", "text": "เลขที่บัตร [[CREDIT_CARD:5454 5454 5454 5454]] ค่ะ" },
+    {
+      "id": "dr3-ref-contract-lekthi-mobile-shape",
+      "text": "สัญญาเลขที่ [[~CONTRACT_NO:0812345679]] ผ่อนงวดที่ 3 ค่ะ"
+    },
+    {
+      "id": "dr3-ref-product-code-english-mobile",
+      "text": "product code [[~PRODUCT_CODE:0881112222]] มีสีชมพูไหม"
+    },
+    {
+      "id": "dr3-ref-receipt-glued-then-phone",
+      "text": "ใบเสร็จ#[[~RECEIPT_NO:0961234567]] ค่ะ ติดต่อกลับเบอร์ [[PHONE:0961234568]]"
+    },
+    {
+      "id": "dr3-ref-po-then-contact-person",
+      "text": "PO-2025-118 ผู้ติดต่อ คุณเอ [[PHONE:089-111-2233]] ค่ะ"
+    },
+    {
+      "id": "dr3-ref-angarng-id-cue",
+      "text": "อ้างอิงเลขบัตรประชาชน [[TH_NATIONAL_ID:1103702345679]] ตามสำเนาค่ะ"
+    },
+    {
+      "id": "dr3-ref-juristic-reg-decoy",
+      "text": "เลขทะเบียนนิติบุคคล [[~CORP_ID:0105561234560]] ออกใบกำกับในนามบริษัทค่ะ",
+      "note": "company registration number; starts with 0, passes mod-11"
+    }
+  ]
+}
