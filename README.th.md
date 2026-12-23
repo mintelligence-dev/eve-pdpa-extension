@@ -168,7 +168,7 @@ core และ cli 0.3.0 มี:
 ## โครงสร้าง repository
 
 ```
-packages/core/            @mintelligence/eve-pdpa-core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 288 KB
+packages/core/            @mintelligence/eve-pdpa-core   ไม่มี dependency · ใช้ได้ทุก runtime · งบขนาด 300 KB
 packages/cli/             @mintelligence/eve-pdpa-cli    Node เท่านั้น
 packages/eve/             @mintelligence/eve-pdpa    ตัวห่อ eve: channel · tool · model · ขาออก · hook
 packages/http/            @mintelligence/eve-pdpa-http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
