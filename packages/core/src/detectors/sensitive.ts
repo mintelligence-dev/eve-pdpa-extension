@@ -880,7 +880,9 @@ function namedSubject(name: string): boolean {
       name,
     ) &&
     // A clause, not a name: "หวานจนจะเป็นเบาหวาน" ("so sweet it will be…").
-    !/จะ|ว่า|แล้ว|ได้|ให้|ไม่|กำลัง|อาจ|น่า/.test(name)
+    !/จะ|ว่า|แล้ว|ได้|ให้|ไม่|กำลัง|อาจ|น่า/.test(name) &&
+    // Pretending, not being: "อย่าทำเป็นหูหนวก", "แกล้งเป็นตาบอด" (sealed edge set, 24 Dec).
+    !/ทำ|แกล้ง|แสร้ง|อย่า/.test(name)
   )
 }
 
@@ -1413,17 +1415,6 @@ export function createSensitiveDetector(lexicon: SensitiveLexicon): Detector {
         if (!r.e.who && (r.forced || r.e.state) && opensWithSomeone(L.cues, text, r.anchor))
           r.e.who = true
         readAhead(L.cues, text, r.end, r.e)
-        // "คุณลูกค้าเป็นเบาหวานใช่ไหมคะ": the shop or its bot checking what it
-        // heard asks. From a customer the same tag confirms, "ภรรยาเป็นคาทอลิก
-        // ใช่ไหมคะ", so only a reply going out (demo test report, 22 Dec, issue 21).
-        // Not when it says it is confirming, "ขอยืนยันนะคะ คุณเคยต้องโทษจำคุก…
-        // ใช่ไหมคะ": that repeats what the customer told it.
-        if (
-          ctx.boundary === 'outbound' &&
-          CONFIRM_TAG.test(text.slice(r.end, r.end + 24)) &&
-          !CONFIRMING.test(text)
-        )
-          r.e.question = true
         // "☑ เคยต้องโทษ": a ticked box says it of whoever filled the form in.
         if (TICKED.test(text.slice(Math.max(0, r.start - 12), r.start))) r.e.who = r.e.state = true
         // "ถ้าวันหนึ่งหมอวินิจฉัยว่าเป็นโรคหัวใจ…": "if" opening the sentence
@@ -2121,14 +2112,6 @@ function score(
  * a full stop, a line break, or a polite ending followed by a space:
  * "ตั้งครรภ์ 3 เดือนค่ะ ขอเลื่อนคลาสได้ไหม" asks only about the class.
  */
-/** "…, right?" right after a term. */
-const CONFIRM_TAG =
-  /^\s?(?:อยู่|แล้ว|มาก่อน)?\s?(?:นะ(?:คะ|ครับ)?\s?)?(?:ใช่ไหม|ใช่มั้ย|ใช่มั๊ย|ใช่หรือไม่|ใช่หรือเปล่า|ใช่รึเปล่า|ใช่ป่าว|ใช่มะ)/u
-
-/** A reply that says it is repeating what it was told, not confirming an order or a payment (blind test, 23 Dec). */
-const CONFIRMING =
-  /(?:ยืนยัน|ทวน|confirm)(?!\s?(?:ออเดอร์|order|คำสั่งซื้อ|การสั่ง|การชำระ|การโอน|ยอด|การจอง|นัด|การจัดส่ง|payment))/iu
-
 function asksAfter(L: Compiled, text: string, end: number): boolean {
   let to = end
   while (

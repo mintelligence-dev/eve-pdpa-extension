@@ -195,9 +195,8 @@ describe('round 2: context, spellings, tables, restating', () => {
     [
       // A reply restating what the customer said.
       ['Noted: you are Buddhist, so we will prepare a vegetarian set.', ['Buddhist:1']],
-      // "…ใช่ไหมคะ" going out is the shop checking: it asks (demo test report,
-      // 22 Dec, issue 21). From the customer it confirms; see below.
-      ['ภรรยาของคุณเป็นคาทอลิก ใช่ไหมคะ', ['คาทอลิก:0.5']],
+      // "…ใช่ไหมคะ" going out may repeat what the customer said: hidden.
+      ['ภรรยาของคุณเป็นคาทอลิก ใช่ไหมคะ', ['คาทอลิก:1']],
     ],
     'outbound',
   )

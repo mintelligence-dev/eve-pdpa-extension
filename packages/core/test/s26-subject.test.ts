@@ -79,9 +79,9 @@ describe('a two-letter nickname, a name that holds จน, and a name after ค�
     expect(text('นี่เป็นเบาหวาน')).toBe('นี่เป็นเบาหวาน')
   })
 
-  it('"…อยู่ใช่ไหมคะ" going out asks', () => {
+  it('"…อยู่ใช่ไหมคะ" going out is hidden: it may repeat what it was told', () => {
     const out = (t: string) => guard.processSync(t, { sessionId: 's', boundary: 'outbound' }).text
-    expect(out('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')).toBe('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')
+    expect(out('ผู้รับตั้งครรภ์อยู่ใช่ไหมคะ')).toBe('ผู้รับ[ข้อมูลสุขภาพ]อยู่ใช่ไหมคะ')
   })
 })
 
@@ -95,8 +95,19 @@ describe('round 3: what "confirm" covers going out', () => {
       'confirm นะคะ คุณลูกค้าเป็น[ข้อมูลสุขภาพ]ใช่ไหมคะ',
     )
   })
-  it('confirming an order is something else: the question still asks', () => {
-    const t = 'ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็นเบาหวานใช่ไหมคะ'
-    expect(out(t)).toBe(t)
+  it('a question after confirming an order is hidden as well', () => {
+    expect(out('ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็นเบาหวานใช่ไหมคะ')).toBe(
+      'ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็น[ข้อมูลสุขภาพ]ใช่ไหมคะ',
+    )
+  })
+})
+
+describe('pretending is not a name stating it', () => {
+  it('"อย่าทำเป็น…" and "แกล้งเป็น…" stay as written', () => {
+    for (const t of ['อย่าทำเป็นหูหนวก', 'แกล้งเป็นหูหนวก', 'ทำเป็นตาบอดไปซะ', 'ทำไมเป็นเบาหวาน'])
+      expect(text(t)).toBe(t)
+  })
+  it('a name still is', () => {
+    expect(text('มาลีเป็นหูหนวก')).toBe('มาลีเป็น[ความพิการ]')
   })
 })
