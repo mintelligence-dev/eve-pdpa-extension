@@ -375,6 +375,7 @@ function isLetterO(ch: string | undefined): boolean {
  * bracket round a value (decision, 13 Oct).
  *
  * A leading + is in the span already: it is part of how the number is dialled.
+ * So is a +66 before a bracketed 0, "+66 (0) 81 234 5678".
  */
 function widen(text: string, start: number, end: number, prefix: Prefix): number {
   let at = start
@@ -383,7 +384,82 @@ function widen(text: string, start: number, end: number, prefix: Prefix): number
     if (before === undefined || !(isAsciiLetter(before) || isAsciiDigit(before))) at--
   }
   if (text[at - 1] === '(' && text.slice(at, end).includes(')')) at--
+  // "+66 (0) 81 234 5678": the country code, then the 0 a caller at home
+  // dials, in brackets. The bracket ends the run, so the number is found from
+  // the (0); the +66 before it is the same number (blind test, 23 Dec).
+  if (text.startsWith('(0)', at)) {
+    const code = /\+66[ \u00A0]?$/.exec(text.slice(Math.max(0, at - 4), at))
+    if (code !== null) at -= code[0].length
+  }
   return at
+}
+
+/**
+ * Reads, for a CSV or tab-separated table, whether a position sits under a
+ * header that names a reference: "order_id,name,phone" makes every number in
+ * the first column an order number, whatever its shape (blind test, 23 Dec).
+ * The header is the first line of a block of lines with the same number of
+ * cells. A line with a quote is not read: a comma in quotes would move the
+ * columns, and a phone read in the wrong column would leak. The table is
+ * measured once per message, on the first number asked about.
+ */
+function columnReader(text: string): (at: number) => boolean {
+  if (!text.includes('\n')) return () => false
+  let starts: number[] | null = null
+  const headers: (readonly string[] | null)[] = []
+  const seps: (string | null)[] = []
+  const measure = (): number[] => {
+    const lineStarts: number[] = []
+    let prevSep: string | null = null
+    let prevCount = 0
+    let prevHeader: readonly string[] | null = null
+    let at = 0
+    for (const raw of text.split('\n')) {
+      const line = raw.endsWith('\r') ? raw.slice(0, -1) : raw
+      const sep = line.includes('"')
+        ? null
+        : line.includes('\t')
+          ? '\t'
+          : line.includes(',')
+            ? ','
+            : null
+      const cells = sep === null ? null : line.split(sep)
+      const count = cells === null ? 0 : cells.length
+      const continues =
+        lineStarts.length > 0 && sep !== null && prevSep === sep && prevCount === count
+      // A line under a header of its own size reads that header; any other
+      // line may be the header of the lines under it.
+      const header: readonly string[] | null = continues ? prevHeader : cells
+      lineStarts.push(at)
+      headers.push(continues ? header : null)
+      seps.push(sep)
+      prevSep = sep
+      prevCount = count
+      prevHeader = header
+      at += raw.length + 1
+    }
+    return lineStarts
+  }
+  return (at) => {
+    starts ??= measure()
+    let lo = 0
+    let hi = starts.length - 1
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1
+      if ((starts[mid] as number) <= at) lo = mid
+      else hi = mid - 1
+    }
+    const header = headers[lo]
+    const sep = seps[lo]
+    if (header == null || sep == null) return false
+    const column = text.slice(starts[lo], at).split(sep).length - 1
+    const cell = (header[column] ?? '').trim()
+    return (
+      cell !== '' &&
+      NAMED_AS_REFERENCE.test(cell) &&
+      !/phone|tel|mobile|msisdn|เบอร์|โทร/i.test(cell)
+    )
+  }
 }
 
 interface Reading {
@@ -394,6 +470,8 @@ interface Reading {
   readonly asReference: boolean
   /** Inside a link, not under a personal key. */
   readonly inLink: boolean
+  /** In a table column whose header names a reference. */
+  readonly inReferenceColumn: boolean
 }
 
 /** A number found, and whether a cue made it one: the next line of a list may borrow it. */
@@ -454,10 +532,16 @@ function score(
   const before = text.slice(Math.max(0, start - 30), start)
   if (NAMED_AS_REFERENCE.test(before) && !/โทร|call/i.test(before)) return null
 
-  const { cued, asAccount, nearAccount, asReference, inLink } = reading(start, end)
+  const { cued, asAccount, nearAccount, asReference, inLink, inReferenceColumn } = reading(
+    start,
+    end,
+  )
   // A number in a link's path is an id ("…/p/0918887777"); one under a
   // personal key ("?phone=…") is still read as a phone (`linkReader`).
   if (inLink) return null
+  // The header's own "phone" column is the cue for the row, so read the
+  // column before the cue.
+  if (inReferenceColumn) return null
   // Letters glued on make it a code, unless a phone word says otherwise:
   // "โทร PO918887777" is still a number to call.
   if (!cued && inCode(text, start, end, prefix)) return null
@@ -516,6 +600,7 @@ export const phoneDetector: Detector = {
     let listed = -1
     // One reader per message: it remembers the link run it last measured.
     const link = linkReader(text)
+    const column = columnReader(text)
 
     const reading = (start: number, end: number): Reading => {
       const window = contextWindow(text, start, end)
@@ -527,6 +612,7 @@ export const phoneDetector: Detector = {
         asReference:
           askedReference || containsAny(window, REFERENCE_CUES) || keyedAsTime(text, start),
         inLink: link(start, end),
+        inReferenceColumn: column(start),
       }
     }
 

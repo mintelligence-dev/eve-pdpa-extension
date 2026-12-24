@@ -253,3 +253,19 @@ describe('an emoji between two digits', () => {
     }
   })
 })
+
+describe('a number typed in keycap emoji', () => {
+  it('reads as its digits, and the span takes in the last keycap whole', () => {
+    const text = 'เบอร์ 0️⃣8️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣ ค่ะ'
+    const n = normalise(text)
+    expect(n.text).toBe('เบอร์ 0812345678 ค่ะ')
+    const start = n.text.indexOf('0812')
+    const [s, e] = toOriginalSpan(n, start, start + 10)
+    expect(text.slice(s, e)).toBe('0️⃣8️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣')
+    expect(normalise('0⃣8⃣1⃣').text).toBe('081')
+  })
+
+  it('leaves # and * keycaps, and a keycap mark on a letter, alone', () => {
+    for (const text of ['กด #️⃣ แล้วกด *️⃣', 'A⃣']) expect(normalise(text).text).toBe(text)
+  })
+})

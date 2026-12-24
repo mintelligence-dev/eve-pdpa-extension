@@ -853,8 +853,12 @@ function looseBack(back: Node<number>, text: string, anchor: number): number {
   return bits
 }
 
-/** Only "is", "has", "holds" or "once": "ในหลักการรักษาความดันสูง" treats it. */
-const NAMED_VERB = /^(?:เป็น|เปน|เป็นคน|เป็นโรค|มี|นับถือ|นับถือศาสนา|เคยเป็น|ยังเป็น|เพิ่งเป็น|เคย|ยัง|เพิ่ง|ก็)$/
+/**
+ * Only "is", "has", "holds" or "once": "ในหลักการรักษาความดันสูง" treats it.
+ * "เป็นชาว" is one word when the group is not listed with ชาว: "แพรเป็นชาวไทใหญ่".
+ */
+const NAMED_VERB =
+  /^(?:เป็น|เปน|เป็นคน|เป็นชาว|เป็นเผ่า|เป็นลูกครึ่ง|เป็นโรค|มี|นับถือ|นับถือศาสนา|เคยเป็น|ยังเป็น|เพิ่งเป็น|เคย|ยัง|เพิ่ง|ก็)$/
 /** The same, read at the term when the word list took it in. */
 const NAMED_VERB_OPENS = /^(?:เป็น|เปน|นับถือ|เคย)/
 

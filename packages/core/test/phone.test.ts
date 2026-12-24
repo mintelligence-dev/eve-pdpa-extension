@@ -108,6 +108,12 @@ describe('other separators', () => {
     expect(detect('(053) 123-456')[0]?.confidence).toBe(0.95)
   })
 
+  it('takes +66 before a bracketed 0 into the span', () => {
+    expect(spans('ติดต่อ +66 (0) 81 234 5678 ค่ะ')).toEqual(['+66 (0) 81 234 5678'])
+    expect(spans('+66(0)812345678')).toEqual(['+66(0)812345678'])
+    expect(spans('+66 (0) 2 123 4567')).toEqual(['+66 (0) 2 123 4567'])
+  })
+
   it('leaves a bracket round the whole number outside the span', () => {
     expect(spans('(0918887777)')).toEqual(['0918887777'])
     expect(spans('(091-888-7777)')).toEqual(['091-888-7777'])
@@ -453,5 +459,30 @@ describe('round 3: emoji with spaces, a call word, a contract', () => {
   it('a call word before the reference word; a contract number', () => {
     expect(spans('โทรเบอร์ในใบสั่งซื้อ 0861239876 ไม่ติดเลยค่ะ')).toEqual(['0861239876'])
     expect(spans('สัญญาเลขที่ 0812345679 ผ่อนงวดที่ 3 ค่ะ')).toEqual([])
+  })
+})
+
+describe('a table column named for a reference', () => {
+  it('reads the header of a CSV or tab-separated table', () => {
+    expect(spans('order_id,name,phone,total\n0891234500,มานี,0812349876,450')).toEqual([
+      '0812349876',
+    ])
+    expect(spans('order_id\tphone\n0891234500\t0812349876\n0891234501\t0812349877')).toEqual([
+      '0812349876',
+      '0812349877',
+    ])
+    expect(spans('ส่งไฟล์ค่ะ\nsku,mobile\n0891234500,0812349876')).toEqual(['0812349876'])
+  })
+
+  it('reads a phone column, a line after the table, and a quoted row as before', () => {
+    expect(spans('name,phone\nมานี,0812349876')).toEqual(['0812349876'])
+    expect(spans('order_id,phone\n0891234500,0812349876\nติดต่อ 0899999999 นะคะ')).toEqual([
+      '0812349876',
+      '0899999999',
+    ])
+    expect(spans('order_id,note\n0891234500,"โทร 0812349876, ด่วน"')).toEqual([
+      '0891234500',
+      '0812349876',
+    ])
   })
 })

@@ -79,13 +79,33 @@ function fold(code: number): number {
   return -1
 }
 
+/**
+ * True when the character at `i` dresses a digit as a keycap emoji: the
+ * U+FE0F and U+20E3 after it in "0️⃣8️⃣1️⃣". Removed, they leave the digits,
+ * so a number typed in keycaps is read like any other (blind test, 23 Dec).
+ * Not "#️⃣" or "*️⃣", and not a keycap mark on anything but a digit.
+ */
+function isKeycapMark(text: string, i: number): boolean {
+  const code = text.charCodeAt(i)
+  if (code === 0x20e3) {
+    const before =
+      text.charCodeAt(i - 1) === 0xfe0f ? text.charCodeAt(i - 2) : text.charCodeAt(i - 1)
+    return before >= 0x30 && before <= 0x39
+  }
+  if (code === 0xfe0f && text.charCodeAt(i + 1) === 0x20e3) {
+    const before = text.charCodeAt(i - 1)
+    return before >= 0x30 && before <= 0x39
+  }
+  return false
+}
+
 function needsWork(text: string): boolean {
   for (let i = 0; i < text.length; i++) {
     const code = text.charCodeAt(i)
     // Fast reject for plain ASCII, which is most of what a mixed Thai/English
     // message is made of once you exclude the Thai letters themselves.
     if (code >= 0x20 && code < 0x7f) continue
-    if (isRemovable(code) || fold(code) !== -1) return true
+    if (isRemovable(code) || fold(code) !== -1 || isKeycapMark(text, i)) return true
     if (code >= 0x2000 && emojiBetweenDigits(text, i) > 0) return true
   }
   return false
@@ -157,7 +177,7 @@ export function normalise(text: string): NormalisedText {
       continue
     }
 
-    if (isRemovable(code)) {
+    if (isRemovable(code) || isKeycapMark(text, i)) {
       dropped++
       // Record against the NEXT normalised index, which is the first one this
       // removal affects. A run of removals collapses into a single entry.
@@ -215,11 +235,16 @@ export function toOriginalStart(norm: NormalisedText, index: number): number {
  *
  *   original length 3, normalised "AB"
  *   span [0,2) is "AB" and must map to [0,2), not [0,3)
+ *
+ * The marks that make the last digit a keycap emoji are the exception.
  */
 export function toOriginalEnd(norm: NormalisedText, index: number): number {
   if (norm.shifts === null) return index
   if (index <= 0) return 0
-  return toOriginalStart(norm, index - 1) + 1
+  let end = toOriginalStart(norm, index - 1) + 1
+  // A keycap's marks belong to its digit: "…7️⃣8️⃣" ends after the last ⃣.
+  while (end < norm.original.length && isKeycapMark(norm.original, end)) end++
+  return end
 }
 
 /** Translates a half-open span found in the normalised text back to the original. */
