@@ -1,0 +1,22 @@
+name: Dependabot auto-merge
+
+on:
+  schedule:
+    - cron: '30 23 * * *' # 06:30 in Bangkok, before the Monday sweep at 08:00
+  workflow_dispatch: {}
+
+permissions: {}
+
+concurrency:
+  group: dependabot-auto-merge
+
+jobs:
+  merge:
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+      actions: write
+    uses: mintelligence-dev/.github/.github/workflows/dependabot-auto-merge.yml@main
+    with:
+      built: 'examples/demo tools/consumers'
