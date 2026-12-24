@@ -147,7 +147,10 @@ try {
   // Raised to 2700 KB on 2026-12-18: 2,652,607 bytes with CRIMINAL_RECORD, the
   // fifth word list read by default, its generated typo and agency forms, and
   // the form-checkbox and clearance-result reading.
-  const MAX_UNPACKED = 2700 * 1024
+  //
+  // Raised to 2800 KB on 2026-12-24: 2,789,381 bytes with the demo test report
+  // fixes, within the 300 KB core budget.
+  const MAX_UNPACKED = 2800 * 1024
   if (meta.unpackedSize > MAX_UNPACKED) {
     note(`tarball: unpacked ${meta.unpackedSize} bytes exceeds the ${MAX_UNPACKED} byte tripwire`)
   }
