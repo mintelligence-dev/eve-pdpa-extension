@@ -7,7 +7,7 @@
     },
     {
       "id": "dr2s-tag-out-recipient-diabetes-question",
-      "text": "ผู้รับเป็นเบาหวานใช่ไหมคะ จะได้เลือกสูตรให้ถูก",
+      "text": "ผู้รับเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ จะได้เลือกสูตรให้ถูก",
       "boundary": "outbound"
     },
     {

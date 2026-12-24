@@ -2,17 +2,17 @@
   "cases": [
     {
       "id": "dr3-tag-out-criminal-question",
-      "text": "คุณลูกค้าเคยติดคุกใช่ไหมคะ ระบบสมัครงานต้องถามค่ะ",
+      "text": "คุณลูกค้า[[CRIMINAL_RECORD:เคยติดคุก]]ใช่ไหมคะ ระบบสมัครงานต้องถามค่ะ",
       "boundary": "outbound"
     },
     {
       "id": "dr3-tag-out-christian-question",
-      "text": "ผู้รับนับถือศาสนาคริสต์ใช่ไหมคะ จะได้ใส่การ์ดคริสต์มาสให้",
+      "text": "ผู้รับนับถือ[[RELIGION:ศาสนาคริสต์]]ใช่ไหมคะ จะได้ใส่การ์ดคริสต์มาสให้",
       "boundary": "outbound"
     },
     {
       "id": "dr3-tag-out-confirm-order-then-question",
-      "text": "ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็นเบาหวานใช่ไหมคะ จะได้แนะนำสูตรไม่มีน้ำตาล",
+      "text": "ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ จะได้แนะนำสูตรไม่มีน้ำตาล",
       "boundary": "outbound",
       "note": "ยืนยัน confirms the order, a sentence earlier; the health part is still a question"
     },
@@ -32,12 +32,12 @@
     },
     {
       "id": "dr3-tag-out-heart-question-krub",
-      "text": "คุณแม่เป็นโรคหัวใจใช่ไหมครับ จะได้แนะนำเตียงปรับระดับ",
+      "text": "คุณแม่เป็น[[HEALTH:โรคหัวใจ]]ใช่ไหมครับ จะได้แนะนำเตียงปรับระดับ",
       "boundary": "outbound"
     },
     {
       "id": "dr3-tag-out-criminal-chai-rue-plao",
-      "text": "ผู้รับเคยติดคุกใช่หรือเปล่าคะ",
+      "text": "ผู้รับ[[CRIMINAL_RECORD:เคยติดคุก]]ใช่หรือเปล่าคะ",
       "boundary": "outbound"
     },
 

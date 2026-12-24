@@ -11,7 +11,7 @@
     { "id": "dr1s-s26-bare-name-hmong", "text": "จอยเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ อยากได้ชุดไปใส่งานปีใหม่" },
     {
       "id": "dr1s-s26-outbound-question-muslim",
-      "text": "คุณลูกค้าเป็นมุสลิมใช่ไหมคะ",
+      "text": "คุณลูกค้าเป็น[[RELIGION:มุสลิม]]ใช่ไหมคะ",
       "boundary": "outbound"
     },
     {

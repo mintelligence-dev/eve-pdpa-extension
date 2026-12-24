@@ -2,7 +2,7 @@
   "cases": [
     {
       "id": "dr3s-tag-out-buddhist-question-krub",
-      "text": "คุณพ่อนับถือศาสนาพุทธใช่ไหมครับ จะจัดชุดสังฆทานให้",
+      "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาพุทธ]]ใช่ไหมครับ จะจัดชุดสังฆทานให้",
       "boundary": "outbound"
     },
     {
