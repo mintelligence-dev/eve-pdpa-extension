@@ -2,9 +2,7 @@
 
 Renamed from `@eve-pdpa-extension/eve`: M Intelligence publishes its open-source packages under the `@mintelligence` npm scope. The first release under the new name is 0.4.0, the same code as `@eve-pdpa-extension/eve` 0.4.0. The old package stays on npm, deprecated, with a pointer to the new name.
 
-## 0.5.0-rc.0
-
-A pre-release on the `next` tag, to check publishing under the `@mintelligence` name before 0.5.0. `npm install` still gives 0.4.0; `npm install @mintelligence/eve-pdpa@next` gives this one.
+## 0.5.0
 
 - Health data (`HEALTH`, PDPA section 26) is read: `createPdpa` passes core's health word list, so a policy rule for `HEALTH`, or `onUnmapped`, applies to it. Audit events are `schemaVersion: "2.1"` (core).
 - Religion, ethnicity, disability and criminal records (`RELIGION`, `ETHNICITY`, `DISABILITY`, `CRIMINAL_RECORD`, PDPA section 26) are read the same way: `createPdpa` passes core's word lists for them too.

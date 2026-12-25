@@ -2,9 +2,7 @@
 
 Renamed from `@eve-pdpa-extension/cli`: M Intelligence publishes its open-source packages under the `@mintelligence` npm scope. The first release under the new name is 0.3.0, the same code as `@eve-pdpa-extension/cli` 0.3.0. The old package stays on npm, deprecated, with a pointer to the new name.
 
-## 0.4.0-rc.0
-
-A pre-release on the `next` tag, to check publishing under the `@mintelligence` name before 0.4.0. `npm install` still gives 0.3.0; `npm install @mintelligence/eve-pdpa-cli@next` gives this one.
+## 0.4.0
 
 - `scan --policy` with a `negated` or `hypothetical` rule counts a denial it acts on as a finding, not also below the threshold. Through core: audit events are `schemaVersion: "2.2"`.
 
