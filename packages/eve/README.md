@@ -459,7 +459,13 @@ Core keeps tokens apart by `sessionId` and writes it to every audit event, and w
 conversation = "<channelName>:<address>"   or   "session:<eve session id>"  (eve's HTTP channel)
 ```
 
-If your own code needs it, a tool that calls `guard.resolve` itself say, use `derivePdpaSessionId(sessionKey, conversation)`.
+If your own code needs it, a tool that calls `guard.resolve` itself say, use `derivePdpaSessionId(sessionKey, conversation)`. It returns a promise, so `await` it:
+
+```ts
+import { derivePdpaSessionId } from '@mintelligence/eve-pdpa/guard'
+
+const sessionId = await derivePdpaSessionId(sessionKey, `session:${eveSessionId}`)
+```
 
 ### `guardContent(content, { guard, sessionId, boundary?, files? })`
 
