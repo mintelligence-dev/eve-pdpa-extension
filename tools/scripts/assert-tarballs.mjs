@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url))
 
-export const PACKAGES = ['core', 'cli', 'eve', 'http']
+export const PACKAGES = ['core', 'cli', 'eve', 'http', 'mcp', 'middleware']
 
 const EVERY_PACKAGE = ['package.json', 'README.md', 'README.th.md', 'CHANGELOG.md', 'LICENSE']
 const ALSO = {
@@ -25,6 +25,8 @@ const ALSO = {
   cli: [],
   eve: ['bin/eve-pdpa-check.mjs', 'r/registry.json', 'r/pdpa.json'],
   http: [],
+  mcp: [],
+  middleware: [],
 }
 
 /** Packs each package into a fresh directory and returns { name: tarballPath }. */

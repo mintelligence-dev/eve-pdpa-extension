@@ -1,14 +1,13 @@
 # Stages packages on npm when a tag is pushed: v<version> stages core and cli
-# (they share one version), eve-v<version> stages eve. Nothing becomes
-# installable until an owner approves each version on npmjs.com → Staged
-# Packages, which asks for 2FA: a leaked token or a wrong tag cannot ship a
-# release on its own.
+# (they share one version), eve-v<version> stages eve, mcp-v<version> mcp and
+# middleware-v<version> middleware. Nothing becomes installable until a member
+# with write access approves each version on npmjs.com → Staged Packages, which
+# asks for 2FA: a wrong tag cannot ship a release on its own.
 #
-# Authentication: npm lets a trusted publisher be set only on a package that
-# already exists, so the first release signs in with NPM_TOKEN — a granular
-# token for the @mintelligence/eve-pdpa* packages without 2FA bypass. Once both packages exist,
-# add this workflow as their trusted publisher and delete the secret: npm then
-# signs in with this job's OIDC token and nothing else here changes.
+# Authentication: this workflow is each package's trusted publisher on npm, so
+# npm signs in with this job's OIDC token and there is no secret. npm lets a
+# trusted publisher be set only on a package that already exists: a new package
+# is first published once by hand, then given this workflow as its publisher.
 #
 # Run it by hand (Actions → publish → Run workflow) to rehearse: it builds,
 # tests, packs and runs `npm stage publish --dry-run`, sending nothing.
@@ -16,7 +15,7 @@ name: publish
 
 on:
   push:
-    tags: ['v*', 'eve-v*']
+    tags: ['v*', 'eve-v*', 'mcp-v*', 'middleware-v*']
   workflow_dispatch: {}
 
 permissions:
@@ -44,16 +43,26 @@ jobs:
           core=$(version core)
           cli=$(version cli)
           eve=$(version eve)
+          mcp=$(version mcp)
+          middleware=$(version middleware)
           [ "$cli" = "$core" ] || { echo "core is $core but cli is $cli"; exit 1; }
           if [ "$GITHUB_EVENT_NAME" = push ]; then
             case "$GITHUB_REF_NAME" in
               eve-v*) want="eve-v$eve"; packages="eve" ;;
+              mcp-v*) want="mcp-v$mcp"; packages="mcp" ;;
+              middleware-v*) want="middleware-v$middleware"; packages="middleware" ;;
               *) want="v$core"; packages="core cli" ;;
             esac
             [ "$GITHUB_REF_NAME" = "$want" ] || { echo "tag is $GITHUB_REF_NAME but the packages call for $want"; exit 1; }
             git merge-base --is-ancestor "$GITHUB_SHA" origin/main || { echo "$GITHUB_REF_NAME is not on main"; exit 1; }
+            # A package staged without core depends on core at this version:
+            # it must be on npm already, or the package installs an older core
+            # (mcp on core 0.3.0 does not start).
+            if [ "$packages" != "core cli" ]; then
+              npm view "@mintelligence/eve-pdpa-core@$core" version | grep -qx "$core" || { echo "core $core is not on npm yet: release it first"; exit 1; }
+            fi
           else
-            packages="core cli eve"
+            packages="core cli eve mcp middleware"
           fi
           echo "PACKAGES=$packages" >> "$GITHUB_ENV"
       - run: pnpm install --frozen-lockfile
@@ -64,7 +73,7 @@ jobs:
       - name: Pack
         run: |
           mkdir out
-          for p in core cli eve; do (cd "packages/$p" && pnpm pack --pack-destination ../../out); done
+          for p in core cli eve mcp middleware; do (cd "packages/$p" && pnpm pack --pack-destination ../../out); done
           ls -l out
       - name: Stage on npm
         env:
@@ -72,7 +81,7 @@ jobs:
         run: |
           dry=""
           [ "$GITHUB_EVENT_NAME" = push ] || dry="--dry-run"
-          # core first: cli and eve depend on it.
+          # core first: the others depend on it.
           for p in $PACKAGES; do
             version=$(node -p "require('./packages/$p/package.json').version")
             case "$version" in *-*) tag=next ;; *) tag=latest ;; esac
