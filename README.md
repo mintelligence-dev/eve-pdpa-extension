@@ -82,7 +82,7 @@ customer sees xxx-xxx-7777  ◀────────────── check 
 Needs Node 24 or later and an eve agent on eve 1.5 or a later 1.x (`npx eve@latest init my-agent`). For eve 0.80.x, use `@mintelligence/eve-pdpa@0.2.0`.
 
 ```bash
-eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.4.0/r/pdpa.json --overwrite
+eve add https://cdn.jsdelivr.net/npm/@mintelligence/eve-pdpa@0.5.0/r/pdpa.json --overwrite
 ```
 
 This writes a policy, wraps the channel and adds the session hook. Then wrap your model in `agent/agent.ts` and set two keys. The [eve README](packages/eve/README.md#install-in-3-steps) has the three steps; [`examples/pdpa-agent`](examples/pdpa-agent) is a finished agent made exactly this way.
@@ -139,9 +139,29 @@ No versions are promised, and the order may change.
 - **Policy files from disk** (`@mintelligence/eve-pdpa-policy`): YAML and full validation. Node only, so it stays out of the zero-dependency core.
 - **Name detection with an NER model** (`@mintelligence/eve-pdpa-ner`), kept out of core because a model is hundreds of MB. No model is chosen yet; every candidate's licence has to be checked first.
 
+### Release 0.4
+
+core and cli 0.4.0, and eve 0.5.0, bring:
+
+| Item | Where | Notes |
+|---|---|---|
+| Health, religion, ethnicity, disability and criminal records (PDPA section 26) | core · `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` `CRIMINAL_RECORD` | On by default, with built-in word lists (about 88 KB of core) · found when the sentence ties them to a person, so "คลินิกเบาหวานเปิดกี่โมง", "อาหารฮาลาล" and "ผ้าปักม้ง" are not · nationality is not ethnicity: a country's name alone ("ลูกค้าคนจีน") is never read · a disability is its own type, the condition that causes it is health · a criminal record is a sentence, a ruling, or an arrest or charge, not a traffic fine, a civil suit or a victim · a denied, supposed or asked one ("ผมไม่ได้เป็นเบาหวาน") is reported at 0.6 with a `qualifier`, under the default threshold; a rule's `negated` / `hypothetical` can redact or flag it · **a policy with no rule for them redacts them** (`onUnmapped`) · **Cannot:** understand a sentence; see Known limits above |
+| Fewer wrong hides, fewer leaks | core | From a test report on the demo and three rounds of blind tests: parcel, order, product and invoice numbers, and numbers in a link, are not phones or ids · a reference column in a CSV is not a phone · "+66 (0) 81 …", a number in keycap emoji, and an email typed as `[at]` / แอท are found · a recipient or a bare first name is the subject of a section 26 term ("สมหญิงเป็นคนตาบอด") · a name under a JSON key such as `"name"` is found |
+| `resolve` gives back what was typed | core · `guard.resolve` | The value as the customer wrote it (`typed`), beside the normalised one |
+| Section 26 in the eve adapter | eve · `createPdpa` | Reads the five types above and names them when it blocks · needs core 0.4 |
+
+Planned, not in 0.4:
+
+| Item | Status | Notes |
+|---|---|---|
+| Streaming in the eve adapter | Not started | `createStreamGuard` is not wired into `@mintelligence/eve-pdpa` yet |
+| Other section 26 data | Not started | Union membership, when tied to a person in the sentence · **Cannot with rules:** political opinion, sexual behaviour, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
+| Thai NER (optional) | **Blocked** | The base model's licence must be confirmed and a run on real LINE OA chats must show it is worth it · measured today it masks about 40% of names in synthetic chats · not in `core`, not in the browser |
+| middleware and mcp on npm | Not released | Both are in this repository and tested |
+
 ### Release 0.3
 
-core and cli 0.3.0 bring:
+core and cli 0.3.0 brought:
 
 | Item | Where | Notes |
 |---|---|---|
@@ -149,21 +169,6 @@ core and cli 0.3.0 bring:
 | HTML report | cli · `eve-pdpa scan --html` | No real values, nothing loaded from outside, everything from the file escaped |
 | Browser mode | core · `createBrowserGuard` | Only `redact` `mask` `flag` `block` · a policy using `hash` or `tokenise` is refused at construction, since anyone can read a key or token in the browser · **Cannot:** stop a user who means to get around it, so the server always needs its own guard |
 | Streaming protection | core · `createStreamGuard` · `protectStream` | The tail of the stream is held back until the detectors see their context, and streamed output equals whole-message output at every split (seeded test) · **Cannot:** be free of latency, or recall text sent before a `block` fired |
-
-In this repository, not yet on npm (the next core and cli):
-
-| Item | Where | Notes |
-|---|---|---|
-| Health, religion, ethnicity, disability and criminal records (PDPA section 26) | core · `HEALTH` `RELIGION` `ETHNICITY` `DISABILITY` `CRIMINAL_RECORD` | On by default, with built-in word lists (about 88 KB of core) · found when the sentence ties them to a person, so "คลินิกเบาหวานเปิดกี่โมง", "อาหารฮาลาล" and "ผ้าปักม้ง" are not · nationality is not ethnicity: a country's name alone ("ลูกค้าคนจีน") is never read · a disability is its own type, the condition that causes it is health · a criminal record is a sentence, a ruling, or an arrest or charge, not a traffic fine, a civil suit or a victim · a denied, supposed or asked one ("ผมไม่ได้เป็นเบาหวาน") is reported at 0.6 with a `qualifier`, under the default threshold; a rule's `negated` / `hypothetical` can redact or flag it · **a policy with no rule for them redacts them** (`onUnmapped`) · **Cannot:** understand a sentence; see Known limits above |
-
-Planned, not in 0.3:
-
-| Item | Status | Notes |
-|---|---|---|
-| Streaming in the eve adapter | Not started | `createStreamGuard` is not wired into `@mintelligence/eve-pdpa` yet |
-| Other section 26 data | Not started | Union membership and criminal record, when tied to a person in the sentence · **Cannot with rules:** political opinion, sexual behaviour, genetic data · **Not text:** real biometrics (fingerprint, face, voice) |
-| Thai NER (optional) | **Blocked** | The base model's licence must be confirmed and a run on real LINE OA chats must show it is worth it · measured today it masks about 40% of names in synthetic chats · not in `core`, not in the browser |
-| middleware and mcp on npm | Not released | Both are in this repository and tested |
 
 ## Repository layout
 
