@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0
 
 - `pdpa_scan` findings carry `qualifier` (`negated` or `hypothetical`) when the policy acts on a section 26 mention the sentence denies or supposes. A label, never words from the text.
 
