@@ -4,8 +4,6 @@ middleware สำหรับ Express, Hono และ Next.js ที่ปิด
 
 [English](./README.md)
 
-> ยังไม่ได้ปล่อยบน npm
-
 ## ทำอะไรได้
 
 1. อ่าน body JSON ของทุก request แล้วหาข้อความของลูกค้า เช่น `messages[].content` `input` ของ Responses API และรูปแบบอื่นตามชุดด้านล่าง · อ่าน JSON ได้แม้ส่งมาเป็น `text/plain` หรือไม่มี content type (`fetch` ที่ส่ง body เป็น string จะเป็นแบบนี้)
