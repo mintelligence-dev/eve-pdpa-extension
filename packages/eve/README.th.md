@@ -459,7 +459,13 @@ core ใช้ `sessionId` แยก token ของแต่ละแชต แ
 conversation = "<channelName>:<address>"   หรือ   "session:<eve session id>"  (HTTP channel ของ eve)
 ```
 
-ถ้าโค้ดของคุณต้องการ id นี้ เช่น tool ที่เรียก `guard.resolve` เอง ให้ใช้ `derivePdpaSessionId(sessionKey, conversation)`
+ถ้าโค้ดของคุณต้องการ id นี้ เช่น tool ที่เรียก `guard.resolve` เอง ให้ใช้ `derivePdpaSessionId(sessionKey, conversation)` ซึ่งคืนค่าเป็น promise ต้องใส่ `await`
+
+```ts
+import { derivePdpaSessionId } from '@mintelligence/eve-pdpa/guard'
+
+const sessionId = await derivePdpaSessionId(sessionKey, `session:${eveSessionId}`)
+```
 
 ### `guardContent(content, { guard, sessionId, boundary?, files? })`
 

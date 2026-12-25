@@ -2,6 +2,10 @@
 
 Renamed from `@eve-pdpa-extension/eve`: M Intelligence publishes its open-source packages under the `@mintelligence` npm scope. The first release under the new name is 0.4.0, the same code as `@eve-pdpa-extension/eve` 0.4.0. The old package stays on npm, deprecated, with a pointer to the new name.
 
+## Unreleased
+
+- README: `derivePdpaSessionId` returns a promise; the example now `await`s it and names the `/guard` import.
+
 ## 0.5.0
 
 - Health data (`HEALTH`, PDPA section 26) is read: `createPdpa` passes core's health word list, so a policy rule for `HEALTH`, or `onUnmapped`, applies to it. Audit events are `schemaVersion: "2.1"` (core).
