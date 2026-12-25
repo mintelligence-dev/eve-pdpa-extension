@@ -1,7 +1,6 @@
 {
   "name": "@mintelligence/eve-pdpa-mcp",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.1.0",
   "description": "An MCP server with pdpa_scan and pdpa_redact tools, so an AI agent can find and hide Thai personal data before text leaves it.",
   "keywords": [
     "pdpa",

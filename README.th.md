@@ -35,8 +35,8 @@
 | [`packages/core`](packages/core) | ไลบรารีที่แอปเรียกกับทุกข้อความ: ตรวจหา ปิด 6 แบบ token และบันทึก ไม่มี dependency | Node 18.18+, Deno, Bun, Cloudflare Workers, browser | `npm install @mintelligence/eve-pdpa-core` |
 | [`packages/cli`](packages/cli) | ตรวจไฟล์แชทเก่า (JSONL, CSV, LINE OA) และตรวจไฟล์กติกา โดยไม่ต้องเขียนโค้ด | Node 18.18+ | `npx @mintelligence/eve-pdpa-cli scan chats.csv` |
 | [`packages/eve`](packages/eve) | ตัวห่อ agent ที่สร้างด้วย [eve](https://eve.dev): ห่อทุก channel, โมเดล, tool และ session | Node 24+, eve 1.5+ | `eve add` (ดู[เริ่มใช้งาน](#เริ่มใช้งาน)) |
-| [`packages/middleware`](packages/middleware) | middleware สำหรับ Express, Hono และ Next.js: ปิดข้อมูลส่วนบุคคลใน body ของ request แชทก่อนถึง handler และตรวจคำตอบแบบ JSON ก่อนส่งออก | Node 18.18+, Deno, Bun, Cloudflare Workers | ยังไม่อยู่บน npm |
-| [`packages/mcp`](packages/mcp) | MCP server ที่มี `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor) หาและปิดข้อมูลส่วนบุคคลก่อนข้อความถูกส่งต่อ | Node 20+ | ยังไม่อยู่บน npm |
+| [`packages/middleware`](packages/middleware) | middleware สำหรับ Express, Hono และ Next.js: ปิดข้อมูลส่วนบุคคลใน body ของ request แชทก่อนถึง handler และตรวจคำตอบแบบ JSON ก่อนส่งออก | Node 18.18+, Deno, Bun, Cloudflare Workers | `npm install @mintelligence/eve-pdpa-middleware` |
+| [`packages/mcp`](packages/mcp) | MCP server ที่มี `pdpa_scan` และ `pdpa_redact` ให้ AI agent (Claude Code, Claude Desktop, Cursor) หาและปิดข้อมูลส่วนบุคคลก่อนข้อความถูกส่งต่อ | Node 20+ | `claude mcp add pdpa -- npx -y @mintelligence/eve-pdpa-mcp` |
 | [`examples/pdpa-agent`](examples/pdpa-agent) | eve agent ร้านค้าตัวอย่างที่ติดตั้งด้วย `eve add` รันได้จริง | เครื่องของคุณ หรือ Vercel | `npm run dev` · [deploy ของคุณเอง](examples/pdpa-agent#deploy-to-vercel) |
 | [`examples/demo`](examples/demo) | หน้า live demo สร้างด้วย Next.js และ [Mintel UI](https://mintel-ui.vercel.app) พร้อม eve agent ที่ขั้นสุดท้ายคุยด้วย | เบราว์เซอร์ · agent อยู่บน Vercel | [eve-pdpa-extension.vercel.app](https://eve-pdpa-extension.vercel.app) |
 
@@ -157,7 +157,6 @@ core และ cli 0.4.0 กับ eve 0.5.0 มี:
 | stream ใน eve adapter | ยังไม่เริ่ม | `createStreamGuard` ยังไม่ได้ต่อเข้า `@mintelligence/eve-pdpa` |
 | ข้อมูลมาตรา 26 อื่น | ยังไม่เริ่ม | การเป็นสมาชิกสหภาพแรงงาน เมื่อประโยคผูกกับคน · **ใช้กฎทำไม่ได้:** ความคิดเห็นทางการเมือง พฤติกรรมทางเพศ ข้อมูลพันธุกรรม · **ไม่ใช่ข้อความ:** ข้อมูลชีวภาพจริง (ลายนิ้วมือ ใบหน้า เสียง) |
 | Thai NER (ไม่บังคับ) | **ติดอยู่** | ต้องยืนยัน license ของโมเดลฐาน และต้องลองกับแชท LINE OA จริงให้เห็นว่าคุ้ม · วัดวันนี้ปิดชื่อในแชทสังเคราะห์ได้ราว 40% · ไม่อยู่ใน `core` ไม่อยู่ในเบราว์เซอร์ |
-| middleware และ mcp บน npm | ยังไม่ปล่อย | อยู่ใน repository นี้และมีเทสต์แล้ว |
 
 ### Release 0.3
 
@@ -177,8 +176,8 @@ packages/core/            @mintelligence/eve-pdpa-core   ไม่มี depende
 packages/cli/             @mintelligence/eve-pdpa-cli    Node เท่านั้น
 packages/eve/             @mintelligence/eve-pdpa    ตัวห่อ eve: channel · tool · model · ขาออก · hook
 packages/http/            @mintelligence/eve-pdpa-http   gateway · ยังไม่อยู่บน npm · deploy ด้วยปุ่ม Deploy to Vercel
-packages/middleware/      @mintelligence/eve-pdpa-middleware   Express · Hono · Next.js · ยังไม่อยู่บน npm
-packages/mcp/             @mintelligence/eve-pdpa-mcp    MCP server · pdpa_scan · pdpa_redact · stdio · ยังไม่อยู่บน npm
+packages/middleware/      @mintelligence/eve-pdpa-middleware   Express · Hono · Next.js
+packages/mcp/             @mintelligence/eve-pdpa-mcp    MCP server · pdpa_scan · pdpa_redact · stdio
 examples/demo/            หน้า live demo · Next.js + Mintel UI · มี eve agent ใน agent/ · อยู่บน Vercel
 examples/pdpa-agent/      eve agent ตัวอย่างที่ติดตั้งแพ็กเกจจาก npm · มีปุ่ม Deploy to Vercel
 examples/pdpa-policy.json ไฟล์ policy ตัวอย่าง

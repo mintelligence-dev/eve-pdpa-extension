@@ -4,8 +4,6 @@ Express, Hono and Next.js middleware that hides Thai personal data in a chat req
 
 [ภาษาไทย](./README.th.md)
 
-> Not published on npm yet.
-
 ## What it does
 
 1. Reads the JSON body of each request and finds the customer's text — `messages[].content`, the Responses API's `input`, and the other shapes in the presets below. A JSON body is read even when it is sent as `text/plain` or with no content type, which is what `fetch` does with a string body.

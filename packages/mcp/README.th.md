@@ -4,8 +4,6 @@ MCP server ที่มี tool 2 ตัว คือ `pdpa_scan` และ `pdp
 
 [English](./README.md)
 
-> ยังไม่ได้ปล่อยบน npm
-
 ## ทำอะไรได้
 
 | tool | agent ส่งอะไรมา | ได้อะไรกลับ |

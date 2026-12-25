@@ -4,8 +4,6 @@ An MCP server with two tools, `pdpa_scan` and `pdpa_redact`, so an AI agent — 
 
 [ภาษาไทย](./README.th.md)
 
-> Not published yet.
-
 ## What it does
 
 | Tool | The agent sends | It gets back |
