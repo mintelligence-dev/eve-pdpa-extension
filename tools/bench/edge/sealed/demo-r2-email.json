@@ -1,0 +1,13 @@
+{
+  "cases": [
+    { "id": "dr2s-em-upper-spaced-brackets", "text": "[[EMAIL:ARM [AT] GMAIL [DOT] COM]] ครับ" },
+    { "id": "dr2s-em-words-mahidol", "text": "เมล [[EMAIL:bee at mahidol dot ac dot th]] ค่ะ" },
+    { "id": "dr2s-em-curly-at-real-dot", "text": "[[EMAIL:kai{at}yahoo.co.th]] นะครับ" },
+    {
+      "id": "dr2s-em-follow-us-at-site-decoy",
+      "text": "follow us at facebook dot com slash mintshop ค่ะ",
+      "note": "us at facebook dot com reads as an address but it is a page"
+    },
+    { "id": "dr2s-em-fullwidth-at-and-dot", "text": "เมล [[EMAIL:tum＠hotmail．com]] ค่ะ" }
+  ]
+}

@@ -1,3 +1,4 @@
+import { toOriginalSpan } from '../normalise.js'
 import type { Candidate, DetectContext, Detector, NormalisedText } from '../types.js'
 import {
   ACCOUNT_NAME_WORDS,
@@ -14,6 +15,7 @@ import {
   continuesList,
   isAnswer,
   keyedAsTime,
+  linkReader,
   previousHasCue,
 } from './context.js'
 import { digitsIn, isBareDash, opensValue, readingEnd, SEPARATOR_SOURCE } from './digit-run.js'
@@ -30,10 +32,17 @@ import { digitsIn, isBareDash, opensValue, readingEnd, SEPARATOR_SOURCE } from '
  * author types them. No checksum exists, so the prefix, the length and the
  * sentence carry the whole decision.
  */
-const RUN = new RegExp(`[+(]?\\d+(?:(?:\\)[ -]?|${SEPARATOR_SOURCE})\\d+)*`, 'g')
+/**
+ * A dash and then a line break: "091-888-\n7777", a number the chat bubble
+ * wrapped after the dash, or one typed so to slip past a filter (demo test
+ * report, 22 Dec, issue 9). Read only with a phone word before it; see
+ * `wrapped` in detect.
+ */
+const WRAPPED_DASH = '[-‐-―−] ?\\r?\\n ?'
+const RUN = new RegExp(`[+(]?\\d+(?:(?:\\)[ -]?|${WRAPPED_DASH}|${SEPARATOR_SOURCE})\\d+)*`, 'g')
 
 /** What sits between two digit groups of a run. */
-const SEPARATOR = new RegExp(`\\)[ -]?|${SEPARATOR_SOURCE}`, 'g')
+const SEPARATOR = new RegExp(`\\)[ -]?|${WRAPPED_DASH}|${SEPARATOR_SOURCE}`, 'g')
 
 /** Words that make a run of digits a phone number rather than a reference. */
 const PHONE_CUES = [
@@ -49,6 +58,8 @@ const PHONE_CUES = [
   // The field a telco's tools name the number with, "topup(msisdn=66616699461)":
   // tool output carries no other word for it (user benchmark, 14 Oct, D20).
   'msisdn',
+  // A WhatsApp link is a phone number: "wa.me/66812345678" (blind test, 23 Dec).
+  'wa.me',
 ]
 
 /**
@@ -91,6 +102,43 @@ const PASSBOOK_GROUPING = '3-1-5-1'
  * เบอร์ค่ะ แจ้งเลขออเดอร์ 918887777" has a phone cue and is not a phone.
  */
 const REFERENCE_CUES = ['ออเดอร์', 'order', 'คำสั่งซื้อ', 'อ้างอิง', 'เคส', 'พัสดุ', 'tracking']
+
+/**
+ * A parcel, order or reference word right before the number, with only a
+ * "no.", "#" or ":" between: "เลขพัสดุ 0956318274", "order #0812345678". It
+ * names the number whatever its shape (demo test report, 22 Dec, issue 1).
+ */
+const NAMED_AS_REFERENCE =
+  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง|เคส|พัสดุ|tracking|ref|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|sku|รหัสสินค้า|product|item|สัญญา|contract|กรมธรรม์|เลขที่รายการ|p\.?o\.?(?=\s*(?:no\.?|number|#)))(?:[\s_\-]*(?:(?:no\.?|number|id|code)\b|เลขที่))?[\s#:.\-"']*$/i
+
+/** Letters typed glued to a number that are a phone word: "tel0918887777", "Tel-0918…". */
+const PHONE_WORD_BEFORE = /(?:tel|phone|mobile|mob|call|ph|line)\.?$/i
+
+/**
+ * True when the number is part of a code: letters glued to it ("TH0956318274",
+ * "KEX0812345678", "0918887777TH"), or joined by a dash ("TS-0918887777-BLK").
+ * A tracking number, a SKU or a product code, not a number to call (demo test
+ * report, 22 Dec, issue 1). Not a phone word glued before it ("tel0918887777"),
+ * and not the letter O typed for a leading 0 (`widen`).
+ */
+function inCode(text: string, start: number, end: number, prefix: Prefix): boolean {
+  let after = end
+  if (text[after] === '-' || text[after] === '_') after++
+  if (isAsciiLetter(text[after] ?? '')) return true
+  let before = start
+  if (text[before - 1] === '-' || text[before - 1] === '_') before--
+  if (!isAsciiLetter(text[before - 1] ?? '')) return false
+  if (
+    before === start &&
+    prefix === 'none' &&
+    isLetterO(text[start - 1]) &&
+    !isAsciiLetter(text[start - 2] ?? '')
+  )
+    return false
+  let from = before
+  while (from > 0 && isAsciiLetter(text[from - 1] as string)) from--
+  return !PHONE_WORD_BEFORE.test(text.slice(from, before))
+}
 
 /** Mobile: 0 + 6/8/9 + 8 digits. */
 const CONFIDENCE_MOBILE = 0.97
@@ -327,6 +375,7 @@ function isLetterO(ch: string | undefined): boolean {
  * bracket round a value (decision, 13 Oct).
  *
  * A leading + is in the span already: it is part of how the number is dialled.
+ * So is a +66 before a bracketed 0, "+66 (0) 81 234 5678".
  */
 function widen(text: string, start: number, end: number, prefix: Prefix): number {
   let at = start
@@ -335,7 +384,82 @@ function widen(text: string, start: number, end: number, prefix: Prefix): number
     if (before === undefined || !(isAsciiLetter(before) || isAsciiDigit(before))) at--
   }
   if (text[at - 1] === '(' && text.slice(at, end).includes(')')) at--
+  // "+66 (0) 81 234 5678": the country code, then the 0 a caller at home
+  // dials, in brackets. The bracket ends the run, so the number is found from
+  // the (0); the +66 before it is the same number (blind test, 23 Dec).
+  if (text.startsWith('(0)', at)) {
+    const code = /\+66[ \u00A0]?$/.exec(text.slice(Math.max(0, at - 4), at))
+    if (code !== null) at -= code[0].length
+  }
   return at
+}
+
+/**
+ * Reads, for a CSV or tab-separated table, whether a position sits under a
+ * header that names a reference: "order_id,name,phone" makes every number in
+ * the first column an order number, whatever its shape (blind test, 23 Dec).
+ * The header is the first line of a block of lines with the same number of
+ * cells. A line with a quote is not read: a comma in quotes would move the
+ * columns, and a phone read in the wrong column would leak. The table is
+ * measured once per message, on the first number asked about.
+ */
+function columnReader(text: string): (at: number) => boolean {
+  if (!text.includes('\n')) return () => false
+  let starts: number[] | null = null
+  const headers: (readonly string[] | null)[] = []
+  const seps: (string | null)[] = []
+  const measure = (): number[] => {
+    const lineStarts: number[] = []
+    let prevSep: string | null = null
+    let prevCount = 0
+    let prevHeader: readonly string[] | null = null
+    let at = 0
+    for (const raw of text.split('\n')) {
+      const line = raw.endsWith('\r') ? raw.slice(0, -1) : raw
+      const sep = line.includes('"')
+        ? null
+        : line.includes('\t')
+          ? '\t'
+          : line.includes(',')
+            ? ','
+            : null
+      const cells = sep === null ? null : line.split(sep)
+      const count = cells === null ? 0 : cells.length
+      const continues =
+        lineStarts.length > 0 && sep !== null && prevSep === sep && prevCount === count
+      // A line under a header of its own size reads that header; any other
+      // line may be the header of the lines under it.
+      const header: readonly string[] | null = continues ? prevHeader : cells
+      lineStarts.push(at)
+      headers.push(continues ? header : null)
+      seps.push(sep)
+      prevSep = sep
+      prevCount = count
+      prevHeader = header
+      at += raw.length + 1
+    }
+    return lineStarts
+  }
+  return (at) => {
+    starts ??= measure()
+    let lo = 0
+    let hi = starts.length - 1
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1
+      if ((starts[mid] as number) <= at) lo = mid
+      else hi = mid - 1
+    }
+    const header = headers[lo]
+    const sep = seps[lo]
+    if (header == null || sep == null) return false
+    const column = text.slice(starts[lo], at).split(sep).length - 1
+    const cell = (header[column] ?? '').trim()
+    return (
+      cell !== '' &&
+      NAMED_AS_REFERENCE.test(cell) &&
+      !/phone|tel|mobile|msisdn|เบอร์|โทร/i.test(cell)
+    )
+  }
 }
 
 interface Reading {
@@ -344,9 +468,34 @@ interface Reading {
   /** Any account cue at all, read only for a run in the passbook's grouping. */
   readonly nearAccount: boolean
   readonly asReference: boolean
+  /** Inside a link, not under a personal key. */
+  readonly inLink: boolean
+  /** In a table column whose header names a reference. */
+  readonly inReferenceColumn: boolean
 }
 
 /** A number found, and whether a cue made it one: the next line of a list may borrow it. */
+const SPACED_PICTOGRAPH = /\s\p{Extended_Pictographic}|\p{Extended_Pictographic}\uFE0F?\s/u
+
+/**
+ * True when the original text of `c` holds an emoji with a space beside it, read
+ * as a space by `normalise`. Glued, "086😊123😊4567", it joins one number; with
+ * spaces it may join three prices.
+ */
+function emojiInside(input: NormalisedText, c: Candidate): boolean {
+  if (input.shifts === null) return false
+  const [s, e] = toOriginalSpan(input, c.start, c.end)
+  return SPACED_PICTOGRAPH.test(input.original.slice(s, e))
+}
+
+const WRAPPED = new RegExp(`^${WRAPPED_DASH}$`)
+
+/** True when a reading crosses a dash and a line break: read only with a phone word. */
+function wrapped(groups: readonly Group[], from: number, to: number): boolean {
+  for (let i = from + 1; i < to; i++) if (WRAPPED.test((groups[i] as Group).before)) return true
+  return false
+}
+
 interface Scored {
   readonly candidate: Candidate
   readonly cued: boolean
@@ -378,8 +527,24 @@ function score(
   const national = toNationalForm(plus ? `+${digits}` : digits)
   const base = baseConfidence(national)
   if (base === null) return null
+  // "โทรเบอร์ในใบสั่งซื้อ 0861239876": a word to call before the reference
+  // word says the number is one to call (blind test, 23 Dec).
+  const before = text.slice(Math.max(0, start - 30), start)
+  if (NAMED_AS_REFERENCE.test(before) && !/โทร|call/i.test(before)) return null
 
-  const { cued, asAccount, nearAccount, asReference } = reading(start, end)
+  const { cued, asAccount, nearAccount, asReference, inLink, inReferenceColumn } = reading(
+    start,
+    end,
+  )
+  // A number in a link's path is an id ("…/p/0918887777"); one under a
+  // personal key ("?phone=…") is still read as a phone (`linkReader`).
+  if (inLink) return null
+  // The header's own "phone" column is the cue for the row, so read the
+  // column before the cue.
+  if (inReferenceColumn) return null
+  // Letters glued on make it a code, unless a phone word says otherwise:
+  // "โทร PO918887777" is still a number to call.
+  if (!cued && inCode(text, start, end, prefix)) return null
   const bare = prefix === 'none' || prefix === 'bare66'
   if (bare && (!cued || asReference)) return null
 
@@ -433,6 +598,9 @@ export const phoneDetector: Detector = {
     // Where the last number found with a cue ends: the next line of a list
     // borrows the cue (`continuesList`).
     let listed = -1
+    // One reader per message: it remembers the link run it last measured.
+    const link = linkReader(text)
+    const column = columnReader(text)
 
     const reading = (start: number, end: number): Reading => {
       const window = contextWindow(text, start, end)
@@ -443,6 +611,8 @@ export const phoneDetector: Detector = {
         // A key that names a time, "ts=1760259091": a value, never a number to call.
         asReference:
           askedReference || containsAny(window, REFERENCE_CUES) || keyedAsTime(text, start),
+        inLink: link(start, end),
+        inReferenceColumn: column(start),
       }
     }
 
@@ -460,6 +630,10 @@ export const phoneDetector: Detector = {
         while (to > from && digits >= MIN_DIGITS) {
           if (!dated.subarray(from, to).includes(1)) {
             taken = score(text, groups, from, to, reading)
+            if (taken !== null && !taken.cued && wrapped(groups, from, to)) taken = null
+            // An emoji with spaces between the groups needs a phone word: "โปรวันนี้ 099 🔥
+            // 199 🔥 2990 บาท" is three prices (blind test, 23 Dec).
+            if (taken !== null && !taken.cued && emojiInside(input, taken.candidate)) taken = null
             if (taken !== null) break
           }
           to--

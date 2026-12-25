@@ -235,3 +235,37 @@ describe('Thai national ID checksum', () => {
     expect(caught / tried).toBeGreaterThan(0.95)
   })
 })
+
+describe('an emoji between two digits', () => {
+  it('reads as one space, and offsets map back to the original', () => {
+    const text = 'เบอร์ 091📞888☎️7777 นะ'
+    const n = normalise(text)
+    expect(n.text).toBe('เบอร์ 091 888 7777 นะ')
+    const start = n.text.indexOf('091')
+    const end = n.text.indexOf(' นะ')
+    const [s, e] = toOriginalSpan(n, start, end)
+    expect(text.slice(s, e)).toBe('091📞888☎️7777')
+  })
+
+  it('is left alone beside a word or at the edge of a number', () => {
+    for (const text of ['ขอ 2 ตัว📞', '👍0918887777👍', 'ส่งแล้ว📦 ค่ะ']) {
+      expect(normalise(text).text).toBe(text)
+    }
+  })
+})
+
+describe('a number typed in keycap emoji', () => {
+  it('reads as its digits, and the span takes in the last keycap whole', () => {
+    const text = 'เบอร์ 0️⃣8️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣ ค่ะ'
+    const n = normalise(text)
+    expect(n.text).toBe('เบอร์ 0812345678 ค่ะ')
+    const start = n.text.indexOf('0812')
+    const [s, e] = toOriginalSpan(n, start, start + 10)
+    expect(text.slice(s, e)).toBe('0️⃣8️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣')
+    expect(normalise('0⃣8⃣1⃣').text).toBe('081')
+  })
+
+  it('leaves # and * keycaps, and a keycap mark on a letter, alone', () => {
+    for (const text of ['กด #️⃣ แล้วกด *️⃣', 'A⃣']) expect(normalise(text).text).toBe(text)
+  })
+})

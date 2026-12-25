@@ -1,0 +1,28 @@
+{
+  "cases": [
+    { "id": "dr3-em-paren-spaced-words", "text": "อีเมล [[EMAIL:nok (at) gmail (dot) com]] ค่ะ" },
+    { "id": "dr3-em-bracket-icloud", "text": "[[EMAIL:jane.d[at]icloud[dot]com]] นะคะ" },
+    { "id": "dr3-em-thai-words-co-th", "text": "เมล [[EMAIL:mai แอท hotmail ดอท co ดอท th]] ค่ะ" },
+    { "id": "dr3-em-space-after-at-only", "text": "อีเมลค่ะ [[EMAIL:pond@ gmail.com]]" },
+    { "id": "dr3-em-underscore-words", "text": "[[EMAIL:nok_88 at gmail dot com]] ครับ" },
+    { "id": "dr3-em-paren-at-sign-dot-word", "text": "ส่งมาที่ [[EMAIL:ice(@)outlook(dot)com]] ค่ะ" },
+    {
+      "id": "dr3-em-find-us-at-site-decoy",
+      "text": "Find us at lazada dot co dot th ค่ะ",
+      "note": "an English word before 'at' and a shop site spelt out; not an address"
+    },
+    { "id": "dr3-em-at-central-place-decoy", "text": "นัดรับของที่ร้านกาแฟแอทเซ็นทรัลเวิลด์ได้ไหมคะ" },
+    { "id": "dr3-em-at-price-decoy", "text": "ยางรัดผม @ 5 บาท ขั้นต่ำ 10 ชิ้นค่ะ" },
+    { "id": "dr3-em-file-name-decoy", "text": "ส่งไฟล์ logo@2x.png กับ banner@3x.jpg ให้แล้วนะคะ" },
+    { "id": "dr3-em-handles-decoy", "text": "ทวิตเตอร์ @shop_bkk ไอจี @shop.bkk ไลน์ @shopbkk ค่ะ" },
+    {
+      "id": "dr3-em-thai-at-mall-site-dot-decoy",
+      "text": "ร้านอยู่ชั้น 2 แอทเมกาบางนาค่ะ ดูแผนที่ใน megabangna ดอท com"
+    },
+    { "id": "dr3-em-dot-com-era-decoy", "text": "ยุค dot com บูมคนรวยกันเยอะเลย at that time" },
+    {
+      "id": "dr3-em-english-at-dot-time-decoy",
+      "text": "We arrive at 10 dot 30, see you at the gate"
+    }
+  ]
+}

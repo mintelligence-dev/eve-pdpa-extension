@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "id": "dr2s-s26-order-more-recipient-gout",
+      "text": "สั่งเพิ่มอีกชุดนะคะ ผู้รับเป็น[[HEALTH:โรคเกาต์]] ไม่เอาเครื่องในค่ะ"
+    },
+    { "id": "dr2s-s26-bare-name-muslim", "text": "โบว์เป็น[[RELIGION:มุสลิม]]ค่ะ ขอกล่องที่ไม่มีหมู" },
+    {
+      "id": "dr2s-s26-recipient-visual-disability",
+      "text": "คนรับ[[DISABILITY:พิการทางสายตา]]ค่ะ ช่วยอ่านรายละเอียดให้ฟังทางโทรศัพท์ด้วย"
+    },
+    { "id": "dr2s-s26-customer-is-god-decoy", "text": "ทุกคนในร้านนับถือลูกค้าเป็นพระเจ้าค่ะ" },
+    { "id": "dr2s-s26-we-halal-shop-decoy", "text": "เราเป็นร้านฮาลาลค่ะ", "boundary": "outbound" },
+    {
+      "id": "dr2s-s26-recipient-bail",
+      "text": "ส่งของด่วนนะคะ ผู้รับเพิ่งได้[[CRIMINAL_RECORD:ประกันตัว]]ออกมาค่ะ"
+    },
+    {
+      "id": "dr2s-s26-bare-name-dialysis-after-kha",
+      "text": "ได้ค่ะ ขอบคุณนะคะ ลุงชัย[[HEALTH:ฟอกไต]]อาทิตย์ละสามครั้ง ขอส่งวันอังคาร"
+    }
+  ]
+}

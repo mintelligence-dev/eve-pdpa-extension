@@ -1,0 +1,38 @@
+{
+  "cases": [
+    { "id": "dr3-ln-wa-me-no-scheme", "text": "แชทได้ที่ wa.me/[[PHONE:66891234567]] ค่ะ" },
+    { "id": "dr3-ln-wa-me-query-text", "text": "https://wa.me/[[PHONE:66812345670]]?text=hello" },
+    {
+      "id": "dr3-ln-whatsapp-api-phone",
+      "text": "กดลิงก์นี้ค่ะ https://api.whatsapp.com/send?phone=[[PHONE:66891112222]]"
+    },
+    {
+      "id": "dr3-ln-fb-group-mobile-shape-decoy",
+      "text": "โพสต์อยู่ในกลุ่มนี้ค่ะ https://www.facebook.com/groups/[[~GROUP_ID:0891234567]]/posts/1234567890123"
+    },
+    {
+      "id": "dr3-ln-pay-invoice-path-decoy",
+      "text": "ชำระที่ https://pay.myshop.co.th/invoice/[[~INVOICE_NO:0981234567]] ค่ะ"
+    },
+    {
+      "id": "dr3-ln-shopee-dotted-ids-decoy",
+      "text": "https://shopee.co.th/product-i.[[~PRODUCT_ID:0891234567]].[[~PRODUCT_ID:2312345678]]"
+    },
+    { "id": "dr3-ln-wa-me-glued-thai", "text": "ทักwa.me/[[PHONE:66623456789]]ได้เลยค่ะ" },
+
+    { "id": "dr3-emo-sparkle-glued-cue", "text": "เบอร์ [[PHONE:095✨111✨2233]] ค่ะ" },
+    { "id": "dr3-emo-flower-spaced-tho", "text": "โทร [[PHONE:062 🌷 345 🌷 6789]] นะคะ" },
+    { "id": "dr3-emo-smile-glued-no-cue", "text": "ส่งคุณบี [[PHONE:086😊123😊4567]] ค่ะ" },
+    { "id": "dr3-emo-slight-smile-start", "text": "[[PHONE:089🙂123🙂4567]] โทรได้ทั้งวันค่ะ" },
+    { "id": "dr3-emo-gift-quantity-decoy", "text": "ซื้อ 2 🎁 1 ชิ้นค่ะ โปรนี้ใช้ได้ถึงสิ้นเดือน" },
+    { "id": "dr3-emo-fire-prices-decoy", "text": "ราคา 199 🔥 299 🔥 399 บาทค่ะ" },
+    {
+      "id": "dr3-emo-prices-ten-digits-decoy",
+      "text": "โปรวันนี้ 099 🔥 199 🔥 2990 บาท",
+      "note": "three prices whose digits add up to 10 and start with 09"
+    },
+    { "id": "dr3-emo-christmas-date-decoy", "text": "ส่งวันที่ 24 🎄 12 🎄 2568 ทันไหมคะ" },
+    { "id": "dr3-emo-sizes-decoy", "text": "มีไซส์ 08 💕 10 💕 12 💕 14 ค่ะ" },
+    { "id": "dr3-emo-sale-dates-decoy", "text": "โปร 9.9 🛒 10.10 🛒 11.11 🛒 12.12 ลดทั้งร้าน" }
+  ]
+}

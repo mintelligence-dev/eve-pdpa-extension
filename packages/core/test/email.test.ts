@@ -211,3 +211,55 @@ describe('punctuation and Markdown around an address', () => {
     expect(detect('**@example.com**')).toEqual([])
   })
 })
+
+// Demo test report, 22 Dec, issue 9.
+describe('an address typed to slip past a filter', () => {
+  it('[at], (at), [dot], spaced @ and spaced dots', () => {
+    expect(spans('somchai[at]gmail[dot]com')).toEqual(['somchai[at]gmail[dot]com'])
+    expect(spans('somchai @ gmail . com')).toEqual(['somchai @ gmail . com'])
+    expect(spans('somchai@gmail . com')).toEqual(['somchai@gmail . com'])
+    expect(spans('ส่งมาที่ som.chai(at)mail(dot)co(dot)th นะคะ')).toEqual([
+      'som.chai(at)mail(dot)co(dot)th',
+    ])
+    expect(spans('somchai [at] gmail [dot] com.')).toEqual(['somchai [at] gmail [dot] com'])
+  })
+
+  it('at and dot written as words', () => {
+    expect(spans('somchai at gmail dot com')).toEqual(['somchai at gmail dot com'])
+  })
+
+  it('only a whole address ending in a known TLD', () => {
+    expect(detect('look at google.com')).toEqual([])
+    expect(detect('follow @shop.com')).toEqual([])
+    expect(detect('line @ myshop')).toEqual([])
+    expect(detect('somchai[at]gmail')).toEqual([])
+  })
+
+  it('a plain address is found once', () => {
+    expect(spans('email somchai@gmail.com ok')).toEqual(['somchai@gmail.com'])
+  })
+})
+
+describe('long input, spelt pass', () => {
+  it('a long run of spaces before "at" is read in linear time', () => {
+    const t0 = performance.now()
+    detect(`${' '.repeat(100_000)}at gmail dot com`)
+    detect('a at '.repeat(20_000))
+    expect(performance.now() - t0).toBeLessThan(1000)
+  })
+})
+
+// Blind test, 23 Dec, round 2.
+describe('Thai spellings and (@)', () => {
+  it('แอท and ดอท, and (@)', () => {
+    expect(spans('อีเมล fon แอท gmail ดอท com นะคะ')).toEqual(['fon แอท gmail ดอท com'])
+    expect(spans('ติดต่อ joe(@)yahoo.com ครับ')).toEqual(['joe(@)yahoo.com'])
+    expect(detect('ร้านอยู่แอทเซ็นทรัล')).toEqual([])
+  })
+})
+
+describe('round 3: an English sentence with at and dot', () => {
+  it('names a site, not a mailbox', () => {
+    expect(detect('Find us at lazada dot co dot th ค่ะ')).toEqual([])
+  })
+})

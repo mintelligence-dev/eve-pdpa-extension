@@ -52,6 +52,8 @@ export const PERSON_CUES: PersonCues = {
     // Formal and in-law kin; students, learners, victims.
     '|มารดา|บิดา|คุณมารดา|คุณบิดา|บุตร|บุตรสาว|บุตรชาย|ภริยา|น้าสาว|น้าชาย|อาสาว|อาชาย|พี่สะใภ้|น้องสะใภ้|พี่เขย|น้องเขย|ลูกสะใภ้|ลูกเขย|แม่ยาย|พ่อตา|แม่สามี|พ่อสามี|นักศึกษา|ผู้เรียน|ผู้เสียหาย|ผู้ใช้|แรงงาน|คนงาน|partner|kid|our daughter|our son|รูมเมท|roommate|เพื่อนร่วมห้อง|พ่อเฮา|แม่เฮา|ลูกเฮา|ลูกๆ|พี่ๆ|น้องๆ|เพื่อนๆ' +
     '|ผู้เสียชีวิต|ผู้วายชนม์|ผู้ตาย|ผู้ล่วงลับ|ผัว|เบิ้น|เปิ้น|ข้าเจ้า|ป้อหลวง|แม่หลวง' +
+    // Who an order goes to or comes from, as a shop chat names them (demo report, 22 Dec).
+    '|คนรับ|คนรับของ|ผู้รับ|ผู้รับของ|ผู้รับพัสดุ|ผู้รับสินค้า|คนสั่ง|ผู้สั่ง|ผู้สั่งซื้อ|คนซื้อ|ผู้ซื้อ|recipient|receiver|buyer' +
     // English kin and roles; his and her own what follows.
     '|อีกคน|อีกท่าน|อีกคนเป็น|อีกท่านเป็น|her|his|aunt|uncle|grandma|grandmother|grandpa|grandfather|cousin|nephew|niece|groom|bride|insured|staff|colleague|resident|deceased|the deceased',
   // May be followed by a name: คุณสมชาย, นายสมชาย, พี่ต้น, ลุงชัย.

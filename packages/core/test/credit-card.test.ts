@@ -133,7 +133,7 @@ describe('choosing among the readings of one run', () => {
   })
 
   it('still reports a reading with no issuer when nothing stronger overlaps it', () => {
-    expect(detect(`ref ${NO_ISSUER.match(/.{4}/g)?.join(' ')}`)[0]?.confidence).toBe(0.6)
+    expect(detect(`ค่ะ ${NO_ISSUER.match(/.{4}/g)?.join(' ')}`)[0]?.confidence).toBe(0.6)
   })
 
   it('reads a card with a real issuer in any spacing, as before 13 Oct', () => {
@@ -213,9 +213,22 @@ describe('against the national id detector', () => {
 // User benchmark, 14 Oct (D20): a bank slip's reference number.
 describe('a transfer reference', () => {
   it('scores an issuer reading as Luhn alone beside a reference cue', () => {
-    expect(detect(`เลขอ้างอิงรายการ ${VISA}`)[0]?.confidence).toBe(0.6)
-    expect(detect(`Ref: ${MASTERCARD}`)[0]?.confidence).toBe(0.6)
     expect(detect(`${VISA} ref ค่ะ`)[0]?.confidence).toBe(0.6)
+    expect(detect(`อ้างอิง: ลูกค้าแจ้ง ${VISA}`)[0]?.confidence).toBe(0.6)
+  })
+
+  // Demo test report, 22 Dec, issue 3: a reference or order word touching the
+  // number names it, below even a 0.6 threshold.
+  it('scores a number right after a reference or order word below 0.6', () => {
+    expect(detect(`เลขอ้างอิงรายการ ${VISA}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`Ref: ${MASTERCARD}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`เลขที่ใบสั่งซื้อ ${VISA}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`order #${VISA}`)[0]?.confidence).toBe(0.2)
+    expect(detect(`ref ${NO_ISSUER}`)[0]?.confidence).toBe(0.2)
+  })
+
+  it('keeps the card when the order word names another number', () => {
+    expect(detect(`order 1234 จ่ายด้วย ${VISA}`)[0]?.confidence).toBe(0.98)
   })
 
   it('does not read ref inside another word', () => {
@@ -280,7 +293,35 @@ describe('a key that names a time', () => {
   })
 
   it('still reads a Luhn-only run under any other key', () => {
-    expect(confidence(`order_no: ${TS}`)).toBe(0.6)
+    expect(confidence(`note: ${TS}`)).toBe(0.6)
     expect(confidence(`${TS}`)).toBe(0.6)
+  })
+})
+
+// Blind test, 23 Dec: an invoice, a receipt or an order key names a reference.
+describe('more words that name a reference', () => {
+  const TS = '1761500013.000100'
+  const confidence = (text: string) => detect(text)[0]?.confidence
+  it('ใบแจ้งหนี้, ใบเสร็จ and a key such as order_no', () => {
+    expect(confidence('เลขที่ใบแจ้งหนี้ 4539148803436467 ค่ะ')).toBe(0.2)
+    expect(confidence('เลขที่ใบเสร็จ 2223 0000 4841 0010 ขอสำเนาด้วยค่ะ')).toBe(0.2)
+    expect(confidence(`order_no: ${TS}`)).toBe(0.2)
+  })
+})
+
+// Blind test, 23 Dec, round 2: a card word after the number belongs to the next one.
+describe('a receipt number, then a card', () => {
+  it('only the card is read as one', () => {
+    const t = 'ใบเสร็จเลขที่ 4242424242424242 ค่ะ ครั้งนี้ตัดบัตรใบใหม่นะคะ 5105 1051 0510 5100'
+    expect(detect(t).map((c) => [t.slice(c.start, c.end), c.confidence])).toEqual([
+      ['4242424242424242', 0.2],
+      ['5105 1051 0510 5100', 0.98],
+    ])
+  })
+})
+
+describe('round 3: a SKU that passes Luhn', () => {
+  it('is a reference', () => {
+    expect(detect('SKU 4242424242424242 สีดำหมดหรือยังคะ')[0]?.confidence).toBe(0.2)
   })
 })

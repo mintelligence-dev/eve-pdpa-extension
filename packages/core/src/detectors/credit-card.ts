@@ -135,6 +135,16 @@ const REFERENCE = -38
 const WRONG_LENGTH = -38
 /** Part of a link, and not under a key that names a card (`inLink`). */
 const IN_LINK = 20
+/**
+ * An order, reference or slip word right before the number, with only "no.",
+ * "#" or ":" between, and no card word near: "เลขที่ใบสั่งซื้อ 4539…",
+ * "เลขอ้างอิงจากแอป 9000…". Below even a threshold of 0.6, where such a
+ * number blocked the whole message (demo test report, 22 Dec, issue 3). The
+ * word must touch the number: "order 1234 จ่ายด้วย 4012…" still hides the card.
+ */
+const NAMED_REFERENCE = 20
+const NAMED_AS_REFERENCE =
+  /(?:ออเดอร์|order|คำสั่งซื้อ|ใบสั่งซื้อ|อ้างอิง(?:จากแอป|จากธนาคาร)?|ref|reference|invoice|receipt|ใบแจ้งหนี้|ใบเสร็จ|sku|รหัสสินค้า|product|item|สัญญา|contract|กรมธรรม์|p\.?o\.?(?=\s*(?:no\.?|number|#))|เลขที่รายการ|รายการ|tracking|พัสดุ)(?:[\s_\-]*(?:(?:no\.?|number|id|code)\b|เลขที่))?[\s#:.\-"']*$/i
 
 function belongsToRun(ch: string): boolean {
   return isAsciiDigit(ch)
@@ -310,6 +320,13 @@ export const creditCardDetector: Detector = {
         // a card, whatever it scored.
         if (keyedAsTime(input.text, start)) points = TIME_KEY
         else if (inLink(start, end)) points = IN_LINK
+        else if (
+          NAMED_AS_REFERENCE.test(input.text.slice(Math.max(0, start - 30), start)) &&
+          // A card word before the number; one after it may belong to the next
+          // number: "ใบเสร็จเลขที่ 4242… ค่ะ ครั้งนี้ตัดบัตรใบใหม่ 5105…".
+          !containsAny(input.text.slice(Math.max(0, start - 40), start), CARD_CUES)
+        )
+          points = NAMED_REFERENCE
         found.push({ ...r.candidate, confidence: points / 100 })
       }
     }

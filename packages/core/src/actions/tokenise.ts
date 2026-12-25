@@ -14,7 +14,10 @@ export const MAX_TTL_SEC = 3600
  * as in a reply. Or the bare id. Never a token inside a sentence — with two
  * in one, there is no telling which was meant (D21).
  */
-const TOKEN = new RegExp(`^(?:\\[?\\s*tok:(${TOKEN_ID_PATTERN})\\s*\\]?|(${TOKEN_ID_PATTERN}))$`)
+const TOKEN = new RegExp(
+  `^(?:\\[?\\s*tok:(${TOKEN_ID_PATTERN})\\s*\\]?|(${TOKEN_ID_PATTERN}))$`,
+  'i',
+)
 
 /** Quotes a model may put round what it copies. Spaces are trimmed as well. */
 const QUOTES = new Set(['"', "'", '`', '“', '”', '‘', '’'])
@@ -57,7 +60,8 @@ const REUSE_INDEX_LIMIT = 20_000
 export function parseTokenId(token: string): string | null {
   if (token.length > MAX_TOKEN_INPUT) return null
   const m = TOKEN.exec(unwrap(token))
-  return m === null ? null : (m[1] ?? m[2] ?? null)
+  // A model may copy it in capitals: ids are lower case.
+  return m === null ? null : ((m[1] ?? m[2] ?? null)?.toLowerCase() ?? null)
 }
 
 /**
@@ -93,6 +97,21 @@ export type StoreStep =
   | { readonly op: 'get'; readonly id: string }
   | { readonly op: 'set'; readonly id: string; readonly rec: TokenRecord }
 
+/**
+ * Types whose canonical form is only for matching repeats: resolve hands back
+ * what the customer typed. An address without its spaces cannot be printed on
+ * a parcel label (demo test report, 22 Dec, issue 2).
+ */
+const KEEPS_TYPED: ReadonlySet<EntityType> = new Set<EntityType>([
+  'ADDRESS',
+  'PERSON_NAME',
+  'HEALTH',
+  'RELIGION',
+  'ETHNICITY',
+  'DISABILITY',
+  'CRIMINAL_RECORD',
+])
+
 export interface Tokeniser {
   /** Yields the store calls it needs; returns the token id, reusing one already issued in the session. */
   issue(
@@ -101,6 +120,7 @@ export interface Tokeniser {
     canonical: string,
     rule: EntityRule,
     display: string | undefined,
+    typed: string,
   ): Generator<StoreStep, string, unknown>
   forgetSession(sessionId: string): void
 }
@@ -121,8 +141,11 @@ export interface Tokeniser {
  * second plaintext copy of anything the store already has.
  */
 export function createTokeniser(random: RandomSource): Tokeniser {
-  /** Per session: value digest → the token issued for it, and when that token expires. */
-  const reuse = new Map<string, Map<string, { id: string; expiresAt: number }>>()
+  /**
+   * Per session: value digest → the token issued for it, when that token
+   * expires, and whether its record is still being written.
+   */
+  const reuse = new Map<string, Map<string, { id: string; expiresAt: number; pending: boolean }>>()
   let entries = 0
 
   /**
@@ -156,16 +179,20 @@ export function createTokeniser(random: RandomSource): Tokeniser {
   }
 
   return {
-    // Under process(), two messages in one session can interleave at a yield,
-    // so the same value arriving twice at once may get two tokens. Both are
-    // valid and both resolve; reuse is a convenience for the model, not a
-    // guarantee the store depends on.
-    *issue(sessionId, entity, canonical, rule, display) {
+    // Under process(), two messages in one session can interleave at a yield.
+    // The index takes the token before its record is written, so the same
+    // value arriving twice at once shares it (demo test report, 22 Dec, issue
+    // 14). If that write then fails, the first message is blocked and the
+    // entry dropped; a message that already took the id shows a token that
+    // resolves not_found — never the value.
+    *issue(sessionId, entity, canonical, rule, display, typed) {
       const key = encodeLetters(sha256(encoder.encode(`${entity}\u0000${canonical}`)))
       let session = reuse.get(sessionId)
 
       const existing = session?.get(key)
       if (existing !== undefined) {
+        // Being written by a message running alongside this one.
+        if (existing.pending && existing.expiresAt > Date.now()) return existing.id
         // Expired by the index's own clock: no need to ask the store.
         if (existing.expiresAt > Date.now()) {
           const rec = (yield { op: 'get', id: existing.id }) as TokenRecord | undefined
@@ -182,21 +209,32 @@ export function createTokeniser(random: RandomSource): Tokeniser {
       // Throws when the store cannot take it. The guard turns that into a
       // blocked message (D4 level 2); nothing is indexed for a token never stored.
       const rec: TokenRecord = {
-        value: canonical,
+        value: KEEPS_TYPED.has(entity) ? typed : canonical,
+        typed,
         entity,
         sessionId,
         purposes: rule.allowedPurposes ?? [],
         expiresAt: Date.now() + ttl * 1000,
         ...(display === undefined ? {} : { display }),
       }
-      yield { op: 'set', id, rec }
-
       if (session === undefined) {
         session = new Map()
         reuse.set(sessionId, session)
       }
-      session.set(key, { id, expiresAt: rec.expiresAt })
+      const entry = { id, expiresAt: rec.expiresAt, pending: true }
+      session.set(key, entry)
       entries++
+      try {
+        yield { op: 'set', id, rec }
+      } catch (error) {
+        // Nothing indexed for a token never stored.
+        if (session.get(key) === entry) {
+          session.delete(key)
+          entries--
+        }
+        throw error
+      }
+      entry.pending = false
       if (entries > REUSE_INDEX_LIMIT) prune()
       return id
     },

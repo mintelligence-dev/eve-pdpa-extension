@@ -75,7 +75,9 @@ describe('hidden', () => {
       'พร้อมเพย์ [พร้อมเพย์]',
     ],
     ['a name typed with doubled spaces', 'ชื่อ-นามสกุล:  กานดา  เรืองสุข ค่ะ', 'ชื่อ-นามสกุล:  [ชื่อ] ค่ะ'],
-    ['a PromptPay number pasted with tabs', 'พร้อมเพย์\t081\t433\t1673', 'พร้อมเพย์\t[พร้อมเพย์]'],
+    // A tab is a separator like a space, so a phone-shaped PromptPay number is
+    // PHONE, as it is with spaces or dashes (demo test report, issue 16).
+    ['a PromptPay number pasted with tabs', 'พร้อมเพย์\t081\t433\t1673', 'พร้อมเพย์\t[เบอร์โทร]'],
     [
       'an English address in capitals',
       'SHIP TO 153 SUKHUMVIT ROAD SAMUT PRAKAN 11696',

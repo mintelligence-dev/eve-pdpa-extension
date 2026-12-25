@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "id": "dr2s-ref-quote-no-then-callback",
+      "text": "เลขที่ใบเสนอราคา [[~QUOTE_NO:0987654321]] ค่ะ ถ้าโอเคโทรกลับ [[PHONE:0987654320]]"
+    },
+    {
+      "id": "dr2s-ref-json-invoice-contact-outbound",
+      "text": "{\"invoice\":\"[[~INVOICE_NO:0661234567]]\",\"contact\":\"[[PHONE:0667654321]]\"}",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2s-ref-card-fullwidth",
+      "text": "บัตร [[CREDIT_CARD:４２４２ ４２４２ ４２４２ ４２４２]] ค่ะ"
+    },
+    {
+      "id": "dr2s-ref-total-po-phone",
+      "text": "ยอดรวม [[~AMOUNT:12,345]] บาท เลขที่ใบสั่งซื้อ [[~ORDER_NO:PO-2025-0812]] โทร [[PHONE:0612223344]]"
+    },
+    {
+      "id": "dr2s-ref-url-query-mobile",
+      "text": "สมัครผ่านลิงก์นี้แล้วค่ะ https://member.shop.com/register?mobile=[[PHONE:0634445566]]&ref=[[~REF_NO:A12]]"
+    },
+    {
+      "id": "dr2s-ref-csv-phone-col-thai-digits",
+      "text": "ลำดับ,เลขออเดอร์,เบอร์\n1,[[~ORDER_NO:2512230007]],[[PHONE:๐๘๖๑๒๓๔๕๖๗]]"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "id": "dr1-addr-two-kinds-soi-khet",
+      "text": "นัดรับของที่ซอยอารีย์ 2 เขตพญาไทได้ไหมคะ",
+      "note": "ADDRESS is not scored by this bench; this only checks nothing else is found"
+    },
+    { "id": "dr1-addr-two-kinds-soi-khwaeng", "text": "เจอกันปากซอยสุขุมวิท 21 แขวงคลองเตยเหนือนะคะ" },
+    {
+      "id": "dr1-addr-house-soi-khwaeng-then-phone",
+      "text": "ส่งที่ 88/9 ซอยรามคำแหง 24 แขวงหัวหมาก เบอร์ [[PHONE:0812345678]] ค่ะ"
+    },
+    {
+      "id": "dr1-addr-full-moo-tambon-postcode-phone",
+      "text": "ส่งของตามนี้นะคะ 123/45 หมู่ 5 ตำบลบ้านใหม่ อำเภอเมือง จังหวัดนนทบุรี 11000 [[PHONE:0954443322]]",
+      "note": "postcode right before a mobile with no cue"
+    },
+    { "id": "dr1-addr-cue-soi-amphoe", "text": "ที่อยู่ ซอยงามวงศ์วาน 23 อำเภอเมืองนนทบุรี ค่ะ" },
+    { "id": "dr1-addr-soi-number-not-house", "text": "ร้านอยู่แถวซอย 21 เขตวัฒนาค่ะ" },
+    { "id": "dr1-addr-branch-khet-province", "text": "สาขาเขตบางนา กรุงเทพฯ เปิดกี่โมงคะ" },
+    {
+      "id": "dr1-addr-english-full-then-phone",
+      "text": "Please ship to 55/2 Soi Ari 4, Samsen Nai, Phaya Thai, Bangkok 10400, tel [[PHONE:089-765-4321]] thanks"
+    },
+    {
+      "id": "dr1-addr-english-two-kinds",
+      "text": "Is there a pickup point near Soi Thonglor 10, Watthana?"
+    },
+    {
+      "id": "dr1-addr-long-house-number-glued-postcode",
+      "text": "บ้านเลขที่ 1234/567 หมู่ 12 ต.คลองหนึ่ง อ.คลองหลวง ปทุมธานี 12120 ค่ะ",
+      "note": "house number + moo + postcode digits, no personal number in it except the address"
+    },
+    { "id": "dr1-addr-soi-road-only", "text": "ไรเดอร์มารับที่ซอยลาดพร้าว 101 ถนนลาดพร้าวได้เลยค่ะ" }
+  ]
+}

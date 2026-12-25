@@ -199,3 +199,16 @@ describe('long input', () => {
     expect(Date.now() - started).toBeLessThan(2000)
   })
 })
+
+// Demo test report, 22 Dec, issue 5.
+describe('the number of a soi is part of the soi', () => {
+  it('a soi and a road are two kinds of part, under the default', () => {
+    expect(hidden('ซอย 21 ถนนสุขุมวิท')).toEqual([])
+    expect(hidden('ซอยสุขุมวิท 21 ถนนสุขุมวิท')).toEqual([])
+    expect(hidden('ร้านอยู่ซอย 21 ถนนสุขุมวิท')).toEqual([])
+  })
+
+  it('a house number before the soi still counts', () => {
+    expect(hidden('99/1 ซอยสุขุมวิท 21 ถนนสุขุมวิท')).toHaveLength(1)
+  })
+})

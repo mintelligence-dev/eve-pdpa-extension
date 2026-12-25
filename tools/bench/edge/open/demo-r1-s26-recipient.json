@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "id": "dr1-s26-recipient-diabetes",
+      "text": "คนรับเป็น[[HEALTH:เบาหวาน]] ขอขนมสูตรไม่มีน้ำตาลนะคะ"
+    },
+    {
+      "id": "dr1-s26-recipient-islam",
+      "text": "ผู้รับนับถือ[[RELIGION:ศาสนาอิสลาม]] ขอเป็นกระเช้าฮาลาลนะคะ"
+    },
+    { "id": "dr1-s26-recipient-deaf", "text": "ผู้รับ[[DISABILITY:หูหนวก]]ค่ะ ไรเดอร์ช่วยแชทแทนโทรนะคะ" },
+    {
+      "id": "dr1-s26-recipient-karen",
+      "text": "คนรับเป็น[[ETHNICITY:ชาวกะเหรี่ยง]] อ่านภาษาไทยไม่คล่องค่ะ"
+    },
+    {
+      "id": "dr1-s26-customer-jailed",
+      "text": "ลูกค้า[[CRIMINAL_RECORD:ถูกฝากขัง]]อยู่ค่ะ ญาติจะมารับของแทน"
+    },
+    {
+      "id": "dr1-s26-orderer-kidney",
+      "text": "ผู้สั่ง[[HEALTH:ฟอกไต]]อยู่ค่ะ ขอเมนูโซเดียมต่ำ",
+      "note": "treatment that gives the condition away, subject is the orderer"
+    },
+    { "id": "dr1-s26-bare-name-cancer", "text": "มาลีเป็น[[HEALTH:มะเร็งเต้านม]]ค่ะ ขอวิกผมแบบนุ่มๆ" },
+    {
+      "id": "dr1-s26-bare-name-christian",
+      "text": "นิดนับถือ[[RELIGION:ศาสนาคริสต์]]ค่ะ ขอการ์ดลายคริสต์มาสนะคะ"
+    },
+    {
+      "id": "dr1-s26-bare-name-prison",
+      "text": "ต้อม[[CRIMINAL_RECORD:เคยติดคุกคดีลักทรัพย์]]มาก่อนค่ะ ยังสมัครงานกับร้านได้ไหมคะ"
+    },
+    {
+      "id": "dr1-s26-bare-name-disability-card",
+      "text": "เมย์มี[[DISABILITY:บัตรคนพิการ]]ค่ะ ใช้ลดราคาได้ไหม"
+    },
+    { "id": "dr1-s26-recipient-ordinary-decoy", "text": "ผู้รับเป็นคนละคนกับผู้สั่งนะคะ ลูกค้าประจำค่ะ" },
+    { "id": "dr1-s26-product-for-diabetics-decoy", "text": "ลูกค้าถามหาขนมสำหรับคนเป็นเบาหวานค่ะ มีไหม" },
+    {
+      "id": "dr1-s26-outbound-question-diabetes",
+      "text": "คุณลูกค้าเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ ร้านมีสูตรไม่มีน้ำตาลค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1-s26-outbound-confirm-diabetes",
+      "text": "ขอยืนยันนะคะ คุณลูกค้าเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1-s26-inbound-tag-confirms",
+      "text": "คุณแม่เป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ เลยต้องสั่งสูตรนี้",
+      "note": "README: from the customer the tag confirms"
+    },
+    {
+      "id": "dr1-s26-outbound-question-religion",
+      "text": "คุณลูกค้านับถือ[[RELIGION:ศาสนาอิสลาม]]ใช่ไหมคะ จะได้แนะนำเมนูฮาลาล",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1-s26-outbound-question-disability",
+      "text": "ผู้รับหูหนวกใช่ไหมคะ ไรเดอร์จะได้ส่งข้อความแทน",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr1-s26-recipient-pregnant",
+      "text": "คนรับ[[HEALTH:ตั้งครรภ์]]อยู่ค่ะ ขอครีมที่ปลอดภัยสำหรับคนท้อง"
+    }
+  ]
+}

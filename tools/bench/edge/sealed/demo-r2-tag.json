@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "id": "dr2s-tag-out-confirm-again-islam",
+      "text": "ขอยืนยันอีกครั้งนะคะ ผู้รับนับถือ[[RELIGION:ศาสนาอิสลาม]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2s-tag-out-recipient-diabetes-question",
+      "text": "ผู้รับเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ จะได้เลือกสูตรให้ถูก",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2s-tag-out-english-confirm",
+      "text": "Just to confirm, the recipient is [[HEALTH:diabetic]], right?",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2s-tag-in-answer-yes-mother-deaf",
+      "text": "ใช่ค่ะ แม่[[DISABILITY:หูหนวก]]",
+      "context": "คุณแม่หูหนวกใช่ไหมคะ"
+    }
+  ]
+}

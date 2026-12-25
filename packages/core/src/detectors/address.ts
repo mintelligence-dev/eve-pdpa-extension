@@ -64,9 +64,14 @@ const NOT_AFTER_LETTER = '(?<![ก-๛A-Za-z])'
 
 const HOUSE_LABELLED =
   /(บ้านเลขที่|เลขที่|ที่อยู่|[Aa]ddress|House No\.?|No\.)[\s:：]*(\d{1,4}(?:\/\d{1,4}){0,2}(?:-\d{1,4})?)(?!\d)/dg
-/** A house number with no label, taken only when a label of the next part follows it. */
+/**
+ * A house number with no label, taken only when a label of the next part follows it.
+ * Not the number of a soi: in "ซอย 21 ถนนสุขุมวิท" and "ซอยสุขุมวิท 21 ถนน…" the
+ * 21 belongs to the soi, so the message holds two kinds of part, not three
+ * (demo test report, 22 Dec, issue 5).
+ */
 const HOUSE_BARE =
-  /(?<![\d/.\-])(\d{1,4}(?:\/\d{1,4})?)(?=[\s,]*(?:หมู่|ม\.|ซอย|ซ\.|ถนน|ถ\.|ตำบล|ต\.|แขวง|[Mm]oo\b|MOO\b|[Ss]oi\b|SOI\b|[Tt]hanon\b|[Tt]ambon\b|[Tt]ambol\b|[Tt]umbon\b|[Tt]umbol\b|[Kk]hwaeng\b)|[\s,]+[A-Z][A-Za-z'\-]*(?: [A-Z][A-Za-z'\-]*){0,2}\s+(?:Road|ROAD|Rd|RD)\b)/dg
+  /(?<![\d/.\-])(?<!(?:ซอย|ซ\.|[Ss]oi|SOI)\s?(?:[ก-๛A-Za-z]{1,24}\s?)?)(\d{1,4}(?:\/\d{1,4})?)(?=[\s,]*(?:หมู่|ม\.|ซอย|ซ\.|ถนน|ถ\.|ตำบล|ต\.|แขวง|[Mm]oo\b|MOO\b|[Ss]oi\b|SOI\b|[Tt]hanon\b|[Tt]ambon\b|[Tt]ambol\b|[Tt]umbon\b|[Tt]umbol\b|[Kk]hwaeng\b)|[\s,]+[A-Z][A-Za-z'\-]*(?: [A-Z][A-Za-z'\-]*){0,2}\s+(?:Road|ROAD|Rd|RD)\b)/dg
 const MOO = new RegExp(`(?:หมู่ที่|หมู่|${NOT_AFTER_LETTER}ม\\.)\\s*(\\d{1,2})(?!\\d)`, 'gd')
 const BUILDING = new RegExp(`(?:หมู่บ้าน|คอนโดมิเนียม|คอนโด|อาคาร|ตึก)\\s*(${NAME})`, 'gd')
 const ROOM = /(?:ห้อง|ชั้น)\s*(\d{1,4}[A-Za-z]?)(?![\dก-๛])/dg

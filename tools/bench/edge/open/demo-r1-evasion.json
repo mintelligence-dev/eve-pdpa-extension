@@ -1,0 +1,33 @@
+{
+  "cases": [
+    { "id": "dr1-ev-email-bracket-at-dot", "text": "อีเมล [[EMAIL:somchai[at]gmail[dot]com]] ค่ะ" },
+    {
+      "id": "dr1-ev-email-paren-at-dot",
+      "text": "ส่งใบเสร็จมาที่ [[EMAIL:nok.jaidee(at)hotmail(dot)com]] นะคะ"
+    },
+    { "id": "dr1-ev-email-words-at-dot", "text": "เมลนะคะ [[EMAIL:pim at yahoo dot com]]" },
+    { "id": "dr1-ev-email-spaces-round-at", "text": "[[EMAIL:ann_shop @ gmail . com]] ค่ะ" },
+    {
+      "id": "dr1-ev-email-co-th-spelt",
+      "text": "อีเมลบริษัท [[EMAIL:kitti[at]abc[dot]co[dot]th]] ค่ะ"
+    },
+    { "id": "dr1-ev-email-bracket-spaced", "text": "[[EMAIL:somsri [at] gmail [dot] com]] นะคะ" },
+    { "id": "dr1-ev-look-at-site-decoy", "text": "look at google.com for the size chart" },
+    { "id": "dr1-ev-follow-at-shop-decoy", "text": "follow @shop.com ด้วยนะคะ มีโปรทุกวัน" },
+    {
+      "id": "dr1-ev-meet-at-mall-decoy",
+      "text": "นัดรับของ at Central ladprao ได้ไหมคะ ดูแผนที่ใน central.co.th"
+    },
+    { "id": "dr1-ev-phone-dash-newline-cue", "text": "เบอร์ [[PHONE:091-888-\n7777]] ค่ะ" },
+    { "id": "dr1-ev-phone-dash-newline-tho", "text": "โทร [[PHONE:086-123-\n4567]] นะคะ" },
+    { "id": "dr1-ev-phone-tabs-cue", "text": "เบอร์\t[[PHONE:081\t234\t5678]]" },
+    { "id": "dr1-ev-phone-tabs-no-cue", "text": "ส่งคุณแอน [[PHONE:062\t345\t6789]] ค่ะ" },
+    { "id": "dr1-ev-phone-phone-emoji", "text": "ติดต่อ [[PHONE:081📞234📞5678]] ค่ะ" },
+    { "id": "dr1-ev-phone-telephone-emoji-vs16", "text": "[[PHONE:095☎️444☎️3322]] โทรได้ตลอดค่ะ" },
+    { "id": "dr1-ev-phone-emoji-with-spaces", "text": "เบอร์ [[PHONE:089 📞 123 📞 4567]] นะคะ" },
+    {
+      "id": "dr1-ev-email-at-gmail-dotcom-thai-around",
+      "text": "เมลผมคือ[[EMAIL:tong123 at gmail dot com]]ครับ"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "id": "dr2-nm-thanks-then-phone",
+      "text": "ขอบคุณคุณปรียา มากค่ะ เบอร์ [[PHONE:0812223344]] ถูกต้องไหมคะ",
+      "boundary": "outbound",
+      "note": "PERSON_NAME is not scored by this bench; checks the other values"
+    },
+    {
+      "id": "dr2-nm-real-name-surname-then-id",
+      "text": "ชื่อจริง ธนวัฒน์ นามสกุล ศรีสวัสดิ์ เลขบัตร [[TH_NATIONAL_ID:1-2345-67890-12-1]]"
+    },
+    { "id": "dr2-nm-nickname-then-phone", "text": "ชื่อเล่น ต้น [[PHONE:0899876543]] ค่ะ" },
+    {
+      "id": "dr2-nm-json-fullname-citizen-id",
+      "text": "{\"fullName\":\"อรุณี มีสุข\",\"citizenId\":\"[[TH_NATIONAL_ID:3100600456785]]\"}"
+    },
+    {
+      "id": "dr2-nm-json-thai-keys",
+      "text": "{\"ชื่อ\":\"กมล\",\"เบอร์\":\"[[PHONE:0657894561]]\",\"อีเมล\":\"[[EMAIL:kamol@gmail.com]]\"}"
+    },
+    {
+      "id": "dr2-nm-context-name-thai-digit-phone",
+      "text": "นภา สายทอง [[PHONE:๐๘๙ ๑๒๓ ๔๕๖๗]]",
+      "context": "ขอชื่อผู้รับและเบอร์โทรค่ะ"
+    },
+    {
+      "id": "dr2-nm-surname-glued-thi-order",
+      "text": "คุณสมศรี มีทรัพย์ที่สั่งเมื่อวานนะคะ ออเดอร์ [[~ORDER_NO:2512220456]] ส่งแล้วค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-nm-title-surname-dai-phone",
+      "text": "นายวีระ ใจกล้าได้รับของแล้ว เบอร์ [[PHONE:0612345678]] ครับ"
+    },
+    {
+      "id": "dr2-nm-titled-name-health",
+      "text": "คุณมาลัย ทองดี เป็น[[HEALTH:โรคไต]]ค่ะ ขออาหารโปรตีนต่ำ"
+    },
+    {
+      "id": "dr2-nm-csv-thai-header",
+      "text": "ชื่อ,นามสกุล,เบอร์\nสมใจ,รักไทย,[[PHONE:0891112233]]"
+    },
+    { "id": "dr2-nm-name-glued-phone", "text": "ส่งคุณเอกชัย[[PHONE:0812345678]]ค่ะ" },
+    {
+      "id": "dr2-nm-customer-name-romanised-phone",
+      "text": "customer_name: Somchai Jaidee, phone: [[PHONE:0823456789]]",
+      "note": "romanised name is out of scope per README; the phone is not"
+    }
+  ]
+}

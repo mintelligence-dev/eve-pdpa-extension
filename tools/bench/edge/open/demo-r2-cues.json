@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "id": "dr2-cue-banchee-in-context",
+      "text": "[[BANK_ACCOUNT:6543210987]] ค่ะ",
+      "context": "รบกวนขอเลขบันชีสำหรับคืนเงินด้วยค่ะ"
+    },
+    { "id": "dr2-cue-banchee-bank-glued", "text": "บันชีกสิกร [[BANK_ACCOUNT:0123456789]] ค่ะ" },
+    { "id": "dr2-cue-bunchee-upper-colon", "text": "BUNCHEE: [[BANK_ACCOUNT:9876543210]]" },
+    {
+      "id": "dr2-cue-banchee-thai-digits-dashed",
+      "text": "เลขบันชี ไทยพาณิชย์ [[BANK_ACCOUNT:๔๐๗-๑๒๓๔๕๖-๗]] ค่ะ"
+    },
+    {
+      "id": "dr2-cue-wankerk-iso-date",
+      "text": "วันเกิก [[DATE_OF_BIRTH:1987-05-12]] ค่ะ"
+    },
+    {
+      "id": "dr2-cue-wankerk-thai-month-not-pressed",
+      "text": "วันเกิกผมคือ [[DATE_OF_BIRTH:14 กุมภาพันธ์ 2538]] ครับ"
+    },
+    { "id": "dr2-cue-tabien-typo-rot", "text": "ทะเบีญรถ [[LICENSE_PLATE:2กก 5678 เชียงใหม่]] ค่ะ" },
+    { "id": "dr2-cue-bank-uob-thai", "text": "ธนาคารยูโอบี [[BANK_ACCOUNT:8881234567]] ค่ะ" },
+    { "id": "dr2-cue-bank-cimb-thai", "text": "ซีไอเอ็มบี [[BANK_ACCOUNT:7001234560]] นะคะ" },
+    { "id": "dr2-cue-bank-kkp-thai", "text": "เกียรตินาคินภัทร [[BANK_ACCOUNT:2009876543]] ค่ะ" },
+    { "id": "dr2-cue-bank-tisco-thai", "text": "ทิสโก้ [[BANK_ACCOUNT:1105556667]] ค่ะ" },
+    { "id": "dr2-cue-bank-ghb-no-dots", "text": "ธอส [[BANK_ACCOUNT:002210765432]] ค่ะ" },
+    { "id": "dr2-cue-bank-baac-no-dots", "text": "ธกส [[BANK_ACCOUNT:020198765432]] นะคะ" },
+    { "id": "dr2-cue-bank-uob-lower", "text": "uob [[BANK_ACCOUNT:7895551234]] ค่ะ" },
+    {
+      "id": "dr2-cue-transfer-kkp-lower-name",
+      "text": "โอนเข้า kkp [[BANK_ACCOUNT:2005557777]] ชื่อบัญชี วิไล ค่ะ"
+    },
+    {
+      "id": "dr2-cue-bank-cimb-thai-word-later",
+      "text": "บัญชี CIMB Thai ค่ะ เลข [[BANK_ACCOUNT:7012233445]]"
+    },
+    {
+      "id": "dr2-cue-account-mobile-shaped",
+      "text": "เลขบัญชีกรุงเทพ [[BANK_ACCOUNT:0921234567]] ค่ะ",
+      "note": "a cued account number that also looks like a 092 mobile: must be found as BANK_ACCOUNT"
+    },
+    {
+      "id": "dr2-cue-baac-branch-landline",
+      "text": "ธ.ก.ส. สาขาใกล้บ้านโทร [[PHONE:043-123-456]] ค่ะ"
+    },
+    {
+      "id": "dr2-cue-cimb-installment-contract-decoy",
+      "text": "ผ่อนกับ CIMB เดือนละ [[~AMOUNT:3500]] บาท สัญญาเลขที่ [[~CONTRACT_NO:7012345678]] ค่ะ"
+    },
+    {
+      "id": "dr2-cue-uob-card-promo-decoy",
+      "text": "UOB บัตรเครดิตมีโปร 10% ใช่ไหมคะ ยอด [[~AMOUNT:12000]]"
+    }
+  ]
+}

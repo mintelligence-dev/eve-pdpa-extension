@@ -153,7 +153,7 @@ secret ตัวเดียวเซ็นทั้งขาไปและข�
 { "policy": "otp", "token": "[tok:…]", "sessionId": "conv_8f2a", "purpose": "otp_send", "caller": "otp-service", "ref": "call_77" }
 ```
 
-→ `{ "ok": true, "value": "0918887777" }` หรือ `{ "ok": false, "reason": "purpose_not_allowed" }` (`not_found` · `session_mismatch` · `expired` · `purpose_not_allowed` · `store_unavailable`) · ทุกครั้งไม่ว่าได้หรือไม่ได้ เป็น audit event `token.resolve`
+→ `{ "ok": true, "value": "0918887777", "typed": "091-888-7777" }` หรือ `{ "ok": false, "reason": "purpose_not_allowed" }` (`not_found` · `session_mismatch` · `expired` · `purpose_not_allowed` · `store_unavailable`) · ทุกครั้งไม่ว่าได้หรือไม่ได้ เป็น audit event `token.resolve`
 
 **โค้ดของ tool เป็นคนเรียก `/resolve` ไม่ใช่ AI** · AI เห็น `[tok:…]` ในข้อความแล้วใส่ใน tool call · tool แลกค่า ใช้ค่า แล้วตอบ AI ว่า "ส่งแล้ว" ไม่ใช่ตัวเบอร์
 

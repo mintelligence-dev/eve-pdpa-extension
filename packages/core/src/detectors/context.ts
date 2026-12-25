@@ -233,7 +233,7 @@ const LINK_CHAR = /[A-Za-z0-9\-._~:/?#[\]@!$&'()*+,;=%]/
 const LINK = /:\/\/|^www\.|(?<![A-Za-z0-9-])[A-Za-z0-9-]{2,}\.[A-Za-z]{2,}\//i
 
 /**
- * Query keys that say the value is someone's card or id, so a number under
+ * Query keys that say the value is someone's card, id or phone number, so a number under
  * one is read as if it were not in a link at all. Matched against each word of
  * the key and against the whole key with its separators taken out, so
  * `citizen_id`, `cardNumber` and `thai_id` all count. `id` alone does not:
@@ -256,6 +256,12 @@ const PERSONAL_KEYS: ReadonlySet<string> = new Set([
   'idno',
   'ssn',
   'personal',
+  // A phone number in a link is read only under a key that says it is one
+  // (demo test report, 22 Dec, issue 1).
+  'phone',
+  'tel',
+  'mobile',
+  'msisdn',
 ])
 
 /**
@@ -285,6 +291,8 @@ export function linkReader(text: string): (start: number, end: number) => boolea
       runIsLink = LINK.test(text.slice(runFrom, runTo))
     }
     if (!runIsLink) return false
+    // The path of a WhatsApp link is the number itself: "wa.me/66812345678".
+    if (/wa\.me\/\+?$/i.test(text.slice(Math.max(0, start - 7), start))) return false
 
     if (text[start - 1] !== '=') return true
     let keyFrom = start - 1

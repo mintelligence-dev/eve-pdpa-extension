@@ -4,7 +4,9 @@ import { creditCardDetector } from '../src/detectors/credit-card.js'
 import { phoneDetector } from '../src/detectors/phone.js'
 import { thaiNationalIdDetector } from '../src/detectors/thai-national-id.js'
 import { createEngine } from '../src/engine.js'
+import { createGuard } from '../src/guard.js'
 import { normalise } from '../src/normalise.js'
+import { definePolicy } from '../src/policy.js'
 import type { Candidate, DetectContext } from '../src/types.js'
 
 const CTX: DetectContext = { sessionId: 'test', boundary: 'inbound' }
@@ -294,4 +296,23 @@ describe('an account cue against a nearer reference cue', () => {
   it('keeps the account when both cues are as near', () => {
     expect(detect('order 9876543210 account')).toHaveLength(1)
   })
+})
+
+describe('bank names a chat uses for the account (demo test report, issue 20)', () => {
+  const guard = createGuard({
+    policy: definePolicy({ entitySet: '0.3', onUnmapped: 'redact', entities: {} }),
+    hmacKey: 'k'.repeat(48),
+    onAudit: () => {},
+  })
+  const text = (t: string): string => guard.processSync(t, { sessionId: 's' }).text
+  it.each([
+    ['ธ.ก.ส. 012345678901', 'ธ.ก.ส. [เลขบัญชี]'],
+    ['ธกส 012345678901', 'ธกส [เลขบัญชี]'],
+    ['BAAC 012345678901', 'BAAC [เลขบัญชี]'],
+    ['ธอส 1234567890', 'ธอส [เลขบัญชี]'],
+    ['กรุงเทพ 123-4-56789-0', 'กรุงเทพ [เลขบัญชี]'],
+    // The city: only Bangkok Bank's grouping right after it is an account.
+    ['กรุงเทพ 1234567890', 'กรุงเทพ 1234567890'],
+    ['กรุงเทพ 10110', 'กรุงเทพ 10110'],
+  ])('%s', (input, expected) => expect(text(input)).toBe(expected))
 })

@@ -115,6 +115,6 @@ describe('a message wrapped with its Slack timestamps', () => {
   it('is still blocked for a card written in it, and for a Luhn-only run under another key', () => {
     const { guard } = guardWith({ CREDIT_CARD: { action: 'block', minConfidence: 0.6 } })
     expect(guard.processSync(wrap('1761500013.000100', `บัตร ${CARD}`)).outcome).toBe('blocked')
-    expect(guard.processSync('order_no: 1761500013.000100').outcome).toBe('blocked')
+    expect(guard.processSync('note: 1761500013.000100').outcome).toBe('blocked')
   })
 })

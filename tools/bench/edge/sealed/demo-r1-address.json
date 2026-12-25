@@ -1,0 +1,11 @@
+{
+  "cases": [
+    { "id": "dr1s-addr-two-kinds-phahon", "text": "รับของที่ซอยพหลโยธิน 7 เขตพญาไทสะดวกไหมคะ" },
+    {
+      "id": "dr1s-addr-full-bkk-then-phone",
+      "text": "ส่ง 45/1 ซอยประชาอุทิศ 33 แขวงบางมด เขตทุ่งครุ กรุงเทพฯ 10140 โทร [[PHONE:062-345-6789]] ค่ะ"
+    },
+    { "id": "dr1s-addr-cue-house-tambon", "text": "ที่อยู่ 12 หมู่ 3 ต.หนองหาร นะคะ" },
+    { "id": "dr1s-addr-soi-number-tambon", "text": "คนส่งอยู่ซอย 8 ตำบลในเมืองค่ะ" }
+  ]
+}

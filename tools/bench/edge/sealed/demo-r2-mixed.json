@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "id": "dr2s-mx-insured-form",
+      "text": "ข้อมูลผู้เอาประกัน\nเลขบัตร: [[TH_NATIONAL_ID:1-1020-01234-56-0]]\nมือถือ: [[PHONE:095-678-1234]]"
+    },
+    {
+      "id": "dr2s-mx-json-card-exp",
+      "text": "{\"cardNumber\":\"[[CREDIT_CARD:5105105105105100]]\",\"exp\":\"[[~EXPIRY:09/29]]\"}"
+    },
+    { "id": "dr2s-mx-id-thai-digits-plain", "text": "Thai ID [[TH_NATIONAL_ID:๑๔๙๙๙๐๐๑๒๓๔๕๔]] ค่ะ" },
+    {
+      "id": "dr2s-mx-line-userid-words",
+      "text": "line userId ของลูกค้าคือ [[LINE_USER_ID:U1234567890abcdef1234567890abcdef]] นะ"
+    },
+    { "id": "dr2s-mx-invalid-id-decoy", "text": "เลขบัตร [[~INVALID_ID:3601200345126]] ค่ะ" },
+    { "id": "dr2s-mx-jcb-spaced", "text": "JCB [[CREDIT_CARD:3566 0020 2036 0505]] ค่ะ" },
+    {
+      "id": "dr2s-mx-multi-entity-chat",
+      "text": "ขอเปลี่ยนที่อยู่ค่ะ\nผู้รับ คุณดวงใจ\nโทร [[PHONE:0832224455]]\nบัตรที่ใช้จ่าย [[CREDIT_CARD:4242-4242-4242-4242]]\nเลขออเดอร์ [[~ORDER_NO:2512239900]]"
+    }
+  ]
+}

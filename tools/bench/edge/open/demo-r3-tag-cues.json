@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "id": "dr3-tag-out-criminal-question",
+      "text": "คุณลูกค้า[[CRIMINAL_RECORD:เคยติดคุก]]ใช่ไหมคะ ระบบสมัครงานต้องถามค่ะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3-tag-out-christian-question",
+      "text": "ผู้รับนับถือ[[RELIGION:ศาสนาคริสต์]]ใช่ไหมคะ จะได้ใส่การ์ดคริสต์มาสให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3-tag-out-confirm-order-then-question",
+      "text": "ยืนยันออเดอร์แล้วค่ะ ว่าแต่คุณลูกค้าเป็น[[HEALTH:เบาหวาน]]ใช่ไหมคะ จะได้แนะนำสูตรไม่มีน้ำตาล",
+      "boundary": "outbound",
+      "note": "ยืนยัน confirms the order, a sentence earlier; the health part is still a question"
+    },
+    {
+      "id": "dr3-tag-out-tuan-criminal",
+      "text": "ขอทวนข้อมูลนะคะ ผู้สมัคร[[CRIMINAL_RECORD:เคยติดคุก]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3-tag-out-confirm-religion",
+      "text": "confirm ข้อมูลนะคะ คุณลูกค้านับถือ[[RELIGION:ศาสนาอิสลาม]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3-tag-in-criminal-tag-confirms",
+      "text": "ผม[[CRIMINAL_RECORD:เคยติดคุก]]ใช่ไหมล่ะ เลยไม่มีใครรับเข้าทำงาน"
+    },
+    {
+      "id": "dr3-tag-out-heart-question-krub",
+      "text": "คุณแม่เป็น[[HEALTH:โรคหัวใจ]]ใช่ไหมครับ จะได้แนะนำเตียงปรับระดับ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3-tag-out-criminal-chai-rue-plao",
+      "text": "ผู้รับ[[CRIMINAL_RECORD:เคยติดคุก]]ใช่หรือเปล่าคะ",
+      "boundary": "outbound"
+    },
+
+    {
+      "id": "dr3-cue-banchee-amount-decoy",
+      "text": "เลขบันชีผิดไป 1 หลักค่ะ ขอโทษนะคะ ยอด [[~AMOUNT:2,450]] บาทเหมือนเดิม"
+    },
+    {
+      "id": "dr3-cue-banchee-roman-amount-decoy",
+      "text": "banchee ไหนดีคะ kbank หรือ scb โอน [[~AMOUNT:1500]] ได้เลยไหม"
+    },
+    {
+      "id": "dr3-cue-wankerk-shop-birthday-decoy",
+      "text": "วันเกิกร้านปีนี้ [[~DATE:25/12/2568]] มีโปรไหมคะ",
+      "note": "the shop's anniversary, misspelt"
+    },
+    {
+      "id": "dr3-cue-tabien-house-lost-decoy",
+      "text": "ทะเบีญบ้านหายค่ะ ต้องใช้อะไรบ้าง ส่งของวันที่ [[~DATE:28/12/2568]]"
+    },
+    {
+      "id": "dr3-cue-kbank-ref-decoy",
+      "text": "กสิกร โอนแล้วค่ะ เลขอ้างอิง [[~REF_NO:202512231234567]]"
+    },
+    {
+      "id": "dr3-cue-scb-installment-decoy",
+      "text": "SCB ผ่อน 0% 10 เดือน ยอด [[~AMOUNT:25990]] ค่ะ"
+    },
+    { "id": "dr3-cue-ktb-branch-landline", "text": "กรุงไทยสาขาสีลมโทร [[PHONE:02-234-5678]] ค่ะ" },
+    {
+      "id": "dr3-cue-ttb-app-amount-decoy",
+      "text": "ttb แอปค้าง ยอด [[~AMOUNT:890]] ตัดไปแล้วหรือยังคะ"
+    },
+    { "id": "dr3-cue-banchee-ktb-real", "text": "บันชี กรุงไทย [[BANK_ACCOUNT:9871234560]] ค่ะ" },
+    {
+      "id": "dr3-cue-transfer-banchee-gsb",
+      "text": "โอนเข้าบันชีออมสิน [[BANK_ACCOUNT:020087654321]] นะคะ"
+    },
+    { "id": "dr3-cue-wankerk-short-month", "text": "วันเกิก [[DATE_OF_BIRTH:5 มี.ค. 2531]] ค่ะ" },
+    { "id": "dr3-cue-ttb-real", "text": "ttb [[BANK_ACCOUNT:2361234567]] ค่ะ" }
+  ]
+}

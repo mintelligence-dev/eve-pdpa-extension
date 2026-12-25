@@ -160,7 +160,7 @@ const FAR = 150
  * Words that name a plate. Thai cues are substrings: there is no space to find a
  * word edge in. "plate" is a word of its own, so "template" does not count.
  */
-const CUES_TH: readonly string[] = ['ทะเบียน', 'ทบ.']
+const CUES_TH: readonly string[] = ['ทะเบียน', 'ทะเบีญ', 'ทบ.'] // ทะเบีญ: a common misspelling (demo test report, issue 19)
 const CUES_LATIN: readonly string[] = ['plate']
 
 /** "ทะเบียน" that is not about a vehicle. Taken out before the cue is looked for. */
@@ -172,7 +172,7 @@ const NOT_A_PLATE = /ทะเบียน(?:บ้าน|สมรส|การ
  * first, so "ทะเบียนรถ" is read whole and not as "ทะเบียน" followed by a word.
  */
 const GLUED_CUE = new RegExp(
-  `(?<!ลง|ไม่ใช่|ไม่ใช่ป้าย)(?:ทะเบียนรถยนต์|ทะเบียนรถจักรยานยนต์|ทะเบียนรถ|ทะเบียน|ทบ\\.|(?<![a-z])plate)[\\s:：=-]*(?:(?:คือ|เป็น|ว่า)[\\s:：=-]*)?$`,
+  `(?<!ลง|ไม่ใช่|ไม่ใช่ป้าย)(?:ทะเบียนรถยนต์|ทะเบียนรถจักรยานยนต์|ทะเบียนรถ|ทะเบียน|ทะเบีญ|ทบ\\.|(?<![a-z])plate)[\\s:：=-]*(?:(?:คือ|เป็น|ว่า)[\\s:：=-]*)?$`,
 )
 
 /** What may stand between two plates that share one cue: "กข 1234 กับ ขค 5678". */

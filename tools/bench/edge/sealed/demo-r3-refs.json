@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "id": "dr3s-ref-purchase-order-english-luhn",
+      "text": "Purchase order [[~PO_NO:5105105105105100]] approved ค่ะ"
+    },
+    {
+      "id": "dr3s-ref-billing-no-mobile",
+      "text": "ใบแจ้งหนี้เลขที่ [[~INVOICE_NO:0651237890]] ยอด [[~AMOUNT:3,200]] บาท"
+    },
+    {
+      "id": "dr3s-ref-json-receipt-id",
+      "text": "{\"receipt_id\":\"[[~RECEIPT_NO:0934567812]]\",\"total\":1290}"
+    },
+    {
+      "id": "dr3s-ref-phone-cue-after-invoice",
+      "text": "ใบแจ้งหนี้ส่งไปที่ไลน์แล้ว มีปัญหาโทร [[PHONE:0827776655]] ค่ะ"
+    },
+    {
+      "id": "dr3s-ref-card-cue-after-order",
+      "text": "ออเดอร์นี้ตัดบัตร [[CREDIT_CARD:4000 0566 5566 5556]] ได้เลยค่ะ"
+    },
+    {
+      "id": "dr3s-ref-lekthi-banchee-dashed",
+      "text": "เลขที่บัญชีกรุงไทย [[BANK_ACCOUNT:987-6-54321-0]] ค่ะ"
+    },
+    { "id": "dr3s-ref-sku-colon-mobile", "text": "sku:[[~SKU:0957771234]] x2 ค่ะ" },
+    { "id": "dr3s-ref-po-no-card-shape", "text": "PO No. [[~PO_NO:2223003122003222]] ส่งบิลแล้วค่ะ" },
+    {
+      "id": "dr3s-ref-receipt-valid-id-shape",
+      "text": "ใบเสร็จ No. [[~RECEIPT_NO:3740100987654]] ขอสำเนาค่ะ",
+      "note": "13 digits passing mod-11, named as a receipt"
+    }
+  ]
+}

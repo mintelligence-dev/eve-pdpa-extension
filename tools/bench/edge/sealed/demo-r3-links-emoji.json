@@ -1,0 +1,17 @@
+{
+  "cases": [
+    { "id": "dr3s-ln-wa-me-http", "text": "ติดต่อ http://wa.me/[[PHONE:66851234567]] นะคะ" },
+    {
+      "id": "dr3s-ln-tiktok-video-id-decoy",
+      "text": "คลิปนี้ค่ะ https://www.tiktok.com/@shopbkk/video/[[~VIDEO_ID:7312345678901234567]]"
+    },
+    {
+      "id": "dr3s-ln-line-shop-product-decoy",
+      "text": "https://shop.line.me/@myshop/product/[[~PRODUCT_ID:0812345678]] ตัวนี้ค่ะ"
+    },
+    { "id": "dr3s-emo-star-glued-cue", "text": "โทร [[PHONE:061⭐222⭐3344]] ค่ะ" },
+    { "id": "dr3s-emo-heart-quantities-decoy", "text": "สั่ง 3 ❤️ 4 ❤️ 5 กล่องค่ะ" },
+    { "id": "dr3s-emo-code-discount-decoy", "text": "โค้ด 088 🎉 ลด 100 🎉 ขั้นต่ำ 1000 บาท" },
+    { "id": "dr3s-emo-price-pair-decoy", "text": "ปกติ 0890 ⚡ เหลือ 590 ⚡ วันนี้วันเดียว" }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "dr1-name-json-name-key-phone",
+      "text": "{\"name\": \"สมชาย ใจดี\", \"phone\": \"[[PHONE:0812345678]]\"}",
+      "note": "PERSON_NAME is not scored by this bench; checks the record's other values"
+    },
+    {
+      "id": "dr1-name-json-customer-name-order",
+      "text": "{\"customer_name\": \"วิภา แสงทอง\", \"order_id\": \"[[~ORDER_NO:0891234567]]\"}",
+      "note": "order_id holding a mobile-shaped number"
+    },
+    {
+      "id": "dr1-name-json-recipient-tel-email",
+      "text": "{\"recipient_name\":\"ธนพล ศรีสุข\",\"tel\":\"[[PHONE:+66 81 234 5678]]\",\"email\":\"[[EMAIL:thanapol.s@gmail.com]]\"}"
+    },
+    {
+      "id": "dr1-name-json-username-shop-product-decoy",
+      "text": "{\"username\": \"somchai_shop\", \"shopName\": \"ร้านป้าแดง\", \"product\": {\"name\": \"เสื้อยืดลายแมว\", \"sku\": \"[[~SKU:0812345679]]\"}}"
+    },
+    {
+      "id": "dr1-name-json-items-tracking-decoy",
+      "text": "{\"items\":[{\"name\":\"กางเกงยีนส์\",\"sku\":\"JN-32\"}],\"tracking\":\"[[~TRACKING:TH0123456789012]]\"}"
+    },
+    {
+      "id": "dr1-name-context-reply-name-and-phone",
+      "text": "สุภาพร ใจงาม [[PHONE:0657778899]] ค่ะ",
+      "context": "รบกวนขอชื่อผู้รับด้วยค่ะ"
+    },
+    {
+      "id": "dr1-name-context-reply-mother-phone",
+      "text": "ส่งให้แม่ค่ะ เบอร์แม่ [[PHONE:0863334455]]",
+      "context": "ขอชื่อคนรับด้วยนะคะ"
+    },
+    {
+      "id": "dr1-name-context-price-amount-decoy",
+      "text": "ราคา [[~AMOUNT:1290]] ใช่ไหมคะ",
+      "context": "ขอชื่อ-นามสกุลค่ะ"
+    },
+    {
+      "id": "dr1-name-thanks-outbound-order-decoy",
+      "text": "ขอบคุณคุณสมชาย ใจดีที่สั่งซื้อค่ะ ออเดอร์ [[~ORDER_NO:2412189911]] จัดส่งพรุ่งนี้",
+      "boundary": "outbound"
+    }
+  ]
+}

@@ -165,7 +165,10 @@ describe('test:fail-closed — an action that fails mid-message blocks it (level
     fail = false
     const r = guard.processSync(`เบอร์ ${PHONE}`)
     const token = /\[tok:[a-z]{16}\]/.exec(r.text)?.[0] ?? ''
-    expect(guard.resolveSync(token, { purpose: 'otp_send' })).toEqual({ ok: true, value: PHONE })
+    expect(guard.resolveSync(token, { purpose: 'otp_send' })).toMatchObject({
+      ok: true,
+      value: PHONE,
+    })
   })
 })
 

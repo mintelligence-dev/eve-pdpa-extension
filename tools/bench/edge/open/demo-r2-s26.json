@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "id": "dr2-s26-thanks-then-recipient-bp",
+      "text": "ขอบคุณค่ะ คนรับเป็น[[HEALTH:ความดันโลหิตสูง]] ขอแบบโซเดียมต่ำนะคะ"
+    },
+    {
+      "id": "dr2-s26-order-then-recipient-hindu",
+      "text": "สั่ง 2 กล่องค่ะ ผู้รับนับถือ[[RELIGION:ศาสนาฮินดู]] ฝากเลือกแบบไม่มีเนื้อวัวนะคะ"
+    },
+    {
+      "id": "dr2-s26-same-customer-blind",
+      "text": "ส่งให้ลูกค้าคนเดิมนะคะ ลูกค้า[[DISABILITY:ตาบอด]] ฝากไรเดอร์โทรแจ้งก่อนส่ง"
+    },
+    {
+      "id": "dr2-s26-orderer-hmong",
+      "text": "ผู้สั่งเป็น[[ETHNICITY:ชาวม้ง]]ค่ะ ขอคู่มือแบบมีรูปเยอะๆ"
+    },
+    {
+      "id": "dr2-s26-recipient-released",
+      "text": "ผู้รับ[[CRIMINAL_RECORD:พ้นโทษ]]มาเดือนที่แล้วค่ะ ใช้บัตรประชาชนใบเก่ารับของได้ไหม"
+    },
+    {
+      "id": "dr2-s26-after-kha-bare-name-thyroid",
+      "text": "รบกวนด้วยนะคะ สุดาเป็น[[HEALTH:ไทรอยด์เป็นพิษ]] ห้ามใส่สาหร่ายค่ะ"
+    },
+    {
+      "id": "dr2-s26-bare-name-jail-krub",
+      "text": "บอย[[CRIMINAL_RECORD:เคยติดคุก]]ครับ แต่ตอนนี้ทำงานส่งของแล้ว สมัครไรเดอร์ได้ไหม"
+    },
+    {
+      "id": "dr2-s26-bare-name-islam-halal",
+      "text": "ฝนนับถือ[[RELIGION:ศาสนาอิสลาม]]ค่ะ ขอเค้กฮาลาลปอนด์นึง"
+    },
+    {
+      "id": "dr2-s26-bare-name-prosthesis",
+      "text": "ป้อมมี[[DISABILITY:ขาเทียม]]ค่ะ รองเท้าต้องเปิดด้านข้างได้"
+    },
+    {
+      "id": "dr2-s26-bare-name-asthma-mid-message",
+      "text": "สั่งของขวัญปีใหม่ค่ะ เจนเป็น[[HEALTH:โรคหอบหืด]] อย่าใส่ดอกไม้จริงนะคะ"
+    },
+    {
+      "id": "dr2-s26-orderer-full-word-diabetes",
+      "text": "ผู้สั่งซื้อเป็น[[HEALTH:เบาหวาน]]ค่ะ ขอสูตรหญ้าหวาน"
+    },
+    {
+      "id": "dr2-s26-parcel-recipient-deaf",
+      "text": "ผู้รับพัสดุ[[DISABILITY:หูหนวก]]นะคะ ส่งข้อความแทนการโทร"
+    },
+    {
+      "id": "dr2-s26-english-recipient-diabetic",
+      "text": "the recipient is [[HEALTH:diabetic]] ค่ะ please no sugar"
+    },
+    {
+      "id": "dr2-s26-recipient-hiv-latin",
+      "text": "คนรับเป็น [[HEALTH:HIV]] ค่ะ ขอห่อแบบไม่ระบุชื่อสินค้า"
+    },
+    {
+      "id": "dr2-s26-name-then-phone-then-health",
+      "text": "ส่งให้น้องแนน เบอร์ [[PHONE:0981234567]] ค่ะ แนนเป็น[[HEALTH:โรคลมชัก]] ฝากโทรก่อนกดกริ่ง"
+    },
+    { "id": "dr2-s26-cake-for-diabetics-decoy", "text": "เค้กนี้เหมาะกับคนเป็นเบาหวานไหมคะ" },
+    {
+      "id": "dr2-s26-shop-menu-decoy",
+      "text": "ร้านเรามีเมนูสำหรับคนเป็นเบาหวานด้วยนะคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-s26-we-muslim-decoy",
+      "text": "เราเป็นมุสลิมกันทั้งบ้านค่ะ ขอฮาลาลนะ",
+      "note": "README: we / เรา as the person is not read for religion"
+    },
+    { "id": "dr2-s26-everyone-free-to-believe-decoy", "text": "ทุกคนมีสิทธิ์นับถือศาสนาอะไรก็ได้ค่ะ" },
+    { "id": "dr2-s26-product-muslim-dress-decoy", "text": "ชุดนี้เป็นชุดมุสลิมค่ะ มีไซส์ M ไหม" },
+    { "id": "dr2-s26-shop-halal-decoy", "text": "ร้านเป็นร้านฮาลาลหรือเปล่าคะ" }
+  ]
+}

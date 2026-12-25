@@ -1,0 +1,14 @@
+{
+  "cases": [
+    { "id": "dr3s-em-words-uppercase-net", "text": "[[EMAIL:kai AT live DOT net]] ครับ" },
+    { "id": "dr3s-em-paren-co-th", "text": "อีเมล [[EMAIL:tum.s (at) yahoo (dot) co (dot) th]] ค่ะ" },
+    { "id": "dr3s-em-thai-words-outlook", "text": "[[EMAIL:ploy แอท outlook ดอท com]] นะคะ" },
+    {
+      "id": "dr3s-em-order-at-shopee-decoy",
+      "text": "order at shopee dot co dot th ได้เลยค่ะ",
+      "note": "an English word before 'at' and a shop site spelt out; not an address"
+    },
+    { "id": "dr3s-em-handle-at-price-decoy", "text": "สติกเกอร์ @ 3 บาท สั่งผ่านไลน์ @stickerbkk ค่ะ" },
+    { "id": "dr3s-em-thai-at-place-decoy", "text": "ไปเที่ยวแอทเทอมินอล 21 มาค่ะ ของขวัญถูกใจมาก" }
+  ]
+}

@@ -23,12 +23,15 @@
  * card; the numbering plan, and a lower score for dots, for a phone; the
  * passbook grouping for an account with a dot or a line break in it.
  *
+ * A tab counts as a space: a number copied out of a spreadsheet keeps it
+ * (demo test report, 22 Dec, issue 16).
+ *
  * The phone detector adds one of its own, the bracket closing an area code:
  * nothing else is written with one.
  *
  * The ASCII hyphen goes first in the class so it can never be read as a range.
  */
-export const SEPARATOR_SOURCE = ' ?[-‐-―−] ?| ?\\. ?| ?\\r?\\n ?| '
+export const SEPARATOR_SOURCE = ' ?[-‐-―−] ?| ?\\. ?| ?\\r?\\n ?| |\\t'
 
 /** Digit groups joined by one separator each. Read with matchAll, never exec. */
 export const DIGIT_RUN: RegExp = new RegExp(`\\d+(?:(?:${SEPARATOR_SOURCE})\\d+)*`, 'g')

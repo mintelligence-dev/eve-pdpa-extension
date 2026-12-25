@@ -39,7 +39,7 @@ export interface StreamGuard {
 }
 
 /** Tokens and hash placeholders are one word with no spaces: never cut inside one. */
-const PLACEHOLDER = /\S*(?:tok:|\[[A-Z_]+:)\S*/g
+const PLACEHOLDER = /\S*(?:[Tt][Oo][Kk]:|\[[A-Z_]+:)\S*/g
 const LOOKBEHIND = 200
 /** Stands in for a value already sent on. Not a digit, a letter or a separator. */
 const BLANK = '\u00b7'

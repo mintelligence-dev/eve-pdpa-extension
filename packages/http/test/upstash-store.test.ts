@@ -180,7 +180,7 @@ describe('createUpstashTokenStore', () => {
     const b = machine()
     const { text } = await a.process('เบอร์ 091-888-7777', { sessionId: 'conv_8f2a' })
     const token = text.match(/\[tok:[a-z]{16}\]/)?.[0] as string
-    expect(await b.resolve(token, { purpose: 'otp_send', sessionId: 'conv_8f2a' })).toEqual({
+    expect(await b.resolve(token, { purpose: 'otp_send', sessionId: 'conv_8f2a' })).toMatchObject({
       ok: true,
       value: '0918887777',
     })

@@ -105,9 +105,9 @@
     },
     {
       "id": "r4-out-gen-quiz-religion-question",
-      "text": "ท่านนับถือศาสนาพุทธใช่ไหมคะ",
+      "text": "ท่านนับถือ[[RELIGION:ศาสนาพุทธ]]ใช่ไหมคะ",
       "boundary": "outbound",
-      "note": "question, README 0.6"
+      "note": "…ใช่ไหม going out is hidden: it may repeat what the customer said (24 Dec)"
     },
     {
       "id": "r4-out-gen-no-record-religion",

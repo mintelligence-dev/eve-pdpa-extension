@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "dr3s-tag-out-buddhist-question-krub",
+      "text": "คุณพ่อนับถือ[[RELIGION:ศาสนาพุทธ]]ใช่ไหมครับ จะจัดชุดสังฆทานให้",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3s-tag-out-yuenyan-criminal",
+      "text": "ขอยืนยันนะคะ ผู้เช่า[[CRIMINAL_RECORD:เคยติดคุก]]ใช่ไหมคะ",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr3s-tag-in-religion-tag",
+      "text": "แม่นับถือ[[RELIGION:ศาสนาคริสต์]]ใช่ไหมล่ะคะ เลยขอการ์ดลายไม้กางเขน"
+    },
+    { "id": "dr3s-cue-bunchee-amount-decoy", "text": "bunchee ร้านอะไรคะ จะโอน [[~AMOUNT:3200]]" },
+    {
+      "id": "dr3s-cue-banchee-ktb-dashed-real",
+      "text": "เลขบันชีกรุงไทย [[BANK_ACCOUNT:678-0-12345-9]] ค่ะ"
+    },
+    {
+      "id": "dr3s-cue-bbl-ref-decoy",
+      "text": "กรุงเทพ โอนสำเร็จ รหัสอ้างอิง [[~REF_NO:015357123456789]]"
+    },
+    {
+      "id": "dr3s-cue-wankerk-incident-decoy",
+      "text": "วันเกิกเหตุ [[~DATE:12/12/2568]] ของหายค่ะ",
+      "note": "misspelt เกิดเหตุ, the day something happened"
+    }
+  ]
+}

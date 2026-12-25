@@ -75,6 +75,12 @@ export const ACCOUNT_NAMES: readonly string[] = [
   // in Thai is spelled with a slash or a dot between these two letters.
   'บ/ช',
   'บ.ช',
+  // Common misspellings and the word typed in Latin letters: "เลขบันชี",
+  // "lek banchee" (demo test report, 22 Dec, issue 19). Only ones people
+  // type; no misspelling is generated.
+  'บันชี',
+  'banchee',
+  'bunchee',
   'account',
   'acct',
 ]
@@ -156,6 +162,15 @@ const ACCOUNT_CUES = [
   'kasikorn',
   'krungthai',
   'krungsri',
+  // State and smaller banks (demo test report, 22 Dec, issue 20).
+  'ธ.ก.ส.',
+  'ธกส',
+  'ธ.อ.ส.',
+  'ธอส',
+  'ยูโอบี',
+  'ซีไอเอ็มบี',
+  'เกียรตินาคิน',
+  'ทิสโก้',
 ]
 
 /**
@@ -164,7 +179,24 @@ const ACCOUNT_CUES = [
  * Thai กรุงเทพ could not be used (user benchmark, 14 Oct, D20). As a word, so
  * "kbank" stays its own cue and "banking" is not one.
  */
-const ACCOUNT_CUE_WORDS = [...ACCOUNT_NAME_WORDS, 'bank']
+const ACCOUNT_CUE_WORDS = [
+  ...ACCOUNT_NAME_WORDS,
+  'bank',
+  'baac',
+  'ghb',
+  'uob',
+  'cimb',
+  'kkp',
+  'tisco',
+]
+
+/**
+ * กรุงเทพ is the city as often as Bangkok Bank, so it names an account only
+ * right before a number in Bangkok Bank's printed grouping, 123-4-56789-0
+ * (demo test report, 22 Dec, issue 20).
+ */
+const BANGKOK_BANK = /กรุงเทพ(?:ฯ)?\s*$/
+const BANGKOK_BANK_GROUPING = /^\d{3}-\d-\d{5}-\d$/
 
 /** True when the window holds any account cue: a name, a transfer, a bank. */
 export function hasAccountCue(window: string): boolean {
@@ -289,6 +321,8 @@ export const bankAccountDetector: Detector = {
       const cued =
         answered ||
         hasAccountCue(contextWindow(input.text, start, end)) ||
+        (BANGKOK_BANK.test(input.text.slice(Math.max(0, start - 12), start)) &&
+          BANGKOK_BANK_GROUPING.test(input.text.slice(start, end))) ||
         continuesList(input.text, start, listed)
       if (!cued) return null
       if (namedAsReference(input.text, start, end)) return null

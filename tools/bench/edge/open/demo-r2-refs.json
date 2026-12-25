@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "id": "dr2-ref-multiline-order-then-phone",
+      "text": "สวัสดีค่ะ\nออเดอร์ [[~ORDER_NO:6712250001]]\nส่งชื่อ น้ำฝน\nเบอร์ [[PHONE:0638889911]]\nขอบคุณค่ะ"
+    },
+    {
+      "id": "dr2-ref-invoice-prefix-then-phone",
+      "text": "ใบแจ้งหนี้ [[~INVOICE_NO:INV2512230045]] ถ้าสงสัยโทร [[PHONE:089-222-3344]] ค่ะ"
+    },
+    {
+      "id": "dr2-ref-receipt-luhn-then-card-word",
+      "text": "ใบเสร็จเลขที่ [[~RECEIPT_NO:4242424242424242]] ค่ะ ครั้งนี้ตัดบัตรใบใหม่นะคะ [[CREDIT_CARD:5105 1051 0510 5100]]",
+      "note": "receipt number passes Luhn; a card word comes later, next to the real card"
+    },
+    {
+      "id": "dr2-ref-tel-link",
+      "text": "กดโทรได้เลยค่ะ tel:[[PHONE:0812345678]]"
+    },
+    {
+      "id": "dr2-ref-wa-me-link",
+      "text": "ทักวอทส์แอปได้ที่ https://wa.me/[[PHONE:66812345678]] ค่ะ",
+      "note": "66 without +, but wa.me is itself a phone link"
+    },
+    {
+      "id": "dr2-ref-url-query-order-and-phone",
+      "text": "ลิงก์ติดตาม https://track.myshop.co.th/?order=[[~ORDER_NO:2512230099]]&phone=[[PHONE:0861112233]]"
+    },
+    {
+      "id": "dr2-ref-url-product-valid-id-shape",
+      "text": "ตัวนี้ค่ะ https://shop.line.me/@abcshop/product/[[~PRODUCT_ID:1234567890121]] มีสีดำไหม",
+      "note": "13 digits passing mod-11 inside a link"
+    },
+    {
+      "id": "dr2-ref-sku-fullwidth-mobile-shape",
+      "text": "รหัสสินค้า [[~SKU:０８９１２３４５６７]] มีไซส์ M ไหมคะ"
+    },
+    {
+      "id": "dr2-ref-order-thai-digits-then-phone-thai-digits",
+      "text": "เลขที่คำสั่งซื้อ [[~ORDER_NO:๒๕๑๒๒๓๐๐๑๒]] เบอร์ผู้รับ [[PHONE:๐๙๒-๓๔๕-๖๗๘๙]] ค่ะ"
+    },
+    {
+      "id": "dr2-ref-outbound-order-summary",
+      "text": "สรุปออเดอร์ค่ะ\nเลขที่: [[~ORDER_NO:SO-25122301]]\nยอด: [[~AMOUNT:1,590]] บาท\nผู้รับ: คุณวรรณา ศรีสุข\nโทร: [[PHONE:0811234567]]\nเลขพัสดุ: [[~TRACKING:TH25122300012]]",
+      "boundary": "outbound"
+    },
+    {
+      "id": "dr2-ref-csv-order-col-mobile-shape",
+      "text": "order_id,name,phone,total\n[[~ORDER_NO:0891234500]],มานี,[[PHONE:0812349876]],[[~AMOUNT:450]]",
+      "note": "CSV header says the first column is an order id"
+    },
+    {
+      "id": "dr2-ref-json-orderno-and-tel",
+      "text": "{\"orderNo\":\"[[~ORDER_NO:0951112222]]\",\"tel\":\"[[PHONE:0959998888]]\"}"
+    },
+    {
+      "id": "dr2-ref-amount-then-phone",
+      "text": "โอนแล้ว [[~AMOUNT:1,250.00]] บาท เบอร์ติดต่อ [[PHONE:0647778899]]"
+    },
+    {
+      "id": "dr2-ref-phone-cue-far-then-order",
+      "text": "เบอร์โทรที่ใช้สมัครสมาชิกนะคะ คือ [[PHONE:0823334455]] ส่วนออเดอร์คือ [[~ORDER_NO:2512237788]]"
+    },
+    {
+      "id": "dr2-ref-mobile-slash-landline",
+      "text": "โทร [[PHONE:081-111-2222]] / [[PHONE:02-123-4567]] ค่ะ"
+    },
+    {
+      "id": "dr2-ref-landline-extension",
+      "text": "ติดต่อออฟฟิศ [[PHONE:02-345-6789]] ต่อ 123 ค่ะ"
+    },
+    {
+      "id": "dr2-ref-po-number-mobile-shape",
+      "text": "PO No. [[~PO_NO:0629991234]] ส่งของแล้วนะคะ"
+    },
+    {
+      "id": "dr2-ref-delivery-slot-decoy",
+      "text": "นัดส่งวันที่ 24/12/2025 เวลา 09:30-12:00 ค่ะ ห้อง 1205 ตึก B"
+    }
+  ]
+}

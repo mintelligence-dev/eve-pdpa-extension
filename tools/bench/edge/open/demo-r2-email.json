@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "id": "dr2-em-curly-at-dot",
+      "text": "อีเมล [[EMAIL:nana{at}gmail{dot}com]] ค่ะ",
+      "note": "README lists [at] and (at); {at} is the next obvious variant"
+    },
+    { "id": "dr2-em-uppercase-words", "text": "mail: [[EMAIL:BOSS AT HOTMAIL DOT COM]] ครับ" },
+    { "id": "dr2-em-uppercase-brackets", "text": "ส่งมาที่ [[EMAIL:pond[AT]outlook[DOT]com]] ค่ะ" },
+    {
+      "id": "dr2-em-words-ac-th",
+      "text": "อีเมลมหาลัย [[EMAIL:s6401234 at chula dot ac dot th]] ครับ"
+    },
+    { "id": "dr2-em-paren-at-real-dots-ac-th", "text": "[[EMAIL:kanya.p(at)ku.ac.th]] นะคะ" },
+    { "id": "dr2-em-spaced-co-th", "text": "ใบกำกับภาษีส่ง [[EMAIL:sales @ siamtools . co . th]] ค่ะ" },
+    { "id": "dr2-em-fullwidth-at", "text": "เมล [[EMAIL:mint＠gmail.com]] ค่ะ" },
+    {
+      "id": "dr2-em-thai-words-at-dot",
+      "text": "อีเมล [[EMAIL:fon แอท gmail ดอท com]] นะคะ",
+      "note": "Thai spelling of at/dot; not listed in README"
+    },
+    { "id": "dr2-em-paren-at-sign", "text": "ติดต่อ [[EMAIL:joe(@)yahoo.com]] ครับ" },
+    {
+      "id": "dr2-em-plain-at-real-dot",
+      "text": "เมลผม [[EMAIL:tan at gmail.com]] ครับ",
+      "note": "out of scope per README: a plain \" at \" needs the dot spelt out too"
+    },
+    {
+      "id": "dr2-em-form-multiline-with-phone",
+      "text": "ชื่อ: ปิยะ\nโทร: [[PHONE:0899990000]]\nเมล: [[EMAIL:piya_99@hotmail.co.th]]"
+    },
+    { "id": "dr2-em-glued-thai", "text": "ส่งไปที่[[EMAIL:aom.k@gmail.com]]ได้เลยค่ะ" },
+    { "id": "dr2-em-all-caps-plain", "text": "EMAIL [[EMAIL:SOMCHAI.J@GMAIL.COM]]" },
+    { "id": "dr2-em-ig-handle-decoy", "text": "IG @mintshop.official ทักมาได้ค่ะ" },
+    { "id": "dr2-em-arrive-at-decoy", "text": "Arrive at Siam at 5 pm, gate B นะคะ" },
+    {
+      "id": "dr2-em-price-at-site-decoy",
+      "text": "ดูราคาได้ at shop dot co dot th เร็วๆ นี้ค่ะ",
+      "note": "a website spelt out after at; there is no local part"
+    },
+    {
+      "id": "dr2-em-everyone-handle-decoy",
+      "text": "@everyone ร้านปิด 25 ธ.ค. นะคะ ทักไลน์ @myshop ได้"
+    },
+    {
+      "id": "dr2-em-mixed-english-sentence",
+      "text": "pls send invoice to my company email [[EMAIL:acct-th@bigcorp.co.th]] ka, cc [[EMAIL:me.nid@gmail.com]] too"
+    }
+  ]
+}

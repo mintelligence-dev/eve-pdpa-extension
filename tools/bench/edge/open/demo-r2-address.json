@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "id": "dr2-addr-full-postcode-then-landline",
+      "text": "ที่อยู่ 45/12 หมู่ 3 ต.หนองปรือ อ.บางละมุง จ.ชลบุรี 20150 โทร [[PHONE:038-123-456]]",
+      "note": "ADDRESS is not scored by this bench; checks the postcode is not part of the phone and the phone is whole"
+    },
+    {
+      "id": "dr2-addr-soi-slash-number-then-mobile",
+      "text": "ส่งที่ 9/99 ซ.สุขุมวิท 101/1 แขวงบางจาก เขตพระโขนง กทม. 10260 [[PHONE:0899998877]]"
+    },
+    { "id": "dr2-addr-two-kinds-soi-road", "text": "ไรเดอร์รอที่หน้าซอยพหลโยธิน 48 ถนนพหลโยธินนะคะ" },
+    {
+      "id": "dr2-addr-full-then-dob",
+      "text": "ที่อยู่ 30/12 ม.4 ต.ในเมือง อ.เมือง จ.ขอนแก่น 40000 วันเกิด [[DATE_OF_BIRTH:30/12/2535]]"
+    },
+    {
+      "id": "dr2-addr-english-room-plus66-landline",
+      "text": "Room 1205, 88 Sukhumvit Rd, Khlong Toei, Bangkok 10110 call [[PHONE:+66 2 123 4567]]"
+    },
+    {
+      "id": "dr2-addr-json-address-and-phone",
+      "text": "{\"address\":\"123 ถ.รามอินทรา แขวงอนุสาวรีย์ เขตบางเขน กทม 10220\",\"phone\":\"[[PHONE:0911234567]]\"}"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { phoneDetector } from '../src/detectors/phone.js'
+import { createGuard } from '../src/guard.js'
 import { normalise } from '../src/normalise.js'
+import { definePolicy } from '../src/policy.js'
 import type { Candidate, DetectContext } from '../src/types.js'
 
 const CTX: DetectContext = { sessionId: 'test', boundary: 'inbound' }
@@ -106,6 +108,12 @@ describe('other separators', () => {
     expect(detect('(053) 123-456')[0]?.confidence).toBe(0.95)
   })
 
+  it('takes +66 before a bracketed 0 into the span', () => {
+    expect(spans('ติดต่อ +66 (0) 81 234 5678 ค่ะ')).toEqual(['+66 (0) 81 234 5678'])
+    expect(spans('+66(0)812345678')).toEqual(['+66(0)812345678'])
+    expect(spans('+66 (0) 2 123 4567')).toEqual(['+66 (0) 2 123 4567'])
+  })
+
   it('leaves a bracket round the whole number outside the span', () => {
     expect(spans('(0918887777)')).toEqual(['0918887777'])
     expect(spans('(091-888-7777)')).toEqual(['091-888-7777'])
@@ -173,8 +181,21 @@ describe('no leading 0, or 66 without the plus', () => {
     expect(phoneDetector.detect(normalise('918887777'), asked)).toEqual([])
   })
 
-  it('still takes a number with its 0 next to an order cue', () => {
-    expect(detect('เลขออเดอร์ 0918887777')).toHaveLength(1)
+  // Demo test report, 22 Dec, issue 1: a parcel or order word right before the
+  // number names it, with its 0 too. One further back does not.
+  it('stands down for a number with its 0 right after an order or parcel word', () => {
+    for (const t of [
+      'เลขออเดอร์ 0918887777',
+      'เลขพัสดุ 0956318274',
+      'order #0812345678',
+      'tracking no. 0812345678',
+    ])
+      expect(detect(t), t).toEqual([])
+  })
+
+  it('still takes a number with its 0 when the order word is further back', () => {
+    expect(detect('ส่ง order แล้ว ติดต่อ 0918887777 นะคะ')).toHaveLength(1)
+    expect(detect('เลขออเดอร์ 12345 เบอร์ 0918887777')).toHaveLength(1)
   })
 })
 
@@ -353,5 +374,115 @@ describe('the account abbreviation บช', () => {
 
   it('does not yield to บช inside a word', () => {
     expect(detect('ขออภัยตอบช้า 0897654321')[0]?.yieldsTo).toBeUndefined()
+  })
+})
+
+describe('a phone number split by a tab or an emoji (demo test report, issue 16)', () => {
+  const guard = createGuard({
+    policy: definePolicy({ entitySet: '0.3', onUnmapped: 'redact', entities: {} }),
+    hmacKey: 'k'.repeat(48),
+    onAudit: () => {},
+  })
+  const text = (t: string): string => guard.processSync(t, { sessionId: 's' }).text
+  it.each([
+    ['เบอร์ 091\t888\t7777', 'เบอร์ [เบอร์โทร]'],
+    ['เบอร์ 091📞888📞7777', 'เบอร์ [เบอร์โทร]'],
+    ['โทร 091☎️888☎️7777 ด่วน', 'โทร [เบอร์โทร] ด่วน'],
+    ['ขอ 2📞3 ตัว', 'ขอ 2📞3 ตัว'],
+    ['ยอด 500\t600\t700', 'ยอด 500\t600\t700'],
+  ])('%s', (input, expected) => expect(text(input)).toBe(expected))
+})
+
+describe('a code or a link is not a phone number (demo test report, issue 1)', () => {
+  it.each([
+    'เลขพัสดุ TH0956318274 ยังไม่ถึงเลยครับ',
+    'Kerry KEX0812345678',
+    'SKU: TS-0918887777-BLK',
+    'รหัส 0918887777TH',
+    'https://myshop.co.th/p/0918887777',
+    'www.shop.com/0918887777',
+  ])('%s', (t) => expect(detect(t)).toEqual([]))
+
+  it.each([
+    ['tel0918887777', '0918887777'],
+    ['Tel-0918887777', '0918887777'],
+    ['โทร PO918887777', '918887777'],
+    ['https://x.com/?phone=0918887777', '0918887777'],
+    ['https://x.com/?tel=0918887777&p=1', '0918887777'],
+  ])('still a phone: %s', (t, span) => expect(spans(t)).toEqual([span]))
+})
+
+// Demo test report, 22 Dec, issue 9.
+describe('a number broken after a dash onto the next line', () => {
+  it('is read with a phone word before it', () => {
+    expect(spans('เบอร์ 091-888-\n7777')).toEqual(['091-888-\n7777'])
+    expect(spans('โทร 091-\n888-7777')).toEqual(['091-\n888-7777'])
+  })
+
+  it('is left without one, and a blank line still ends a number', () => {
+    expect(spans('091-888-\n7777')).toEqual([])
+    expect(spans('เบอร์ 091-888-\n\n7777')).toEqual([])
+  })
+})
+
+// Blind test, 23 Dec.
+describe('more references, and an emoji with spaces round it', () => {
+  it('a product code, an order key and a sku key in JSON', () => {
+    expect(spans('รหัสสินค้า 0823456789 สีครีม ไซส์ L ค่ะ')).toEqual([])
+    expect(spans('{"customer_name": "วิภา แสงทอง", "order_id": "0891234567"}')).toEqual([])
+    expect(spans('{"product": {"sku": "0812345679"}}')).toEqual([])
+    expect(spans('{"phone": "0891234567"}')).toEqual(['0891234567'])
+  })
+
+  it('089 📞 123 📞 4567', () => {
+    expect(spans('เบอร์ 089 📞 123 📞 4567 นะคะ')).toEqual(['089 123 4567'])
+  })
+})
+
+// Blind test, 23 Dec, round 2.
+describe('a PO number, เลขที่ after a reference word, and a WhatsApp link', () => {
+  it('reads them', () => {
+    expect(spans('PO No. 0629991234 ส่งของแล้วนะคะ')).toEqual([])
+    expect(spans('ออเดอร์เลขที่ 0891234567 ค่ะ')).toEqual([])
+    expect(spans('ทักวอทส์แอปได้ที่ https://wa.me/66812345678 ค่ะ')).toEqual(['66812345678'])
+  })
+})
+
+// Blind test, 23 Dec, round 3.
+describe('round 3: emoji with spaces, a call word, a contract', () => {
+  it('an emoji with spaces needs a phone word; glued it does not', () => {
+    expect(spans('โปรวันนี้ 099 🔥 199 🔥 2990 บาท')).toEqual([])
+    expect(spans('โทร 064 🙏 555 🙏 1234 ค่ะ')).toEqual(['064 555 1234'])
+    expect(spans('ส่งคุณบี 086😊123😊4567 ค่ะ')).toEqual(['086 123 4567'])
+  })
+
+  it('a call word before the reference word; a contract number', () => {
+    expect(spans('โทรเบอร์ในใบสั่งซื้อ 0861239876 ไม่ติดเลยค่ะ')).toEqual(['0861239876'])
+    expect(spans('สัญญาเลขที่ 0812345679 ผ่อนงวดที่ 3 ค่ะ')).toEqual([])
+  })
+})
+
+describe('a table column named for a reference', () => {
+  it('reads the header of a CSV or tab-separated table', () => {
+    expect(spans('order_id,name,phone,total\n0891234500,มานี,0812349876,450')).toEqual([
+      '0812349876',
+    ])
+    expect(spans('order_id\tphone\n0891234500\t0812349876\n0891234501\t0812349877')).toEqual([
+      '0812349876',
+      '0812349877',
+    ])
+    expect(spans('ส่งไฟล์ค่ะ\nsku,mobile\n0891234500,0812349876')).toEqual(['0812349876'])
+  })
+
+  it('reads a phone column, a line after the table, and a quoted row as before', () => {
+    expect(spans('name,phone\nมานี,0812349876')).toEqual(['0812349876'])
+    expect(spans('order_id,phone\n0891234500,0812349876\nติดต่อ 0899999999 นะคะ')).toEqual([
+      '0812349876',
+      '0899999999',
+    ])
+    expect(spans('order_id,note\n0891234500,"โทร 0812349876, ด่วน"')).toEqual([
+      '0891234500',
+      '0812349876',
+    ])
   })
 })

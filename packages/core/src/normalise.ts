@@ -79,15 +79,60 @@ function fold(code: number): number {
   return -1
 }
 
+/**
+ * True when the character at `i` dresses a digit as a keycap emoji: the
+ * U+FE0F and U+20E3 after it in "0️⃣8️⃣1️⃣". Removed, they leave the digits,
+ * so a number typed in keycaps is read like any other (blind test, 23 Dec).
+ * Not "#️⃣" or "*️⃣", and not a keycap mark on anything but a digit.
+ */
+function isKeycapMark(text: string, i: number): boolean {
+  const code = text.charCodeAt(i)
+  if (code === 0x20e3) {
+    const before =
+      text.charCodeAt(i - 1) === 0xfe0f ? text.charCodeAt(i - 2) : text.charCodeAt(i - 1)
+    return before >= 0x30 && before <= 0x39
+  }
+  if (code === 0xfe0f && text.charCodeAt(i + 1) === 0x20e3) {
+    const before = text.charCodeAt(i - 1)
+    return before >= 0x30 && before <= 0x39
+  }
+  return false
+}
+
 function needsWork(text: string): boolean {
   for (let i = 0; i < text.length; i++) {
     const code = text.charCodeAt(i)
     // Fast reject for plain ASCII, which is most of what a mixed Thai/English
     // message is made of once you exclude the Thai letters themselves.
     if (code >= 0x20 && code < 0x7f) continue
-    if (isRemovable(code) || fold(code) !== -1) return true
+    if (isRemovable(code) || fold(code) !== -1 || isKeycapMark(text, i)) return true
+    if (code >= 0x2000 && emojiBetweenDigits(text, i) > 0) return true
   }
   return false
+}
+
+const PICTOGRAPH = /^\p{Extended_Pictographic}$/u
+
+/**
+ * How many code units an emoji at `i` takes (☎️ is one, 📞 two) when it stands alone between two
+ * digits ("091📞888📞7777"), with a variation selector after it; 0 otherwise.
+ * Such an emoji is read as a space: the digit detectors still decide whether
+ * the digits around it make a number (demo test report, 22 Dec, issue 16).
+ * One space may stand either side, "089 📞 123 📞 4567": the count then takes
+ * in the space after it, and the caller writes no space of its own where one
+ * stands before, so the digits end up one space apart.
+ */
+function emojiBetweenDigits(text: string, i: number): number {
+  const back = text.charCodeAt(i - 1) === 0x20 ? 2 : 1
+  const before = text.charCodeAt(i - back)
+  if (!(before >= 0x30 && before <= 0x39) && !(before >= 0x0e50 && before <= 0x0e59)) return 0
+  const point = text.codePointAt(i) as number
+  if (!PICTOGRAPH.test(String.fromCodePoint(point))) return 0
+  let end = i + (point > 0xffff ? 2 : 1)
+  if (text.charCodeAt(end) === 0xfe0f) end++
+  if (text.charCodeAt(end) === 0x20) end++
+  const after = text.charCodeAt(end)
+  return (after >= 0x30 && after <= 0x39) || (after >= 0x0e50 && after <= 0x0e59) ? end - i : 0
 }
 
 /**
@@ -114,7 +159,25 @@ export function normalise(text: string): NormalisedText {
   for (let i = 0; i < text.length; i++) {
     const code = text.charCodeAt(i)
 
-    if (isRemovable(code)) {
+    // An emoji between two digits becomes one space; the rest of it is
+    // dropped, recorded like a removal.
+    const emoji = code >= 0x2000 ? emojiBetweenDigits(text, i) : 0
+    if (emoji > 0) {
+      const spaced = text.charCodeAt(i - 1) === 0x20
+      if (!spaced) out += ' '
+      dropped += spaced ? emoji : emoji - 1
+      const at = out.length
+      const last = shifts[shifts.length - 1]
+      if (last !== undefined && last.at === at) {
+        shifts[shifts.length - 1] = { at, dropped }
+      } else {
+        shifts.push({ at, dropped })
+      }
+      i += emoji - 1
+      continue
+    }
+
+    if (isRemovable(code) || isKeycapMark(text, i)) {
       dropped++
       // Record against the NEXT normalised index, which is the first one this
       // removal affects. A run of removals collapses into a single entry.
@@ -172,11 +235,16 @@ export function toOriginalStart(norm: NormalisedText, index: number): number {
  *
  *   original length 3, normalised "AB"
  *   span [0,2) is "AB" and must map to [0,2), not [0,3)
+ *
+ * The marks that make the last digit a keycap emoji are the exception.
  */
 export function toOriginalEnd(norm: NormalisedText, index: number): number {
   if (norm.shifts === null) return index
   if (index <= 0) return 0
-  return toOriginalStart(norm, index - 1) + 1
+  let end = toOriginalStart(norm, index - 1) + 1
+  // A keycap's marks belong to its digit: "…7️⃣8️⃣" ends after the last ⃣.
+  while (end < norm.original.length && isKeycapMark(norm.original, end)) end++
+  return end
 }
 
 /** Translates a half-open span found in the normalised text back to the original. */

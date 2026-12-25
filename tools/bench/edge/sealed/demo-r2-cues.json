@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "id": "dr2s-cue-banchee-bangkok-after",
+      "text": "เลขบันชี [[BANK_ACCOUNT:5551234567]] กรุงเทพค่ะ"
+    },
+    { "id": "dr2s-cue-banchee-ttb", "text": "Banchee TTB [[BANK_ACCOUNT:1872345678]] na" },
+    { "id": "dr2s-cue-bank-tisco-full", "text": "ธนาคารทิสโก้ [[BANK_ACCOUNT:1107778889]] ค่ะ" },
+    { "id": "dr2s-cue-kerk-typo", "text": "เกิก [[DATE_OF_BIRTH:3 ก.ย. 2540]] ค่ะ" },
+    { "id": "dr2s-cue-ghb-rate-decoy", "text": "ธอส. ดอกเบี้ย 2.5% ต่อปีใช่ไหมคะ" },
+    {
+      "id": "dr2s-cue-account-mobile-shaped-ktb",
+      "text": "เลขบัญชีกรุงไทย [[BANK_ACCOUNT:0861234567]] ค่ะ"
+    }
+  ]
+}

@@ -486,3 +486,25 @@ describe('in a guard', () => {
     for (const word of ['มะเร็ง', 'asthma']) expect(log).not.toContain(word)
   })
 })
+
+// Demo test report, 22 Dec, issue 21.
+// "…ใช่ไหมคะ" going out once scored 0.5 as the shop asking (demo test report,
+// issue 21). A shop asking and a shop repeating what it was told read the
+// same, and the repeat leaked the customer's data (sealed edge set, 24 Dec),
+// so the tag no longer changes the score either way.
+describe('"…ใช่ไหมคะ" hides the term, going out or coming in', () => {
+  const at = (text: string, boundary: 'inbound' | 'outbound') =>
+    (detector.detect(normalise(text), { sessionId: 'test', boundary }) as Candidate[]).map(
+      (c) => c.confidence,
+    )
+
+  it('a shop or bot checking what it heard', () => {
+    expect(at('คุณลูกค้าเป็นเบาหวานใช่ไหมคะ', 'outbound')).toEqual([1])
+    expect(at('คุณลูกค้าเป็นเบาหวาน ใช่มั้ยคะ', 'outbound')).toEqual([1])
+  })
+
+  it('the customer, and a reply that states it', () => {
+    expect(at('คุณลูกค้าเป็นเบาหวานใช่ไหมคะ', 'inbound')).toEqual([1])
+    expect(at('คุณลูกค้าเป็นเบาหวานนะคะ', 'outbound')).toEqual([1])
+  })
+})

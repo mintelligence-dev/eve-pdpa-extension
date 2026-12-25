@@ -139,6 +139,25 @@ describe('the answer to a question that asked for a name', () => {
     expect(hidden('สมชาย ใจดี', 'รบกวนขอชื่อ-นามสกุลด้วยค่ะ')).toEqual(['สมชาย ใจดี'])
   })
 
+  it('the name without the polite ending after it', () => {
+    expect(hidden('สมชาย ใจดีค่ะ', 'ขอชื่อผู้รับค่ะ')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('สมหญิงครับ', 'ขอชื่อผู้รับค่ะ')).toEqual(['สมหญิง'])
+  })
+
+  // Demo test report, 22 Dec, issue 13: every reply was hidden whole.
+  it('not a reply that is no name: a yes, a question, an errand', () => {
+    for (const reply of [
+      'ส่งให้แม่ค่ะ',
+      'ราคาเท่าไหร่คะ',
+      'ได้ค่ะ',
+      'โอเค',
+      'ยังไม่แน่ใจค่ะ',
+      'เดี๋ยวส่งให้นะคะ',
+      'ใครรับดีคะ',
+    ])
+      expect(hidden(reply, 'รบกวนขอชื่อผู้รับค่ะ'), reply).toEqual([])
+  })
+
   it('not once the customer has moved on to something longer', () => {
     const long = 'สมชาย ใจดี และอยากสอบถามเรื่องสินค้าที่สั่งไปเมื่อวานว่าส่งแล้วหรือยังคะ ช่วยเช็คให้หน่อยค่ะ'
     expect(hidden(long, 'ขอชื่อด้วยค่ะ')).toEqual([])
@@ -280,5 +299,48 @@ describe('long input', () => {
     const started = Date.now()
     detect(text)
     expect(Date.now() - started).toBeLessThan(3000)
+  })
+})
+
+// Demo test report, 22 Dec, issue 8: an order sent as JSON let the name through.
+describe('a JSON key that names a person', () => {
+  it('labels the value', () => {
+    expect(hidden('{"name":"สมชาย ใจดี","phone":"0918887777"}')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('{"fullName":"สมชาย ใจดี"}')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('{"ชื่อ":"สมชาย ใจดี"}')).toEqual(['สมชาย ใจดี'])
+    expect(hidden('{"customer_name": "John Smith"}')).toEqual(['John Smith'])
+  })
+
+  it('not a key for an account, a shop or a product', () => {
+    expect(hidden('{"username":"สมชาย ใจดี"}')).toEqual([])
+    expect(hidden('{"shopName":"ร้านดี ดี"}')).toEqual([])
+    expect(hidden('{"name":"เสื้อยืด"}')).toEqual([])
+  })
+})
+
+// Demo test report, 22 Dec, issue 10.
+describe('where a name starts and ends', () => {
+  it('คุณ right after ขอบคุณ is a title', () => {
+    expect(hidden('ขอบคุณคุณสมชาย ใจดีที่สั่งซื้อค่ะ')).toEqual(['คุณสมชาย ใจดี'])
+    expect(hidden('ขอบคุณคุณสมชายค่ะ')).toEqual(['คุณสมชาย'])
+    expect(hidden('ขอบคุณคุณภาพดีมาก')).toEqual([])
+    expect(hidden('ขอบคุณคุณลูกค้าค่ะ')).toEqual([])
+  })
+
+  it('a surname stops before what the customer says next', () => {
+    expect(hidden('คุณสมชาย ใจดีที่สั่งซื้อ')).toEqual(['คุณสมชาย ใจดี'])
+    expect(hidden('นายสมชาย ใจดีได้รับของแล้ว')).toEqual(['นายสมชาย ใจดี'])
+    expect(hidden('คุณอุมา ชุติมามาแล้ว')).toEqual(['คุณอุมา ชุติมา'])
+  })
+
+  it('ชื่อจริง … นามสกุล …: both are hidden', () => {
+    expect(hidden('ชื่อจริง สมชาย นามสกุล ใจดี')).toEqual(['สมชาย', 'ใจดี'])
+    expect(hidden('ชื่อ สมชาย นามสกุล ใจดี')).toEqual(['สมชาย', 'ใจดี'])
+  })
+
+  it('ชื่อเล่น: one short word is the nickname', () => {
+    expect(hidden('ชื่อเล่น ต้น ค่ะ')).toEqual(['ต้น'])
+    expect(hidden('ชื่อเล่น: แบงค์')).toEqual(['แบงค์'])
+    expect(hidden('ชื่อเล่นอะไรคะ')).toEqual([])
   })
 })
