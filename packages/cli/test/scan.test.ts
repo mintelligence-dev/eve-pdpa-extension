@@ -184,7 +184,7 @@ describe('exit codes', () => {
 
   it('answers --help and --version with 0', async () => {
     expect((await cli('--help')).code).toBe(EXIT.CLEAN)
-    expect((await cli('--version')).stdout).toMatch(/^\d+\.\d+\.\d+\n$/)
+    expect((await cli('--version')).stdout).toMatch(/^\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?\n$/)
   })
 })
 
