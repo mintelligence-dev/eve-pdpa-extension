@@ -76,5 +76,10 @@ jobs:
           for p in $PACKAGES; do
             version=$(node -p "require('./packages/$p/package.json').version")
             case "$version" in *-*) tag=next ;; *) tag=latest ;; esac
-            npm stage publish "./out/eve-pdpa-extension-$p-$version.tgz" --tag "$tag" --access public $dry
+            # pnpm names the tarball after the package: @mintelligence/eve-pdpa-core
+            # -> mintelligence-eve-pdpa-core-<version>.tgz, eve -> mintelligence-eve-pdpa-<version>.tgz.
+            file=$(node -p "require('./packages/$p/package.json').name.replace('@', '').replace('/', '-')")
+            tgz="./out/$file-$version.tgz"
+            [ -f "$tgz" ] || { echo "no tarball at $tgz"; ls out; exit 1; }
+            npm stage publish "$tgz" --tag "$tag" --access public $dry
           done
