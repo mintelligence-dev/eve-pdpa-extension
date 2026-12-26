@@ -64,8 +64,8 @@
   "devDependencies": {
     "@types/express": "5.0.6",
     "express": "5.3.0",
-    "hono": "5.0.2",
-    "tsdown": "0.23.10",
-    "typescript": "7.0.2"
+    "hono": "5.0.4",
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2"
   }
 }
